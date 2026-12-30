@@ -8,6 +8,7 @@ RetroBar
 ##This fork specific:
 - Added Start Menu themes!
 - Window Borders
+- Firefox(Nightly Only) theme patcher built in
 
 ##New Themes:
 - Darkmatter(4 Variants)
