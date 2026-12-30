@@ -85,7 +85,7 @@ namespace RetroBar.Controls
             {
                 try
                 {
-                    var generalTransform = TransformToAncestor((System.Windows.Media.Visual)Parent);
+                    var generalTransform = TransformToAncestor(PresentationSource.FromVisual(this).RootVisual);
                     var leftTopPoint = generalTransform.Transform(new Point(0, 0));
                     return new NativeMethods.Rect(
                           (int)(leftTopPoint.X * DpiScale),

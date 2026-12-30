@@ -23,17 +23,21 @@ namespace RetroBar.Utilities
                 _listenerWindow.RegisterHotkeys();
             }
 
+            _listenerWindow.SetAutoHideHotkey(Settings.Instance.AutoHideHotkey);
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
         }
 
         public void Dispose()
         {
+            Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
+
             if (_listenerWindow.IsRegistered)
             {
                 _listenerWindow.UnregisterHotkeys();
             }
 
-            _listenerWindow?.Dispose();
+            _listenerWindow.SetAutoHideHotkey(false);
+            _listenerWindow.Dispose();
         }
 
         #region Events
@@ -58,6 +62,10 @@ namespace RetroBar.Utilities
                     _listenerWindow.UnregisterHotkeys();
                 }
             }
+            else if (e.PropertyName == nameof(Settings.AutoHideHotkey))
+            {
+                _listenerWindow.SetAutoHideHotkey(Settings.Instance.AutoHideHotkey);
+            }
         }
         #endregion
 
@@ -66,6 +74,9 @@ namespace RetroBar.Utilities
             internal bool IsRegistered => _registeredHotkeys.Count > 0;
             private readonly HotkeyManager _manager;
             private readonly HashSet<int> _registeredHotkeys = [];
+            // After those for Win+[0-9]
+            private const int AutoHideHotkeyId = 20;
+            private bool _hasAutoHideHotkey;
             private const int WMTRAY_UNREGISTERHOTKEY = (int)WM.USER + 231;
             private List<TrayHotkey.Entry> _trayHotkeyTable;
             private bool _unregisterFromExplorer = true;
@@ -82,7 +93,11 @@ namespace RetroBar.Utilities
                 if (m.Msg == (int)WM.HOTKEY)
                 {
                     int hotkeyId = m.WParam.ToInt32();
-                    if (_registeredHotkeys.Contains(hotkeyId))
+                    if (hotkeyId == AutoHideHotkeyId)
+                    {
+                        Settings.Instance.AutoHide = !Settings.Instance.AutoHide;
+                    }
+                    else if (_registeredHotkeys.Contains(hotkeyId))
                     {
                         // Determine if this is a Shift+Win+[0-9] hotkey based on the ID
                         bool isShiftPressed = hotkeyId >= 10 && hotkeyId <= 19;
@@ -114,33 +129,38 @@ namespace RetroBar.Utilities
                         ShellLogger.Info("HotkeyManager: Explorer resources not fully available - hotkeys will be registered but not unregistered from Explorer");
                     }
 
-                    // Register the number keys (Win+[0-9])
-                    RegisterWinKey(VK.KEY_1, 0);
-                    RegisterWinKey(VK.KEY_2, 1);
-                    RegisterWinKey(VK.KEY_3, 2);
-                    RegisterWinKey(VK.KEY_4, 3);
-                    RegisterWinKey(VK.KEY_5, 4);
-                    RegisterWinKey(VK.KEY_6, 5);
-                    RegisterWinKey(VK.KEY_7, 6);
-                    RegisterWinKey(VK.KEY_8, 7);
-                    RegisterWinKey(VK.KEY_9, 8);
-                    RegisterWinKey(VK.KEY_0, 9);
-
-                    // Register Shift+Win+[0-9] hotkeys (using IDs 10-19)
-                    RegisterWinKey(VK.KEY_1, 10, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_2, 11, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_3, 12, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_4, 13, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_5, 14, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_6, 15, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_7, 16, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_8, 17, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_9, 18, MOD.SHIFT);
-                    RegisterWinKey(VK.KEY_0, 19, MOD.SHIFT);
+                    // Win+[1-9] and Win+0 use IDs 0-9, and the same keys with Shift use IDs 10-19
+                    for (int i = 0; i < 10; i++)
+                    {
+                        VK key = VK.KEY_0 + (i + 1) % 10;
+                        RegisterWinKey(key, i);
+                        RegisterWinKey(key, i + 10, MOD.SHIFT);
+                    }
                 }
                 catch (Exception ex)
                 {
                     ShellLogger.Warning($"HotkeyManager: Exception during RegisterHotkeys - {ex.Message}");
+                }
+            }
+
+            /// <summary>
+            /// Turns Alt+T, for turning auto-hide on and off, on or off itself.
+            /// </summary>
+            public void SetAutoHideHotkey(bool isOn)
+            {
+                if (isOn && !_hasAutoHideHotkey)
+                {
+                    _hasAutoHideHotkey = RegisterHotKey(Handle, AutoHideHotkeyId, (uint)(MOD.ALT | MOD.NOREPEAT), (uint)VK.KEY_T);
+
+                    if (!_hasAutoHideHotkey)
+                    {
+                        ShellLogger.Warning("HotkeyManager: Failed to register Alt+T, another program may use it");
+                    }
+                }
+                else if (!isOn && _hasAutoHideHotkey)
+                {
+                    UnregisterHotKey(Handle, AutoHideHotkeyId);
+                    _hasAutoHideHotkey = false;
                 }
             }
 

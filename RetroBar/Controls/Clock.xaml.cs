@@ -58,6 +58,7 @@ namespace RetroBar.Controls
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
             SystemEvents.TimeChanged += TimeChanged;
             SystemEvents.UserPreferenceChanged += UserPreferenceChanged;
+            TextScaler.Update(this);
         }
 
         private void StartClock()
@@ -97,6 +98,9 @@ namespace RetroBar.Controls
                 case nameof(Settings.AMDesignator):
                 case nameof(Settings.PMDesignator):
                     UpdateUserCulture();
+                    break;
+                case nameof(Settings.TaskbarScale):
+                    TextScaler.Update(this);
                     break;
             }
         }
@@ -315,6 +319,9 @@ namespace RetroBar.Controls
         {
             base.OnApplyTemplate();
             UpdateUserCulture();
+
+            // The theme can have another size for the text, and is not in use yet
+            Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => TextScaler.Update(this)));
         }
     }
 }

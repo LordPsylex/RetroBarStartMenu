@@ -1,6 +1,5 @@
 ﻿using System;
 using System.ComponentModel;
-using System.Diagnostics;
 using System.Runtime.InteropServices;
 using static ManagedShell.Interop.NativeMethods;
 
@@ -13,12 +12,12 @@ namespace RetroBar.Utilities
         public static extern IntPtr SetWindowsHookEx(int idHook, LowLevelMouseProcDelegate callback, IntPtr hInstance, uint threadId);
 
         [DllImport("user32.dll")]
-        public static extern IntPtr CallNextHookEx(IntPtr idHook, int nCode, uint wParam, IntPtr lParam);
+        public static extern IntPtr CallNextHookEx(IntPtr idHook, int nCode, IntPtr wParam, IntPtr lParam);
 
         [DllImport("kernel32.dll", CharSet = CharSet.Auto, SetLastError = true)]
         private static extern IntPtr GetModuleHandle(string lpModuleName);
 
-        public delegate IntPtr LowLevelMouseProcDelegate(int code, uint wParam, IntPtr lParam);
+        public delegate IntPtr LowLevelMouseProcDelegate(int code, IntPtr wParam, IntPtr lParam);
 
         const int WH_MOUSE_LL = 14;
 
@@ -48,7 +47,7 @@ namespace RetroBar.Utilities
         public event EventHandler<LowLevelMouseEventArgs> LowLevelMouseEvent;
 
         private IntPtr _hook = IntPtr.Zero;
-        private LowLevelMouseProcDelegate _hookDelegate;
+        private readonly LowLevelMouseProcDelegate _hookDelegate;
 
         public LowLevelMouseHook() {
             _hookDelegate = MouseHookProc;
@@ -56,33 +55,28 @@ namespace RetroBar.Utilities
 
         public bool Initialize()
         {
-            using (Process curProcess = Process.GetCurrentProcess())
-            using (ProcessModule curModule = curProcess.MainModule)
-            {
-                _hook = SetWindowsHookEx(WH_MOUSE_LL, _hookDelegate, GetModuleHandle(curModule.ModuleName), 0);
+            _hook = SetWindowsHookEx(WH_MOUSE_LL, _hookDelegate, GetModuleHandle(null), 0);
 
-                if (_hook == IntPtr.Zero)
-                {
-                    return false;
-                }
-
-                return true;
-            }
+            return _hook != IntPtr.Zero;
         }
 
-        private IntPtr MouseHookProc(int code, uint wParam, IntPtr lParam)
+        private IntPtr MouseHookProc(int code, IntPtr wParam, IntPtr lParam)
         {
-            LowLevelMouseEventArgs args = new LowLevelMouseEventArgs
+            // Every movement on the whole computer goes through here, and nothing needs that
+            if (code >= 0 && LowLevelMouseEvent != null && (int)wParam != (int)WM.MOUSEMOVE)
             {
-                Message = (WM)wParam,
-                HookStruct = (MSLLHOOKSTRUCT)Marshal.PtrToStructure(lParam, typeof(MSLLHOOKSTRUCT))
-            };
+                LowLevelMouseEventArgs args = new LowLevelMouseEventArgs
+                {
+                    Message = (WM)(int)wParam,
+                    HookStruct = Marshal.PtrToStructure<MSLLHOOKSTRUCT>(lParam)
+                };
 
-            LowLevelMouseEvent?.Invoke(this, args);
+                LowLevelMouseEvent.Invoke(this, args);
 
-            if (args.Handled)
-            {
-                return (IntPtr)1;
+                if (args.Handled)
+                {
+                    return (IntPtr)1;
+                }
             }
 
             return CallNextHookEx(_hook, code, wParam, lParam);

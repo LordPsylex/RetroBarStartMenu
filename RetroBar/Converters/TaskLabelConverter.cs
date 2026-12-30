@@ -10,6 +10,12 @@ namespace RetroBar.Converters
     {
         public object Convert(object[] values, Type targetType, object parameter, System.Globalization.CultureInfo culture)
         {
+            // Several windows share the button
+            if (values.Length > 3 && values[3] is string groupName)
+            {
+                return groupName;
+            }
+
             if (!(values[0] is string title &&
                 values[1] is int progressValue &&
                 values[2] is NativeMethods.TBPFLAG progressState))

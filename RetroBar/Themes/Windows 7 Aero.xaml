@@ -1032,6 +1032,14 @@
                 Value="HighQuality" />
     </Style>
 
+    <!-- Buttons only have an icon -->
+    <Style TargetType="TextBlock"
+           x:Key="TaskGroupArrow"
+           BasedOn="{StaticResource TaskGroupArrow}">
+        <Setter Property="Visibility"
+                Value="Collapsed" />
+    </Style>
+
     <Style TargetType="TextBlock"
            x:Key="TaskLabel"
            BasedOn="{StaticResource TaskLabel}">

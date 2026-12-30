@@ -4,8 +4,6 @@ using System;
 using System.IO;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
-using System.Windows.Data;
-using System.Windows.Media;
 
 namespace RetroBar.Utilities
 {
@@ -31,12 +29,9 @@ namespace RetroBar.Utilities
         public static void Show(NotifyIcon icon, Taskbar taskbar)
         {
             // The icon can be in the box for hidden icons, which closes when the menu is clicked. So the menu belongs to the taskbar.
-            ContextMenu menu = new ContextMenu { PlacementTarget = taskbar, Placement = PlacementMode.MousePoint };
-            BindingOperations.SetBinding(menu, TextOptions.TextRenderingModeProperty, new Binding(nameof(Settings.AllowFontSmoothingMenu))
-            {
-                Source = Settings.Instance,
-                Converter = (IValueConverter)taskbar.FindResource("menuTextRenderingModeConverter")
-            });
+            ContextMenu menu = ThemedControls.CreateMenu();
+            menu.PlacementTarget = taskbar;
+            menu.Placement = PlacementMode.MousePoint;
 
             if (ThemeNotifyIcons.IsVolume(icon))
             {

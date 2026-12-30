@@ -1,7 +1,6 @@
 using ManagedShell;
 using ManagedShell.AppBar;
 using ManagedShell.Common.Helpers;
-using ManagedShell.Common.Logging;
 using ManagedShell.Interop;
 using ManagedShell.WindowsTasks;
 using ManagedShell.WindowsTray;
@@ -49,9 +48,15 @@ namespace RetroBar
         }
 
         private bool _startMenuOpen;
-        private LowLevelMouseHook _mouseDragHook;
-        private Point? _mouseDragStart = null;
-        private bool _mouseDragResize = false;
+
+        // While the taskbar is moved or resized with the mouse
+        private System.Drawing.Point? _dragStart;
+        private bool _isResizing;
+        private bool _isMoving;
+        private AppBarEdge _edgeBeforeDrag;
+        private int _rowsBeforeDrag;
+        private int _widthBeforeDrag;
+
         private readonly DictionaryManager _dictionaryManager;
         private readonly ShellManager _shellManager;
         private readonly StartMenuMonitor _startMenuMonitor;
@@ -375,7 +380,7 @@ namespace RetroBar
                 _maximizedWindowTimer = null;
             }
 
-            StopMouseDragHook();
+            EndDrag();
             QuickLaunchToolbar.Visibility = Visibility.Collapsed;
 
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
@@ -722,14 +727,128 @@ namespace RetroBar
                    ThemeResources.GetFlag("AllowsTransparency");
         }
 
-        #region Unlocked taskbar drag hook
+        #region Unlocked taskbar drag
         private void Taskbar_OnMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
         {
-            if (!IsLocked)
+            // Without having the mouse, there would be no way to know when to stop
+            if (IsLocked || !CaptureMouse())
             {
-                // Start low-level mouse hook to receive current drag position
-                // The hook should be stopped upon mouse up
-                StartMouseDragHook();
+                return;
+            }
+
+            _dragStart = System.Windows.Forms.Cursor.Position;
+            _isResizing = IsMouseInResizeArea();
+            _isMoving = false;
+            _edgeBeforeDrag = Settings.Instance.Edge;
+            _rowsBeforeDrag = Rows;
+            _widthBeforeDrag = Settings.Instance.TaskbarWidth;
+        }
+
+        private void Taskbar_OnMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+            EndDrag();
+        }
+
+        protected override void OnLostMouseCapture(MouseEventArgs e)
+        {
+            base.OnLostMouseCapture(e);
+
+            // This is also raised for everything in the taskbar
+            if (e.OriginalSource == this)
+            {
+                EndDrag();
+            }
+        }
+
+        private void EndDrag()
+        {
+            if (_dragStart != null)
+            {
+                _dragStart = null;
+                _isResizing = false;
+                ReleaseMouseCapture();
+            }
+        }
+
+        private void CancelDrag()
+        {
+            EndDrag();
+            Settings.Instance.Edge = _edgeBeforeDrag;
+            Rows = _rowsBeforeDrag;
+            Settings.Instance.TaskbarWidth = _widthBeforeDrag;
+        }
+
+        private void Taskbar_MouseMove(object sender, MouseEventArgs e)
+        {
+            // Show resize cursor for resizable taskbars
+            if (_isResizing || (_dragStart == null && IsMouseInResizeArea()))
+            {
+                Cursor = Orientation == Orientation.Horizontal ? Cursors.SizeNS : Cursors.SizeWE;
+            }
+            else
+            {
+                Cursor = Cursors.Arrow;
+            }
+
+            if (_dragStart is not System.Drawing.Point start)
+            {
+                return;
+            }
+
+            if (e.LeftButton != MouseButtonState.Pressed)
+            {
+                EndDrag();
+                return;
+            }
+
+            if (NativeMethods.GetAsyncKeyState((int)System.Windows.Forms.Keys.Escape) < 0)
+            {
+                CancelDrag();
+                return;
+            }
+
+            System.Drawing.Point mouse = System.Windows.Forms.Cursor.Position;
+
+            if (_isResizing)
+            {
+                Resize(mouse);
+                return;
+            }
+
+            // A click near a corner should not move the taskbar
+            _isMoving = _isMoving || Math.Abs(mouse.X - start.X) > SystemParameters.MinimumHorizontalDragDistance * DpiScale ||
+                Math.Abs(mouse.Y - start.Y) > SystemParameters.MinimumVerticalDragDistance * DpiScale;
+
+            if (_isMoving)
+            {
+                // Does nothing if it is the same
+                Settings.Instance.Edge = DragCoordsToScreenEdge(mouse.X, mouse.Y);
+            }
+        }
+
+        /// <summary>
+        /// Gives the taskbar the size that is the closest to the mouse.
+        /// </summary>
+        private void Resize(System.Drawing.Point mouse)
+        {
+            double step = DesiredRowHeight * DpiScale;
+
+            if (step <= 0)
+            {
+                return;
+            }
+
+            if (Orientation == Orientation.Horizontal)
+            {
+                int size = AppBarEdge == AppBarEdge.Bottom ? Screen.Bounds.Bottom - mouse.Y : mouse.Y - Screen.Bounds.Top;
+                double oneRow = (DesiredHeight * DpiScale) - (step * (Rows - 1));
+                Rows = Math.Clamp(1 + (int)Math.Round((size - oneRow) / step), 1, Settings.Instance.RowLimit);
+            }
+            else
+            {
+                int size = AppBarEdge == AppBarEdge.Right ? Screen.Bounds.Right - mouse.X : mouse.X - Screen.Bounds.Left;
+                double smallest = (DesiredWidth * DpiScale) - (step * (Settings.Instance.TaskbarWidth - 1));
+                Settings.Instance.TaskbarWidth = Math.Clamp(1 + (int)Math.Round((size - smallest) / step), 1, Settings.Instance.TaskbarWidthLimit);
             }
         }
 
@@ -799,118 +918,6 @@ namespace RetroBar
             }
         }
 
-        private void MouseDragHook_LowLevelMouseEvent(object sender, LowLevelMouseHook.LowLevelMouseEventArgs e)
-        {
-            switch (e.Message)
-            {
-                case NativeMethods.WM.MOUSEMOVE:
-                    if (_mouseDragStart == null)
-                    {
-                        return;
-                    }
-
-                    if (_mouseDragResize)
-                    {
-                        Dispatcher.BeginInvoke(() => {
-                            int mouseX = e.HookStruct.pt.X;
-                            int mouseY = e.HookStruct.pt.Y;
-                            // Calculate where the resize edge should be, in case the actual resize operation is lagging behind the mouse
-                            double scaledRowHeight = DesiredRowHeight * DpiScale;
-                            if (Orientation == Orientation.Horizontal)
-                            {
-                                double taskbarEdge = AppBarEdge == AppBarEdge.Top ? Screen.Bounds.Top + (DesiredHeight * DpiScale) : Screen.Bounds.Bottom - (DesiredHeight * DpiScale);
-                                if ((AppBarEdge == AppBarEdge.Top && mouseY < taskbarEdge - SystemParameters.MinimumVerticalDragDistance ||
-                                     AppBarEdge == AppBarEdge.Bottom && mouseY > taskbarEdge + SystemParameters.MinimumVerticalDragDistance) &&
-                                     Settings.Instance.RowCount > 1)
-                                {
-                                    // If mouse is inside the taskbar and more than the minimum drag distance away, decrement size
-                                    Settings.Instance.RowCount -= 1;
-                                }
-                                else if ((AppBarEdge == AppBarEdge.Top && mouseY >= taskbarEdge + scaledRowHeight ||
-                                          AppBarEdge == AppBarEdge.Bottom && mouseY <= taskbarEdge - scaledRowHeight) &&
-                                          Settings.Instance.RowCount < Settings.Instance.RowLimit)
-                                {
-                                    // If mouse is outside the taskbar and at least one row height away, increment size
-                                    Settings.Instance.RowCount += 1;
-                                }
-                            }
-                            else
-                            {
-                                double taskbarEdge = AppBarEdge == AppBarEdge.Left ? Screen.Bounds.Left + (DesiredWidth * DpiScale) : Screen.Bounds.Right - (DesiredWidth * DpiScale);
-                                if ((AppBarEdge == AppBarEdge.Left && mouseX > taskbarEdge + scaledRowHeight ||
-                                     AppBarEdge == AppBarEdge.Right && mouseX < taskbarEdge - scaledRowHeight) &&
-                                    Settings.Instance.TaskbarWidth < Settings.Instance.TaskbarWidthLimit)
-                                {
-                                    Settings.Instance.TaskbarWidth += 1;
-                                }
-                                else if ((AppBarEdge == AppBarEdge.Left && mouseX < taskbarEdge - SystemParameters.MinimumHorizontalDragDistance ||
-                                          AppBarEdge == AppBarEdge.Right && mouseX > taskbarEdge + SystemParameters.MinimumHorizontalDragDistance) &&
-                                    Settings.Instance.TaskbarWidth > 1)
-                                {
-                                    Settings.Instance.TaskbarWidth -= 1;
-                                }
-                            }
-                        });
-                        return;
-                    }
-
-                    if (Math.Abs(e.HookStruct.pt.X - (double)(_mouseDragStart?.X)) <= SystemParameters.MinimumHorizontalDragDistance ||
-                        Math.Abs(e.HookStruct.pt.Y - (double)(_mouseDragStart?.Y)) <= SystemParameters.MinimumVerticalDragDistance)
-                    {
-                        return;
-                    }
-
-                    AppBarEdge newEdge = DragCoordsToScreenEdge(e.HookStruct.pt.X, e.HookStruct.pt.Y);
-                    if (newEdge != AppBarEdge)
-                    {
-                        Settings.Instance.Edge = newEdge;
-                    }
-                    break;
-                case NativeMethods.WM.LBUTTONUP:
-                case NativeMethods.WM.LBUTTONDOWN:
-                case NativeMethods.WM.MBUTTONUP:
-                case NativeMethods.WM.MBUTTONDOWN:
-                case NativeMethods.WM.RBUTTONUP:
-                case NativeMethods.WM.RBUTTONDOWN:
-                case NativeMethods.WM.XBUTTONUP:
-                case NativeMethods.WM.XBUTTONDOWN:
-                    StopMouseDragHook();
-                    break;
-            }
-        }
-
-        private void StartMouseDragHook()
-        {
-            if (_mouseDragHook != null)
-            {
-                return;
-            }
-
-            _mouseDragHook = new LowLevelMouseHook { IncludesMovement = true };
-            _mouseDragHook.LowLevelMouseEvent += MouseDragHook_LowLevelMouseEvent;
-            _mouseDragHook.Initialize();
-            _mouseDragStart = new Point(System.Windows.Forms.Cursor.Position.X, System.Windows.Forms.Cursor.Position.Y);
-            _mouseDragResize = IsMouseInResizeArea();
-
-            ShellLogger.Debug($"Mouse drag hook started");
-        }
-
-        private void StopMouseDragHook()
-        {
-            if (_mouseDragHook == null)
-            {
-                return;
-            }
-
-            _mouseDragHook.LowLevelMouseEvent -= MouseDragHook_LowLevelMouseEvent;
-            _mouseDragHook.Dispose();
-            _mouseDragHook = null;
-            _mouseDragStart = null;
-            _mouseDragResize = false;
-
-            ShellLogger.Debug("Mouse drag hook removed");
-        }
-
         private bool IsMouseInResizeArea()
         {
             if (IsLocked) return false;
@@ -937,19 +944,6 @@ namespace RetroBar
             }
 
             return false;
-        }
-
-        private void Taskbar_MouseMove(object sender, MouseEventArgs e)
-        {
-            // Show resize cursor for resizable taskbars
-            if (IsMouseInResizeArea() || _mouseDragResize)
-            {
-                Cursor = Orientation == Orientation.Horizontal ? Cursors.SizeNS : Cursors.SizeWE;
-            }
-            else
-            {
-                Cursor = Cursors.Arrow;
-            }
         }
         #endregion
     }

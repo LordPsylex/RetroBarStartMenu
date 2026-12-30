@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Interop;
 using System.Windows.Media;
@@ -52,6 +53,20 @@ namespace RetroBar.Utilities
             {
                 window.Update();
             }
+        }
+
+        /// <summary>
+        /// Creates a context menu with the text that the user has chosen for menus.
+        /// </summary>
+        public static ContextMenu CreateMenu()
+        {
+            ContextMenu menu = new ContextMenu();
+            BindingOperations.SetBinding(menu, TextOptions.TextRenderingModeProperty, new Binding(nameof(Settings.AllowFontSmoothingMenu))
+            {
+                Source = Settings.Instance,
+                Converter = (IValueConverter)Application.Current.FindResource("menuTextRenderingModeConverter")
+            });
+            return menu;
         }
 
         /// <summary>

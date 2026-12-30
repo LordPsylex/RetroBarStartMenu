@@ -41,6 +41,16 @@
     <s:String x:Key="use_software_rendering">_Use software rendering</s:String>
     <s:String x:Key="add_show_desktop_button">Add the Show _Desktop button</s:String>
     <s:String x:Key="enable_auto_hide">A_uto-hide the taskbar</s:String>
+    <s:String x:Key="auto_hide_hotkey">Turn auto-hide on and off with Alt+T</s:String>
+    <s:String x:Key="task_grouping">Group similar taskbar buttons:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Never</s:String>
+        <s:String>When the taskbar is full</s:String>
+        <s:String>Always</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Mi_nimize Group</s:String>
+    <s:String x:Key="close_group">_Close Group</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sort taskbar buttons by program</s:String>
     <s:String x:Key="lock_taskbar">_Lock the taskbar</s:String>
     <s:String x:Key="start_menu_tab">Start Menu</s:String>
     <s:String x:Key="start_menu_picture_heading">Picture</s:String>

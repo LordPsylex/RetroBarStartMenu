@@ -25,7 +25,9 @@
         <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
             <Image Source="{Binding Path=Icon, Mode=OneWay}"
                    Grid.Column="0"
@@ -34,13 +36,26 @@
                    Grid.Column="0"
                    Style="{DynamicResource TaskOverlayIcon}"
                    Visibility="{Binding Source={x:Static utilities:Settings.Instance}, Path=ShowTaskBadges, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource boolToVisibilityConverter}}" />
-            <TextBlock Grid.Column="1"
+            <!-- These only show for a group of windows -->
+            <Grid x:Name="GroupParts"
+                  Grid.Column="1"
+                  Visibility="Collapsed">
+                <TextBlock x:Name="GroupCount"
+                           Style="{DynamicResource TaskGroupCount}" />
+            </Grid>
+            <Grid x:Name="GroupArrow"
+                  Grid.Column="3"
+                  Visibility="Collapsed">
+                <TextBlock Style="{DynamicResource TaskGroupArrow}" />
+            </Grid>
+            <TextBlock Grid.Column="2"
                        Style="{DynamicResource TaskLabel}">
                 <TextBlock.Text>
                     <MultiBinding Converter="{StaticResource taskLabelConverter}">
                         <Binding Path="Title" />
                         <Binding Path="ProgressValue" />
                         <Binding Path="ProgressState" />
+                        <Binding Path="GroupName" RelativeSource="{RelativeSource AncestorType=controls:TaskButton}" />
                     </MultiBinding>
                 </TextBlock.Text>
             </TextBlock>
@@ -51,6 +66,14 @@
                 <TextOptions.TextRenderingMode>
                     <Binding Source="{x:Static utilities:Settings.Instance}" Path="AllowFontSmoothingMenu" Converter="{StaticResource menuTextRenderingModeConverter}" />
                 </TextOptions.TextRenderingMode>
+                <MenuItem Header="{DynamicResource minimize_group}"
+                          Click="MinimizeGroupMenuItem_OnClick"
+                          Name="MinimizeGroupMenuItem"
+                          Visibility="Collapsed" />
+                <MenuItem Header="{DynamicResource close_group}"
+                          Click="CloseGroupMenuItem_OnClick"
+                          Name="CloseGroupMenuItem"
+                          Visibility="Collapsed" />
                 <MenuItem Header="{DynamicResource restore}"
                           Click="RestoreMenuItem_OnClick"
                           Name="RestoreMenuItem">
@@ -145,8 +168,21 @@
                                         <Setter.Value>
                                             <ControlTemplate TargetType="ToolTip">
                                                 <ContentControl Style="{DynamicResource TaskButtonThumbnail}">
-                                                    <controls:TaskThumbnail SourceWindowHandle="{Binding Path=Handle}"
-                                                                            Title="{Binding Path=Title}"/>
+                                                    <ItemsControl Focusable="False"
+                                                                  ItemsSource="{Binding PlacementTarget.Tag, RelativeSource={RelativeSource TemplatedParent}}">
+                                                        <ItemsControl.ItemsPanel>
+                                                            <ItemsPanelTemplate>
+                                                                <StackPanel Orientation="Horizontal" />
+                                                            </ItemsPanelTemplate>
+                                                        </ItemsControl.ItemsPanel>
+                                                        <ItemsControl.ItemTemplate>
+                                                            <DataTemplate>
+                                                                <controls:TaskThumbnail Margin="2,0"
+                                                                                        SourceWindowHandle="{Binding Path=Handle}"
+                                                                                        Title="{Binding Path=Title}" />
+                                                            </DataTemplate>
+                                                        </ItemsControl.ItemTemplate>
+                                                    </ItemsControl>
                                                 </ContentControl>
                                             </ControlTemplate>
                                         </Setter.Value>
@@ -156,7 +192,8 @@
                         </Style.Triggers>
                     </Style>
                 </ToolTip.Style>
-                <TextBlock Text="{Binding Path=Title}" />
+                <!-- The code sets the text -->
+                <TextBlock x:Name="ToolTipText" />
             </ToolTip>
         </Button.ToolTip>
     </Button>

@@ -6,6 +6,7 @@
         <ResourceDictionary Source="Windows XP Blue.xaml" />
     </ResourceDictionary.MergedDictionaries>
 
+    <SolidColorBrush x:Key="TaskGroupCountForeground" Color="#41400a" />
     <system:Boolean x:Key="InvertSystemNotifyIcons">True</system:Boolean>
 
     <LinearGradientBrush x:Key="TaskbarBackground"

@@ -654,6 +654,14 @@ namespace RetroBar
             }
         }
 
+        private void CboTaskGrouping_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboTaskGrouping.SelectedItem == null)
+            {
+                cboTaskGrouping.SelectedValue = cboTaskGrouping.Items[(int)Settings.Instance.TaskGrouping];
+            }
+        }
+
         private void CboTaskWheelAction_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             if (cboTaskWheelAction.SelectedItem == null)

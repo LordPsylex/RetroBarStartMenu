@@ -56,6 +56,7 @@ namespace RetroBar.Controls
             }
 
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
+            TextScaler.Update(this);
         }
 
         private void SetLocaleIdentifier()
@@ -141,6 +142,11 @@ namespace RetroBar.Controls
                 {
                     StopWatch();
                 }
+            }
+            else if (e.PropertyName is nameof(Settings.TaskbarScale) or nameof(Settings.Theme))
+            {
+                // A new theme is not in use yet
+                Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => TextScaler.Update(this)));
             }
         }
 

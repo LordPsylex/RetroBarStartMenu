@@ -4,7 +4,10 @@ using ManagedShell.Common.Helpers;
 using RetroBar.Extensions;
 using RetroBar.Utilities;
 using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.ComponentModel;
+using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -24,6 +27,8 @@ namespace RetroBar.Controls
         private double TaskButtonLeftMargin;
         private double TaskButtonRightMargin;
         private ICollectionView taskbarItems;
+        // What the buttons are for, unless each window always has its own
+        private readonly TaskGroupList groups = new TaskGroupList();
 
         public static DependencyProperty ButtonWidthProperty = DependencyProperty.Register(nameof(ButtonWidth), typeof(double), typeof(TaskList), new PropertyMetadata(new double()));
 
@@ -106,15 +111,70 @@ namespace RetroBar.Controls
                 {
                     taskbarItems.CollectionChanged += GroupedWindows_CollectionChanged;
                     taskbarItems.Filter = Tasks_Filter;
+                    SetSorting();
                 }
 
-                TasksList.ItemsSource = taskbarItems;
+                SetItemsSource();
 
                 Settings.Instance.PropertyChanged += Settings_PropertyChanged;
                 Host.hotkeyManager.TaskbarHotkeyPressed += TaskList_TaskbarHotkeyPressed;
                 Host.ScreenUpdated += Host_ScreenUpdated;
 
                 isLoaded = true;
+            }
+        }
+
+        private void SetItemsSource()
+        {
+            bool canGroup = Settings.Instance.TaskGrouping != TaskGroupingOption.Never;
+
+            if (canGroup)
+            {
+                UpdateGroups();
+            }
+
+            GongSolutions.Wpf.DragDrop.DragDrop.SetDropHandler(TasksList, canGroup ? new TaskGroupDropHandler(groups, () => taskbarItems?.SourceCollection as ObservableCollection<ApplicationWindow>) : null);
+            TasksList.ItemsSource = canGroup ? groups : taskbarItems;
+
+            if (!canGroup)
+            {
+                groups.Clear();
+            }
+        }
+
+        private void UpdateGroups()
+        {
+            if (taskbarItems != null && Settings.Instance.TaskGrouping != TaskGroupingOption.Never)
+            {
+                List<ApplicationWindow> windows = taskbarItems.OfType<ApplicationWindow>().ToList();
+                groups.Update(windows, Settings.Instance.TaskGrouping == TaskGroupingOption.Always || IsFull(windows.Count));
+            }
+        }
+
+        /// <summary>
+        /// Gets whether there is too little space for a number of buttons, even when they are half as wide as usual.
+        /// </summary>
+        private bool IsFull(int buttons)
+        {
+            if (Host == null || ActualWidth <= 0 || ActualHeight <= 0)
+            {
+                return false;
+            }
+
+            if (Host.Orientation == Orientation.Vertical)
+            {
+                return buttons * Host.DesiredRowHeight / Settings.Instance.TaskbarScale > ActualHeight;
+            }
+
+            double width = (DefaultButtonWidth / 2) + TaskButtonLeftMargin + TaskButtonRightMargin;
+            return Math.Ceiling((double)buttons / Host.Rows) * width > ActualWidth;
+        }
+
+        private void SetSorting()
+        {
+            if (taskbarItems is ListCollectionView view)
+            {
+                view.CustomSort = Settings.Instance.SortTasksByProgram && view.SourceCollection is IList<ApplicationWindow> windows ? new TaskProgramSorter(windows) : null;
             }
         }
 
@@ -139,10 +199,20 @@ namespace RetroBar.Controls
                     taskbarItems?.Refresh();
                 }
             }
+            else if (e.PropertyName == nameof(Settings.TaskGrouping))
+            {
+                SetItemsSource();
+                SetTaskButtonWidth();
+            }
+            else if (e.PropertyName == nameof(Settings.SortTasksByProgram))
+            {
+                SetSorting();
+            }
             else if (e.PropertyName == nameof(Settings.Theme))
             {
                 // Themes can use a different button size
                 SetStyles();
+                UpdateGroups();
                 SetTaskButtonWidth();
             }
         }
@@ -159,12 +229,10 @@ namespace RetroBar.Controls
             {
                 try
                 {
-                    bool exists = taskbarItems.MoveCurrentToPosition(e.index);
+                    ApplicationWindow window = e.index < TasksList.Items.Count ? GetWindowToSwitchTo(TasksList.Items[e.index]) : null;
 
-                    if (exists)
+                    if (window != null)
                     {
-                        ApplicationWindow window = taskbarItems.CurrentItem as ApplicationWindow;
-
                         if (e.isShiftPressed)
                         {
                             // Open new instance when Shift is pressed
@@ -179,13 +247,27 @@ namespace RetroBar.Controls
                             }
                             else
                             {
-                                window.BringToFront();
+                                Borders.WindowBorderService.Restore(window.Handle, () => window.BringToFront());
                             }
                         }
                     }
                 }
                 catch (ArgumentOutOfRangeException) { }
             }
+        }
+
+        /// <summary>
+        /// Gets the window of a button. For a group, this is the one after the active one.
+        /// </summary>
+        private static ApplicationWindow GetWindowToSwitchTo(object item)
+        {
+            if (item is not TaskGroup group)
+            {
+                return item as ApplicationWindow;
+            }
+
+            int active = group.Windows.ToList().FindIndex(window => window.State == ApplicationWindow.WindowState.Active);
+            return group.Windows[(active + 1) % group.Windows.Count];
         }
 
         private bool Tasks_Filter(object obj)
@@ -200,6 +282,7 @@ namespace RetroBar.Controls
             {
                 taskbarItems.CollectionChanged -= GroupedWindows_CollectionChanged;
                 TasksList.ItemsSource = null;
+                groups.Clear();
                 (taskbarItems as ListCollectionView)?.Release();
                 taskbarItems = null;
             }
@@ -217,11 +300,13 @@ namespace RetroBar.Controls
 
         private void GroupedWindows_CollectionChanged(object sender, System.Collections.Specialized.NotifyCollectionChangedEventArgs e)
         {
+            UpdateGroups();
             SetTaskButtonWidth();
         }
 
         private void TaskList_OnSizeChanged(object sender, SizeChangedEventArgs e)
         {
+            UpdateGroups();
             SetTaskButtonWidth();
         }
 

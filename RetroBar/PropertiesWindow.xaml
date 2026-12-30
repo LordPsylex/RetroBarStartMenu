@@ -290,9 +290,27 @@
                             <CheckBox IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=AutoHide, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource enable_auto_hide}" />
                             </CheckBox>
+                            <CheckBox x:Name="cbAutoHideHotkey"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=AutoHideHotkey, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource auto_hide_hotkey}" />
+                            </CheckBox>
                             <CheckBox x:Name="cbShowBadges"
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowTaskBadges, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource show_badges}" />
+                            </CheckBox>
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboTaskGrouping}">
+                                    <AccessText Text="{DynamicResource task_grouping}" />
+                                </Label>
+                                <ComboBox x:Name="cboTaskGrouping"
+                                          ItemsSource="{DynamicResource task_grouping_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=TaskGrouping, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboTaskGrouping_SelectionChanged" />
+                            </DockPanel>
+                            <CheckBox x:Name="cbSortTasksByProgram"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=SortTasksByProgram, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource sort_tasks_by_program}" />
                             </CheckBox>
                             <CheckBox x:Name="cbShowWindowPreviews"
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowTaskThumbnails, UpdateSourceTrigger=PropertyChanged}">

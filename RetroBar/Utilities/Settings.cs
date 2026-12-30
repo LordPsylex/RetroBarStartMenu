@@ -328,6 +328,28 @@ namespace RetroBar.Utilities
             set => Set(ref _autoHide, value);
         }
 
+        // Alt+T turns AutoHide on and off
+        private bool _autoHideHotkey = false;
+        public bool AutoHideHotkey
+        {
+            get => _autoHideHotkey;
+            set => Set(ref _autoHideHotkey, value);
+        }
+
+        private TaskGroupingOption _taskGrouping = TaskGroupingOption.Never;
+        public TaskGroupingOption TaskGrouping
+        {
+            get => _taskGrouping;
+            set => SetEnum(ref _taskGrouping, value);
+        }
+
+        private bool _sortTasksByProgram = false;
+        public bool SortTasksByProgram
+        {
+            get => _sortTasksByProgram;
+            set => Set(ref _sortTasksByProgram, value);
+        }
+
         private bool _lockTaskbar = false;
         public bool LockTaskbar
         {
@@ -679,6 +701,13 @@ namespace RetroBar.Utilities
     {
         DoNothing,
         ShowHideWindow
+    }
+
+    public enum TaskGroupingOption
+    {
+        Never,
+        WhenFull,
+        Always
     }
 
     public enum ClockClickOption

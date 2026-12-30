@@ -859,6 +859,32 @@
                 Value="0,-1,1,0" />
     </Style>
 
+    <!-- The number of windows and the arrow, for a button that stands for several windows. TaskGroupCountForeground is the color of the number, if the theme has one. -->
+    <Style TargetType="TextBlock"
+           x:Key="TaskGroupCount"
+           BasedOn="{StaticResource TaskLabel}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource TaskGroupCountForeground}" />
+        <Setter Property="FontWeight"
+                Value="Bold" />
+        <Setter Property="Margin"
+                Value="0,-1,4,0" />
+    </Style>
+
+    <Style TargetType="TextBlock"
+           x:Key="TaskGroupArrow">
+        <Setter Property="FontFamily"
+                Value="Marlett" />
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="Text"
+                Value="&#x36;" />
+        <Setter Property="VerticalAlignment"
+                Value="Center" />
+        <Setter Property="Margin"
+                Value="2,0,-3,0" />
+    </Style>
+
     <Style TargetType="TextBlock"
            x:Key="StartLabel"
            BasedOn="{StaticResource TaskLabel}">
