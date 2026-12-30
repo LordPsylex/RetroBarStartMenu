@@ -324,4 +324,30 @@
     <s:String x:Key="start_menu_pin">固定到“开始”菜单(_P)</s:String>
     <s:String x:Key="start_menu_unpin">从“开始”菜单取消固定(_P)</s:String>
     <s:String x:Key="start_menu_remove">从此列表中删除(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">窗口</s:String>
+    <s:String x:Key="show_window_borders">为所有窗口的标题栏应用主题(_B)</s:String>
+    <s:String x:Key="window_borders_note">自行绘制标题栏的程序保持不变。</s:String>
+    <s:String x:Key="firefox_theme_heading">主题</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox 配置文件(_P):</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox 主题(_T):</s:String>
+    <s:String x:Key="firefox_apply">应用(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">当前使用: {0}</s:String>
+    <s:String x:Key="firefox_now_own">当前使用: 您自己的 userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">当前使用: 没有 RetroBar 主题</s:String>
+    <s:String x:Key="firefox_no_profile">未找到 Firefox 配置文件。请启动一次 Firefox，然后重新打开此选项卡。</s:String>
+    <s:String x:Key="firefox_backups_heading">备份</s:String>
+    <s:String x:Key="firefox_open_folder">打开文件夹(_F)</s:String>
+    <s:String x:Key="firefox_restore">还原(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">每次更改都会先创建备份，还原时也是如此。</s:String>
+    <s:String x:Key="firefox_replace_own">此配置文件中有一个并非来自 RetroBar 的 userChrome.css。它将被备份，并由主题取代。您的其他文件会保留。是否继续?</s:String>
+    <s:String x:Key="firefox_applied">{0} 已准备就绪。</s:String>
+    <s:String x:Key="firefox_restored">备份已还原。</s:String>
+    <s:String x:Key="firefox_restart">Firefox 正在运行。请关闭其所有窗口并重新启动以查看更改。</s:String>
+    <s:String x:Key="firefox_start">启动 Firefox 以查看更改。</s:String>
+    <s:String x:Key="firefox_restore_question">是否还原此备份? 它将取代 Firefox 当前的主题。</s:String>
+    <s:String x:Key="firefox_apply_failed">无法应用主题。如果配置文件夹已在其他程序中打开，请关闭该程序后重试。</s:String>
+    <s:String x:Key="firefox_restore_failed">无法还原备份。如果配置文件夹已在其他程序中打开，请关闭该程序后重试。</s:String>
+
 </ResourceDictionary>

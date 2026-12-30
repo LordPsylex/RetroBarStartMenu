@@ -170,6 +170,31 @@
     <FlowDirection x:Key="flow_direction">LeftToRight</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Franklin Gothic</FontFamily>
 
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Vensters</s:String>
+    <s:String x:Key="show_window_borders">Titel_balken van alle vensters in het thema weergeven</s:String>
+    <s:String x:Key="window_borders_note">Programma's die hun titelbalk zelf tekenen, blijven zoals ze zijn.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profiel:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema voor Firefox:</s:String>
+    <s:String x:Key="firefox_apply">T_oepassen</s:String>
+    <s:String x:Key="firefox_now_theme">Nu in gebruik: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Nu in gebruik: uw eigen userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Nu in gebruik: geen RetroBar-thema</s:String>
+    <s:String x:Key="firefox_no_profile">Er is geen Firefox-profiel gevonden. Start Firefox één keer en open daarna dit tabblad opnieuw.</s:String>
+    <s:String x:Key="firefox_backups_heading">Back-ups</s:String>
+    <s:String x:Key="firefox_open_folder">_Map openen</s:String>
+    <s:String x:Key="firefox_restore">Te_rugzetten</s:String>
+    <s:String x:Key="firefox_backup_note">Bij elke wijziging wordt eerst een back-up gemaakt, ook bij het terugzetten.</s:String>
+    <s:String x:Key="firefox_replace_own">Dit profiel heeft een userChrome.css die niet van RetroBar komt. Er wordt een back-up van gemaakt en het thema komt ervoor in de plaats. Uw andere bestanden blijven staan. Wilt u doorgaan?</s:String>
+    <s:String x:Key="firefox_applied">{0} is klaar.</s:String>
+    <s:String x:Key="firefox_restored">De back-up is teruggezet.</s:String>
+    <s:String x:Key="firefox_restart">Firefox is geopend. Sluit alle vensters van Firefox en start het opnieuw om de wijziging te zien.</s:String>
+    <s:String x:Key="firefox_start">Start Firefox om de wijziging te zien.</s:String>
+    <s:String x:Key="firefox_restore_question">Wilt u deze back-up terugzetten? Deze vervangt het thema dat Firefox nu gebruikt.</s:String>
+    <s:String x:Key="firefox_apply_failed">Het thema kan niet worden toegepast. Als de profielmap in een ander programma is geopend, sluit dat dan en probeer het opnieuw.</s:String>
+    <s:String x:Key="firefox_restore_failed">De back-up kan niet worden teruggezet. Als de profielmap in een ander programma is geopend, sluit dat dan en probeer het opnieuw.</s:String>
+
     <!-- Start menu -->
     <s:String x:Key="start_menu_tab">Menu Start</s:String>
     <s:String x:Key="start_menu_picture_heading">Afbeelding</s:String>

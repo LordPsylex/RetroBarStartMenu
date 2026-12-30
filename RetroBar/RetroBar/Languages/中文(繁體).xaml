@@ -236,4 +236,30 @@
     <s:String x:Key="start_menu_pin">釘選到 [開始] 功能表(_P)</s:String>
     <s:String x:Key="start_menu_unpin">從 [開始] 功能表取消釘選(_P)</s:String>
     <s:String x:Key="start_menu_remove">從此清單移除(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">視窗</s:String>
+    <s:String x:Key="show_window_borders">為所有視窗的標題列套用佈景主題(_B)</s:String>
+    <s:String x:Key="window_borders_note">自行繪製標題列的程式會維持原樣。</s:String>
+    <s:String x:Key="firefox_theme_heading">佈景主題</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox 設定檔(_P)：</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox 佈景主題(_T)：</s:String>
+    <s:String x:Key="firefox_apply">套用(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">目前使用：{0}</s:String>
+    <s:String x:Key="firefox_now_own">目前使用：您自己的 userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">目前使用：沒有 RetroBar 佈景主題</s:String>
+    <s:String x:Key="firefox_no_profile">找不到 Firefox 設定檔。請啟動一次 Firefox，然後重新開啟此索引標籤。</s:String>
+    <s:String x:Key="firefox_backups_heading">備份</s:String>
+    <s:String x:Key="firefox_open_folder">開啟資料夾(_F)</s:String>
+    <s:String x:Key="firefox_restore">還原(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">每次變更都會先建立備份，還原時也一樣。</s:String>
+    <s:String x:Key="firefox_replace_own">此設定檔中有一個並非來自 RetroBar 的 userChrome.css。它會被備份，並由佈景主題取代。您的其他檔案會保留。要繼續嗎？</s:String>
+    <s:String x:Key="firefox_applied">{0} 已就緒。</s:String>
+    <s:String x:Key="firefox_restored">已還原備份。</s:String>
+    <s:String x:Key="firefox_restart">Firefox 正在執行。請關閉其所有視窗並重新啟動，以查看變更。</s:String>
+    <s:String x:Key="firefox_start">啟動 Firefox 以查看變更。</s:String>
+    <s:String x:Key="firefox_restore_question">要還原此備份嗎？它會取代 Firefox 目前的佈景主題。</s:String>
+    <s:String x:Key="firefox_apply_failed">無法套用佈景主題。如果設定檔資料夾已在其他程式中開啟，請關閉該程式後再試一次。</s:String>
+    <s:String x:Key="firefox_restore_failed">無法還原備份。如果設定檔資料夾已在其他程式中開啟，請關閉該程式後再試一次。</s:String>
+
 </ResourceDictionary>

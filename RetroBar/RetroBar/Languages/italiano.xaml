@@ -308,4 +308,30 @@
     <s:String x:Key="start_menu_pin">Aggiungi al _menu Start</s:String>
     <s:String x:Key="start_menu_unpin">Rim_uovi dal menu Start</s:String>
     <s:String x:Key="start_menu_remove">Rimuovi da _questo elenco</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Finestre</s:String>
+    <s:String x:Key="show_window_borders">Applica il tema alle _barre del titolo di tutte le finestre</s:String>
+    <s:String x:Key="window_borders_note">I programmi che disegnano da soli la barra del titolo restano come sono.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Profilo di Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema per Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Applica</s:String>
+    <s:String x:Key="firefox_now_theme">In uso ora: {0}</s:String>
+    <s:String x:Key="firefox_now_own">In uso ora: il tuo userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">In uso ora: nessun tema di RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nessun profilo di Firefox trovato. Avvia Firefox una volta, poi riapri questa scheda.</s:String>
+    <s:String x:Key="firefox_backups_heading">Backup</s:String>
+    <s:String x:Key="firefox_open_folder">Apri _cartella</s:String>
+    <s:String x:Key="firefox_restore">_Ripristina</s:String>
+    <s:String x:Key="firefox_backup_note">Ogni modifica crea prima un backup, anche quando ne ripristini uno.</s:String>
+    <s:String x:Key="firefox_replace_own">Questo profilo ha un userChrome.css che non proviene da RetroBar. Verrà salvato in un backup e il tema prenderà il suo posto. Gli altri file restano. Vuoi continuare?</s:String>
+    <s:String x:Key="firefox_applied">{0} è pronto.</s:String>
+    <s:String x:Key="firefox_restored">Il backup è stato ripristinato.</s:String>
+    <s:String x:Key="firefox_restart">Firefox è aperto. Chiudi tutte le sue finestre e riavvialo per vedere la modifica.</s:String>
+    <s:String x:Key="firefox_start">Avvia Firefox per vedere la modifica.</s:String>
+    <s:String x:Key="firefox_restore_question">Vuoi ripristinare questo backup? Sostituisce il tema attuale di Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Impossibile applicare il tema. Se la cartella del profilo è aperta in un altro programma, chiudilo e riprova.</s:String>
+    <s:String x:Key="firefox_restore_failed">Impossibile ripristinare il backup. Se la cartella del profilo è aperta in un altro programma, chiudilo e riprova.</s:String>
+
 </ResourceDictionary>

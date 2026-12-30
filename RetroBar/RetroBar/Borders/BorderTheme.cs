@@ -11,7 +11,7 @@ namespace RetroBar.Borders
     }
 
     /// <summary>
-    /// What the theme of the taskbar has for title bars and borders. It is a copy that doesn't change, so that the thread of the borders can use it.
+    /// What a theme has for title bars and borders. It is a copy that doesn't change, so that the thread of the borders can use it.
     /// </summary>
     internal sealed class BorderTheme
     {
@@ -56,8 +56,13 @@ namespace RetroBar.Borders
         /// <summary>
         /// Call from the UI thread.
         /// </summary>
-        public static BorderTheme Create()
+        /// <param name="theme">The theme if it is not the one of the taskbar.</param>
+        public static BorderTheme Create(ResourceDictionary theme)
         {
+            object Find(object key) => theme == null ? Application.Current.TryFindResource(key) : theme[key];
+            Brush GetBrush(object key) => Freeze(Find(key) as Brush);
+            (Brush, Brush) GetPair(string activeKey, string inactiveKey) => (GetBrush(activeKey), GetBrush(inactiveKey));
+
             string style = (Find("WindowFrameStyle") as string ?? Find("ControlStyle") as string)?.Split('.')[0];
 
             return new BorderTheme
@@ -90,19 +95,9 @@ namespace RetroBar.Borders
             };
         }
 
-        private static object Find(object key)
+        private static Brush Freeze(Brush brush)
         {
-            return Application.Current.TryFindResource(key);
-        }
-
-        private static (Brush, Brush) GetPair(string activeKey, string inactiveKey)
-        {
-            return (GetBrush(activeKey), GetBrush(inactiveKey));
-        }
-
-        private static Brush GetBrush(object key)
-        {
-            if (Find(key) is not Brush brush)
+            if (brush == null)
             {
                 return Brushes.Transparent;
             }

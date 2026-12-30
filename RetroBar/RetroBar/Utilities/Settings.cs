@@ -451,6 +451,14 @@ namespace RetroBar.Utilities
             set => Set(ref _showWindowBorders, value);
         }
 
+        // Empty to use the theme of the taskbar
+        private string _windowBordersTheme = "";
+        public string WindowBordersTheme
+        {
+            get => _windowBordersTheme;
+            set => Set(ref _windowBordersTheme, value ?? "");
+        }
+
         // Only for themes that have a moving background
         private bool _animateStartMenuBackground = true;
         public bool AnimateStartMenuBackground

@@ -250,4 +250,30 @@
     <s:String x:Key="start_menu_pin">ปักหมุดไปยังเมนูเริ่ม</s:String>
     <s:String x:Key="start_menu_unpin">ถอนหมุดจากเมนูเริ่ม</s:String>
     <s:String x:Key="start_menu_remove">เอาออกจากรายการนี้</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">หน้าต่าง</s:String>
+    <s:String x:Key="show_window_borders">ใช้ธีมกับแถบชื่อเรื่องของทุกหน้าต่าง</s:String>
+    <s:String x:Key="window_borders_note">โปรแกรมที่วาดแถบชื่อเรื่องเองจะยังคงเหมือนเดิม</s:String>
+    <s:String x:Key="firefox_theme_heading">ธีม</s:String>
+    <s:String x:Key="firefox_profile_option">โปรไฟล์ Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">ธีมสำหรับ Firefox:</s:String>
+    <s:String x:Key="firefox_apply">นำไปใช้</s:String>
+    <s:String x:Key="firefox_now_theme">ใช้อยู่ขณะนี้: {0}</s:String>
+    <s:String x:Key="firefox_now_own">ใช้อยู่ขณะนี้: userChrome.css ของคุณเอง</s:String>
+    <s:String x:Key="firefox_now_none">ใช้อยู่ขณะนี้: ไม่มีธีมของ RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">ไม่พบโปรไฟล์ Firefox เปิด Firefox หนึ่งครั้ง แล้วเปิดแท็บนี้อีกครั้ง</s:String>
+    <s:String x:Key="firefox_backups_heading">ข้อมูลสำรอง</s:String>
+    <s:String x:Key="firefox_open_folder">เปิดโฟลเดอร์</s:String>
+    <s:String x:Key="firefox_restore">คืนค่า</s:String>
+    <s:String x:Key="firefox_backup_note">ทุกการเปลี่ยนแปลงจะสำรองข้อมูลก่อน รวมถึงเมื่อคืนค่าด้วย</s:String>
+    <s:String x:Key="firefox_replace_own">โปรไฟล์นี้มี userChrome.css ที่ไม่ได้มาจาก RetroBar ไฟล์นั้นจะถูกสำรองไว้และธีมจะเข้ามาแทนที่ ไฟล์อื่นของคุณจะยังคงอยู่ คุณต้องการดำเนินการต่อหรือไม่</s:String>
+    <s:String x:Key="firefox_applied">{0} พร้อมแล้ว</s:String>
+    <s:String x:Key="firefox_restored">คืนค่าข้อมูลสำรองแล้ว</s:String>
+    <s:String x:Key="firefox_restart">Firefox เปิดอยู่ ปิดหน้าต่างทั้งหมดแล้วเปิดใหม่เพื่อดูการเปลี่ยนแปลง</s:String>
+    <s:String x:Key="firefox_start">เปิด Firefox เพื่อดูการเปลี่ยนแปลง</s:String>
+    <s:String x:Key="firefox_restore_question">คุณต้องการคืนค่าข้อมูลสำรองนี้หรือไม่ ข้อมูลนี้จะแทนที่ธีมที่อยู่ใน Firefox ขณะนี้</s:String>
+    <s:String x:Key="firefox_apply_failed">ไม่สามารถใช้ธีมได้ หากโฟลเดอร์โปรไฟล์เปิดอยู่ในโปรแกรมอื่น ให้ปิดโปรแกรมนั้นแล้วลองอีกครั้ง</s:String>
+    <s:String x:Key="firefox_restore_failed">ไม่สามารถคืนค่าข้อมูลสำรองได้ หากโฟลเดอร์โปรไฟล์เปิดอยู่ในโปรแกรมอื่น ให้ปิดโปรแกรมนั้นแล้วลองอีกครั้ง</s:String>
+
 </ResourceDictionary>

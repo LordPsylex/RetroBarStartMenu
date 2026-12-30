@@ -308,4 +308,30 @@
     <s:String x:Key="start_menu_pin">Pinio i'r dd_ewislen Cychwyn</s:String>
     <s:String x:Key="start_menu_unpin">Dad_binio o'r ddewislen Cychwyn</s:String>
     <s:String x:Key="start_menu_remove">_Tynnu o'r rhestr hon</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ffenestri</s:String>
+    <s:String x:Key="show_window_borders">Rhoi'r thema ar _fariau teitl pob ffenestr</s:String>
+    <s:String x:Key="window_borders_note">Mae rhaglenni sy'n lluniadu eu bar teitl eu hunain yn aros fel y maen nhw.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">_Proffil Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema ar gyfer Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Gosod</s:String>
+    <s:String x:Key="firefox_now_theme">Yn cael ei defnyddio nawr: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Yn cael ei defnyddio nawr: eich userChrome.css eich hun</s:String>
+    <s:String x:Key="firefox_now_none">Yn cael ei defnyddio nawr: dim thema RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Ni chafwyd hyd i broffil Firefox. Dechreuwch Firefox unwaith, yna agorwch y tab hwn eto.</s:String>
+    <s:String x:Key="firefox_backups_heading">Copïau wrth gefn</s:String>
+    <s:String x:Key="firefox_open_folder">Agor y _ffolder</s:String>
+    <s:String x:Key="firefox_restore">_Adfer</s:String>
+    <s:String x:Key="firefox_backup_note">Mae pob newid yn gwneud copi wrth gefn yn gyntaf, hefyd wrth adfer un.</s:String>
+    <s:String x:Key="firefox_replace_own">Mae gan y proffil hwn userChrome.css na ddaeth o RetroBar. Bydd yn mynd i gopi wrth gefn, a bydd y thema'n cymryd ei le. Mae eich ffeiliau eraill yn aros. Ydych chi am barhau?</s:String>
+    <s:String x:Key="firefox_applied">Mae {0} yn barod.</s:String>
+    <s:String x:Key="firefox_restored">Mae'r copi wrth gefn wedi'i adfer.</s:String>
+    <s:String x:Key="firefox_restart">Mae Firefox ar agor. Caewch ei holl ffenestri a'i ddechrau eto i weld y newid.</s:String>
+    <s:String x:Key="firefox_start">Dechreuwch Firefox i weld y newid.</s:String>
+    <s:String x:Key="firefox_restore_question">Ydych chi am adfer y copi wrth gefn hwn? Mae'n cymryd lle'r thema sydd yn Firefox nawr.</s:String>
+    <s:String x:Key="firefox_apply_failed">Doedd dim modd gosod y thema. Os yw ffolder y proffil ar agor mewn rhaglen arall, caewch honno a cheisiwch eto.</s:String>
+    <s:String x:Key="firefox_restore_failed">Doedd dim modd adfer y copi wrth gefn. Os yw ffolder y proffil ar agor mewn rhaglen arall, caewch honno a cheisiwch eto.</s:String>
+
 </ResourceDictionary>

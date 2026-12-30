@@ -173,6 +173,31 @@
     <FlowDirection x:Key="flow_direction">LeftToRight</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Franklin Gothic</FontFamily>
 
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ikkunat</s:String>
+    <s:String x:Key="show_window_borders">Käytä teemaa kaikkien ikkunoiden _otsikkoriveillä</s:String>
+    <s:String x:Key="window_borders_note">Ohjelmat, jotka piirtävät oman otsikkorivinsä, pysyvät ennallaan.</s:String>
+    <s:String x:Key="firefox_theme_heading">Teema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profiili:</s:String>
+    <s:String x:Key="firefox_theme_option">_Teema Firefoxille:</s:String>
+    <s:String x:Key="firefox_apply">_Käytä</s:String>
+    <s:String x:Key="firefox_now_theme">Nyt käytössä: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Nyt käytössä: oma userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Nyt käytössä: ei RetroBar-teemaa</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox-profiilia ei löytynyt. Käynnistä Firefox kerran ja avaa sitten tämä välilehti uudelleen.</s:String>
+    <s:String x:Key="firefox_backups_heading">Varmuuskopiot</s:String>
+    <s:String x:Key="firefox_open_folder">Avaa k_ansio</s:String>
+    <s:String x:Key="firefox_restore">Pa_lauta</s:String>
+    <s:String x:Key="firefox_backup_note">Jokainen muutos tekee ensin varmuuskopion, myös palautettaessa.</s:String>
+    <s:String x:Key="firefox_replace_own">Tässä profiilissa on userChrome.css, joka ei ole peräisin RetroBarista. Se varmuuskopioidaan, ja teema tulee sen tilalle. Muut tiedostosi säilyvät. Haluatko jatkaa?</s:String>
+    <s:String x:Key="firefox_applied">{0} on valmis.</s:String>
+    <s:String x:Key="firefox_restored">Varmuuskopio on palautettu.</s:String>
+    <s:String x:Key="firefox_restart">Firefox on auki. Sulje kaikki sen ikkunat ja käynnistä se uudelleen, niin näet muutoksen.</s:String>
+    <s:String x:Key="firefox_start">Käynnistä Firefox, niin näet muutoksen.</s:String>
+    <s:String x:Key="firefox_restore_question">Haluatko palauttaa tämän varmuuskopion? Se korvaa teeman, joka Firefoxissa on nyt.</s:String>
+    <s:String x:Key="firefox_apply_failed">Teemaa ei voitu ottaa käyttöön. Jos profiilikansio on auki toisessa ohjelmassa, sulje se ja yritä uudelleen.</s:String>
+    <s:String x:Key="firefox_restore_failed">Varmuuskopiota ei voitu palauttaa. Jos profiilikansio on auki toisessa ohjelmassa, sulje se ja yritä uudelleen.</s:String>
+
     <!-- Start menu -->
     <s:String x:Key="start_menu_tab">Käynnistä-valikko</s:String>
     <s:String x:Key="start_menu_picture_heading">Kuva</s:String>

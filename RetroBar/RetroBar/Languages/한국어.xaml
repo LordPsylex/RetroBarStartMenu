@@ -311,4 +311,30 @@
     <s:String x:Key="start_menu_pin">시작 메뉴에 고정(_P)</s:String>
     <s:String x:Key="start_menu_unpin">시작 메뉴에서 제거(_P)</s:String>
     <s:String x:Key="start_menu_remove">이 목록에서 제거(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">창</s:String>
+    <s:String x:Key="show_window_borders">모든 창의 제목 표시줄에 테마 적용(_B)</s:String>
+    <s:String x:Key="window_borders_note">제목 표시줄을 직접 그리는 프로그램은 그대로 유지됩니다.</s:String>
+    <s:String x:Key="firefox_theme_heading">테마</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox 프로필(_P):</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox 테마(_T):</s:String>
+    <s:String x:Key="firefox_apply">적용(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">현재 사용 중: {0}</s:String>
+    <s:String x:Key="firefox_now_own">현재 사용 중: 직접 만든 userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">현재 사용 중: RetroBar 테마 없음</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox 프로필을 찾을 수 없습니다. Firefox를 한 번 시작한 다음 이 탭을 다시 여세요.</s:String>
+    <s:String x:Key="firefox_backups_heading">백업</s:String>
+    <s:String x:Key="firefox_open_folder">폴더 열기(_F)</s:String>
+    <s:String x:Key="firefox_restore">복원(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">변경할 때마다 먼저 백업을 만듭니다. 복원할 때도 마찬가지입니다.</s:String>
+    <s:String x:Key="firefox_replace_own">이 프로필에는 RetroBar에서 만들지 않은 userChrome.css가 있습니다. 이 파일은 백업되고 테마로 바뀝니다. 다른 파일은 그대로 유지됩니다. 계속하시겠습니까?</s:String>
+    <s:String x:Key="firefox_applied">{0} 준비가 끝났습니다.</s:String>
+    <s:String x:Key="firefox_restored">백업을 복원했습니다.</s:String>
+    <s:String x:Key="firefox_restart">Firefox가 열려 있습니다. 변경 내용을 보려면 모든 창을 닫고 다시 시작하세요.</s:String>
+    <s:String x:Key="firefox_start">변경 내용을 보려면 Firefox를 시작하세요.</s:String>
+    <s:String x:Key="firefox_restore_question">이 백업을 복원하시겠습니까? 현재 Firefox의 테마를 대체합니다.</s:String>
+    <s:String x:Key="firefox_apply_failed">테마를 적용할 수 없습니다. 프로필 폴더가 다른 프로그램에서 열려 있으면 닫고 다시 시도하세요.</s:String>
+    <s:String x:Key="firefox_restore_failed">백업을 복원할 수 없습니다. 프로필 폴더가 다른 프로그램에서 열려 있으면 닫고 다시 시도하세요.</s:String>
+
 </ResourceDictionary>

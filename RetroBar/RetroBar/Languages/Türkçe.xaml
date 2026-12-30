@@ -309,4 +309,30 @@
     <s:String x:Key="start_menu_pin">Ba_şlat menüsüne sabitle</s:String>
     <s:String x:Key="start_menu_unpin">Başlat m_enüsünden kaldır</s:String>
     <s:String x:Key="start_menu_remove">B_u listeden kaldır</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Pencereler</s:String>
+    <s:String x:Key="show_window_borders">Temayı tüm pencerelerin _başlık çubuklarına uygula</s:String>
+    <s:String x:Key="window_borders_note">Kendi başlık çubuğunu çizen programlar olduğu gibi kalır.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox _profili:</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox _teması:</s:String>
+    <s:String x:Key="firefox_apply">_Uygula</s:String>
+    <s:String x:Key="firefox_now_theme">Şu anda kullanılan: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Şu anda kullanılan: kendi userChrome.css dosyanız</s:String>
+    <s:String x:Key="firefox_now_none">Şu anda kullanılan: RetroBar teması yok</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox profili bulunamadı. Firefox'u bir kez başlatın, sonra bu sekmeyi yeniden açın.</s:String>
+    <s:String x:Key="firefox_backups_heading">Yedekler</s:String>
+    <s:String x:Key="firefox_open_folder">_Klasörü aç</s:String>
+    <s:String x:Key="firefox_restore">_Geri yükle</s:String>
+    <s:String x:Key="firefox_backup_note">Her değişiklikten önce yedek alınır, geri yüklerken de.</s:String>
+    <s:String x:Key="firefox_replace_own">Bu profilde RetroBar'dan gelmeyen bir userChrome.css var. Yedeklenecek ve yerini tema alacak. Diğer dosyalarınız kalır. Devam etmek istiyor musunuz?</s:String>
+    <s:String x:Key="firefox_applied">{0} hazır.</s:String>
+    <s:String x:Key="firefox_restored">Yedek geri yüklendi.</s:String>
+    <s:String x:Key="firefox_restart">Firefox açık. Değişikliği görmek için tüm pencerelerini kapatıp yeniden başlatın.</s:String>
+    <s:String x:Key="firefox_start">Değişikliği görmek için Firefox'u başlatın.</s:String>
+    <s:String x:Key="firefox_restore_question">Bu yedeği geri yüklemek istiyor musunuz? Firefox'taki şimdiki temanın yerini alır.</s:String>
+    <s:String x:Key="firefox_apply_failed">Tema uygulanamadı. Profil klasörü başka bir programda açıksa onu kapatıp yeniden deneyin.</s:String>
+    <s:String x:Key="firefox_restore_failed">Yedek geri yüklenemedi. Profil klasörü başka bir programda açıksa onu kapatıp yeniden deneyin.</s:String>
+
 </ResourceDictionary>

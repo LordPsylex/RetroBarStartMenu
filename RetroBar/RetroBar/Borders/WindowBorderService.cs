@@ -29,7 +29,17 @@ namespace RetroBar.Borders
         /// </summary>
         public static void UpdateTheme()
         {
-            _thread?.SetTheme(BorderTheme.Create());
+            _thread?.SetTheme(LoadTheme());
+        }
+
+        /// <summary>
+        /// Loads the theme that the user has chosen for title bars. If that is not possible, it is the one of the taskbar.
+        /// </summary>
+        public static BorderTheme LoadTheme()
+        {
+            string name = Settings.Instance.WindowBordersTheme;
+            bool isSeparate = !string.IsNullOrEmpty(name) && name != Settings.Instance.Theme;
+            return BorderTheme.Create(isSeparate ? DictionaryManager.LoadSeparateTheme(name) : null);
         }
 
         public static void Stop()
@@ -72,6 +82,10 @@ namespace RetroBar.Borders
             {
                 Update();
             }
+            else if (e.PropertyName == nameof(Settings.WindowBordersTheme))
+            {
+                UpdateTheme();
+            }
         }
 
         private static void Update()
@@ -82,7 +96,7 @@ namespace RetroBar.Borders
             }
             else if (_thread == null)
             {
-                _thread = new BorderThread(BorderTheme.Create());
+                _thread = new BorderThread(LoadTheme());
             }
         }
 

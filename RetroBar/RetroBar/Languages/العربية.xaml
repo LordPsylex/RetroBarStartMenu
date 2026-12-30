@@ -313,4 +313,30 @@
     <s:String x:Key="start_menu_pin">تثبيت في قائمة ابدأ</s:String>
     <s:String x:Key="start_menu_unpin">إزالة التثبيت من قائمة ابدأ</s:String>
     <s:String x:Key="start_menu_remove">إزالة من هذه القائمة</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">النوافذ</s:String>
+    <s:String x:Key="show_window_borders">تطبيق السمة على أشرطة العناوين لجميع النوافذ</s:String>
+    <s:String x:Key="window_borders_note">البرامج التي ترسم شريط العنوان بنفسها تبقى كما هي.</s:String>
+    <s:String x:Key="firefox_theme_heading">السمة</s:String>
+    <s:String x:Key="firefox_profile_option">ملف تعريف Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">سمة Firefox:</s:String>
+    <s:String x:Key="firefox_apply">تطبيق</s:String>
+    <s:String x:Key="firefox_now_theme">المستخدم الآن: {0}</s:String>
+    <s:String x:Key="firefox_now_own">المستخدم الآن: ملف userChrome.css الخاص بك</s:String>
+    <s:String x:Key="firefox_now_none">المستخدم الآن: لا توجد سمة RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">لم يتم العثور على ملف تعريف Firefox. شغّل Firefox مرة واحدة، ثم افتح علامة التبويب هذه مجددًا.</s:String>
+    <s:String x:Key="firefox_backups_heading">النسخ الاحتياطية</s:String>
+    <s:String x:Key="firefox_open_folder">فتح المجلد</s:String>
+    <s:String x:Key="firefox_restore">استعادة</s:String>
+    <s:String x:Key="firefox_backup_note">كل تغيير ينشئ نسخة احتياطية أولاً، حتى عند الاستعادة.</s:String>
+    <s:String x:Key="firefox_replace_own">يحتوي ملف التعريف هذا على ملف userChrome.css ليس من RetroBar. سيُحفظ في نسخة احتياطية وستحل السمة محله. ستبقى ملفاتك الأخرى. هل تريد المتابعة؟</s:String>
+    <s:String x:Key="firefox_applied">{0} جاهز.</s:String>
+    <s:String x:Key="firefox_restored">تمت استعادة النسخة الاحتياطية.</s:String>
+    <s:String x:Key="firefox_restart">Firefox مفتوح. أغلق جميع نوافذه وشغّله مجددًا لرؤية التغيير.</s:String>
+    <s:String x:Key="firefox_start">شغّل Firefox لرؤية التغيير.</s:String>
+    <s:String x:Key="firefox_restore_question">هل تريد استعادة هذه النسخة الاحتياطية؟ ستحل محل السمة الموجودة الآن في Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">تعذر تطبيق السمة. إذا كان مجلد ملف التعريف مفتوحًا في برنامج آخر، فأغلقه وحاول مجددًا.</s:String>
+    <s:String x:Key="firefox_restore_failed">تعذرت استعادة النسخة الاحتياطية. إذا كان مجلد ملف التعريف مفتوحًا في برنامج آخر، فأغلقه وحاول مجددًا.</s:String>
+
 </ResourceDictionary>

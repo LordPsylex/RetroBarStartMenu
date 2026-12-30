@@ -119,7 +119,6 @@
     <s:String x:Key="debug_logging">Enable _debug logging</s:String>
     <s:String x:Key="check_for_updates">Check for u_pdates</s:String>
     <s:String x:Key="show_exit_menu_item">Show E_xit option in right-click menu</s:String>
-    <s:String x:Key="show_window_borders">Theme the title _bars of all windows</s:String>
     <s:String x:Key="show_end_task_button">Show End task option in _right-click menu</s:String>
     <s:String x:Key="slide_taskbar_buttons">Slid_e taskbar buttons</s:String>
     <s:String x:Key="show_clock_seconds">S_how seconds in the clock</s:String>
@@ -329,7 +328,10 @@
     <s:String x:Key="ime_conversion_none">N_o Conversion</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
 
-    <!-- Firefox tab -->
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Windows</s:String>
+    <s:String x:Key="show_window_borders">Theme the title _bars of all windows</s:String>
+    <s:String x:Key="window_borders_note">Programs that draw their own title bar stay as they are.</s:String>
     <s:String x:Key="firefox_tab">Firefox</s:String>
     <s:String x:Key="firefox_theme_heading">Theme</s:String>
     <s:String x:Key="firefox_profile_option">Firefox _profile:</s:String>

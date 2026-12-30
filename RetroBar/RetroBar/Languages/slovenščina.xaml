@@ -309,4 +309,30 @@
     <s:String x:Key="start_menu_pin">Pripni _na meni Start</s:String>
     <s:String x:Key="start_menu_unpin">Odpni z m_enija Start</s:String>
     <s:String x:Key="start_menu_remove">Odstrani s _tega seznama</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Okna</s:String>
+    <s:String x:Key="show_window_borders">Uporabi temo za naslovne _vrstice vseh oken</s:String>
+    <s:String x:Key="window_borders_note">Programi, ki sami rišejo svojo naslovno vrstico, ostanejo nespremenjeni.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefoxa:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema za Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Uporabi</s:String>
+    <s:String x:Key="firefox_now_theme">Trenutno v uporabi: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Trenutno v uporabi: vaša datoteka userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Trenutno v uporabi: brez teme RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Ni najdenega profila Firefoxa. Enkrat zaženite Firefox, nato znova odprite ta zavihek.</s:String>
+    <s:String x:Key="firefox_backups_heading">Varnostne kopije</s:String>
+    <s:String x:Key="firefox_open_folder">Odpri _mapo</s:String>
+    <s:String x:Key="firefox_restore">_Obnovi</s:String>
+    <s:String x:Key="firefox_backup_note">Vsaka sprememba najprej ustvari varnostno kopijo, tudi pri obnovitvi.</s:String>
+    <s:String x:Key="firefox_replace_own">Ta profil ima datoteko userChrome.css, ki ni iz programa RetroBar. Shranila se bo v varnostno kopijo, zamenjala pa jo bo tema. Druge datoteke ostanejo. Želite nadaljevati?</s:String>
+    <s:String x:Key="firefox_applied">{0}: pripravljeno.</s:String>
+    <s:String x:Key="firefox_restored">Varnostna kopija je obnovljena.</s:String>
+    <s:String x:Key="firefox_restart">Firefox je odprt. Zaprite vsa njegova okna in ga znova zaženite, da vidite spremembo.</s:String>
+    <s:String x:Key="firefox_start">Zaženite Firefox, da vidite spremembo.</s:String>
+    <s:String x:Key="firefox_restore_question">Želite obnoviti to varnostno kopijo? Zamenja temo, ki jo ima Firefox zdaj.</s:String>
+    <s:String x:Key="firefox_apply_failed">Teme ni bilo mogoče uporabiti. Če je mapa profila odprta v drugem programu, ga zaprite in poskusite znova.</s:String>
+    <s:String x:Key="firefox_restore_failed">Varnostne kopije ni bilo mogoče obnoviti. Če je mapa profila odprta v drugem programu, ga zaprite in poskusite znova.</s:String>
+
 </ResourceDictionary>

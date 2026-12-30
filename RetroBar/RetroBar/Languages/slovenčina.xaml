@@ -243,4 +243,30 @@
     <s:String x:Key="start_menu_pin">Pripnúť _na ponuku Štart</s:String>
     <s:String x:Key="start_menu_unpin">Odopnúť z ponuky _Štart</s:String>
     <s:String x:Key="start_menu_remove">Odst_rániť z tohto zoznamu</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Okná</s:String>
+    <s:String x:Key="show_window_borders">Použiť motív na _záhlavia všetkých okien</s:String>
+    <s:String x:Key="window_borders_note">Programy, ktoré si záhlavie kreslia samy, zostanú bez zmeny.</s:String>
+    <s:String x:Key="firefox_theme_heading">Motív</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefoxu:</s:String>
+    <s:String x:Key="firefox_theme_option">_Motív pre Firefox:</s:String>
+    <s:String x:Key="firefox_apply">Po_užiť</s:String>
+    <s:String x:Key="firefox_now_theme">Teraz sa používa: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Teraz sa používa: vlastný súbor userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Teraz sa používa: žiadny motív RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nenašiel sa žiadny profil Firefoxu. Spustite raz Firefox a potom túto kartu otvorte znova.</s:String>
+    <s:String x:Key="firefox_backups_heading">Zálohy</s:String>
+    <s:String x:Key="firefox_open_folder">Otvoriť prie_činok</s:String>
+    <s:String x:Key="firefox_restore">_Obnoviť</s:String>
+    <s:String x:Key="firefox_backup_note">Pred každou zmenou sa vytvorí záloha, aj pri obnovení.</s:String>
+    <s:String x:Key="firefox_replace_own">Tento profil obsahuje súbor userChrome.css, ktorý nepochádza z RetroBaru. Uloží sa do zálohy a nahradí ho motív. Ostatné súbory zostanú. Chcete pokračovať?</s:String>
+    <s:String x:Key="firefox_applied">{0}: hotovo.</s:String>
+    <s:String x:Key="firefox_restored">Záloha bola obnovená.</s:String>
+    <s:String x:Key="firefox_restart">Firefox je spustený. Zmenu uvidíte, keď zatvoríte všetky jeho okná a znova ho spustíte.</s:String>
+    <s:String x:Key="firefox_start">Zmenu uvidíte po spustení Firefoxu.</s:String>
+    <s:String x:Key="firefox_restore_question">Chcete obnoviť túto zálohu? Nahradí motív, ktorý má Firefox teraz.</s:String>
+    <s:String x:Key="firefox_apply_failed">Motív sa nepodarilo použiť. Ak je priečinok profilu otvorený v inom programe, zatvorte ho a skúste to znova.</s:String>
+    <s:String x:Key="firefox_restore_failed">Zálohu sa nepodarilo obnoviť. Ak je priečinok profilu otvorený v inom programe, zatvorte ho a skúste to znova.</s:String>
+
 </ResourceDictionary>

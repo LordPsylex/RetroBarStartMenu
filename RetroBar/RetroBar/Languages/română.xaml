@@ -308,4 +308,30 @@
     <s:String x:Key="start_menu_pin">_Fixare la meniul Start</s:String>
     <s:String x:Key="start_menu_unpin">Anulare fixare la _meniul Start</s:String>
     <s:String x:Key="start_menu_remove">El_iminare din această listă</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ferestre</s:String>
+    <s:String x:Key="show_window_borders">Aplică tema pe _barele de titlu ale tuturor ferestrelor</s:String>
+    <s:String x:Key="window_borders_note">Programele care îşi desenează singure bara de titlu rămân neschimbate.</s:String>
+    <s:String x:Key="firefox_theme_heading">Temă</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Temă pentru Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Aplică</s:String>
+    <s:String x:Key="firefox_now_theme">În uz acum: {0}</s:String>
+    <s:String x:Key="firefox_now_own">În uz acum: propriul userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">În uz acum: nicio temă RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nu a fost găsit niciun profil Firefox. Porniţi Firefox o dată, apoi deschideţi din nou această filă.</s:String>
+    <s:String x:Key="firefox_backups_heading">Copii de rezervă</s:String>
+    <s:String x:Key="firefox_open_folder">Deschide _sertarul</s:String>
+    <s:String x:Key="firefox_restore">_Restaurează</s:String>
+    <s:String x:Key="firefox_backup_note">Fiecare modificare face mai întâi o copie de rezervă, inclusiv la restaurare.</s:String>
+    <s:String x:Key="firefox_replace_own">Acest profil are un userChrome.css care nu provine de la RetroBar. Va fi salvat într-o copie de rezervă, iar tema îi va lua locul. Celelalte fişiere rămân. Doriţi să continuaţi?</s:String>
+    <s:String x:Key="firefox_applied">{0} este gata.</s:String>
+    <s:String x:Key="firefox_restored">Copia de rezervă a fost restaurată.</s:String>
+    <s:String x:Key="firefox_restart">Firefox este deschis. Închideţi toate ferestrele lui şi porniţi-l din nou pentru a vedea modificarea.</s:String>
+    <s:String x:Key="firefox_start">Porniţi Firefox pentru a vedea modificarea.</s:String>
+    <s:String x:Key="firefox_restore_question">Doriţi să restauraţi această copie de rezervă? Înlocuieşte tema pe care o are Firefox acum.</s:String>
+    <s:String x:Key="firefox_apply_failed">Tema nu a putut fi aplicată. Dacă sertarul profilului este deschis în alt program, închideţi-l şi încercaţi din nou.</s:String>
+    <s:String x:Key="firefox_restore_failed">Copia de rezervă nu a putut fi restaurată. Dacă sertarul profilului este deschis în alt program, închideţi-l şi încercaţi din nou.</s:String>
+
 </ResourceDictionary>

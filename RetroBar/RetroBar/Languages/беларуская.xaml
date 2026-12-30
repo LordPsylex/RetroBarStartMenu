@@ -309,4 +309,30 @@
     <s:String x:Key="start_menu_pin">Зама_цаваць у меню «Пуск»</s:String>
     <s:String x:Key="start_menu_unpin">А_дмацаваць ад меню «Пуск»</s:String>
     <s:String x:Key="start_menu_remove">Выдаліць з _гэтага спіса</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Вокны</s:String>
+    <s:String x:Key="show_window_borders">Ужыць тэму да _загалоўкаў усіх акон</s:String>
+    <s:String x:Key="window_borders_note">Праграмы, якія самі малююць свой загаловак, застаюцца без змен.</s:String>
+    <s:String x:Key="firefox_theme_heading">Тэма</s:String>
+    <s:String x:Key="firefox_profile_option">_Профіль Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Тэма для Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Ужыць</s:String>
+    <s:String x:Key="firefox_now_theme">Зараз выкарыстоўваецца: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Зараз выкарыстоўваецца: ваш уласны userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Зараз выкарыстоўваецца: няма тэмы RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Профіль Firefox не знойдзены. Запусціце Firefox адзін раз, а потым зноў адкрыйце гэту ўкладку.</s:String>
+    <s:String x:Key="firefox_backups_heading">Рэзервовыя копіі</s:String>
+    <s:String x:Key="firefox_open_folder">Адкрыць п_апку</s:String>
+    <s:String x:Key="firefox_restore">Адна_віць</s:String>
+    <s:String x:Key="firefox_backup_note">Перад кожнай зменай ствараецца рэзервовая копія, таксама пры аднаўленні.</s:String>
+    <s:String x:Key="firefox_replace_own">У гэтым профілі ёсць файл userChrome.css не ад RetroBar. Ён трапіць у рэзервовую копію, а яго месца зойме тэма. Астатнія вашы файлы застануцца. Працягнуць?</s:String>
+    <s:String x:Key="firefox_applied">{0}: гатова.</s:String>
+    <s:String x:Key="firefox_restored">Рэзервовая копія адноўлена.</s:String>
+    <s:String x:Key="firefox_restart">Firefox адкрыты. Закрыйце ўсе яго вокны і запусціце зноў, каб убачыць змену.</s:String>
+    <s:String x:Key="firefox_start">Запусціце Firefox, каб убачыць змену.</s:String>
+    <s:String x:Key="firefox_restore_question">Аднавіць гэту рэзервовую копію? Яна заменіць тэму, якая зараз у Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Не ўдалося ўжыць тэму. Калі папка профілю адкрыта ў іншай праграме, закрыйце яе і паспрабуйце яшчэ раз.</s:String>
+    <s:String x:Key="firefox_restore_failed">Не ўдалося аднавіць рэзервовую копію. Калі папка профілю адкрыта ў іншай праграме, закрыйце яе і паспрабуйце яшчэ раз.</s:String>
+
 </ResourceDictionary>

@@ -310,4 +310,30 @@
     <s:String x:Key="start_menu_pin">Gh_im vào menu Bắt đầu</s:String>
     <s:String x:Key="start_menu_unpin">B_ỏ ghim khỏi menu Bắt đầu</s:String>
     <s:String x:Key="start_menu_remove">Xóa khỏi _danh sách này</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Cửa sổ</s:String>
+    <s:String x:Key="show_window_borders">Áp dụng chủ đề cho th_anh tiêu đề của mọi cửa sổ</s:String>
+    <s:String x:Key="window_borders_note">Các chương trình tự vẽ thanh tiêu đề vẫn giữ nguyên.</s:String>
+    <s:String x:Key="firefox_theme_heading">Chủ đề</s:String>
+    <s:String x:Key="firefox_profile_option">_Hồ sơ Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Chủ đề cho Firefox:</s:String>
+    <s:String x:Key="firefox_apply">Á_p dụng</s:String>
+    <s:String x:Key="firefox_now_theme">Đang dùng: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Đang dùng: userChrome.css của riêng bạn</s:String>
+    <s:String x:Key="firefox_now_none">Đang dùng: không có chủ đề RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Không tìm thấy hồ sơ Firefox nào. Hãy khởi động Firefox một lần, rồi mở lại thẻ này.</s:String>
+    <s:String x:Key="firefox_backups_heading">Bản sao lưu</s:String>
+    <s:String x:Key="firefox_open_folder">_Mở thư mục</s:String>
+    <s:String x:Key="firefox_restore">_Khôi phục</s:String>
+    <s:String x:Key="firefox_backup_note">Mỗi thay đổi đều tạo bản sao lưu trước, kể cả khi khôi phục.</s:String>
+    <s:String x:Key="firefox_replace_own">Hồ sơ này có tệp userChrome.css không đến từ RetroBar. Tệp sẽ được sao lưu và chủ đề sẽ thay thế nó. Các tệp khác của bạn vẫn giữ nguyên. Bạn có muốn tiếp tục không?</s:String>
+    <s:String x:Key="firefox_applied">{0} đã sẵn sàng.</s:String>
+    <s:String x:Key="firefox_restored">Bản sao lưu đã được khôi phục.</s:String>
+    <s:String x:Key="firefox_restart">Firefox đang mở. Hãy đóng mọi cửa sổ của nó rồi khởi động lại để thấy thay đổi.</s:String>
+    <s:String x:Key="firefox_start">Hãy khởi động Firefox để thấy thay đổi.</s:String>
+    <s:String x:Key="firefox_restore_question">Bạn có muốn khôi phục bản sao lưu này không? Nó sẽ thay thế chủ đề hiện có trong Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Không thể áp dụng chủ đề. Nếu thư mục hồ sơ đang mở trong chương trình khác, hãy đóng chương trình đó và thử lại.</s:String>
+    <s:String x:Key="firefox_restore_failed">Không thể khôi phục bản sao lưu. Nếu thư mục hồ sơ đang mở trong chương trình khác, hãy đóng chương trình đó và thử lại.</s:String>
+
 </ResourceDictionary>

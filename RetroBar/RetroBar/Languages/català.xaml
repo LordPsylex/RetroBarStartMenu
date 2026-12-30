@@ -283,4 +283,30 @@
     <s:String x:Key="start_menu_pin">_Ancora al menú Inici</s:String>
     <s:String x:Key="start_menu_unpin">Desancora del _menú Inici</s:String>
     <s:String x:Key="start_menu_remove">Treu d'a_questa llista</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Finestres</s:String>
+    <s:String x:Key="show_window_borders">Aplica el tema a les _barres de títol de totes les finestres</s:String>
+    <s:String x:Key="window_borders_note">Els programes que dibuixen la seva pròpia barra de títol es queden com estan.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Perfil del Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema per al Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Aplica</s:String>
+    <s:String x:Key="firefox_now_theme">En ús ara: {0}</s:String>
+    <s:String x:Key="firefox_now_own">En ús ara: el vostre propi userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">En ús ara: cap tema del RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">No s'ha trobat cap perfil del Firefox. Inicieu el Firefox una vegada i torneu a obrir aquesta pestanya.</s:String>
+    <s:String x:Key="firefox_backups_heading">Còpies de seguretat</s:String>
+    <s:String x:Key="firefox_open_folder">Obre la _carpeta</s:String>
+    <s:String x:Key="firefox_restore">_Restaura</s:String>
+    <s:String x:Key="firefox_backup_note">Cada canvi fa abans una còpia de seguretat, també quan en restaureu una.</s:String>
+    <s:String x:Key="firefox_replace_own">Aquest perfil té un userChrome.css que no ve del RetroBar. Es desarà en una còpia de seguretat i el tema n'ocuparà el lloc. Els altres fitxers es conserven. Voleu continuar?</s:String>
+    <s:String x:Key="firefox_applied">{0} està a punt.</s:String>
+    <s:String x:Key="firefox_restored">La còpia de seguretat s'ha restaurat.</s:String>
+    <s:String x:Key="firefox_restart">El Firefox està obert. Tanqueu-ne totes les finestres i torneu-lo a iniciar per veure el canvi.</s:String>
+    <s:String x:Key="firefox_start">Inicieu el Firefox per veure el canvi.</s:String>
+    <s:String x:Key="firefox_restore_question">Voleu restaurar aquesta còpia de seguretat? Substitueix el tema que el Firefox té ara.</s:String>
+    <s:String x:Key="firefox_apply_failed">No s'ha pogut aplicar el tema. Si la carpeta del perfil està oberta en un altre programa, tanqueu-lo i torneu-ho a provar.</s:String>
+    <s:String x:Key="firefox_restore_failed">No s'ha pogut restaurar la còpia de seguretat. Si la carpeta del perfil està oberta en un altre programa, tanqueu-lo i torneu-ho a provar.</s:String>
+
 </ResourceDictionary>

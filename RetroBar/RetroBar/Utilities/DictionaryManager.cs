@@ -187,8 +187,8 @@ namespace RetroBar.Utilities
         }
 
         /// <summary>
-        /// Loads a theme to use for the Start menu only, or null if that is not possible.
-        /// It has everything that the menu needs, so that nothing of the theme of the taskbar shows through.
+        /// Loads a theme to use for something other than the taskbar, such as the Start menu, or null if that is not possible.
+        /// It has everything that such a part needs, so that nothing of the theme of the taskbar shows through.
         /// </summary>
         internal static ResourceDictionary LoadSeparateTheme(string theme)
         {
@@ -230,7 +230,7 @@ namespace RetroBar.Utilities
             }
             catch (Exception e)
             {
-                ManagedShell.Common.Logging.ShellLogger.Error($"Error loading theme {theme} for the Start menu: {e.Message} {e.InnerException?.Message}");
+                ManagedShell.Common.Logging.ShellLogger.Error($"Error loading separate theme {theme}: {e.Message} {e.InnerException?.Message}");
                 return null;
             }
         }

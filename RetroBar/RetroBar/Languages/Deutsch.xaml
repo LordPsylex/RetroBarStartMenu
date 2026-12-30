@@ -322,4 +322,30 @@
     <s:String x:Key="start_menu_pin">A_n Startmenü anheften</s:String>
     <s:String x:Key="start_menu_unpin">V_om Startmenü lösen</s:String>
     <s:String x:Key="start_menu_remove">A_us Liste entfernen</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Fenster</s:String>
+    <s:String x:Key="show_window_borders">Titel_leisten aller Fenster im Design von RetroBar anzeigen</s:String>
+    <s:String x:Key="window_borders_note">Programme, die ihre Titelleiste selbst zeichnen, bleiben unverändert.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_Profil:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema für Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Anwenden</s:String>
+    <s:String x:Key="firefox_now_theme">Derzeit verwendet: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Derzeit verwendet: Ihre eigene userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Derzeit verwendet: kein RetroBar-Thema</s:String>
+    <s:String x:Key="firefox_no_profile">Es wurde kein Firefox-Profil gefunden. Starten Sie Firefox einmal und öffnen Sie dann diese Registerkarte erneut.</s:String>
+    <s:String x:Key="firefox_backups_heading">Sicherungen</s:String>
+    <s:String x:Key="firefox_open_folder">_Ordner öffnen</s:String>
+    <s:String x:Key="firefox_restore">_Wiederherstellen</s:String>
+    <s:String x:Key="firefox_backup_note">Vor jeder Änderung wird eine Sicherung erstellt, auch vor dem Wiederherstellen.</s:String>
+    <s:String x:Key="firefox_replace_own">Dieses Profil hat eine userChrome.css, die nicht von RetroBar stammt. Sie wird gesichert und durch das Thema ersetzt. Ihre anderen Dateien bleiben erhalten. Möchten Sie fortfahren?</s:String>
+    <s:String x:Key="firefox_applied">{0} ist bereit.</s:String>
+    <s:String x:Key="firefox_restored">Die Sicherung wurde wiederhergestellt.</s:String>
+    <s:String x:Key="firefox_restart">Firefox ist geöffnet. Schließen Sie alle Firefox-Fenster und starten Sie Firefox neu, um die Änderung zu sehen.</s:String>
+    <s:String x:Key="firefox_start">Starten Sie Firefox, um die Änderung zu sehen.</s:String>
+    <s:String x:Key="firefox_restore_question">Möchten Sie diese Sicherung wiederherstellen? Sie ersetzt das Thema, das Firefox jetzt verwendet.</s:String>
+    <s:String x:Key="firefox_apply_failed">Das Thema konnte nicht angewendet werden. Wenn der Profilordner in einem anderen Programm geöffnet ist, schließen Sie es und versuchen Sie es erneut.</s:String>
+    <s:String x:Key="firefox_restore_failed">Die Sicherung konnte nicht wiederhergestellt werden. Wenn der Profilordner in einem anderen Programm geöffnet ist, schließen Sie es und versuchen Sie es erneut.</s:String>
+
 </ResourceDictionary>

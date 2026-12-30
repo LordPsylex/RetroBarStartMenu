@@ -222,4 +222,30 @@
     <s:String x:Key="start_menu_pin">سنجاق به منوی شروع</s:String>
     <s:String x:Key="start_menu_unpin">برداشتن سنجاق از منوی شروع</s:String>
     <s:String x:Key="start_menu_remove">حذف از این فهرست</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">پنجره‌ها</s:String>
+    <s:String x:Key="show_window_borders">اعمال تم روی نوار عنوان همه پنجره‌ها</s:String>
+    <s:String x:Key="window_borders_note">برنامه‌هایی که نوار عنوان خود را رسم می‌کنند همان‌طور که هستند می‌مانند.</s:String>
+    <s:String x:Key="firefox_theme_heading">تم</s:String>
+    <s:String x:Key="firefox_profile_option">نمایه Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">تم برای Firefox:</s:String>
+    <s:String x:Key="firefox_apply">اعمال</s:String>
+    <s:String x:Key="firefox_now_theme">اکنون در حال استفاده: {0}</s:String>
+    <s:String x:Key="firefox_now_own">اکنون در حال استفاده: فایل userChrome.css خودتان</s:String>
+    <s:String x:Key="firefox_now_none">اکنون در حال استفاده: بدون تم RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">هیچ نمایه‌ای از Firefox پیدا نشد. Firefox را یک بار اجرا کنید و سپس این زبانه را دوباره باز کنید.</s:String>
+    <s:String x:Key="firefox_backups_heading">نسخه‌های پشتیبان</s:String>
+    <s:String x:Key="firefox_open_folder">باز کردن پوشه</s:String>
+    <s:String x:Key="firefox_restore">بازیابی</s:String>
+    <s:String x:Key="firefox_backup_note">هر تغییر ابتدا یک نسخه پشتیبان می‌سازد، هنگام بازیابی نیز همین‌طور.</s:String>
+    <s:String x:Key="firefox_replace_own">این نمایه یک userChrome.css دارد که از RetroBar نیست. از آن نسخه پشتیبان گرفته می‌شود و تم جای آن را می‌گیرد. فایل‌های دیگر شما باقی می‌مانند. می‌خواهید ادامه دهید؟</s:String>
+    <s:String x:Key="firefox_applied">{0} آماده است.</s:String>
+    <s:String x:Key="firefox_restored">نسخه پشتیبان بازیابی شد.</s:String>
+    <s:String x:Key="firefox_restart">Firefox باز است. برای دیدن تغییر، همه پنجره‌های آن را ببندید و دوباره اجرا کنید.</s:String>
+    <s:String x:Key="firefox_start">برای دیدن تغییر، Firefox را اجرا کنید.</s:String>
+    <s:String x:Key="firefox_restore_question">می‌خواهید این نسخه پشتیبان را بازیابی کنید؟ جای تمی را می‌گیرد که اکنون در Firefox است.</s:String>
+    <s:String x:Key="firefox_apply_failed">اعمال تم ممکن نبود. اگر پوشه نمایه در برنامه دیگری باز است، آن را ببندید و دوباره تلاش کنید.</s:String>
+    <s:String x:Key="firefox_restore_failed">بازیابی نسخه پشتیبان ممکن نبود. اگر پوشه نمایه در برنامه دیگری باز است، آن را ببندید و دوباره تلاش کنید.</s:String>
+
 </ResourceDictionary>

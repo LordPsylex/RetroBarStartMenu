@@ -209,4 +209,30 @@
     <s:String x:Key="start_menu_pin">Prisegti prie _meniu Pradėti</s:String>
     <s:String x:Key="start_menu_unpin">At_segti nuo meniu Pradėti</s:String>
     <s:String x:Key="start_menu_remove">Pašalinti iš _šio sąrašo</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Langai</s:String>
+    <s:String x:Key="show_window_borders">Taikyti temą visų langų _antraštės juostoms</s:String>
+    <s:String x:Key="window_borders_note">Programos, kurios pačios piešia savo antraštės juostą, lieka nepakeistos.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">„Firefox“ _profilis:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema naršyklei „Firefox“:</s:String>
+    <s:String x:Key="firefox_apply">T_aikyti</s:String>
+    <s:String x:Key="firefox_now_theme">Dabar naudojama: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Dabar naudojama: jūsų userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Dabar naudojama: nėra „RetroBar“ temos</s:String>
+    <s:String x:Key="firefox_no_profile">Nerasta jokio „Firefox“ profilio. Vieną kartą paleiskite „Firefox“ ir vėl atidarykite šį skirtuką.</s:String>
+    <s:String x:Key="firefox_backups_heading">Atsarginės kopijos</s:String>
+    <s:String x:Key="firefox_open_folder">Atidaryti ap_lanką</s:String>
+    <s:String x:Key="firefox_restore">At_kurti</s:String>
+    <s:String x:Key="firefox_backup_note">Prieš kiekvieną pakeitimą sukuriama atsarginė kopija, taip pat ir atkuriant.</s:String>
+    <s:String x:Key="firefox_replace_own">Šiame profilyje yra userChrome.css, kuris nėra iš „RetroBar“. Jis bus įrašytas į atsarginę kopiją, o jo vietą užims tema. Kiti jūsų failai liks. Ar norite tęsti?</s:String>
+    <s:String x:Key="firefox_applied">{0}: paruošta.</s:String>
+    <s:String x:Key="firefox_restored">Atsarginė kopija atkurta.</s:String>
+    <s:String x:Key="firefox_restart">„Firefox“ atidaryta. Uždarykite visus jos langus ir paleiskite iš naujo, kad pamatytumėte pakeitimą.</s:String>
+    <s:String x:Key="firefox_start">Paleiskite „Firefox“, kad pamatytumėte pakeitimą.</s:String>
+    <s:String x:Key="firefox_restore_question">Ar norite atkurti šią atsarginę kopiją? Ji pakeis temą, kurią „Firefox“ turi dabar.</s:String>
+    <s:String x:Key="firefox_apply_failed">Temos pritaikyti nepavyko. Jei profilio aplankas atidarytas kitoje programoje, uždarykite ją ir bandykite dar kartą.</s:String>
+    <s:String x:Key="firefox_restore_failed">Atsarginės kopijos atkurti nepavyko. Jei profilio aplankas atidarytas kitoje programoje, uždarykite ją ir bandykite dar kartą.</s:String>
+
 </ResourceDictionary>

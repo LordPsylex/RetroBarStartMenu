@@ -210,4 +210,30 @@
     <s:String x:Key="start_menu_pin">З_акачане към менюто „Старт“</s:String>
     <s:String x:Key="start_menu_unpin">О_ткачане от менюто „Старт“</s:String>
     <s:String x:Key="start_menu_remove">П_ремахване от този списък</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Прозорци</s:String>
+    <s:String x:Key="show_window_borders">Прилагане на темата към _заглавните ленти на всички прозорци</s:String>
+    <s:String x:Key="window_borders_note">Програмите, които сами рисуват заглавната си лента, остават непроменени.</s:String>
+    <s:String x:Key="firefox_theme_heading">Тема</s:String>
+    <s:String x:Key="firefox_profile_option">_Профил на Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Тема за Firefox:</s:String>
+    <s:String x:Key="firefox_apply">Пр_илагане</s:String>
+    <s:String x:Key="firefox_now_theme">В момента се използва: {0}</s:String>
+    <s:String x:Key="firefox_now_own">В момента се използва: ваш собствен userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">В момента се използва: няма тема на RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Не е намерен профил на Firefox. Стартирайте Firefox веднъж и отворете отново този раздел.</s:String>
+    <s:String x:Key="firefox_backups_heading">Резервни копия</s:String>
+    <s:String x:Key="firefox_open_folder">Отваряне на п_апката</s:String>
+    <s:String x:Key="firefox_restore">_Възстановяване</s:String>
+    <s:String x:Key="firefox_backup_note">Всяка промяна първо прави резервно копие, и при възстановяване.</s:String>
+    <s:String x:Key="firefox_replace_own">Този профил има userChrome.css, който не е от RetroBar. Той ще бъде запазен в резервно копие, а темата ще заеме мястото му. Другите ви файлове остават. Искате ли да продължите?</s:String>
+    <s:String x:Key="firefox_applied">{0}: готово.</s:String>
+    <s:String x:Key="firefox_restored">Резервното копие е възстановено.</s:String>
+    <s:String x:Key="firefox_restart">Firefox е отворен. Затворете всичките му прозорци и го стартирайте отново, за да видите промяната.</s:String>
+    <s:String x:Key="firefox_start">Стартирайте Firefox, за да видите промяната.</s:String>
+    <s:String x:Key="firefox_restore_question">Искате ли да възстановите това резервно копие? То заменя темата, която Firefox има сега.</s:String>
+    <s:String x:Key="firefox_apply_failed">Темата не можа да бъде приложена. Ако папката на профила е отворена в друга програма, затворете я и опитайте отново.</s:String>
+    <s:String x:Key="firefox_restore_failed">Резервното копие не можа да бъде възстановено. Ако папката на профила е отворена в друга програма, затворете я и опитайте отново.</s:String>
+
 </ResourceDictionary>
