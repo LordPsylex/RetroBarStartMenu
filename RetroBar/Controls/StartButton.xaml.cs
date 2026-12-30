@@ -54,7 +54,7 @@ namespace RetroBar.Controls
         {
             if (e.PropertyName == nameof(Settings.Theme))
             {
-                bool useFloatingStartButton = Application.Current.FindResource("UseFloatingStartButton") as bool? ?? false;
+                bool useFloatingStartButton = ThemeResources.GetFlag("UseFloatingStartButton");
 
                 if (!useFloatingStartButton && floatingStartButton != null)
                 {
@@ -89,7 +89,11 @@ namespace RetroBar.Controls
             Host?.SetTrayHost();
             Host?.SetStartMenuOpen(true);
             pendingOpenTimer.Start();
-            if (Host != null && StartMenuMonitor != null && Settings.Instance.ShowMultiMon && Settings.Instance.ShowStartButtonMultiMon)
+            if (Host != null && StartMenuMonitor != null && Settings.Instance.UseThemedStartMenu)
+            {
+                StartMenuMonitor.ShowThemedStartMenu(Host);
+            }
+            else if (Host != null && StartMenuMonitor != null && Settings.Instance.ShowMultiMon && Settings.Instance.ShowStartButtonMultiMon)
             {
                 StartMenuMonitor.ShowStartMenu(Host.Handle);
             }
@@ -158,7 +162,10 @@ namespace RetroBar.Controls
             }
 
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
+            IsVisibleChanged -= StartButton_IsVisibleChanged;
+            LayoutUpdated -= StartButton_LayoutUpdated;
             dragHandler?.Dispose();
+            pendingOpenTimer.Stop();
 
             hideFloatingStart();
         }
@@ -219,7 +226,7 @@ namespace RetroBar.Controls
 
         private void openFloatingStart()
         {
-            bool useFloatingStartButton = Application.Current.FindResource("UseFloatingStartButton") as bool? ?? false;
+            bool useFloatingStartButton = ThemeResources.GetFlag("UseFloatingStartButton");
 
             if (!useFloatingStartButton || Visibility != Visibility.Visible || PresentationSource.FromVisual(Start) == null) return;
 

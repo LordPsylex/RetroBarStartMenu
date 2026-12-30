@@ -1,0 +1,452 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Title bars and borders for our own windows, for each kind of controls in ThemedControls. Colors come from the theme. -->
+
+    <Style x:Key="WindowFrameTitle"
+           TargetType="{x:Type TextBlock}">
+        <Setter Property="VerticalAlignment"
+                Value="Center" />
+        <Setter Property="TextTrimming"
+                Value="CharacterEllipsis" />
+        <Setter Property="IsHitTestVisible"
+                Value="False" />
+    </Style>
+
+    <Style x:Key="WindowFrameCloseButton"
+           TargetType="{x:Type Button}">
+        <Setter Property="OverridesDefaultStyle"
+                Value="True" />
+        <Setter Property="Command"
+                Value="{x:Static SystemCommands.CloseWindowCommand}" />
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="DockPanel.Dock"
+                Value="Right" />
+        <Setter Property="MinWidth"
+                Value="0" />
+        <Setter Property="MinHeight"
+                Value="0" />
+    </Style>
+
+    <!-- Windows 95 to 2000 -->
+    <Style x:Key="WindowFrameCloseButtonClassic"
+           TargetType="{x:Type Button}"
+           BasedOn="{StaticResource WindowFrameCloseButton}">
+        <Setter Property="Width"
+                Value="16" />
+        <Setter Property="Height"
+                Value="14" />
+        <Setter Property="Margin"
+                Value="2,0" />
+        <Setter Property="VerticalAlignment"
+                Value="Center" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border x:Name="Outer"
+                            Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}"
+                            BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkDarkBrushKey}}"
+                            BorderThickness="0,0,1,1">
+                        <Border x:Name="Light"
+                                BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
+                                BorderThickness="1,1,0,0">
+                            <Border x:Name="Shadow"
+                                    BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"
+                                    BorderThickness="0,0,1,1">
+                                <Path x:Name="Cross"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"
+                                      Data="M0,0 L2,0 L4,2 L6,0 L8,0 L5,3.5 L8,7 L6,7 L4,5 L2,7 L0,7 L3,3.5 Z"
+                                      Fill="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}" />
+                            </Border>
+                        </Border>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsPressed"
+                                 Value="True">
+                            <Setter TargetName="Outer"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}" />
+                            <Setter TargetName="Light"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource {x:Static SystemColors.ControlDarkDarkBrushKey}}" />
+                            <Setter TargetName="Shadow"
+                                    Property="BorderBrush"
+                                    Value="Transparent" />
+                            <Setter TargetName="Cross"
+                                    Property="Margin"
+                                    Value="1,1,0,0" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <ControlTemplate x:Key="WindowFrameClassic"
+                     TargetType="{x:Type Window}">
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkDarkBrushKey}}"
+                BorderThickness="0,0,1,1"
+                Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}">
+            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightBrushKey}}"
+                    BorderThickness="1,1,0,0">
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"
+                        BorderThickness="0,0,1,1">
+                    <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
+                            BorderThickness="1,1,0,0"
+                            Padding="1">
+                        <DockPanel>
+                            <Border x:Name="TitleBar"
+                                    DockPanel.Dock="Top"
+                                    Height="18"
+                                    Background="{DynamicResource TitleBarBackground}">
+                                <DockPanel>
+                                    <Button Style="{StaticResource WindowFrameCloseButtonClassic}" />
+                                    <TextBlock x:Name="TitleText"
+                                               Style="{StaticResource WindowFrameTitle}"
+                                               Margin="4,0,4,1"
+                                               FontWeight="Bold"
+                                               Foreground="{DynamicResource TitleBarForeground}"
+                                               Text="{TemplateBinding Title}" />
+                                </DockPanel>
+                            </Border>
+                            <Border Background="{TemplateBinding Background}"
+                                    RenderOptions.ClearTypeHint="Enabled">
+                                <AdornerDecorator>
+                                    <ContentPresenter />
+                                </AdornerDecorator>
+                            </Border>
+                        </DockPanel>
+                    </Border>
+                </Border>
+            </Border>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsActive"
+                     Value="False">
+                <Setter TargetName="TitleBar"
+                        Property="Background"
+                        Value="{DynamicResource TitleBarInactiveBackground}" />
+                <Setter TargetName="TitleText"
+                        Property="Foreground"
+                        Value="{DynamicResource TitleBarInactiveForeground}" />
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+
+    <!-- Windows XP -->
+    <Style x:Key="WindowFrameCloseButtonLuna"
+           TargetType="{x:Type Button}"
+           BasedOn="{StaticResource WindowFrameCloseButton}">
+        <Setter Property="Width"
+                Value="21" />
+        <Setter Property="Height"
+                Value="21" />
+        <Setter Property="Margin"
+                Value="2,1,5,0" />
+        <Setter Property="VerticalAlignment"
+                Value="Center" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border x:Name="Face"
+                            BorderBrush="{DynamicResource TitleBarCloseBorder}"
+                            BorderThickness="1"
+                            CornerRadius="3"
+                            Background="{DynamicResource TitleBarCloseBackground}">
+                        <Grid>
+                            <Path HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"
+                                  Data="M0,0 L9,9 M9,0 L0,9"
+                                  Stroke="{DynamicResource TitleBarCloseForeground}"
+                                  StrokeThickness="2.2" />
+                            <Border x:Name="Shade"
+                                    Background="Transparent"
+                                    CornerRadius="2" />
+                        </Grid>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <DataTrigger Binding="{Binding IsActive, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                     Value="False">
+                            <Setter TargetName="Face"
+                                    Property="Opacity"
+                                    Value="0.6" />
+                        </DataTrigger>
+                        <Trigger Property="IsMouseOver"
+                                 Value="True">
+                            <Setter TargetName="Face"
+                                    Property="Opacity"
+                                    Value="1" />
+                            <Setter TargetName="Shade"
+                                    Property="Background"
+                                    Value="#40ffffff" />
+                        </Trigger>
+                        <Trigger Property="IsPressed"
+                                 Value="True">
+                            <Setter TargetName="Shade"
+                                    Property="Background"
+                                    Value="#50400000" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <ControlTemplate x:Key="WindowFrameLuna"
+                     TargetType="{x:Type Window}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="30" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="4" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="4" />
+            </Grid.ColumnDefinitions>
+            <Border x:Name="BottomEdge"
+                    Grid.Row="2"
+                    Grid.ColumnSpan="3"
+                    Background="{DynamicResource WindowFrameBottom}" />
+            <Border x:Name="LeftEdge"
+                    Grid.Row="1"
+                    Background="{DynamicResource WindowFrameLeft}" />
+            <Border x:Name="RightEdge"
+                    Grid.Row="1"
+                    Grid.Column="2"
+                    Background="{DynamicResource WindowFrameRight}" />
+            <Border x:Name="TitleBar"
+                    Grid.ColumnSpan="3"
+                    CornerRadius="{DynamicResource TitleBarCornerRadius}"
+                    Background="{DynamicResource TitleBarBackground}">
+                <DockPanel>
+                    <Button Style="{StaticResource WindowFrameCloseButtonLuna}" />
+                    <Grid Margin="8,2,4,0">
+                        <TextBlock x:Name="TitleShadow"
+                                   Style="{StaticResource WindowFrameTitle}"
+                                   Margin="1,1,0,0"
+                                   FontFamily="Trebuchet MS"
+                                   FontSize="13"
+                                   FontWeight="Bold"
+                                   Foreground="{DynamicResource TitleBarShadow}"
+                                   Text="{TemplateBinding Title}" />
+                        <TextBlock x:Name="TitleText"
+                                   Style="{StaticResource WindowFrameTitle}"
+                                   Margin="0,0,1,1"
+                                   FontFamily="Trebuchet MS"
+                                   FontSize="13"
+                                   FontWeight="Bold"
+                                   Foreground="{DynamicResource TitleBarForeground}"
+                                   Text="{TemplateBinding Title}" />
+                    </Grid>
+                </DockPanel>
+            </Border>
+            <Border Grid.Row="1"
+                    Grid.Column="1"
+                    Background="{TemplateBinding Background}"
+                    RenderOptions.ClearTypeHint="Enabled">
+                <AdornerDecorator>
+                    <ContentPresenter />
+                </AdornerDecorator>
+            </Border>
+        </Grid>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsActive"
+                     Value="False">
+                <Setter TargetName="TitleBar"
+                        Property="Background"
+                        Value="{DynamicResource TitleBarInactiveBackground}" />
+                <Setter TargetName="TitleText"
+                        Property="Foreground"
+                        Value="{DynamicResource TitleBarInactiveForeground}" />
+                <Setter TargetName="TitleShadow"
+                        Property="Visibility"
+                        Value="Hidden" />
+                <Setter TargetName="LeftEdge"
+                        Property="Background"
+                        Value="{DynamicResource WindowFrameInactiveLeft}" />
+                <Setter TargetName="RightEdge"
+                        Property="Background"
+                        Value="{DynamicResource WindowFrameInactiveRight}" />
+                <Setter TargetName="BottomEdge"
+                        Property="Background"
+                        Value="{DynamicResource WindowFrameInactiveBottom}" />
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+
+    <!-- Windows Vista and 7 -->
+    <Style x:Key="WindowFrameCloseButtonAero"
+           TargetType="{x:Type Button}"
+           BasedOn="{StaticResource WindowFrameCloseButton}">
+        <Setter Property="Width"
+                Value="47" />
+        <Setter Property="Height"
+                Value="19" />
+        <Setter Property="Margin"
+                Value="2,0,5,0" />
+        <Setter Property="VerticalAlignment"
+                Value="Top" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border x:Name="Edge"
+                            BorderBrush="#b04a1a14"
+                            BorderThickness="1,0,1,1"
+                            CornerRadius="0,0,4,4">
+                        <Border x:Name="Face"
+                                BorderBrush="#90ffffff"
+                                BorderThickness="1,0,1,1"
+                                CornerRadius="0,0,3,3">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0,0"
+                                                     EndPoint="0,1">
+                                    <GradientStop Color="#e6a99c"
+                                                  Offset="0" />
+                                    <GradientStop Color="#cd705f"
+                                                  Offset="0.48" />
+                                    <GradientStop Color="#a92f1c"
+                                                  Offset="0.5" />
+                                    <GradientStop Color="#cf6a4c"
+                                                  Offset="1" />
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <Grid>
+                                <Path HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"
+                                      Data="M0,0 L8,7 M8,0 L0,7"
+                                      Stroke="#a0402018"
+                                      StrokeThickness="4" />
+                                <Path HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"
+                                      Data="M0,0 L8,7 M8,0 L0,7"
+                                      Stroke="#ffffff"
+                                      StrokeThickness="2.2" />
+                            </Grid>
+                        </Border>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <DataTrigger Binding="{Binding IsActive, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                     Value="False">
+                            <Setter TargetName="Edge"
+                                    Property="BorderBrush"
+                                    Value="#60202830" />
+                            <Setter TargetName="Face"
+                                    Property="Background"
+                                    Value="#28ffffff" />
+                        </DataTrigger>
+                        <Trigger Property="IsMouseOver"
+                                 Value="True">
+                            <Setter TargetName="Face"
+                                    Property="Background">
+                                <Setter.Value>
+                                    <LinearGradientBrush StartPoint="0,0"
+                                                         EndPoint="0,1">
+                                        <GradientStop Color="#f7c0b4"
+                                                      Offset="0" />
+                                        <GradientStop Color="#ec7560"
+                                                      Offset="0.48" />
+                                        <GradientStop Color="#d82e14"
+                                                      Offset="0.5" />
+                                        <GradientStop Color="#f8b060"
+                                                      Offset="1" />
+                                    </LinearGradientBrush>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+                        <Trigger Property="IsPressed"
+                                 Value="True">
+                            <Setter TargetName="Face"
+                                    Property="Background">
+                                <Setter.Value>
+                                    <LinearGradientBrush StartPoint="0,0"
+                                                         EndPoint="0,1">
+                                        <GradientStop Color="#c98a7c"
+                                                      Offset="0" />
+                                        <GradientStop Color="#a34a38"
+                                                      Offset="0.48" />
+                                        <GradientStop Color="#7d1a08"
+                                                      Offset="0.5" />
+                                        <GradientStop Color="#c06a30"
+                                                      Offset="1" />
+                                    </LinearGradientBrush>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <ControlTemplate x:Key="WindowFrameAero"
+                     TargetType="{x:Type Window}">
+        <!-- ThemedControls makes the backing transparent when there is blur behind the window -->
+        <Border CornerRadius="8"
+                Background="{DynamicResource WindowFrameBacking}">
+            <Border CornerRadius="8"
+                    BorderBrush="#d0101820"
+                    BorderThickness="1">
+                <Border x:Name="Glass"
+                        CornerRadius="7"
+                        BorderBrush="#b0ffffff"
+                        BorderThickness="1"
+                        Background="{DynamicResource WindowFrameGlass}">
+                    <DockPanel>
+                        <Border x:Name="TitleBar"
+                                DockPanel.Dock="Top"
+                                Height="27"
+                                Background="Transparent">
+                            <DockPanel>
+                                <Button Style="{StaticResource WindowFrameCloseButtonAero}" />
+                                <Grid Margin="7,0,4,0"
+                                      HorizontalAlignment="Left">
+                                    <!-- The glow that keeps the title readable on dark glass -->
+                                    <Border Margin="-8,4"
+                                            CornerRadius="8"
+                                            Background="#90ffffff">
+                                        <Border.Effect>
+                                            <BlurEffect Radius="12" />
+                                        </Border.Effect>
+                                    </Border>
+                                    <TextBlock x:Name="TitleText"
+                                               Style="{StaticResource WindowFrameTitle}"
+                                               FontFamily="Segoe UI"
+                                               FontSize="12"
+                                               Foreground="{DynamicResource TitleBarForeground}"
+                                               Text="{TemplateBinding Title}" />
+                                </Grid>
+                            </DockPanel>
+                        </Border>
+                        <Border Margin="5,0,5,5"
+                                BorderBrush="#90ffffff"
+                                BorderThickness="1">
+                            <Border BorderBrush="#80203040"
+                                    BorderThickness="1">
+                                <Border Background="{TemplateBinding Background}"
+                                        RenderOptions.ClearTypeHint="Enabled">
+                                    <AdornerDecorator>
+                                        <ContentPresenter />
+                                    </AdornerDecorator>
+                                </Border>
+                            </Border>
+                        </Border>
+                    </DockPanel>
+                </Border>
+            </Border>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsActive"
+                     Value="False">
+                <Setter TargetName="Glass"
+                        Property="Background"
+                        Value="{DynamicResource WindowFrameInactiveGlass}" />
+                <Setter TargetName="TitleText"
+                        Property="Foreground"
+                        Value="{DynamicResource TitleBarInactiveForeground}" />
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+</ResourceDictionary>

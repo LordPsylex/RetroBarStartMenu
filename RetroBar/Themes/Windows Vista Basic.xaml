@@ -70,4 +70,47 @@
     <SolidColorBrush x:Key="TaskListScrollButtonInnerBorderHover" Color="#73767C" />
     <SolidColorBrush x:Key="TaskListScrollButtonInnerBorderPressed" Color="#73767C" />
     <SolidColorBrush x:Key="TaskListScrollButtonBackground" Color="#111218" />
+
+    <!-- Start menu -->
+    <LinearGradientBrush x:Key="StartMenuVistaGlass"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#6d7174" Offset="0" />
+        <GradientStop Color="#5b5f63" Offset="0.12" />
+        <GradientStop Color="#44484d" Offset="0.35" />
+        <GradientStop Color="#34383d" Offset="0.65" />
+        <GradientStop Color="#2e3237" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuVistaPictureFrame"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#e4efed" Offset="0" />
+        <GradientStop Color="#b4ccca" Offset="0.5" />
+        <GradientStop Color="#96b0b2" Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- The title bars and borders of our own windows -->
+    <SolidColorBrush x:Key="WindowFrameBacking" Color="#ffffff" />
+    <LinearGradientBrush x:Key="WindowFrameGlass"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#d3e4f5"
+                      Offset="0" />
+        <GradientStop Color="#a9c6e3"
+                      Offset="0.05" />
+        <GradientStop Color="#bbd2ea"
+                      Offset="0.5" />
+        <GradientStop Color="#b9d1ea"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameInactiveGlass"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#e8f0f8"
+                      Offset="0" />
+        <GradientStop Color="#d3dfec"
+                      Offset="0.05" />
+        <GradientStop Color="#d7e4f2"
+                      Offset="1" />
+    </LinearGradientBrush>
 </ResourceDictionary>

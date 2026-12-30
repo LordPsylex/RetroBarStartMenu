@@ -42,6 +42,40 @@
     <s:String x:Key="add_show_desktop_button">Add the Show _Desktop button</s:String>
     <s:String x:Key="enable_auto_hide">A_uto-hide the taskbar</s:String>
     <s:String x:Key="lock_taskbar">_Lock the taskbar</s:String>
+    <s:String x:Key="start_menu_tab">Start Menu</s:String>
+    <s:String x:Key="start_menu_picture_heading">Picture</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">Show shut _down dialog box</s:String>
+    <s:String x:Key="start_menu_layout_option">_Layout:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Set by the theme</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">Animate the _background</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">Submen_us:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Black</s:String>
+        <s:String>Metallic silver</s:String>
+        <s:String>White</s:String>
+        <s:String>Grey</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Show user _name instead of the text in the theme's logo</s:String>
+    <s:String x:Key="start_menu_theme_option">T_heme:</s:String>
+    <s:String x:Key="start_menu_theme_same">Same as the taskbar</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Most pinned programs _to show:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Most recent programs to sho_w:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatic</s:String>
+    <s:String x:Key="start_menu_flyout_option">Open _All Programs in a separate menu (Vista and 7 themes)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Organize All Programs by:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Folders</s:String>
+        <s:String>Name</s:String>
+        <s:String>Most used</s:String>
+        <s:String>Date</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Use a themed Start _menu</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Open it with the Windows _key</s:String>
     <s:String x:Key="multiple_displays">Multiple displays</s:String>
     <s:String x:Key="show_tasks_on">S_how tasks on:</s:String>
     <x:Array x:Key="show_tasks_on_values" Type="s:String">
@@ -77,6 +111,7 @@
     <s:String x:Key="allow_alternate_maximized_appearance">A_llow alternate appearance with maximized window</s:String>
     <s:String x:Key="version">Version {0}</s:String>
     <s:String x:Key="visit_on_github">Visit RetroBar on GitHub</s:String>
+    <s:String x:Key="fork_on_github">This Forks GitHub</s:String>
     <s:String x:Key="taskbar_scale">Taskbar scale</s:String>
     <s:String x:Key="taskbar_scale_1x">100%</s:String>
     <s:String x:Key="taskbar_scale_2x">200%</s:String>
@@ -122,6 +157,115 @@
     <s:String x:Key="start_button_tip_98">Click here to begin.</s:String>
     <s:String x:Key="start_button_tip">Click here to begin</s:String>
     <s:String x:Key="start_button_tip_vista">Start</s:String>
+
+    <s:String x:Key="start_menu_all_programs">All Programs</s:String>
+    <s:String x:Key="start_menu_internet">Internet</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">My Documents</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">My Recent Documents</s:String>
+    <s:String x:Key="start_menu_my_pictures">My Pictures</s:String>
+    <s:String x:Key="start_menu_my_music">My Music</s:String>
+    <s:String x:Key="start_menu_my_computer">My Computer</s:String>
+    <s:String x:Key="start_menu_control_panel">Control Panel</s:String>
+    <s:String x:Key="start_menu_default_programs">Set Program Access and Defaults</s:String>
+    <s:String x:Key="start_menu_windows_catalog">Windows Catalog</s:String>
+    <s:String x:Key="start_menu_windows_update">Windows Update</s:String>
+    <s:String x:Key="start_menu_printers">Printers and Faxes</s:String>
+    <s:String x:Key="start_menu_help">Help and Support</s:String>
+    <s:String x:Key="start_menu_turn_off">Turn Off Computer</s:String>
+    <s:String x:Key="start_menu_programs">Programs</s:String>
+    <s:String x:Key="start_menu_windows_apps">Windows Apps</s:String>
+    <s:String x:Key="start_menu_settings">Settings</s:String>
+    <s:String x:Key="start_menu_search">Search</s:String>
+    <s:String x:Key="start_menu_run">Run...</s:String>
+    <s:String x:Key="start_menu_log_off">Log Off</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Are you sure you want to log off?</s:String>
+    <s:String x:Key="start_menu_shut_down">Shut Down...</s:String>
+    <s:String x:Key="start_menu_empty">(Empty)</s:String>
+    <s:String x:Key="start_menu_loading">Loading...</s:String>
+    <s:String x:Key="start_menu_open">_Open</s:String>
+    <s:String x:Key="start_menu_start_search">Start Search</s:String>
+    <s:String x:Key="start_menu_search_programs">Search programs and files</s:String>
+    <s:String x:Key="start_menu_see_more_results">See more results</s:String>
+    <s:String x:Key="start_menu_devices_printers">Devices and Printers</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Shut down</s:String>
+    <s:String x:Key="start_menu_see_all_results">See all results</s:String>
+    <s:String x:Key="start_menu_back">Back</s:String>
+    <s:String x:Key="start_menu_recent_items">Recent Items</s:String>
+    <s:String x:Key="start_menu_computer">Computer</s:String>
+    <s:String x:Key="start_menu_connect_to">Connect To</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Default Programs</s:String>
+    <s:String x:Key="start_menu_sleep">Sleep</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernate</s:String>
+    <s:String x:Key="start_menu_lock">Lock</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Switch User</s:String>
+    <s:String x:Key="start_menu_vista_restart">Restart</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Shut Down</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Shut down options</s:String>
+    <s:String x:Key="start_menu_show_recent">Show recent _programs</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Open _All Programs in a separate menu</s:String>
+    <s:String x:Key="start_menu_organize_by">Organize by</s:String>
+    <s:String x:Key="start_menu_organize_folder">Folders</s:String>
+    <s:String x:Key="start_menu_organize_name">Name</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Most used</s:String>
+    <s:String x:Key="start_menu_organize_date">Date</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Bring back removed programs</s:String>
+    <s:String x:Key="start_menu_change_picture">Change picture...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Use my Windows picture</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Pictures</s:String>
+    <s:String x:Key="start_menu_picture_error">This picture could not be used.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Recently added</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Most used</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Pinned</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Your tiles go here. Right-click a program in the list and choose to pin it to the Start menu.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">No programs found</s:String>
+    <s:String x:Key="start_menu_ten_power">Power</s:String>
+    <s:String x:Key="start_menu_ten_account">Change account settings</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Sign out</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Shut down</s:String>
+    <s:String x:Key="start_menu_ten_copying">Copying your tiles from the Windows Start menu...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Copy tiles from the Windows 10 Start menu</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">This replaces the tiles you have now. Continue?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Copy tiles</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows did not give any tiles to copy.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Name group</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Unpin from Start menu</s:String>
+    <s:String x:Key="start_menu_ten_resize">Resi_ze</s:String>
+    <s:String x:Key="start_menu_ten_small">_Small</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Medium</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Wide</s:String>
+    <s:String x:Key="start_menu_ten_large">_Large</s:String>
+    <s:String x:Key="start_menu_account_settings">User Accounts</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Run _as administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Troubleshoot compatibility</s:String>
+    <s:String x:Key="start_menu_run_as_user">Run as different user</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Pin to Taskbar</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Unpin from Taskbar</s:String>
+    <s:String x:Key="start_menu_copy_path">Copy as Path</s:String>
+    <s:String x:Key="start_menu_previous_versions">Restore previous versions</s:String>
+    <s:String x:Key="start_menu_send_to">Send To</s:String>
+    <s:String x:Key="start_menu_copy">Copy</s:String>
+    <s:String x:Key="start_menu_rename">Rename</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">Unins_tall</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Do you want to uninstall {0}?</s:String>
+    <s:String x:Key="start_menu_delete">_Delete</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Do you want to move the shortcut for {0} to the Recycle Bin? This does not uninstall the program.</s:String>
+    <s:String x:Key="start_menu_properties">P_roperties</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Turn off computer</s:String>
+    <s:String x:Key="start_menu_log_off_title">Log Off Windows</s:String>
+    <s:String x:Key="start_menu_stand_by">_Stand By</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">T_urn Off</s:String>
+    <s:String x:Key="start_menu_restart">_Restart</s:String>
+    <s:String x:Key="start_menu_switch_user">_Switch User</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Log Off</s:String>
+    <s:String x:Key="start_menu_cancel">Cancel</s:String>
+    <s:String x:Key="start_menu_open_location">Open file _location</s:String>
+    <s:String x:Key="start_menu_pin">_Pin to Start Menu</s:String>
+    <s:String x:Key="start_menu_unpin">Un_pin from Start Menu</s:String>
+    <s:String x:Key="start_menu_remove">_Remove from this list</s:String>
 
     <s:String x:Key="retrobar_title">RetroBar Taskbar</s:String>
     <s:String x:Key="toolbars">_Toolbars</s:String>

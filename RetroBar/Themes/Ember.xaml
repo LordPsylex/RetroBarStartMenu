@@ -1,0 +1,708 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Windows XP Royale.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <Thickness x:Key="TaskButtonMargin" Right="2" />
+    <system:Boolean x:Key="InvertSystemNotifyIcons">False</system:Boolean>
+
+    <LinearGradientBrush x:Key="TaskbarBackground"
+                         MappingMode="Absolute"
+                         StartPoint="0,0"
+                         EndPoint="0,30">
+        <GradientStop Color="#f07344"
+                      Offset="0" />
+        <GradientStop Color="#f07344"
+                      Offset="0.034" />
+        <GradientStop Color="#6c2217"
+                      Offset="0.034" />
+        <GradientStop Color="#4a1811"
+                      Offset="0.12" />
+        <GradientStop Color="#2c0f0b"
+                      Offset="0.45" />
+        <GradientStop Color="#1d0a08"
+                      Offset="0.8" />
+        <GradientStop Color="#160807"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskbarBackgroundTall"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#f07344"
+                      Offset="0" />
+        <GradientStop Color="#f07344"
+                      Offset="0.034" />
+        <GradientStop Color="#6c2217"
+                      Offset="0.034" />
+        <GradientStop Color="#4a1811"
+                      Offset="0.12" />
+        <GradientStop Color="#2c0f0b"
+                      Offset="0.45" />
+        <GradientStop Color="#1d0a08"
+                      Offset="0.8" />
+        <GradientStop Color="#160807"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskbarVerticalBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#6c2217"
+                      Offset="0.034" />
+        <GradientStop Color="#4a1811"
+                      Offset="0.12" />
+        <GradientStop Color="#2c0f0b"
+                      Offset="0.45" />
+        <GradientStop Color="#1d0a08"
+                      Offset="0.8" />
+        <GradientStop Color="#160807"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TaskbarBorder" Color="#e8472f" />
+
+    <SolidColorBrush x:Key="TaskbarUnlockedBorderTop" Color="#120706" />
+    <LinearGradientBrush x:Key="TaskbarUnlockedBottomBorder"
+                         MappingMode="Absolute"
+                         StartPoint="0,0"
+                         EndPoint="0,3">
+        <GradientStop Color="#3a2c28"
+                      Offset="0.0" />
+        <GradientStop Color="#54423e"
+                      Offset="0.5" />
+        <GradientStop Color="#382a26"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskbarUnlockedTopBorder"
+                         StartPoint="0,1"
+                         EndPoint="0,0.97">
+        <GradientStop Color="#3a2c28"
+                      Offset="0.0" />
+        <GradientStop Color="#54423e"
+                      Offset="0.5" />
+        <GradientStop Color="#382a26"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskbarUnlockedLeftBorder"
+                         StartPoint="1,0"
+                         EndPoint="0.97,0">
+        <GradientStop Color="#3a2c28"
+                      Offset="0.0" />
+        <GradientStop Color="#54423e"
+                      Offset="0.5" />
+        <GradientStop Color="#382a26"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskbarUnlockedRightBorder"
+                         MappingMode="Absolute"
+                         StartPoint="0,0"
+                         EndPoint="3,0">
+        <GradientStop Color="#3a2c28"
+                      Offset="0.0" />
+        <GradientStop Color="#54423e"
+                      Offset="0.5" />
+        <GradientStop Color="#382a26"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="TrayTopBorder" Color="#e8472f" />
+    <SolidColorBrush x:Key="TrayBottomBorder" Color="#140908" />
+    <SolidColorBrush x:Key="TrayTopBottomBorder" Color="#140908" />
+    <SolidColorBrush x:Key="TrayLeftBorder1" Color="#e8472f" />
+    <SolidColorBrush x:Key="TrayLeftBorder2" Color="Transparent" />
+    <SolidColorBrush x:Key="TrayLeftBorder3" Color="Transparent" />
+    <SolidColorBrush x:Key="TrayLeftBorder4" Color="Transparent" />
+
+    <LinearGradientBrush x:Key="TrayBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#5b1d14"
+                      Offset="0" />
+        <GradientStop Color="#34110d"
+                      Offset="0.3" />
+        <GradientStop Color="#230c09"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TrayVerticalBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#5b1d14"
+                      Offset="0" />
+        <GradientStop Color="#34110d"
+                      Offset="0.3" />
+        <GradientStop Color="#230c09"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="TrayToggleOuterBorder"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#342522"
+                      Offset="0.0" />
+        <GradientStop Color="#261917"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <Thickness x:Key="TrayToggleOuterBorderThickness" Left="1" Top="1" Right="1" Bottom="1" />
+
+    <LinearGradientBrush x:Key="TrayToggleBorder"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#231715"
+                      Offset="0.0" />
+        <GradientStop Color="#443431"
+                      Offset="0.05" />
+        <GradientStop Color="#2d1f1d"
+                      Offset="0.5" />
+        <GradientStop Color="#2d1f1d"
+                      Offset="0.6" />
+        <GradientStop Color="#231715"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TrayToggleBorderHover"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#372825"
+                      Offset="0.0" />
+        <GradientStop Color="#261917"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TrayToggleBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#4c3c37"
+                      Offset="0.0" />
+        <GradientStop Color="#3c2d29"
+                      Offset="0.4" />
+        <GradientStop Color="#1d110f"
+                      Offset="0.4" />
+        <GradientStop Color="#3d2d2a"
+                      Offset="0.8" />
+        <GradientStop Color="#3d2d2a"
+                      Offset="0.82" />
+        <GradientStop Color="#4c3c37"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TrayToggleHoverBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#4c3c37"
+                      Offset="0.0" />
+        <GradientStop Color="#2f211e"
+                      Offset="0.3" />
+        <GradientStop Color="#120706"
+                      Offset="0.45" />
+        <GradientStop Color="#120706"
+                      Offset="0.6" />
+        <GradientStop Color="#3d2d2a"
+                      Offset="0.82" />  
+        <GradientStop Color="#2d1f1d"
+                      Offset="0.85" />       
+        <GradientStop Color="#4c3c37"
+                      Offset="0.85" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TrayTogglePressedBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#3a2b28"
+                      Offset="0.2" />
+        <GradientStop Color="#302220"
+                      Offset="0.2" />
+        <GradientStop Color="#1b0f0e"
+                      Offset="0.3" />
+        <GradientStop Color="#120706"
+                      Offset="0.6" />  
+        <GradientStop Color="#2d1f1d"
+                      Offset="0.92" />
+        <GradientStop Color="#4c3c37"
+                      Offset="0.95" />   
+        <GradientStop Color="#281b18"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <DropShadowEffect x:Key="TrayToggleArrowOuterShadow"
+                      Color="Transparent"
+                      Opacity="0"
+                      BlurRadius="0"
+                      ShadowDepth="0" />
+    <DropShadowEffect x:Key="TrayToggleArrowShadow"
+                      Color="#5f4d47"
+                      BlurRadius="4"
+                      ShadowDepth="0" />
+
+    <SolidColorBrush x:Key="TrayToggleArrow" Color="#ffc46b" />
+    <SolidColorBrush x:Key="TrayToggleArrowPressed" Color="#5c4a45" />
+    <Thickness x:Key="TrayToggleArrowPadding" Left="3" Top="3" Right="5" Bottom="3" />
+
+    <SolidColorBrush x:Key="TaskButtonTopBorder" Color="#493834" />
+    <LinearGradientBrush x:Key="TaskButtonLeftBorder"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#463632"
+                      Offset="0.0" />
+        <GradientStop Color="#332522"
+                      Offset="0.4" />
+        <GradientStop Color="#281b18"
+                      Offset="0.6" />
+        <GradientStop Color="#1f1311"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskButtonRightBorder"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#463632"
+                      Offset="0.0" />
+        <GradientStop Color="#332522"
+                      Offset="0.4" />
+        <GradientStop Color="#281b18"
+                      Offset="0.6" />
+        <GradientStop Color="#1f1311"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TaskButtonBottomBorder" Color="#130807" />
+    <SolidColorBrush x:Key="TaskButtonInnerLeftBorder" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerRightBorder" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerBottomBorder" Color="#211513" />
+
+    <LinearGradientBrush x:Key="TaskButtonBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#443430"
+                      Offset="0" />
+        <GradientStop Color="#2d1f1d"
+                      Offset="0.5" />
+        <GradientStop Color="#251816"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="TaskButtonBackgroundHighlight" Color="Transparent" />
+
+    <SolidColorBrush x:Key="TaskButtonTopBorderHover" Color="#3a2b28" />
+    <LinearGradientBrush x:Key="TaskButtonLeftBorderHover"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#362825"
+                      Offset="0.0" />
+        <GradientStop Color="#281b18"
+                      Offset="0.4" />
+        <GradientStop Color="#1e1210"
+                      Offset="0.6" />
+        <GradientStop Color="#170c0b"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskButtonRightBorderHover"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#362825"
+                      Offset="0.0" />
+        <GradientStop Color="#281b18"
+                      Offset="0.4" />
+        <GradientStop Color="#1e1210"
+                      Offset="0.6" />
+        <GradientStop Color="#170c0b"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TaskButtonBottomBorderHover" Color="#e8472f" />
+    <SolidColorBrush x:Key="TaskButtonInnerLeftBorderHover" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerRightBorderHover" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerBottomBorderHover" Color="#190d0c" />
+    <LinearGradientBrush x:Key="TaskButtonBackgroundHover"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#503f3b"
+                      Offset="0" />
+        <GradientStop Color="#521a12"
+                      Offset="0.5" />
+        <GradientStop Color="#922d1f"
+                      Offset="1" />
+    </LinearGradientBrush>
+    
+    <SolidColorBrush x:Key="TaskButtonBackgroundHighlightHover" Color="Transparent" />
+
+    <SolidColorBrush x:Key="TaskButtonTopBorderPressed" Color="#120706" />
+    <SolidColorBrush x:Key="TaskButtonLeftBorderPressed" Color="#120706" />
+    <SolidColorBrush x:Key="TaskButtonRightBorderPressed" Color="#120706" />
+    <SolidColorBrush x:Key="TaskButtonBottomBorderPressed" Color="#ffc46b" />
+    <SolidColorBrush x:Key="TaskButtonInnerLeftBorderPressed" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerRightBorderPressed" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerBottomBorderPressed" Color="#1d110f" />
+    
+    <LinearGradientBrush x:Key="TaskButtonBackgroundPressed"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#230c09"
+                      Offset="0" />
+        <GradientStop Color="#41150f"
+                      Offset="0.55" />
+        <GradientStop Color="#ac3524"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TaskButtonBackgroundHighlightPressed" Color="Transparent" />
+
+    <SolidColorBrush x:Key="TaskButtonTopBorderPressedHover" Color="#120706" />
+    <SolidColorBrush x:Key="TaskButtonInnerLeftBorderPressedHover" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerRightBorderPressedHover" Color="Transparent" />
+    <SolidColorBrush x:Key="TaskButtonInnerBottomBorderPressedHover" Color="Transparent" />
+    <LinearGradientBrush x:Key="TaskButtonBackgroundPressedHover"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#34110d"
+                      Offset="0" />
+        <GradientStop Color="#5b1d14"
+                      Offset="0.55" />
+        <GradientStop Color="#eb5636"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="TaskButtonTopBorderFlashing" Color="#972f1f" />
+    <SolidColorBrush x:Key="TaskButtonLeftBorderFlashing" Color="#3a2b28" />
+    <SolidColorBrush x:Key="TaskButtonRightBorderFlashing" Color="#3a2b28" />
+    <SolidColorBrush x:Key="TaskButtonBottomBorderFlashing" Color="#f4884e" />
+    <SolidColorBrush x:Key="TaskButtonInnerLeftBorderFlashing" Color="#e7472f" />
+    <SolidColorBrush x:Key="TaskButtonBottomRightBorderFlashing" Color="#e7472f" />
+    <LinearGradientBrush x:Key="TaskButtonBackgroundFlashing"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#ffc46b"
+                      Offset="0" />
+        <GradientStop Color="#f27f4a"
+                      Offset="0.4" />
+        <GradientStop Color="#e8472f"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="TaskButtonBackgroundHighlightFlashing"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#00120706"
+                      Offset="0.0" />
+        <GradientStop Color="#22120706"
+                      Offset="0.05" />
+        <GradientStop Color="#22120706"
+                      Offset="0.95" />
+        <GradientStop Color="#00120706"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="TaskListScrollButtonBackgroundHover"
+                         StartPoint="0,0"
+                         EndPoint="1,1">
+        <GradientStop Color="#54433e"
+                      Offset="0.0" />
+        <GradientStop Color="#40312d"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TaskListScrollButtonBackgroundPressed"
+                         StartPoint="0,0"
+                         EndPoint="1,1">
+        <GradientStop Color="#241816"
+                      Offset="0.0" />
+        <GradientStop Color="#281b18"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="TaskListScrollArrow" Color="#a68d83" />
+
+    <LinearGradientBrush x:Key="ToolbarThumbForeground"
+                         StartPoint="0.8,0.8"
+                         EndPoint="0.3,0.3">
+        <GradientStop Color="#190d0c"
+                      Offset="0.0" />
+        <GradientStop Color="#594742"
+                      Offset="1.0" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="ClockForeground" Color="#ffd99f" />
+    <SolidColorBrush x:Key="InputLanguageForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="InputLanguageBackground" Color="#e8472f" />
+    <SolidColorBrush x:Key="InputLanguageSelectorForeground" Color="#ffffff" />
+
+    <SolidColorBrush x:Key="ButtonFlashingForeground" Color="#120706" />
+    <SolidColorBrush x:Key="ToolTipBackground" Color="#332522" />
+    <SolidColorBrush x:Key="ToolTipForeground" Color="#f3e7e2" />
+
+    <BitmapImage x:Key="StartButtonImage"
+                 UriSource="../Resources/startemberbutton.png" />
+    <BitmapImage x:Key="StartIconImage"
+                 UriSource="../Resources/startember.png" />
+    <Style TargetType="Image"
+           x:Key="StartIcon"
+           BasedOn="{StaticResource StartIcon}">
+        <Setter Property="Margin"
+                Value="8,0,0,0" />
+        <Setter Property="Height"
+                Value="23" />
+        <Setter Property="RenderOptions.BitmapScalingMode"
+                Value="HighQuality" />
+    </Style>
+    <Style TargetType="TextBlock"
+           x:Key="StartLabel"
+           BasedOn="{StaticResource StartLabel}">
+        <Setter Property="FontFamily"
+                Value="Bahnschrift, Segoe UI Semibold, Segoe UI" />
+        <Setter Property="FontSize"
+                Value="16" />
+        <Setter Property="FontStyle"
+                Value="Normal" />
+        <Setter Property="Margin"
+                Value="3,0,24,0" />
+    </Style>
+
+    <!-- Start menu -->
+    <SolidColorBrush x:Key="StartMenuBorder" Color="#e8472f" />
+    <LinearGradientBrush x:Key="StartMenuHeaderBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#f07344"
+                      Offset="0" />
+        <GradientStop Color="#f07344"
+                      Offset="0.02" />
+        <GradientStop Color="#7d271a"
+                      Offset="0.02" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.6" />
+        <GradientStop Color="#270d0a"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuHeaderForeground" Color="#ffffff" />
+    <LinearGradientBrush x:Key="StartMenuHeaderLine"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#00ffc46b"
+                      Offset="0" />
+        <GradientStop Color="#ffc46b"
+                      Offset="0.35" />
+        <GradientStop Color="#ffc46b"
+                      Offset="0.65" />
+        <GradientStop Color="#00ffc46b"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuLeftBackground" Color="#231614" />
+    <SolidColorBrush x:Key="StartMenuLeftForeground" Color="#f3e7e2" />
+    <SolidColorBrush x:Key="StartMenuSubTextForeground" Color="#a88e85" />
+    <SolidColorBrush x:Key="StartMenuPopupForeground" Color="#f3e7e2" />
+    <SolidColorBrush x:Key="StartMenuPopupEdge" Color="#e8472f" />
+    <SolidColorBrush x:Key="StartMenuPopupBorder" Color="#922d1f" />
+    <SolidColorBrush x:Key="StartMenuRightBackground" Color="#30100c" />
+    <SolidColorBrush x:Key="StartMenuRightForeground" Color="#ffd697" />
+    <SolidColorBrush x:Key="StartMenuRightBorder" Color="#682116" />
+    <LinearGradientBrush x:Key="StartMenuSeparator"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#005b4944"
+                      Offset="0" />
+        <GradientStop Color="#5b4944"
+                      Offset="0.35" />
+        <GradientStop Color="#5b4944"
+                      Offset="0.65" />
+        <GradientStop Color="#005b4944"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuRightSeparator"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#00922d1f"
+                      Offset="0" />
+        <GradientStop Color="#922d1f"
+                      Offset="0.35" />
+        <GradientStop Color="#922d1f"
+                      Offset="0.65" />
+        <GradientStop Color="#00922d1f"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuHighlight" Color="#ac3524" />
+    <SolidColorBrush x:Key="StartMenuHighlightForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuArrow" Color="#ffc46b" />
+    <LinearGradientBrush x:Key="StartMenuFooterBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#e8472f"
+                      Offset="0" />
+        <GradientStop Color="#e8472f"
+                      Offset="0.025" />
+        <GradientStop Color="#561b13"
+                      Offset="0.025" />
+        <GradientStop Color="#230c09"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuDialogEdge" Color="#270d0a" />
+    <SolidColorBrush x:Key="StartMenuDialogLine" Color="#e8472f" />
+    <LinearGradientBrush x:Key="StartMenuDialogBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#3d140e"
+                      Offset="0" />
+        <GradientStop Color="#7d271a"
+                      Offset="0.6" />
+        <GradientStop Color="#4e1911"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- The look of menus and windows. The classic controls are the ones that take all of their colors from here. -->
+    <system:String x:Key="ControlStyle">Classic</system:String>
+    <system:String x:Key="WindowFrameStyle">Luna</system:String>
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlBrushKey}" Color="#2d1f1d" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlTextBrushKey}" Color="#f3e7e2" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightBrushKey}" Color="#40302d" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightLightBrushKey}" Color="#5d4b45" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkBrushKey}" Color="#1c100f" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkDarkBrushKey}" Color="#070302" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.GrayTextBrushKey}" Color="#8b746c" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightBrushKey}" Color="#ac3524" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightTextBrushKey}" Color="#ffffff" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuBrushKey}" Color="#291c19" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuTextBrushKey}" Color="#f3e7e2" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.WindowBrushKey}" Color="#1c100f" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.WindowTextBrushKey}" Color="#f3e7e2" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HotTrackBrushKey}" Color="#f58c50" />
+
+    <!-- The title bars and borders of our own windows -->
+    <LinearGradientBrush x:Key="TitleBarBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#f07344"
+                      Offset="0" />
+        <GradientStop Color="#f07344"
+                      Offset="0.034" />
+        <GradientStop Color="#882a1d"
+                      Offset="0.034" />
+        <GradientStop Color="#41150f"
+                      Offset="0.6" />
+        <GradientStop Color="#30100c"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TitleBarInactiveBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#65524c"
+                      Offset="0" />
+        <GradientStop Color="#65524c"
+                      Offset="0.034" />
+        <GradientStop Color="#3c2d29"
+                      Offset="0.034" />
+        <GradientStop Color="#271a18"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TitleBarForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="TitleBarInactiveForeground" Color="#8f7870" />
+    <SolidColorBrush x:Key="TitleBarShadow" Color="#000000" />
+    <LinearGradientBrush x:Key="WindowFrameLeft"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#e8472f"
+                      Offset="0" />
+        <GradientStop Color="#e8472f"
+                      Offset="0.25" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.25" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.5" />
+        <GradientStop Color="#30100c"
+                      Offset="0.5" />
+        <GradientStop Color="#30100c"
+                      Offset="0.75" />
+        <GradientStop Color="#270d0a"
+                      Offset="0.75" />
+        <GradientStop Color="#270d0a"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameRight"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#270d0a"
+                      Offset="0" />
+        <GradientStop Color="#270d0a"
+                      Offset="0.25" />
+        <GradientStop Color="#30100c"
+                      Offset="0.25" />
+        <GradientStop Color="#30100c"
+                      Offset="0.5" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.5" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.75" />
+        <GradientStop Color="#e8472f"
+                      Offset="0.75" />
+        <GradientStop Color="#e8472f"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameBottom"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#270d0a"
+                      Offset="0" />
+        <GradientStop Color="#270d0a"
+                      Offset="0.25" />
+        <GradientStop Color="#30100c"
+                      Offset="0.25" />
+        <GradientStop Color="#30100c"
+                      Offset="0.5" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.5" />
+        <GradientStop Color="#3d140e"
+                      Offset="0.75" />
+        <GradientStop Color="#e8472f"
+                      Offset="0.75" />
+        <GradientStop Color="#e8472f"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameInactiveLeft"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#65524c"
+                      Offset="0" />
+        <GradientStop Color="#65524c"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.75" />
+        <GradientStop Color="#271a18"
+                      Offset="0.75" />
+        <GradientStop Color="#271a18"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameInactiveRight"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#271a18"
+                      Offset="0" />
+        <GradientStop Color="#271a18"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.75" />
+        <GradientStop Color="#65524c"
+                      Offset="0.75" />
+        <GradientStop Color="#65524c"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="WindowFrameInactiveBottom"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#271a18"
+                      Offset="0" />
+        <GradientStop Color="#271a18"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.25" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.5" />
+        <GradientStop Color="#271a18"
+                      Offset="0.75" />
+        <GradientStop Color="#65524c"
+                      Offset="0.75" />
+        <GradientStop Color="#65524c"
+                      Offset="1" />
+    </LinearGradientBrush>
+</ResourceDictionary>

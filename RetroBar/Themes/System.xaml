@@ -1512,4 +1512,113 @@
             </Setter.Value>
         </Setter>
     </Style>
+
+    <!-- The look of menus and windows. The names are those of the themes that WPF has. -->
+    <system:String x:Key="ControlStyle">Classic</system:String>
+
+    <!-- The title bars and borders of our own windows -->
+    <SolidColorBrush x:Key="TitleBarBackground" Color="{x:Static SystemColors.ActiveCaptionColor}" />
+    <SolidColorBrush x:Key="TitleBarForeground" Color="{x:Static SystemColors.ActiveCaptionTextColor}" />
+    <SolidColorBrush x:Key="TitleBarInactiveBackground" Color="{x:Static SystemColors.InactiveCaptionColor}" />
+    <SolidColorBrush x:Key="TitleBarInactiveForeground" Color="{x:Static SystemColors.InactiveCaptionTextColor}" />
+    <SolidColorBrush x:Key="TitleBarShadow" Color="#00000000" />
+    <SolidColorBrush x:Key="WindowFrameLeft" Color="{x:Static SystemColors.ActiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameRight" Color="{x:Static SystemColors.ActiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameBottom" Color="{x:Static SystemColors.ActiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameInactiveLeft" Color="{x:Static SystemColors.InactiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameInactiveRight" Color="{x:Static SystemColors.InactiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameInactiveBottom" Color="{x:Static SystemColors.InactiveCaptionColor}" />
+    <SolidColorBrush x:Key="WindowFrameBacking" Color="#c3d5ea" />
+    <SolidColorBrush x:Key="WindowFrameGlass" Color="#30ffffff" />
+    <SolidColorBrush x:Key="WindowFrameInactiveGlass" Color="#60ffffff" />
+    <CornerRadius x:Key="TitleBarCornerRadius">7,7,0,0</CornerRadius>
+    <SolidColorBrush x:Key="TitleBarCloseBorder" Color="#ffffff" />
+    <SolidColorBrush x:Key="TitleBarCloseForeground" Color="#ffffff" />
+    <LinearGradientBrush x:Key="TitleBarCloseBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,1">
+        <GradientStop Color="#f0a897"
+                      Offset="0" />
+        <GradientStop Color="#e8785e"
+                      Offset="0.3" />
+        <GradientStop Color="#e55a34"
+                      Offset="0.65" />
+        <GradientStop Color="#a93214"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- The box for hidden notification icons. Themes without it show them on the taskbar. -->
+    <system:Boolean x:Key="TrayUsesFlyout">False</system:Boolean>
+    <!-- For a box that is so light that white icons would not be visible in it. They are dark there instead. -->
+    <system:Boolean x:Key="TrayFlyoutIsLight">False</system:Boolean>
+    <!-- The same for the taskbar itself -->
+    <system:Boolean x:Key="TrayIsLight">False</system:Boolean>
+    <SolidColorBrush x:Key="TrayFlyoutBackground" Color="{x:Static SystemColors.ControlColor}" />
+    <SolidColorBrush x:Key="TrayFlyoutBorder" Color="{x:Static SystemColors.ControlDarkDarkColor}" />
+    <SolidColorBrush x:Key="TrayFlyoutEdge" Color="{x:Static SystemColors.ControlLightLightColor}" />
+    <SolidColorBrush x:Key="TrayFlyoutLine" Color="{x:Static SystemColors.ControlDarkColor}" />
+    <SolidColorBrush x:Key="TrayFlyoutForeground" Color="{x:Static SystemColors.HotTrackColor}" />
+    <Style x:Key="TrayFlyout"
+           TargetType="ContentControl"
+           BasedOn="{StaticResource GlobalFonts}">
+        <Setter Property="TextOptions.TextFormattingMode"
+                Value="Display" />
+        <Setter Property="UseLayoutRounding"
+                Value="True" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ContentControl">
+                    <Border BorderBrush="{DynamicResource TrayFlyoutBorder}"
+                            BorderThickness="1"
+                            Background="{DynamicResource TrayFlyoutBackground}">
+                        <Border BorderBrush="{DynamicResource TrayFlyoutEdge}"
+                                BorderThickness="1"
+                                Padding="8,8,8,0">
+                            <ContentPresenter />
+                        </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="TrayFlyoutIcon"
+           TargetType="Image"
+           BasedOn="{StaticResource TaskIcon}">
+        <Setter Property="Margin"
+                Value="8" />
+    </Style>
+    <Style x:Key="TrayFlyoutLink"
+           TargetType="Button">
+        <Setter Property="OverridesDefaultStyle"
+                Value="True" />
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Cursor"
+                Value="Hand" />
+        <Setter Property="Margin"
+                Value="0,8,0,0" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource TrayFlyoutForeground}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border x:Name="Row"
+                            BorderBrush="{DynamicResource TrayFlyoutLine}"
+                            BorderThickness="0,1,0,0"
+                            Background="Transparent"
+                            Padding="0,7,0,8">
+                        <ContentPresenter HorizontalAlignment="Center" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="#30808080" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
 </ResourceDictionary>

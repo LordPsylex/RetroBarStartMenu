@@ -14,7 +14,7 @@ namespace RetroBar.Converters
             {
                 switch (parameter)
                 { 
-                    case "TwoLetterIsoLanguageName": return cultureInfo.TwoLetterISOLanguageName.ToUpper();
+                    case "TwoLetterIsoLanguageName": return cultureInfo.TwoLetterISOLanguageName.ToUpperInvariant();
                     case "EnglishName": return cultureInfo.EnglishName;
                     case null: return Binding.DoNothing;
                 }

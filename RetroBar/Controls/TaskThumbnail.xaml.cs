@@ -47,6 +47,9 @@ namespace RetroBar.Controls
         }
 
         private IntPtr _thumbHandle;
+        private int _settlingFrames;
+        private NativeMethods.PSIZE _shownSize;
+        private NativeMethods.Rect _shownRect;
 
         public static DependencyProperty SourceWindowHandleProperty = DependencyProperty.Register(nameof(SourceWindowHandle), typeof(IntPtr), typeof(TaskThumbnail), new PropertyMetadata(new IntPtr()));
 
@@ -82,9 +85,6 @@ namespace RetroBar.Controls
             {
                 try
                 {
-                    if (this == null)
-                        return new NativeMethods.Rect(0, 0, 0, 0);
-
                     var generalTransform = TransformToAncestor((System.Windows.Media.Visual)Parent);
                     var leftTopPoint = generalTransform.Transform(new Point(0, 0));
                     return new NativeMethods.Rect(
@@ -101,75 +101,78 @@ namespace RetroBar.Controls
             }
         }
 
+        /// <summary>
+        /// Puts the thumbnail where this control is, if the control or the source window has changed.
+        /// This is called for every frame while the thumbnail is showing.
+        /// </summary>
         public void Refresh()
         {
-            if (this == null)
-                return;
-
             if (_thumbHandle == IntPtr.Zero)
                 return;
 
-            if (this != null)
-            {
-                var clientAreaProps = new NativeMethods.DWM_THUMBNAIL_PROPERTIES
-                {
-                    dwFlags = NativeMethods.DWM_TNP_SOURCECLIENTAREAONLY,
-                    fSourceClientAreaOnly = true
-                };
-                NativeMethods.DwmUpdateThumbnailProperties(_thumbHandle, ref clientAreaProps);
+            NativeMethods.DwmQueryThumbnailSourceSize(_thumbHandle, out NativeMethods.PSIZE size);
 
-                NativeMethods.DwmQueryThumbnailSourceSize(_thumbHandle, out NativeMethods.PSIZE size);
+            if (size.x <= 0 || size.y <= 0)
+                return;
+
+            NativeMethods.Rect destination = Rect;
+
+            // The window that this is in may still be opening during the first few frames
+            if (_settlingFrames > 0)
+            {
+                _settlingFrames--;
+            }
+            else if (size.x == _shownSize.x && size.y == _shownSize.y && destination.Left == _shownRect.Left && destination.Top == _shownRect.Top)
+            {
+                return;
+            }
+
+            _shownSize = size;
+            _shownRect = destination;
+
+            if (size.x <= (MAX_WIDTH * DpiScale) && size.y <= (MAX_HEIGHT * DpiScale))
+            {
+                // small, do not scale
+                Width = size.x / DpiScale;
+                Height = size.y / DpiScale;
+                destination.Right = destination.Left + size.x;
+                destination.Bottom = destination.Top + size.y;
+            }
+            else
+            {
+                // large, scale preserving aspect ratio
                 double aspectRatio = (double)size.x / size.y;
 
-                var props = new NativeMethods.DWM_THUMBNAIL_PROPERTIES
+                if (aspectRatio >= MAX_WIDTH / MAX_HEIGHT)
                 {
-                    fVisible = true,
-                    dwFlags = NativeMethods.DWM_TNP_VISIBLE | NativeMethods.DWM_TNP_RECTDESTINATION,
-                    rcDestination = Rect
-                };
+                    // wide
+                    int height = (int)(MAX_WIDTH / aspectRatio);
 
-                if (this != null)
-                {
-                    if (size.x <= (MAX_WIDTH * DpiScale) && size.y <= (MAX_HEIGHT * DpiScale))
-                    {
-                        // small, do not scale
-                        Width = size.x / DpiScale;
-                        Height = size.y / DpiScale;
-                        props.rcDestination.Right = props.rcDestination.Left + size.x;
-                        props.rcDestination.Bottom = props.rcDestination.Top + size.y;
-                    }
-                    else
-                    {
-                        // large, scale preserving aspect ratio
-                        double controlAspectRatio = MAX_WIDTH / MAX_HEIGHT;
-
-                        if (aspectRatio > controlAspectRatio)
-                        {
-                            // wide
-                            int height = (int)(MAX_WIDTH / aspectRatio);
-
-                            Width = MAX_WIDTH;
-                            Height = height;
-                            props.rcDestination.Bottom = props.rcDestination.Top + (int)(height * DpiScale);
-                        }
-                        else if (aspectRatio < controlAspectRatio)
-                        {
-                            // tall
-                            int width = (int)(MAX_HEIGHT * aspectRatio);
-
-                            Width = width;
-                            Height = MAX_HEIGHT;
-                            props.rcDestination.Right = props.rcDestination.Left + (int)(width * DpiScale);
-                        }
-                    }
+                    Width = MAX_WIDTH;
+                    Height = height;
+                    destination.Bottom = destination.Top + (int)(height * DpiScale);
                 }
+                else
+                {
+                    // tall
+                    int width = (int)(MAX_HEIGHT * aspectRatio);
 
-                if (this != null)
-                    NativeMethods.DwmUpdateThumbnailProperties(_thumbHandle, ref props);
+                    Width = width;
+                    Height = MAX_HEIGHT;
+                    destination.Right = destination.Left + (int)(width * DpiScale);
+                }
             }
+
+            var props = new NativeMethods.DWM_THUMBNAIL_PROPERTIES
+            {
+                fVisible = true,
+                dwFlags = NativeMethods.DWM_TNP_VISIBLE | NativeMethods.DWM_TNP_RECTDESTINATION,
+                rcDestination = destination
+            };
+            NativeMethods.DwmUpdateThumbnailProperties(_thumbHandle, ref props);
         }
 
-        private void UserControl_Unloaded(object sender, RoutedEventArgs e)
+        private void ReleaseThumbnail()
         {
             if (_renderingHandler != null)
             {
@@ -183,6 +186,13 @@ namespace RetroBar.Controls
                 _thumbHandle = IntPtr.Zero;
             }
 
+            _settlingFrames = 30;
+        }
+
+        private void UserControl_Unloaded(object sender, RoutedEventArgs e)
+        {
+            ReleaseThumbnail();
+
             _toolTipTimer.Stop();
             if (ToolTip is ToolTip tip)
             {
@@ -192,13 +202,21 @@ namespace RetroBar.Controls
 
         private void UserControl_Loaded(object sender, RoutedEventArgs e)
         {
+            ReleaseThumbnail();
             DpiScale = PresentationSource.FromVisual(this).CompositionTarget.TransformToDevice.M11;
 
             if (NativeMethods.DwmIsCompositionEnabled() && SourceWindowHandle != IntPtr.Zero && Handle != IntPtr.Zero && NativeMethods.DwmRegisterThumbnail(Handle, SourceWindowHandle, out _thumbHandle) == 0)
             {
+                var clientAreaProps = new NativeMethods.DWM_THUMBNAIL_PROPERTIES
+                {
+                    dwFlags = NativeMethods.DWM_TNP_SOURCECLIENTAREAONLY,
+                    fSourceClientAreaOnly = true
+                };
+                NativeMethods.DwmUpdateThumbnailProperties(_thumbHandle, ref clientAreaProps);
+
                 Refresh();
-                // once loaded, we need to refresh the thumbnail...
-                _renderingHandler = (s, a) => Dispatcher.BeginInvoke(DispatcherPriority.Render, new Action(Refresh));
+                // once loaded, we need to refresh the thumbnail, because its size moves it
+                _renderingHandler = (s, a) => Refresh();
                 CompositionTarget.Rendering += _renderingHandler;
             }
 

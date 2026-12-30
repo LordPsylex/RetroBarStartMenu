@@ -1,11 +1,13 @@
 ﻿using ManagedShell.AppBar;
 using ManagedShell.WindowsTasks;
 using ManagedShell.Common.Helpers;
+using RetroBar.Extensions;
 using RetroBar.Utilities;
 using System;
 using System.ComponentModel;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Data;
 using System.Windows.Input;
 
 namespace RetroBar.Controls
@@ -110,6 +112,7 @@ namespace RetroBar.Controls
 
                 Settings.Instance.PropertyChanged += Settings_PropertyChanged;
                 Host.hotkeyManager.TaskbarHotkeyPressed += TaskList_TaskbarHotkeyPressed;
+                Host.ScreenUpdated += Host_ScreenUpdated;
 
                 isLoaded = true;
             }
@@ -136,7 +139,20 @@ namespace RetroBar.Controls
                     taskbarItems?.Refresh();
                 }
             }
+            else if (e.PropertyName == nameof(Settings.Theme))
+            {
+                // Themes can use a different button size
+                SetStyles();
+                SetTaskButtonWidth();
+            }
         }
+
+        private void Host_ScreenUpdated(object sender, EventArgs e)
+        {
+            // Which windows show here can depend on the display
+            taskbarItems?.Refresh();
+        }
+
         private void TaskList_TaskbarHotkeyPressed(object sender, HotkeyManager.TaskbarHotkeyEventArgs e)
         {
             if (Settings.Instance.WinNumHotkeysAction == WinNumHotkeysOption.SwitchTasks && Host.Screen.Primary)
@@ -167,7 +183,6 @@ namespace RetroBar.Controls
                             }
                         }
                     }
-
                 }
                 catch (ArgumentOutOfRangeException) { }
             }
@@ -175,36 +190,8 @@ namespace RetroBar.Controls
 
         private bool Tasks_Filter(object obj)
         {
-            if (obj is ApplicationWindow window)
-            {
-                if (!window.ShowInTaskbar)
-                {
-                    return false;
-                }
-
-                if (!Settings.Instance.ShowMultiMon || Settings.Instance.MultiMonMode == MultiMonOption.AllTaskbars)
-                {
-                    return true;
-                }
-
-                if (Settings.Instance.MultiMonMode == MultiMonOption.SameAsWindowAndPrimary && Host.Screen.Primary)
-                {
-                    return true;
-                }
-
-                IntPtr hMonitor = window.HMonitor;
-                if (Host.Screen.Primary && !Host.windowManager.IsValidHMonitor(hMonitor))
-                {
-                    return true;
-                }
-
-                if (hMonitor != Host.Screen.HMonitor)
-                {
-                    return false;
-                }
-            }
-
-            return true;
+            // The taskbar can already be gone while it is closing
+            return obj is not ApplicationWindow window || (Host?.ShowsTask(window) ?? window.ShowInTaskbar);
         }
 
         private void TaskList_OnUnloaded(object sender, RoutedEventArgs e)
@@ -212,12 +199,15 @@ namespace RetroBar.Controls
             if (taskbarItems != null)
             {
                 taskbarItems.CollectionChanged -= GroupedWindows_CollectionChanged;
-                taskbarItems.Filter = null;
+                TasksList.ItemsSource = null;
+                (taskbarItems as ListCollectionView)?.Release();
+                taskbarItems = null;
             }
 
             if (Host != null)
             {
                 Host.hotkeyManager.TaskbarHotkeyPressed -= TaskList_TaskbarHotkeyPressed;
+                Host.ScreenUpdated -= Host_ScreenUpdated;
             }
 
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
@@ -288,15 +278,7 @@ namespace RetroBar.Controls
         {
             if (canScroll == isScrollable) return;
 
-            if (canScroll)
-            {
-                TasksScrollViewer.VerticalScrollBarVisibility = ScrollBarVisibility.Auto;
-            }
-            else
-            {
-                TasksScrollViewer.VerticalScrollBarVisibility = ScrollBarVisibility.Disabled;
-            }
-
+            TasksScrollViewer.VerticalScrollBarVisibility = canScroll ? ScrollBarVisibility.Auto : ScrollBarVisibility.Disabled;
             isScrollable = canScroll;
         }
 

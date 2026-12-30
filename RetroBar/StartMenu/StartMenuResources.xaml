@@ -1,0 +1,1387 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib"
+                    xmlns:startMenu="clr-namespace:RetroBar.StartMenu">
+
+    <!--
+        Defaults for the Start menu. Themes are loaded after this file, so a theme can replace anything with an x:Key here.
+
+        StartMenuTwoColumn = False (default): a single column menu, drawn with the theme's existing Button* brushes.
+        StartMenuTwoColumn = True: a two column menu, drawn with the StartMenu* brushes below.
+        StartMenuVistaLayout = True, with StartMenuTwoColumn: the Windows Vista layout, drawn with the StartMenuVista* brushes.
+        StartMenuSevenLayout = True, with StartMenuVistaLayout: the Windows 7 items and Shut down button. The StartMenuVista* sizes below move the search box.
+        StartMenuTenLayout = True, with StartMenuTwoColumn: the Windows 10 layout below the header, drawn with the StartMenuTen* brushes.
+        StartMenuXpItems = True: the two column menu uses the Windows XP item names and selection.
+    -->
+    <system:Boolean x:Key="StartMenuTwoColumn">False</system:Boolean>
+    <system:Boolean x:Key="StartMenuVistaLayout">False</system:Boolean>
+    <system:Boolean x:Key="StartMenuSevenLayout">False</system:Boolean>
+    <system:Boolean x:Key="StartMenuTenLayout">False</system:Boolean>
+    <system:Boolean x:Key="StartMenuXpItems">False</system:Boolean>
+    <FontFamily x:Key="StartMenuUserNameFontFamily">Franklin Gothic Medium, Tahoma</FontFamily>
+
+    <!-- Two column brushes -->
+    <SolidColorBrush x:Key="StartMenuBorder" Color="#1854c2" />
+    <LinearGradientBrush x:Key="StartMenuHeaderBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#3973f0" Offset="0" />
+        <GradientStop Color="#5e9ae3" Offset="0.04" />
+        <GradientStop Color="#1867ce" Offset="0.1" />
+        <GradientStop Color="#0d5fcb" Offset="0.2" />
+        <GradientStop Color="#1566cf" Offset="0.38" />
+        <GradientStop Color="#2577db" Offset="0.64" />
+        <GradientStop Color="#3988e7" Offset="0.88" />
+        <GradientStop Color="#4792ed" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuHeaderForeground" Color="#ffffff" />
+    <!-- Themes can have a logo in the header instead of the user name -->
+    <system:Boolean x:Key="StartMenuHasLogo">False</system:Boolean>
+    <system:Boolean x:Key="StartMenuHasSubmenuStyles">False</system:Boolean>
+    <!-- A moving background for the two column and Windows 10 layouts. Without a picture, there is none. -->
+    <startMenu:StartMenuScene x:Key="StartMenuScene" />
+    <!-- Whether the user can choose between the Windows XP and Windows 10 layouts. StartMenuTenLayout is then what the theme starts with. -->
+    <system:Boolean x:Key="StartMenuHasLayouts">False</system:Boolean>
+    <DrawingImage x:Key="StartMenuHeaderLogo" />
+    <!-- The part of the logo without text, for when the user name goes next to it, and the colors of that name -->
+    <DrawingImage x:Key="StartMenuHeaderEmblem" />
+    <SolidColorBrush x:Key="StartMenuLogoForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuLogoGlow" Color="Transparent" />
+    <Dock x:Key="StartMenuPictureDock">Left</Dock>
+    <Thickness x:Key="StartMenuPictureBorderThickness">2</Thickness>
+    <Thickness x:Key="StartMenuPictureMargin">0,0,8,0</Thickness>
+    <SolidColorBrush x:Key="StartMenuPictureBorder" Color="#d0dcf4" />
+    <LinearGradientBrush x:Key="StartMenuHeaderLine"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#00ff8717" Offset="0" />
+        <GradientStop Color="#00ff8717" Offset="0.08" />
+        <GradientStop Color="#ff8717" Offset="0.42" />
+        <GradientStop Color="#ccfb8f2c" Offset="0.55" />
+        <GradientStop Color="#00f6973d" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuLeftBackground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuLeftForeground" Color="#373738" />
+    <SolidColorBrush x:Key="StartMenuSubTextForeground" Color="#808080" />
+    <SolidColorBrush x:Key="StartMenuPopupForeground" Color="#000000" />
+    <SolidColorBrush x:Key="StartMenuPopupEdge" Color="#5d98dc" />
+    <SolidColorBrush x:Key="StartMenuPopupBorder" Color="#8e9ead" />
+    <SolidColorBrush x:Key="StartMenuRightBackground" Color="#d3e5fb" />
+    <SolidColorBrush x:Key="StartMenuRightForeground" Color="#0a246a" />
+    <SolidColorBrush x:Key="StartMenuRightBorder" Color="#a5c6f1" />
+    <LinearGradientBrush x:Key="StartMenuSeparator"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#00d0d0c8" Offset="0" />
+        <GradientStop Color="#d0d0c8" Offset="0.35" />
+        <GradientStop Color="#d0d0c8" Offset="0.65" />
+        <GradientStop Color="#00d0d0c8" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuRightSeparator"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#0095c1fe" Offset="0" />
+        <GradientStop Color="#95c1fe" Offset="0.35" />
+        <GradientStop Color="#95c1fe" Offset="0.65" />
+        <GradientStop Color="#0095c1fe" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuHighlight" Color="#2f71cd" />
+    <SolidColorBrush x:Key="StartMenuHighlightForeground" Color="#ffffff" />
+    <LinearGradientBrush x:Key="StartMenuArrow"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#7fd67a" Offset="0" />
+        <GradientStop Color="#2fae2f" Offset="0.5" />
+        <GradientStop Color="#118a14" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuFooterBackground"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#3679d2" Offset="0" />
+        <GradientStop Color="#448be3" Offset="0.06" />
+        <GradientStop Color="#3b86e3" Offset="0.24" />
+        <GradientStop Color="#2275df" Offset="0.55" />
+        <GradientStop Color="#1267d4" Offset="0.85" />
+        <GradientStop Color="#0d5ac6" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuFooterForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuFooterHighlight" Color="#40ffffff" />
+    <CornerRadius x:Key="StartMenuCornerRadius">7,7,0,0</CornerRadius>
+    <CornerRadius x:Key="StartMenuHeaderCornerRadius">6,6,0,0</CornerRadius>
+    <system:Double x:Key="StartMenuColumnWidth">188</system:Double>
+
+    <!-- The dialogs for turning off and logging off, used when StartMenuXpItems is True -->
+    <SolidColorBrush x:Key="StartMenuDialogEdge" Color="#00329b" />
+    <SolidColorBrush x:Key="StartMenuDialogLine" Color="#bad7ff" />
+    <LinearGradientBrush x:Key="StartMenuDialogBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#5b7de1" Offset="0" />
+        <GradientStop Color="#98b6f4" Offset="0.6" />
+        <GradientStop Color="#7290e6" Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- Vista sizes -->
+    <system:Double x:Key="StartMenuVistaWidth">405</system:Double>
+    <Thickness x:Key="StartMenuVistaBodyPadding">6,5,8,0</Thickness>
+    <GridLength x:Key="StartMenuVistaBottomHeight">39</GridLength>
+    <system:Int32 x:Key="StartMenuVistaPanelRowSpan">1</system:Int32>
+    <system:Double x:Key="StartMenuVistaPanelFooterHeight">0</system:Double>
+    <system:Double x:Key="StartMenuVistaProgramsMinHeight">340</system:Double>
+    <Thickness x:Key="StartMenuVistaPlacesMargin">8,34,0,0</Thickness>
+    <Thickness x:Key="StartMenuVistaSearchMargin">0,9,0,0</Thickness>
+    <Thickness x:Key="StartMenuVistaPowerMargin">0,9,0,0</Thickness>
+    <Thickness x:Key="StartMenuVistaPlaceSeparatorMargin">3,0,0,0</Thickness>
+    <FontWeight x:Key="StartMenuVistaAllProgramsWeight">Bold</FontWeight>
+
+    <!-- Vista brushes -->
+    <SolidColorBrush x:Key="StartMenuVistaSheen" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuVistaPanelFooter" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuVistaPanelFooterLine" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuVistaPanelSeparator" Color="#e2e2e2" />
+    <SolidColorBrush x:Key="StartMenuVistaPlaceSeparatorDark" Color="#70000000" />
+    <SolidColorBrush x:Key="StartMenuVistaPlaceSeparatorLight" Color="#30ffffff" />
+    <SolidColorBrush x:Key="StartMenuVistaSearchBorder" Color="#80505458" />
+    <LinearGradientBrush x:Key="StartMenuVistaGlass"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#bd3e4348" Offset="0" />
+        <GradientStop Color="#bd35393e" Offset="0.12" />
+        <GradientStop Color="#bd20242a" Offset="0.35" />
+        <GradientStop Color="#bd0f1319" Offset="0.65" />
+        <GradientStop Color="#bd0b0f15" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuVistaOuterBorder" Color="#70000000" />
+    <SolidColorBrush x:Key="StartMenuVistaInnerBorder" Color="#30ffffff" />
+    <SolidColorBrush x:Key="StartMenuVistaPanelBorder" Color="#80505458" />
+    <SolidColorBrush x:Key="StartMenuVistaSearchBackground" Color="#ffffff" />
+    <LinearGradientBrush x:Key="StartMenuVistaPictureFrame"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#e0e4efed" Offset="0" />
+        <GradientStop Color="#c0b4ccca" Offset="0.5" />
+        <GradientStop Color="#b096b0b2" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuVistaHighlight"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#f4f9fe" Offset="0" />
+        <GradientStop Color="#e2f0fc" Offset="0.5" />
+        <GradientStop Color="#cfe5f9" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuVistaHighlightBorder" Color="#a8cdee" />
+    <LinearGradientBrush x:Key="StartMenuVistaPlaceHighlight"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#58ffffff" Offset="0" />
+        <GradientStop Color="#30ffffff" Offset="0.49" />
+        <GradientStop Color="#14ffffff" Offset="0.5" />
+        <GradientStop Color="#38ffffff" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuVistaPlaceHighlightBorder" Color="#70ffffff" />
+    <LinearGradientBrush x:Key="StartMenuVistaPowerButton"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#a0f8e4a0" Offset="0" />
+        <GradientStop Color="#68c0984c" Offset="0.47" />
+        <GradientStop Color="#a03c2c04" Offset="0.5" />
+        <GradientStop Color="#906c500c" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="StartMenuVistaButton"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#92ffffff" Offset="0" />
+        <GradientStop Color="#20ffffff" Offset="0.47" />
+        <GradientStop Color="#28000000" Offset="0.5" />
+        <GradientStop Color="#24ffffff" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuVistaButtonBorder" Color="#c0101208" />
+    <LinearGradientBrush x:Key="StartMenuVistaPowerButtonHighlight"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <GradientStop Color="#b0d8f0ff" Offset="0" />
+        <GradientStop Color="#7078c0f0" Offset="0.48" />
+        <GradientStop Color="#60307cb0" Offset="0.5" />
+        <GradientStop Color="#a070d0ff" Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- Single column brushes -->
+    <LinearGradientBrush x:Key="StartMenuBannerBackground"
+                         StartPoint="0,1"
+                         EndPoint="0,0">
+        <GradientStop Color="#000080" Offset="0.0" />
+        <GradientStop Color="#1084d0" Offset="1.0" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="StartMenuBannerForeground" Color="#ffffff" />
+
+    <!-- Icons for the buttons that have no equivalent in the Windows icon set -->
+    <DrawingImage x:Key="StartMenuLogOffIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing>
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#f0c254" Offset="0" />
+                            <GradientStop Color="#c98a12" Offset="1" />
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0.5,0.5,23,23" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M11,9 A4,4 0 1 1 19,9 A4,4 0 1 1 11,9 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M12,12 L5.5,18.5 M8,16 L10,18">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuShutDownIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing>
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#f08468" Offset="0" />
+                            <GradientStop Color="#c62d12" Offset="1" />
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0.5,0.5,23,23" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M5.5,12 A6.5,6.5 0 1 1 18.5,12 A6.5,6.5 0 1 1 5.5,12 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M12,9 V15">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuStandByIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing>
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#f0c254" Offset="0" />
+                            <GradientStop Color="#c98a12" Offset="1" />
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0.5,0.5,23,23" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M8.2,7.6 A6,6 0 1 0 15.8,7.6 M12,5 V11.5">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuRestartIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing>
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#5cc05c" Offset="0" />
+                            <GradientStop Color="#157a1c" Offset="1" />
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0.5,0.5,23,23" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M15.60,12.00 L19.00,12.00 M14.55,14.55 L16.95,16.95 M12.00,15.60 L12.00,19.00 M9.45,14.55 L7.05,16.95 M8.40,12.00 L5.00,12.00 M9.45,9.45 L7.05,7.05 M12.00,8.40 L12.00,5.00 M14.55,9.45 L16.95,7.05">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuSwitchUserIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing>
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#5cc05c" Offset="0" />
+                            <GradientStop Color="#157a1c" Offset="1" />
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0.5,0.5,23,23" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M5.5,9 H17.5 M14,5.5 L17.5,9 L14,12.5 M18.5,15 H6.5 M10,11.8 L6.5,15 L10,18.5">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuHelpIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H24 V24 H0 Z" />
+                <GeometryDrawing Brush="#2f66cf" Geometry="M2,12 A10,10 0 1 1 22,12 A10,10 0 1 1 2,12 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M9,9.5 A3,3 0 1 1 13.2,12.2 Q12,12.8 12,14.2">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#ffffff" Geometry="M10.7,17.6 A1.3,1.3 0 1 1 13.3,17.6 A1.3,1.3 0 1 1 10.7,17.6 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuSearchIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H24 V24 H0 Z" />
+                <GeometryDrawing Geometry="M9.5,14.5 L3.5,20.5">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#a8652a" Thickness="4" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#c8e4fa" Geometry="M8.0,9 A6.5,6.5 0 1 1 21.0,9 A6.5,6.5 0 1 1 8.0,9 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#7d93b5" Thickness="2" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M11,8 A4,4 0 0 1 14,5.2">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1.5" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuDefaultProgramsIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H24 V24 H0 Z" />
+                <GeometryDrawing Brush="#ffffff" Geometry="M2.5,3.5 H18.5 V16.5 H2.5 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#5b7fb8" Thickness="1" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#4a84d8" Geometry="M2.5,3.5 H18.5 V7 H2.5 Z" />
+                <GeometryDrawing Geometry="M9,15 L13,19.5 L21,10">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="5" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M9,15 L13,19.5 L21,10">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#2fa12f" Thickness="3" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingImage x:Key="StartMenuProgramFolderIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H16 V16 H0 Z" />
+                <GeometryDrawing Brush="#f7dc7d" Geometry="M1.5,13.5 V3.5 L2.5,2.5 H6.5 L8,4.5 H13.5 V13.5 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#b8902c" Thickness="1" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#ffffff" Geometry="M5.5,7.5 H14.5 V14.5 H5.5 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#6b6f78" Thickness="1" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#4a84d8" Geometry="M6,8 H14 V9.5 H6 Z" />
+                <GeometryDrawing Brush="#8a93a3" Geometry="M7,10.5 H9 V12 H7 Z M11,10.5 H13 V12 H11 Z M7,12.8 H9 V14 H7 Z M11,12.8 H13 V14 H11 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuUpdateIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H16 V16 H0 Z" />
+                <GeometryDrawing Brush="#4a8fe0" Geometry="M1.5,8 A6.5,6.5 0 1 1 14.5,8 A6.5,6.5 0 1 1 1.5,8 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1f4f9c" Thickness="1" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M4.8,8 A3.2,3.2 0 0 1 10.6,6.2">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1.6" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#ffffff" Geometry="M12.4,4 V8 H8.4 Z" />
+                <GeometryDrawing Geometry="M11.2,8.6 A3.2,3.2 0 0 1 5.4,10">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1.6" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#ffffff" Geometry="M3.6,12.2 V8.4 H7.4 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingImage x:Key="StartMenuVistaPowerIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H16 V16 H0 Z" />
+                <GeometryDrawing Geometry="M5,4.4 A5.2,5.2 0 1 0 11,4.4 M8,2.2 V7.4">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1.9" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuVistaLockIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H16 V16 H0 Z" />
+                <GeometryDrawing Geometry="M5.2,7.5 V5 A2.8,2.8 0 0 1 10.8,5 V7.5">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#ffffff" Thickness="1.7" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#ffffff" Geometry="M3,7 H13 V13.6 H3 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuVistaForwardIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H10 V10 H0 Z" />
+                <GeometryDrawing Brush="#ffffff" Geometry="M3.5,2 L7,5 L3.5,8 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuVistaSearchIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H16 V16 H0 Z" />
+                <GeometryDrawing Geometry="M7,9.5 L2.8,13.7">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#2f62b0" Thickness="2.6" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#e4f1fc" Geometry="M6,6.2 A3.9,3.9 0 1 1 13.8,6.2 A3.9,3.9 0 1 1 6,6.2 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#3f78c0" Thickness="1.5" StartLineCap="Round" EndLineCap="Round" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuVistaAllProgramsIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H10 V10 H0 Z" />
+                <GeometryDrawing Brush="#202020" Geometry="M2.5,1 L7,5 L2.5,9 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="StartMenuVistaBackIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H10 V10 H0 Z" />
+                <GeometryDrawing Brush="#202020" Geometry="M7,1 L2,5 L7,9 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Rows -->
+    <Style x:Key="StartMenuItemBase"
+           TargetType="{x:Type startMenu:StartMenuItem}">
+        <Setter Property="FontFamily"
+                Value="{DynamicResource GlobalFontFamily}" />
+        <Setter Property="FontSize"
+                Value="{DynamicResource GlobalFontSize}" />
+        <!-- Without this, submenus take on the weight of the item they were opened from -->
+        <Setter Property="FontWeight"
+                Value="Normal" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}"
+                            Padding="{TemplateBinding Padding}">
+                        <DockPanel>
+                            <Image x:Name="Icon"
+                                   DockPanel.Dock="Left"
+                                   VerticalAlignment="Center"
+                                   Width="{TemplateBinding IconSize}"
+                                   Height="{TemplateBinding IconSize}"
+                                   RenderOptions.BitmapScalingMode="HighQuality"
+                                   Source="{TemplateBinding Icon}" />
+                            <Path x:Name="Arrow"
+                                  DockPanel.Dock="Right"
+                                  VerticalAlignment="Center"
+                                  Margin="4,0,4,0"
+                                  Data="M0,0 L4,4 L0,8 Z"
+                                  Fill="{TemplateBinding Foreground}" />
+                            <StackPanel VerticalAlignment="Center"
+                                        Margin="{TemplateBinding TextMargin}">
+                                <TextBlock x:Name="Label"
+                                           MaxHeight="29"
+                                           TextTrimming="CharacterEllipsis"
+                                           TextWrapping="Wrap"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           Text="{TemplateBinding Text}" />
+                                <TextBlock x:Name="SubLabel"
+                                           FontWeight="Normal"
+                                           TextTrimming="CharacterEllipsis"
+                                           Foreground="{DynamicResource StartMenuSubTextForeground}"
+                                           Text="{TemplateBinding SubText}" />
+                            </StackPanel>
+                        </DockPanel>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="HasSubmenu"
+                                 Value="False">
+                            <Setter TargetName="Arrow"
+                                    Property="Visibility"
+                                    Value="Collapsed" />
+                        </Trigger>
+                        <Trigger Property="SubText"
+                                 Value="">
+                            <Setter TargetName="SubLabel"
+                                    Property="Visibility"
+                                    Value="Collapsed" />
+                        </Trigger>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Label"
+                                    Property="Foreground"
+                                    Value="{Binding Path=HighlightForeground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="SubLabel"
+                                    Property="Foreground"
+                                    Value="{Binding Path=HighlightForeground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Arrow"
+                                    Property="Fill"
+                                    Value="{Binding Path=HighlightForeground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled"
+                                 Value="False">
+                            <Setter TargetName="Label"
+                                    Property="Opacity"
+                                    Value="0.5" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <!-- A transparent background, rather than none, lets the whole row receive the mouse. -->
+        <Setter Property="Background"
+                Value="Transparent" />
+    </Style>
+
+    <!-- Windows 10 layout -->
+    <SolidColorBrush x:Key="StartMenuTenBackground" Color="#f2f2f2" />
+    <SolidColorBrush x:Key="StartMenuTenRailBackground" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuTenRailOpenBackground" Color="#e6e6e6" />
+    <SolidColorBrush x:Key="StartMenuTenRailLine" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuTenRailForeground" Color="#1f1f1f" />
+    <SolidColorBrush x:Key="StartMenuTenHover" Color="#1c000000" />
+    <SolidColorBrush x:Key="StartMenuTenHoverBorder" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuTenHeadingForeground" Color="#1f1f1f" />
+    <SolidColorBrush x:Key="StartMenuTenSearchBackground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuTenSearchBorder" Color="#8c8c8c" />
+    <SolidColorBrush x:Key="StartMenuTenTileBackground" Color="#0078d7" />
+    <SolidColorBrush x:Key="StartMenuTenTileBorder" Color="Transparent" />
+    <SolidColorBrush x:Key="StartMenuTenTileHover" Color="#30ffffff" />
+    <SolidColorBrush x:Key="StartMenuTenTileHoverBorder" Color="#90ffffff" />
+    <SolidColorBrush x:Key="StartMenuTenTileForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="StartMenuTenScrollBar" Color="#70000000" />
+    <Style x:Key="StartMenuTenHeading"
+           TargetType="{x:Type TextBlock}">
+        <Setter Property="Margin"
+                Value="12,9,8,7" />
+        <Setter Property="FontFamily"
+                Value="Segoe UI" />
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="FontWeight"
+                Value="SemiBold" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuTenHeadingForeground}" />
+    </Style>
+    <Style x:Key="StartMenuTenListItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="FontFamily"
+                Value="Segoe UI" />
+        <Setter Property="FontSize"
+                Value="12.5" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuLeftForeground}" />
+        <Setter Property="HighlightForeground"
+                Value="{DynamicResource StartMenuLeftForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuTenHover}" />
+        <Setter Property="HighlightBorder"
+                Value="{DynamicResource StartMenuTenHoverBorder}" />
+        <Setter Property="IconSize"
+                Value="24" />
+        <Setter Property="Height"
+                Value="36" />
+        <Setter Property="Padding"
+                Value="8,0,4,0" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Margin="4,0"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="Transparent"
+                            BorderThickness="1"
+                            CornerRadius="2"
+                            Padding="{TemplateBinding Padding}">
+                        <DockPanel>
+                            <Image DockPanel.Dock="Left"
+                                   VerticalAlignment="Center"
+                                   Width="{TemplateBinding IconSize}"
+                                   Height="{TemplateBinding IconSize}"
+                                   RenderOptions.BitmapScalingMode="HighQuality"
+                                   Source="{TemplateBinding Icon}" />
+                            <!-- Whether a folder is open -->
+                            <TextBlock DockPanel.Dock="Right"
+                                       Margin="6,0,8,0"
+                                       VerticalAlignment="Center"
+                                       FontFamily="Segoe MDL2 Assets, Segoe Fluent Icons"
+                                       FontSize="9"
+                                       Foreground="{TemplateBinding Foreground}"
+                                       Text="{TemplateBinding SubText}" />
+                            <TextBlock x:Name="Label"
+                                       Margin="12,0,0,0"
+                                       VerticalAlignment="Center"
+                                       Foreground="{TemplateBinding Foreground}"
+                                       Text="{TemplateBinding Text}"
+                                       TextTrimming="CharacterEllipsis" />
+                        </DockPanel>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Row"
+                                    Property="BorderBrush"
+                                    Value="{Binding Path=HighlightBorder, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled"
+                                 Value="False">
+                            <Setter TargetName="Label"
+                                    Property="Opacity"
+                                    Value="0.5" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTenLetter"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTenListItem}">
+        <Setter Property="FontSize"
+                Value="13" />
+        <Setter Property="FontWeight"
+                Value="SemiBold" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuTenHeadingForeground}" />
+        <Setter Property="IconSize"
+                Value="0" />
+        <Setter Property="Padding"
+                Value="0" />
+    </Style>
+    <Style x:Key="StartMenuTenAlphabetItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTenListItem}">
+        <Setter Property="FontSize"
+                Value="17" />
+        <Setter Property="Height"
+                Value="46" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuTenHeadingForeground}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Margin="2"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="Transparent"
+                            BorderThickness="1"
+                            CornerRadius="2">
+                        <TextBlock x:Name="Label"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   Foreground="{TemplateBinding Foreground}"
+                                   Text="{TemplateBinding Text}" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsEnabled"
+                                 Value="False">
+                            <Setter TargetName="Label"
+                                    Property="Opacity"
+                                    Value="0.3" />
+                        </Trigger>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Row"
+                                    Property="BorderBrush"
+                                    Value="{Binding Path=HighlightBorder, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTenRailItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTenListItem}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuTenRailForeground}" />
+        <Setter Property="Height"
+                Value="48" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}">
+                        <DockPanel>
+                            <!-- The text here is a character of the icon font -->
+                            <TextBlock DockPanel.Dock="Left"
+                                       Width="47"
+                                       VerticalAlignment="Center"
+                                       FontFamily="Segoe MDL2 Assets, Segoe Fluent Icons"
+                                       FontSize="16"
+                                       Foreground="{TemplateBinding Foreground}"
+                                       Text="{TemplateBinding SubText}"
+                                       TextAlignment="Center" />
+                            <TextBlock VerticalAlignment="Center"
+                                       Foreground="{TemplateBinding Foreground}"
+                                       Text="{TemplateBinding Text}"
+                                       TextTrimming="CharacterEllipsis" />
+                        </DockPanel>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTenTile"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="FontFamily"
+                Value="Segoe UI" />
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="Background"
+                Value="{DynamicResource StartMenuTenTileBackground}" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuTenTileForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuTenTileHover}" />
+        <Setter Property="HighlightBorder"
+                Value="{DynamicResource StartMenuTenTileHoverBorder}" />
+        <Setter Property="IconSize"
+                Value="36" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border Background="{TemplateBinding Background}">
+                        <Border x:Name="Row"
+                                Background="Transparent"
+                                BorderBrush="{DynamicResource StartMenuTenTileBorder}"
+                                BorderThickness="1">
+                            <Grid>
+                                <Image x:Name="Icon"
+                                       Margin="0,0,0,12"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Width="{TemplateBinding IconSize}"
+                                       Height="{TemplateBinding IconSize}"
+                                       RenderOptions.BitmapScalingMode="HighQuality"
+                                       Source="{TemplateBinding Icon}" />
+                                <TextBlock x:Name="Label"
+                                           Margin="7,0,5,5"
+                                           VerticalAlignment="Bottom"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           Text="{TemplateBinding Text}"
+                                           TextTrimming="CharacterEllipsis" />
+                            </Grid>
+                        </Border>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="startMenu:StartMenuTilePanel.TileSize"
+                                 Value="Small">
+                            <Setter TargetName="Label"
+                                    Property="Visibility"
+                                    Value="Collapsed" />
+                            <Setter TargetName="Icon"
+                                    Property="Margin"
+                                    Value="0" />
+                            <Setter TargetName="Icon"
+                                    Property="Width"
+                                    Value="24" />
+                            <Setter TargetName="Icon"
+                                    Property="Height"
+                                    Value="24" />
+                        </Trigger>
+                        <Trigger Property="startMenu:StartMenuTilePanel.TileSize"
+                                 Value="Large">
+                            <Setter TargetName="Icon"
+                                    Property="Width"
+                                    Value="64" />
+                            <Setter TargetName="Icon"
+                                    Property="Height"
+                                    Value="64" />
+                        </Trigger>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Row"
+                                    Property="BorderBrush"
+                                    Value="{Binding Path=HighlightBorder, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Rows of the single column menu -->
+    <Style x:Key="StartMenuClassicItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource ButtonForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource ButtonFlashingFace}" />
+        <Setter Property="HighlightForeground"
+                Value="{DynamicResource ButtonFlashingForeground}" />
+        <Setter Property="IconSize"
+                Value="24" />
+        <Setter Property="Padding"
+                Value="6,4" />
+        <Setter Property="MinWidth"
+                Value="150" />
+        <Setter Property="MaxWidth"
+                Value="260" />
+    </Style>
+    <Style x:Key="StartMenuClassicSubItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuClassicItem}">
+        <Setter Property="IconSize"
+                Value="16" />
+        <Setter Property="Padding"
+                Value="4,2" />
+        <Setter Property="MaxWidth"
+                Value="320" />
+    </Style>
+
+    <!-- Rows of the two column menu -->
+    <Style x:Key="StartMenuTwoColumnProgram"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuLeftForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuHighlight}" />
+        <Setter Property="HighlightForeground"
+                Value="{DynamicResource StartMenuHighlightForeground}" />
+        <Setter Property="IconSize"
+                Value="32" />
+        <Setter Property="Padding"
+                Value="4" />
+    </Style>
+    <Style x:Key="StartMenuTwoColumnPlace"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTwoColumnProgram}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuRightForeground}" />
+        <Setter Property="IconSize"
+                Value="24" />
+        <Setter Property="Padding"
+                Value="4,3" />
+    </Style>
+    <Style x:Key="StartMenuTwoColumnSubItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTwoColumnProgram}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuPopupForeground}" />
+        <Setter Property="IconSize"
+                Value="16" />
+        <Setter Property="Padding"
+                Value="6,0,2,0" />
+        <Setter Property="TextMargin"
+                Value="8,0,16,0" />
+        <Setter Property="MinHeight"
+                Value="23" />
+        <Setter Property="MinWidth"
+                Value="120" />
+        <Setter Property="MaxWidth"
+                Value="400" />
+    </Style>
+    <Style x:Key="StartMenuTwoColumnFooterItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuFooterForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuFooterHighlight}" />
+        <Setter Property="HighlightForeground"
+                Value="{DynamicResource StartMenuFooterForeground}" />
+        <Setter Property="IconSize"
+                Value="24" />
+        <Setter Property="Padding"
+                Value="3,2" />
+        <Setter Property="Margin"
+                Value="4,0,0,0" />
+    </Style>
+    <Style x:Key="StartMenuTwoColumnAllPrograms"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuTwoColumnProgram}">
+        <Setter Property="FontWeight"
+                Value="Bold" />
+        <Setter Property="Padding"
+                Value="4,4" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}"
+                            Padding="{TemplateBinding Padding}">
+                        <StackPanel Orientation="Horizontal"
+                                    HorizontalAlignment="Center">
+                            <TextBlock x:Name="Label"
+                                       VerticalAlignment="Center"
+                                       Foreground="{TemplateBinding Foreground}"
+                                       Text="{TemplateBinding Text}" />
+                            <Path VerticalAlignment="Center"
+                                  Margin="12,0,0,0"
+                                  Data="M1,1 L15,11 L1,21 Z"
+                                  Fill="{DynamicResource StartMenuArrow}"
+                                  Stroke="{DynamicResource StartMenuArrow}"
+                                  StrokeLineJoin="Round"
+                                  StrokeThickness="2" />
+                        </StackPanel>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Label"
+                                    Property="Foreground"
+                                    Value="{Binding Path=HighlightForeground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Rows of the Vista menu -->
+    <Style x:Key="StartMenuVistaProgram"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuLeftForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuVistaHighlight}" />
+        <Setter Property="HighlightBorder"
+                Value="{DynamicResource StartMenuVistaHighlightBorder}" />
+        <Setter Property="IconSize"
+                Value="32" />
+        <Setter Property="Padding"
+                Value="1,2" />
+        <Setter Property="TextMargin"
+                Value="4,0,0,0" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="Transparent"
+                            BorderThickness="1"
+                            CornerRadius="3"
+                            Padding="{TemplateBinding Padding}">
+                        <DockPanel>
+                            <Image x:Name="Icon"
+                                   DockPanel.Dock="Left"
+                                   VerticalAlignment="Center"
+                                   Width="{TemplateBinding IconSize}"
+                                   Height="{TemplateBinding IconSize}"
+                                   RenderOptions.BitmapScalingMode="HighQuality"
+                                   Source="{TemplateBinding Icon}" />
+                            <Path x:Name="Arrow"
+                                  DockPanel.Dock="Right"
+                                  VerticalAlignment="Center"
+                                  Margin="4,0,2,0"
+                                  Data="M0,0 L4,4 L0,8 Z"
+                                  Fill="{TemplateBinding Foreground}"
+                                  Visibility="Collapsed" />
+                            <StackPanel VerticalAlignment="Center"
+                                        Margin="{TemplateBinding TextMargin}">
+                                <TextBlock x:Name="Label"
+                                           MaxHeight="34"
+                                           TextTrimming="CharacterEllipsis"
+                                           TextWrapping="Wrap"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           Text="{TemplateBinding Text}" />
+                                <TextBlock x:Name="SubLabel"
+                                           FontWeight="Normal"
+                                           TextTrimming="CharacterEllipsis"
+                                           Foreground="{DynamicResource StartMenuSubTextForeground}"
+                                           Text="{TemplateBinding SubText}" />
+                            </StackPanel>
+                        </DockPanel>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="HasSubmenu"
+                                 Value="True">
+                            <Setter TargetName="Arrow"
+                                    Property="Visibility"
+                                    Value="Visible" />
+                        </Trigger>
+                        <Trigger Property="SubText"
+                                 Value="">
+                            <Setter TargetName="SubLabel"
+                                    Property="Visibility"
+                                    Value="Collapsed" />
+                        </Trigger>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{Binding Path=HighlightBackground, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                            <Setter TargetName="Row"
+                                    Property="BorderBrush"
+                                    Value="{Binding Path=HighlightBorder, RelativeSource={RelativeSource Mode=TemplatedParent}}" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled"
+                                 Value="False">
+                            <Setter TargetName="Label"
+                                    Property="Opacity"
+                                    Value="0.5" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuVistaListItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuVistaProgram}">
+        <Setter Property="IconSize"
+                Value="16" />
+        <Setter Property="Padding"
+                Value="5,2,4,2" />
+        <Setter Property="TextMargin"
+                Value="6,0,0,0" />
+    </Style>
+    <Style x:Key="StartMenuVistaAllPrograms"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuVistaProgram}">
+        <Setter Property="FontWeight"
+                Value="{DynamicResource StartMenuVistaAllProgramsWeight}" />
+        <Setter Property="IconSize"
+                Value="10" />
+        <Setter Property="Padding"
+                Value="8,6" />
+        <Setter Property="TextMargin"
+                Value="17,0,0,0" />
+    </Style>
+    <Style x:Key="StartMenuVistaSubItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuVistaProgram}">
+        <Setter Property="IconSize"
+                Value="16" />
+        <Setter Property="Padding"
+                Value="4,2" />
+        <Setter Property="TextMargin"
+                Value="8,0,16,0" />
+        <Setter Property="MinWidth"
+                Value="130" />
+        <Setter Property="MaxWidth"
+                Value="400" />
+    </Style>
+    <Style x:Key="StartMenuVistaPlace"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuVistaProgram}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuRightForeground}" />
+        <Setter Property="HighlightBackground"
+                Value="{DynamicResource StartMenuVistaPlaceHighlight}" />
+        <Setter Property="HighlightBorder"
+                Value="{DynamicResource StartMenuVistaPlaceHighlightBorder}" />
+        <Setter Property="IconSize"
+                Value="0" />
+        <Setter Property="MinHeight"
+                Value="35" />
+        <Setter Property="Padding"
+                Value="5,2" />
+        <Setter Property="TextMargin"
+                Value="0" />
+    </Style>
+    <Style x:Key="StartMenuVistaPowerItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuItemBase}">
+        <Setter Property="Background"
+                Value="{DynamicResource StartMenuVistaButton}" />
+        <Setter Property="IconSize"
+                Value="14" />
+        <Setter Property="Width"
+                Value="51" />
+        <Setter Property="Height"
+                Value="20" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="{DynamicResource StartMenuVistaButtonBorder}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                        <Image Width="{TemplateBinding IconSize}"
+                               Height="{TemplateBinding IconSize}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               RenderOptions.BitmapScalingMode="HighQuality"
+                               Source="{TemplateBinding Icon}" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{DynamicResource StartMenuVistaPowerButtonHighlight}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuSevenPowerItem"
+           TargetType="{x:Type startMenu:StartMenuItem}"
+           BasedOn="{StaticResource StartMenuVistaPowerItem}">
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource StartMenuRightForeground}" />
+        <Setter Property="Width"
+                Value="70" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type startMenu:StartMenuItem}">
+                    <Border x:Name="Row"
+                            Background="{TemplateBinding Background}">
+                        <TextBlock HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   TextTrimming="CharacterEllipsis"
+                                   Foreground="{TemplateBinding Foreground}"
+                                   Text="{TemplateBinding Text}" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsHighlighted"
+                                 Value="True">
+                            <Setter TargetName="Row"
+                                    Property="Background"
+                                    Value="{DynamicResource StartMenuVistaPowerButtonHighlight}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuVistaHeading"
+           TargetType="{x:Type TextBlock}">
+        <Setter Property="FontSize"
+                Value="12" />
+        <Setter Property="Foreground"
+                Value="#1e3287" />
+        <Setter Property="Margin"
+                Value="6,4,4,4" />
+    </Style>
+
+    <!-- Frames -->
+    <Style x:Key="StartMenuClassicFrame"
+           TargetType="{x:Type ContentControl}">
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type ContentControl}">
+                    <Border BorderThickness="0,0,1,1"
+                            BorderBrush="{DynamicResource ButtonDarkShadow}">
+                        <Border BorderThickness="1,1,0,0"
+                                BorderBrush="{DynamicResource ButtonLight}">
+                            <Border BorderThickness="0,0,1,1"
+                                    BorderBrush="{DynamicResource ButtonShadow}">
+                                <Border BorderThickness="1,1,0,0"
+                                        BorderBrush="{DynamicResource ButtonHighlight}"
+                                        Background="{DynamicResource ButtonFace}"
+                                        Padding="1">
+                                    <ContentPresenter />
+                                </Border>
+                            </Border>
+                        </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTwoColumnFrame"
+           TargetType="{x:Type ContentControl}">
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type ContentControl}">
+                    <Border BorderThickness="3,0,0,0"
+                            BorderBrush="{DynamicResource StartMenuPopupEdge}">
+                        <Border BorderThickness="0,1,1,1"
+                                BorderBrush="{DynamicResource StartMenuPopupBorder}"
+                                Background="{DynamicResource StartMenuLeftBackground}">
+                            <ContentPresenter />
+                        </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="StartMenuVistaFrame"
+           TargetType="{x:Type ContentControl}">
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type ContentControl}">
+                    <Border BorderThickness="1"
+                            BorderBrush="#979797"
+                            Background="#f5f5f5"
+                            Padding="2">
+                        <ContentPresenter />
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Separators -->
+    <Style x:Key="StartMenuClassicSeparator"
+           TargetType="{x:Type Separator}">
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Separator}">
+                    <Border Margin="2,3"
+                            Height="2"
+                            BorderThickness="0,1,0,0"
+                            BorderBrush="{DynamicResource ButtonShadow}"
+                            Background="{DynamicResource ButtonHighlight}" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTwoColumnSeparator"
+           TargetType="{x:Type Separator}">
+        <Setter Property="Background"
+                Value="{DynamicResource StartMenuSeparator}" />
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Separator}">
+                    <Border Margin="8,4"
+                            Height="1"
+                            Background="{TemplateBinding Background}" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="StartMenuTwoColumnPlaceSeparator"
+           TargetType="{x:Type Separator}"
+           BasedOn="{StaticResource StartMenuTwoColumnSeparator}">
+        <Setter Property="Background"
+                Value="{DynamicResource StartMenuRightSeparator}" />
+    </Style>
+    <Style x:Key="StartMenuVistaSeparator"
+           TargetType="{x:Type Separator}"
+           BasedOn="{StaticResource StartMenuTwoColumnSeparator}">
+        <Setter Property="Background"
+                Value="{DynamicResource StartMenuVistaPanelSeparator}" />
+    </Style>
+    <Style x:Key="StartMenuVistaPlaceSeparator"
+           TargetType="{x:Type Separator}">
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Separator}">
+                    <Border Height="2"
+                            Margin="{DynamicResource StartMenuVistaPlaceSeparatorMargin}"
+                            BorderThickness="0,1,0,0"
+                            BorderBrush="{DynamicResource StartMenuVistaPlaceSeparatorDark}"
+                            Background="{DynamicResource StartMenuVistaPlaceSeparatorLight}" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

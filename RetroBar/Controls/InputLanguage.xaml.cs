@@ -7,7 +7,6 @@ using System.Windows.Media;
 using System.Windows.Threading;
 using ManagedShell.Common.Helpers;
 using ManagedShell.Common.Logging;
-using RetroBar.Converters;
 using RetroBar.Utilities;
 using WinForms = System.Windows.Forms;
 
@@ -34,6 +33,7 @@ namespace RetroBar.Controls
         private readonly DispatcherTimer layoutWatch = new DispatcherTimer(DispatcherPriority.Background);
 
         private bool _isLoaded;
+        private bool? _isJapanese;
 
         public InputLanguage()
         {
@@ -82,62 +82,38 @@ namespace RetroBar.Controls
 
         private void JapaneseImeAdd()
         {
-            var ChkControl = InputLanguageDockPanel.Children
-                                .OfType<JapaneseIme>()
-                                .FirstOrDefault();
-
-            if (ChkControl != null)
+            if (!InputLanguageDockPanel.Children.OfType<JapaneseIme>().Any())
             {
-                return;
+                InputLanguageDockPanel.Children.Add(new JapaneseIme());
             }
-
-            var NewControl = new JapaneseIme();
-            InputLanguageDockPanel.Children.Add(NewControl);
         }
-        
+
         private void JapaneseImeRemove()
         {
-            var DelControl = InputLanguageDockPanel.Children
-                                .OfType<JapaneseIme>()
-                                .FirstOrDefault();
-
-            if (DelControl != null)
+            if (InputLanguageDockPanel.Children.OfType<JapaneseIme>().FirstOrDefault() is JapaneseIme control)
             {
-                InputLanguageDockPanel.Children.Remove(DelControl);
+                InputLanguageDockPanel.Children.Remove(control);
             }
-        }
-
-        private int InstalledLanguagesCount()
-        {
-            int LangCount = 0;
-
-            foreach (System.Windows.Forms.InputLanguage CurLang in System.Windows.Forms.InputLanguage.InstalledInputLanguages)
-            {
-                LangCount++;
-            }
-
-            return LangCount;
         }
 
         private void LayoutWatchTick(object sender, EventArgs args)
         {
             SetLocaleIdentifier();
 
-            var LocaleConverter = new CultureInfoToLocaleNameConverter();
-            string LocaleName = (string)LocaleConverter.Convert(LocaleIdentifier, typeof(string), "TwoLetterIsoLanguageName", CultureInfo.InvariantCulture);
+            bool isJapanese = LocaleIdentifier?.TwoLetterISOLanguageName == "ja";
 
-            if (LocaleName == "JA")
+            if (!isJapanese && _isJapanese == false)
+            {
+                // Nothing to change. This runs several times a second.
+                return;
+            }
+
+            _isJapanese = isJapanese;
+
+            if (isJapanese)
             {
                 JapaneseImeAdd();
-
-                if (InstalledLanguagesCount() == 1)
-                {
-                    InputLanguageText.Visibility = Visibility.Collapsed;
-                }
-                else
-                {
-                    InputLanguageText.Visibility = Visibility.Visible;
-                }
+                InputLanguageText.Visibility = WinForms.InputLanguage.InstalledInputLanguages.Count == 1 ? Visibility.Collapsed : Visibility.Visible;
             }
             else
             {
@@ -241,5 +217,5 @@ namespace RetroBar.Controls
         {
             ShowLanguageMenu();
         }
-    };
+    }
 }

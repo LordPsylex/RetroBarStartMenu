@@ -32,11 +32,7 @@ namespace RetroBar.Controls
         public string Path
         {
             get => (string)GetValue(PathProperty);
-            set
-            {
-                SetValue(PathProperty, value);
-                SetupFolder(value);
-            }
+            set => SetValue(PathProperty, value);
         }
 
         private static DependencyProperty FolderProperty = DependencyProperty.Register(nameof(Folder), typeof(ShellFolder), typeof(Toolbar));
@@ -80,7 +76,7 @@ namespace RetroBar.Controls
 
                 Refresh();
             }
-            else if (e.PropertyName == nameof(Settings.TaskbarScale))
+            else if (e.PropertyName == nameof(Settings.TaskbarScale) || e.PropertyName == nameof(Settings.RowCount))
             {
                 Refresh();
             }
@@ -99,6 +95,12 @@ namespace RetroBar.Controls
 
         private void SetupFolder(string path)
         {
+            if (path == null)
+            {
+                // Called again once the path is known
+                return;
+            }
+
             Folder?.Dispose();
             Folder = new ShellFolder(Environment.ExpandEnvironmentVariables(path), IntPtr.Zero, true);
         }
@@ -204,10 +206,16 @@ namespace RetroBar.Controls
             
             ShellFile file = icon.DataContext as ShellFile;
 
-            if (InvokeContextMenu(file, true))
+            if (file == null || string.IsNullOrWhiteSpace(file.Path))
             {
-                e.Handled = true;
+                return;
             }
+
+            // The menu, and what is chosen in it, keep this from returning.
+            // Finish handling the click and let go of the mouse first, so that nothing is left in between.
+            e.Handled = true;
+            Mouse.Capture(null);
+            Dispatcher.BeginInvoke(new Action(() => InvokeContextMenu(file, true)));
         }
 
         private void UserControl_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
@@ -232,7 +240,7 @@ namespace RetroBar.Controls
 
         private void Toolbar_TaskbarHotkeyPressed(object sender, HotkeyManager.TaskbarHotkeyEventArgs e)
         {
-            if (Settings.Instance.WinNumHotkeysAction == WinNumHotkeysOption.InvokeQuickLaunch && Host.Screen.Primary)
+            if (Settings.Instance.WinNumHotkeysAction == WinNumHotkeysOption.InvokeQuickLaunch && Folder != null && Host.Screen.Primary)
             {
                 try
                 {
@@ -271,7 +279,7 @@ namespace RetroBar.Controls
 
         private bool InvokeContextMenu(ShellFile file, bool isInteractive)
         {
-            if (file == null)
+            if (file == null || Folder == null)
             {
                 return false;
             }

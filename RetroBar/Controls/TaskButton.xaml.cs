@@ -29,11 +29,12 @@ namespace RetroBar.Controls
         }
 
         private ApplicationWindow Window;
-        private TaskButtonStyleConverter StyleConverter = new TaskButtonStyleConverter();
+        private static readonly TaskButtonStyleConverter StyleConverter = new TaskButtonStyleConverter();
         private ApplicationWindow.WindowState PressedWindowState = ApplicationWindow.WindowState.Inactive;
 
         private DelayedActivationHandler dragHandler;
         private bool _isLoaded;
+        private Taskbar _taskbar;
 
         public TaskButton()
         {
@@ -86,7 +87,14 @@ namespace RetroBar.Controls
 
         private void TaskButton_OnLoaded(object sender, RoutedEventArgs e)
         {
+            if (_isLoaded)
+            {
+                // This can be raised again without having been unloaded
+                Unsubscribe();
+            }
+
             Window = DataContext as ApplicationWindow;
+            _taskbar = Host?.Host;
 
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
 
@@ -140,6 +148,18 @@ namespace RetroBar.Controls
                 return;
             }
 
+            Unsubscribe();
+
+            if (AppButton.ContextMenu?.IsOpen == true)
+            {
+                // The window closed while its menu was open
+                AppButton.ContextMenu.IsOpen = false;
+                _taskbar?.OnContextMenuAbandoned();
+            }
+        }
+
+        private void Unsubscribe()
+        {
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
             dragHandler?.Dispose();
 
@@ -199,14 +219,13 @@ namespace RetroBar.Controls
                 if (Window.ProcId.HasValue && Window.ProcId.Value != 0)
                 {
                     // Don't kill RetroBar itself - just close the window gracefully
-                    int currentProcId = Process.GetCurrentProcess().Id;
-                    if (Window.ProcId.Value == currentProcId)
+                    if (Window.ProcId.Value == Environment.ProcessId)
                     {
                         Window?.Close();
                         return;
                     }
 
-                    Process process = Process.GetProcessById((int)Window.ProcId.Value);
+                    using Process process = Process.GetProcessById((int)Window.ProcId.Value);
                     process.Kill();
                 }
             }
@@ -284,7 +303,7 @@ namespace RetroBar.Controls
         {
             if (e.ChangedButton == MouseButton.Left)
             {
-                PressedWindowState = Window.State;
+                PressedWindowState = Window?.State ?? ApplicationWindow.WindowState.Inactive;
             }
         }
 
@@ -328,7 +347,12 @@ namespace RetroBar.Controls
 
         private void ContextMenu_OpenedOrClosed(object sender, RoutedEventArgs e)
         {
-            BindingOperations.GetMultiBindingExpression(AppButton, StyleProperty).UpdateTarget();
+            BindingOperations.GetMultiBindingExpression(AppButton, StyleProperty)?.UpdateTarget();
+
+            if (!_isLoaded && AppButton.ContextMenu?.IsOpen == false)
+            {
+                _taskbar?.OnContextMenuAbandoned();
+            }
         }
     }
 }

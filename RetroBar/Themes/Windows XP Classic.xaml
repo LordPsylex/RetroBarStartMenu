@@ -4,4 +4,48 @@
         <ResourceDictionary Source="Windows 2000.xaml" />
         <ResourceDictionary Source="System XP.xaml" />
     </ResourceDictionary.MergedDictionaries>
+
+    <!-- Replaces the volume icon in the notification area -->
+    <BitmapImage x:Key="VolumeIconImageSmall"
+                 UriSource="../Resources/volumexp-sm.png" />
+    <BitmapImage x:Key="VolumeIconImageLarge"
+                 UriSource="../Resources/volumexp-lg.png" />
+    <BitmapImage x:Key="VolumeMutedIconImageSmall"
+                 UriSource="../Resources/volumexpmuted-sm.png" />
+    <BitmapImage x:Key="VolumeMutedIconImageLarge"
+                 UriSource="../Resources/volumexpmuted-lg.png" />
+    <!-- Replaces the Windows Security icon in the notification area -->
+    <BitmapImage x:Key="SecurityGoodIconImageSmall"
+                 UriSource="../Resources/securityxpgood-sm.png" />
+    <BitmapImage x:Key="SecurityGoodIconImageLarge"
+                 UriSource="../Resources/securityxpgood-lg.png" />
+    <BitmapImage x:Key="SecurityProblemIconImageSmall"
+                 UriSource="../Resources/securityxpproblem-sm.png" />
+    <BitmapImage x:Key="SecurityProblemIconImageLarge"
+                 UriSource="../Resources/securityxpproblem-lg.png" />
+    <BitmapImage x:Key="SecurityErrorIconImageSmall"
+                 UriSource="../Resources/securityxperror-sm.png" />
+    <BitmapImage x:Key="SecurityErrorIconImageLarge"
+                 UriSource="../Resources/securityxperror-lg.png" />
+    <!-- Replaces the network icon in the notification area -->
+    <BitmapImage x:Key="NetworkDisconnectedIconImageSmall"
+                 UriSource="../Resources/networkxpdisconnected-sm.png" />
+    <BitmapImage x:Key="NetworkDisconnectedIconImageLarge"
+                 UriSource="../Resources/networkxpdisconnected-lg.png" />
+    <BitmapImage x:Key="NetworkIdleIconImageSmall"
+                 UriSource="../Resources/networkxpidle-sm.png" />
+    <BitmapImage x:Key="NetworkIdleIconImageLarge"
+                 UriSource="../Resources/networkxpidle-lg.png" />
+    <BitmapImage x:Key="NetworkSentIconImageSmall"
+                 UriSource="../Resources/networkxpsent-sm.png" />
+    <BitmapImage x:Key="NetworkSentIconImageLarge"
+                 UriSource="../Resources/networkxpsent-lg.png" />
+    <BitmapImage x:Key="NetworkReceivedIconImageSmall"
+                 UriSource="../Resources/networkxpreceived-sm.png" />
+    <BitmapImage x:Key="NetworkReceivedIconImageLarge"
+                 UriSource="../Resources/networkxpreceived-lg.png" />
+    <BitmapImage x:Key="NetworkBothIconImageSmall"
+                 UriSource="../Resources/networkxpboth-sm.png" />
+    <BitmapImage x:Key="NetworkBothIconImageLarge"
+                 UriSource="../Resources/networkxpboth-lg.png" />
 </ResourceDictionary>

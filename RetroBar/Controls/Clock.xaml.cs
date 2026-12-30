@@ -29,7 +29,7 @@ namespace RetroBar.Controls
             set => SetValue(NowProperty, value);
         }
 
-        private readonly DispatcherTimer _clock = new DispatcherTimer(DispatcherPriority.Background);
+        private readonly DispatcherTimer _clock = new DispatcherTimer(DispatcherPriority.Normal);
         private bool _isLoaded;
 
         private const int LOCALE_NAME_MAX_LENGTH = 85;
@@ -39,7 +39,6 @@ namespace RetroBar.Controls
             InitializeComponent();
             DataContext = this;
 
-            _clock.Interval = TimeSpan.FromMilliseconds(200);
             _clock.Tick += Clock_Tick;
         }
 
@@ -202,7 +201,11 @@ namespace RetroBar.Controls
 
         private void SetTime()
         {
-            Now = DateTime.Now;
+            DateTime now = DateTime.Now;
+            Now = now;
+
+            // Next update is right after the next second begins
+            _clock.Interval = TimeSpan.FromMilliseconds(1005 - now.Millisecond);
         }
 
         private static string GetUserDefaultLocaleNameWrapper()
@@ -227,6 +230,19 @@ namespace RetroBar.Controls
 
             e.Handled = true;
 
+            try
+            {
+                OpenFlyout();
+            }
+            catch (Exception ex)
+            {
+                // These are parts of Windows, which can be missing or fail
+                ShellLogger.Error($"Clock: Unable to open {Settings.Instance.ClockClickAction}: {ex.Message}");
+            }
+        }
+
+        private void OpenFlyout()
+        {
             switch (Settings.Instance.ClockClickAction)
             {
                 case ClockClickOption.OpenModernCalendar:

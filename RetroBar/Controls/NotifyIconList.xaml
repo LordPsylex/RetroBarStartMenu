@@ -21,12 +21,19 @@
         <ToggleButton Name="NotifyIconToggleButton"
                       Visibility="Collapsed"
                       Click="NotifyIconToggleButton_OnClick"
+                      AllowDrop="True"
+                      DragEnter="NotifyIconToggleButton_DragEnter"
+                      DragOver="NotifyIconToggleButton_DragOver"
+                      DragLeave="NotifyIconToggleButton_DragLeave"
+                      Drop="NotifyIconToggleButton_Drop"
                       Style="{DynamicResource TrayToggleButton}"/>
         <ItemsControl x:Name="NotifyIcons"
                       Focusable="False"
                       Style="{DynamicResource NotifyIconItems}"
                       dd:DragDrop.IsDragSource="True"
                       dd:DragDrop.IsDropTarget="True"
+                      dd:DragDrop.UseDefaultDragAdorner="True"
+                      dd:DragDrop.DropTargetAdornerBrush="{DynamicResource ClockForeground}"
                       dd:DragDrop.DragDropContext="NotifyIconList">
             <ItemsControl.ItemsPanel>
                 <ItemsPanelTemplate>
@@ -48,5 +55,51 @@
                 </ItemContainerTemplate>
             </ItemsControl.ItemTemplate>
         </ItemsControl>
+        <!-- Where hidden icons are for themes that have a box for them, instead of showing them on the taskbar -->
+        <Popup x:Name="Flyout"
+               AllowsTransparency="True"
+               Placement="Custom"
+               PlacementTarget="{Binding ElementName=NotifyIconToggleButton}"
+               PopupAnimation="Fade"
+               StaysOpen="True"
+               Opened="Flyout_Opened">
+            <ContentControl x:Name="FlyoutFrame"
+                            Focusable="False"
+                            MouseRightButtonUp="FlyoutFrame_MouseRightButtonUp"
+                            Style="{DynamicResource TrayFlyout}">
+                <StackPanel>
+                    <ItemsControl x:Name="FlyoutIcons"
+                                  Focusable="False"
+                                  HorizontalAlignment="Center"
+                                  MinHeight="{x:Static local:NotifyIconList.FlyoutIconSize}"
+                                  dd:DragDrop.IsDragSource="True"
+                                  dd:DragDrop.IsDropTarget="True"
+                                  dd:DragDrop.UseDefaultDragAdorner="True"
+                                  dd:DragDrop.DropTargetAdornerBrush="{DynamicResource TrayFlyoutForeground}"
+                                  dd:DragDrop.DragDropContext="NotifyIconList">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <!-- Can be dropped on anywhere -->
+                                <WrapPanel MinHeight="{x:Static local:NotifyIconList.FlyoutIconSize}"
+                                           Background="Transparent" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <ItemContainerTemplate>
+                                <!-- A popup is not in the window of the taskbar, so the taskbar comes from the list -->
+                                <local:NotifyIcon Host="{Binding Path=Tag, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=ItemsControl}}"
+                                                  IsInFlyout="True"
+                                                  Width="{x:Static local:NotifyIconList.FlyoutIconSize}"
+                                                  Height="{x:Static local:NotifyIconList.FlyoutIconSize}" />
+                            </ItemContainerTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Button Click="Customize_OnClick"
+                            Style="{DynamicResource TrayFlyoutLink}">
+                        <AccessText Text="{DynamicResource customize}" />
+                    </Button>
+                </StackPanel>
+            </ContentControl>
+        </Popup>
     </StackPanel>
 </UserControl>

@@ -21,24 +21,17 @@ namespace RetroBar.Converters
                 return fxElement.FindResource("TaskButtonActive");
             }
 
-            // Default style is Inactive...
-            var fxStyle = fxElement.FindResource("TaskButton");
-
-            if (values[1] is ApplicationWindow.WindowState state)
+            switch (values[1])
             {
-                switch (state)
-                {
-                    case ApplicationWindow.WindowState.Active:
-                        fxStyle = fxElement.FindResource("TaskButtonActive");
-                        break;
+                case ApplicationWindow.WindowState.Active:
+                    return fxElement.FindResource("TaskButtonActive");
 
-                    case ApplicationWindow.WindowState.Flashing:
-                        fxStyle = fxElement.FindResource("TaskButtonFlashing");
-                        break;
-                }
+                case ApplicationWindow.WindowState.Flashing:
+                    return fxElement.FindResource("TaskButtonFlashing");
+
+                default:
+                    return fxElement.FindResource("TaskButton");
             }
-
-            return fxStyle;
         }
 
         public object[] ConvertBack(object value, Type[] targetTypes, object parameter, System.Globalization.CultureInfo culture)

@@ -48,4 +48,46 @@
                  UriSource="../Resources/desktopMe2k-sm.png" />
     <BitmapImage x:Key="ShowDesktopIconImageLarge"
                  UriSource="../Resources/desktopMe2k-lg.png" />
+
+    <!-- Start menu -->
+    <LinearGradientBrush x:Key="StartMenuBannerBackground"
+                         StartPoint="0,1"
+                         EndPoint="0,0">
+        <GradientStop Color="#0a246a"
+                      Offset="0" />
+        <GradientStop Color="#3a6ea5"
+                      Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- The look of menus and windows. The names are those of the themes that WPF has. -->
+    <system:String x:Key="ControlStyle">Classic</system:String>
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlBrushKey}" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightBrushKey}" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightLightBrushKey}" Color="#ffffff" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkBrushKey}" Color="#808080" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkDarkBrushKey}" Color="#404040" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.GrayTextBrushKey}" Color="#808080" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightBrushKey}" Color="#0a246a" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightTextBrushKey}" Color="#ffffff" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuBrushKey}" Color="#d4d0c8" />
+
+    <!-- The title bars and borders of our own windows -->
+    <LinearGradientBrush x:Key="TitleBarBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#0a246a"
+                      Offset="0" />
+        <GradientStop Color="#a6caf0"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TitleBarInactiveBackground"
+                         StartPoint="0,0"
+                         EndPoint="1,0">
+        <GradientStop Color="#808080"
+                      Offset="0" />
+        <GradientStop Color="#c0c0c0"
+                      Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TitleBarForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="TitleBarInactiveForeground" Color="#d4d0c8" />
 </ResourceDictionary>

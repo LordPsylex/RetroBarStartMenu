@@ -121,79 +121,44 @@ namespace RetroBar.Controls
             ImmSetOpen(ImmOpenStatus.ImmToggle);
         }
 
-        private void JapaneseIme_full_shape_hiragana_OnClick(object sender, RoutedEventArgs e)
+        /// <summary>
+        /// Turns some input mode flags on and others off, and leaves the rest as they are.
+        /// </summary>
+        private void SetConversionMode(uint added, uint removed)
         {
-            IntPtr hImeWnd;
-            uint ImmNewConversion;
+            IntPtr hImeWnd = ImmOpenGetWindow();
 
-            if ((hImeWnd = ImmOpenGetWindow()) == (IntPtr)0)
+            if (hImeWnd == IntPtr.Zero)
                 return;
 
-            ImmNewConversion = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
-            ImmNewConversion |= IME_CMODE_FULLSHAPE;
-            ImmNewConversion |= IME_CMODE_NATIVE;
-            ImmNewConversion &= ~IME_CMODE_KATAKANA;
-            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)ImmNewConversion);
+            uint mode = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
+            mode = (mode | added) & ~removed;
+            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)mode);
+        }
+
+        private void JapaneseIme_full_shape_hiragana_OnClick(object sender, RoutedEventArgs e)
+        {
+            SetConversionMode(IME_CMODE_FULLSHAPE | IME_CMODE_NATIVE, IME_CMODE_KATAKANA);
         }
 
         private void JapaneseIme_full_shape_katakana_OnClick(object sender, RoutedEventArgs e)
         {
-            IntPtr hImeWnd;
-            uint ImmNewConversion;
-
-            if ((hImeWnd = ImmOpenGetWindow()) == (IntPtr)0)
-                return;
-
-            ImmNewConversion = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
-            ImmNewConversion |= IME_CMODE_FULLSHAPE;
-            ImmNewConversion |= IME_CMODE_NATIVE;
-            ImmNewConversion |= IME_CMODE_KATAKANA;
-            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)ImmNewConversion);
+            SetConversionMode(IME_CMODE_FULLSHAPE | IME_CMODE_NATIVE | IME_CMODE_KATAKANA, 0);
         }
 
         private void JapaneseIme_full_shape_alphanumeric_OnClick(object sender, RoutedEventArgs e)
         {
-            IntPtr hImeWnd;
-            uint ImmNewConversion;
-
-            if ((hImeWnd = ImmOpenGetWindow()) == (IntPtr)0)
-                return;
-
-            ImmNewConversion = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
-            ImmNewConversion |= IME_CMODE_FULLSHAPE;
-            ImmNewConversion &= ~IME_CMODE_NATIVE;
-            ImmNewConversion &= ~IME_CMODE_KATAKANA;
-            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)ImmNewConversion);
+            SetConversionMode(IME_CMODE_FULLSHAPE, IME_CMODE_NATIVE | IME_CMODE_KATAKANA);
         }
 
         private void JapaneseIme_kana_OnClick(object sender, RoutedEventArgs e)
         {
-            IntPtr hImeWnd;
-            uint ImmNewConversion;
-
-            if ((hImeWnd = ImmOpenGetWindow()) == (IntPtr)0)
-                return;
-
-            ImmNewConversion = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
-            ImmNewConversion &= ~IME_CMODE_FULLSHAPE;
-            ImmNewConversion |= IME_CMODE_NATIVE;
-            ImmNewConversion |= IME_CMODE_KATAKANA;
-            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)ImmNewConversion);
+            SetConversionMode(IME_CMODE_NATIVE | IME_CMODE_KATAKANA, IME_CMODE_FULLSHAPE);
         }
 
         private void JapaneseIme_alphanumeric_OnClick(object sender, RoutedEventArgs e)
         {
-            IntPtr hImeWnd;
-            uint ImmNewConversion;
-
-            if ((hImeWnd = ImmOpenGetWindow()) == (IntPtr)0)
-                return;
-
-            ImmNewConversion = (uint)SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_GETCONVERSIONMODE, (IntPtr)0);
-            ImmNewConversion &= ~IME_CMODE_FULLSHAPE;
-            ImmNewConversion &= ~IME_CMODE_NATIVE;
-            ImmNewConversion &= ~IME_CMODE_KATAKANA;
-            SendMessage(hImeWnd, WM_IME_CONTROL, (IntPtr)IMC_SETCONVERSIONMODE, (IntPtr)ImmNewConversion);
+            SetConversionMode(0, IME_CMODE_FULLSHAPE | IME_CMODE_NATIVE | IME_CMODE_KATAKANA);
         }
 
         private void JapaneseIme_direct_OnClick(object sender, RoutedEventArgs e)
