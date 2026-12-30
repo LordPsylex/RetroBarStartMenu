@@ -213,6 +213,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Langai</s:String>
+    <s:String x:Key="update_warning_text">Naujinimai gaunami iš pradinės „RetroBar“, o ne iš šios atšakos. Įdiegus naujinimą ši versija bus pakeista ir daug jos funkcijų bus prarasta, pavyzdžiui, meniu Pradėti, antraštės juostos ir pridėtos temos.</s:String>
+    <s:String x:Key="update_warning_question">Ar vis tiek norite įjungti naujinimų tikrinimą?</s:String>
     <s:String x:Key="use_themed_volume">Naudoti garsumo langą su tema</s:String>
     <s:String x:Key="volume_title">Garsumas</s:String>
     <s:String x:Key="volume_mute">_Nutildyti</s:String>

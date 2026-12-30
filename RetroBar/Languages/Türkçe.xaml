@@ -314,6 +314,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Pencereler</s:String>
+    <s:String x:Key="update_warning_text">Güncelleştirmeler bu çatallamadan değil, özgün RetroBar'dan gelir. Birini yüklemek bu sürümün yerini alır ve Başlat menüsü, başlık çubukları ve eklenen temalar gibi birçok özellik kaybolur.</s:String>
+    <s:String x:Key="update_warning_question">Güncelleştirme denetimini yine de açmak istiyor musunuz?</s:String>
     <s:String x:Key="use_themed_volume">Temalı ses penceresi kullan</s:String>
     <s:String x:Key="volume_title">Ses</s:String>
     <s:String x:Key="volume_mute">Se_ssiz</s:String>

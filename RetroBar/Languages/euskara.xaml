@@ -251,6 +251,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Leihoak</s:String>
+    <s:String x:Key="update_warning_text">Eguneratzeak jatorrizko RetroBarretik datoz, ez adar honetatik. Bat instalatzeak bertsio hau ordezkatzen du, eta eginbide asko galduko dira, hala nola Hasi menua, titulu-barrak eta gehitutako gaiak.</s:String>
+    <s:String x:Key="update_warning_question">Hala ere, eguneratzeen egiaztapena aktibatu nahi duzu?</s:String>
     <s:String x:Key="use_themed_volume">Erabili gaidun bolumen-leihoa</s:String>
     <s:String x:Key="volume_title">Bolumena</s:String>
     <s:String x:Key="volume_mute">_Mututu</s:String>

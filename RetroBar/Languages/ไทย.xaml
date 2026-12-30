@@ -254,6 +254,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">หน้าต่าง</s:String>
+    <s:String x:Key="update_warning_text">การอัปเดตมาจาก RetroBar ต้นฉบับ ไม่ใช่จากฟอร์กนี้ การติดตั้งอัปเดตจะแทนที่เวอร์ชันนี้ และคุณลักษณะหลายอย่างจะหายไป เช่น เมนูเริ่ม แถบชื่อเรื่อง และธีมที่เพิ่มเข้ามา</s:String>
+    <s:String x:Key="update_warning_question">ยังต้องการเปิดการตรวจหาการอัปเดตหรือไม่</s:String>
     <s:String x:Key="use_themed_volume">ใช้หน้าต่างระดับเสียงตามธีม</s:String>
     <s:String x:Key="volume_title">ระดับเสียง</s:String>
     <s:String x:Key="volume_mute">ปิดเสียง</s:String>

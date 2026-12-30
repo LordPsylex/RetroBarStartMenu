@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Finestre</s:String>
+    <s:String x:Key="update_warning_text">Gli aggiornamenti provengono dal RetroBar originale, non da questo fork. Installandone uno si sostituisce questa versione e molte delle sue funzioni andranno perse, come il menu Start, le barre del titolo e i temi aggiunti.</s:String>
+    <s:String x:Key="update_warning_question">Vuoi attivare comunque la verifica degli aggiornamenti?</s:String>
     <s:String x:Key="use_themed_volume">Usa una finestra del volume con tema</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Disattiva</s:String>

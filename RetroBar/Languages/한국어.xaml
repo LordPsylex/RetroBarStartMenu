@@ -316,6 +316,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">창</s:String>
+    <s:String x:Key="update_warning_text">업데이트는 이 포크가 아니라 원본 RetroBar에서 제공됩니다. 업데이트를 설치하면 이 버전이 대체되고 시작 메뉴, 제목 표시줄, 추가된 테마 등 많은 기능이 사라집니다.</s:String>
+    <s:String x:Key="update_warning_question">그래도 업데이트 확인을 켜시겠습니까?</s:String>
     <s:String x:Key="use_themed_volume">테마가 적용된 볼륨 창 사용</s:String>
     <s:String x:Key="volume_title">볼륨</s:String>
     <s:String x:Key="volume_mute">음소거(_M)</s:String>

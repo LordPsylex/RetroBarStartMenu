@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Twieqi</s:String>
+    <s:String x:Key="update_warning_text">L-aġġornamenti jiġu mir-RetroBar oriġinali, mhux minn din il-fork. Jekk tinstalla wieħed, dan jieħu post din il-verżjoni u jintilfu ħafna mill-funzjonijiet tagħha, bħall-menu Start, il-bars tat-titlu u t-temi miżjuda.</s:String>
+    <s:String x:Key="update_warning_question">Trid tixgħel il-verifika għal aġġornamenti xorta waħda?</s:String>
     <s:String x:Key="use_themed_volume">Uża tieqa tal-volum bit-tema</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Siekta</s:String>

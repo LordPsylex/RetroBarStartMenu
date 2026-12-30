@@ -315,6 +315,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Cửa sổ</s:String>
+    <s:String x:Key="update_warning_text">Các bản cập nhật đến từ RetroBar gốc, không phải từ bản fork này. Cài đặt một bản cập nhật sẽ thay thế phiên bản này và nhiều tính năng sẽ bị mất, chẳng hạn như menu Start, thanh tiêu đề và các chủ đề được thêm vào.</s:String>
+    <s:String x:Key="update_warning_question">Bạn vẫn muốn bật kiểm tra cập nhật?</s:String>
     <s:String x:Key="use_themed_volume">Dùng cửa sổ âm lượng theo chủ đề</s:String>
     <s:String x:Key="volume_title">Âm lượng</s:String>
     <s:String x:Key="volume_mute">Tắ_t tiếng</s:String>

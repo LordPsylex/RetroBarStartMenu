@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Fönster</s:String>
+    <s:String x:Key="update_warning_text">Uppdateringar kommer från det ursprungliga RetroBar, inte från den här förgreningen. Om du installerar en ersätts den här versionen och många av dess funktioner går förlorade, till exempel Start-menyn, namnlisterna och de tillagda temana.</s:String>
+    <s:String x:Key="update_warning_question">Vill du aktivera sökningen efter uppdateringar ändå?</s:String>
     <s:String x:Key="use_themed_volume">Använd ett volymfönster med tema</s:String>
     <s:String x:Key="volume_title">Volym</s:String>
     <s:String x:Key="volume_mute">_Ljud av</s:String>

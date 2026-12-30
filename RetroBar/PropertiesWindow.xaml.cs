@@ -631,6 +631,21 @@ namespace RetroBar
             }
         }
 
+        private void CheckForUpdates_OnClick(object sender, RoutedEventArgs e)
+        {
+            bool isWanted = cbCheckForUpdates.IsChecked == true;
+
+            if (isWanted && System.Windows.MessageBox.Show(this, $"{FindResource("update_warning_text")}\n\n{FindResource("update_warning_question")}",
+                "RetroBar", MessageBoxButton.YesNo, MessageBoxImage.Warning, MessageBoxResult.No) != MessageBoxResult.Yes)
+            {
+                isWanted = false;
+                // Not by assigning it, because that would replace the binding
+                cbCheckForUpdates.SetCurrentValue(System.Windows.Controls.Primitives.ToggleButton.IsCheckedProperty, false);
+            }
+
+            Settings.Instance.CheckForOriginalUpdates = isWanted;
+        }
+
         private void CboClockAction_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             if (cboClockAction.SelectedItem == null)

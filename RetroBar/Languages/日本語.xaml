@@ -316,6 +316,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">ウィンドウ</s:String>
+    <s:String x:Key="update_warning_text">更新は元の RetroBar のもので、このフォークのものではありません。インストールするとこのバージョンが置き換えられ、スタート メニュー、タイトル バー、追加されたテーマなど、多くの機能が失われます。</s:String>
+    <s:String x:Key="update_warning_question">それでも更新の確認を有効にしますか?</s:String>
     <s:String x:Key="use_themed_volume">テーマに合わせた音量ウィンドウを使う</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">ミュート(_M)</s:String>

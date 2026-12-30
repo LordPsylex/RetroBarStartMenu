@@ -214,6 +214,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Прозорци</s:String>
+    <s:String x:Key="update_warning_text">Актуализациите идват от оригиналния RetroBar, а не от това разклонение. Инсталирането на актуализация заменя тази версия и много от функциите ѝ ще бъдат загубени, например менюто „Старт“, заглавните ленти и добавените теми.</s:String>
+    <s:String x:Key="update_warning_question">Искате ли въпреки това да включите проверката за актуализации?</s:String>
     <s:String x:Key="use_themed_volume">Използване на прозорец за звука с тема</s:String>
     <s:String x:Key="volume_title">Звук</s:String>
     <s:String x:Key="volume_mute">_Без звук</s:String>

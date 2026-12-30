@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Παράθυρα</s:String>
+    <s:String x:Key="update_warning_text">Οι ενημερώσεις προέρχονται από το αρχικό RetroBar και όχι από αυτό το fork. Η εγκατάσταση μιας ενημέρωσης αντικαθιστά αυτήν την έκδοση και πολλές λειτουργίες της θα χαθούν, όπως το μενού Έναρξη, οι γραμμές τίτλου και τα πρόσθετα θέματα.</s:String>
+    <s:String x:Key="update_warning_question">Θέλετε παρ' όλα αυτά να ενεργοποιήσετε τον έλεγχο για ενημερώσεις;</s:String>
     <s:String x:Key="use_themed_volume">Χρήση παραθύρου έντασης ήχου με θέμα</s:String>
     <s:String x:Key="volume_title">Ένταση</s:String>
     <s:String x:Key="volume_mute">_Σίγαση</s:String>

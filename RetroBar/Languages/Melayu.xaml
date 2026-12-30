@@ -213,6 +213,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Tetingkap</s:String>
+    <s:String x:Key="update_warning_text">Kemas kini datang daripada RetroBar asal, bukan daripada fork ini. Memasangnya akan menggantikan versi ini, dan banyak cirinya akan hilang, seperti menu Mula, bar tajuk dan tema tambahan.</s:String>
+    <s:String x:Key="update_warning_question">Hidupkan juga semakan kemas kini?</s:String>
     <s:String x:Key="use_themed_volume">Gunakan tetingkap kelantangan bertema</s:String>
     <s:String x:Key="volume_title">Kelantangan</s:String>
     <s:String x:Key="volume_mute">_Senyap</s:String>

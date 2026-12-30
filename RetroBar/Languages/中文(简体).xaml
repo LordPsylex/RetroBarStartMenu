@@ -329,6 +329,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">窗口</s:String>
+    <s:String x:Key="update_warning_text">更新来自原版 RetroBar，而不是此分支。安装更新会替换此版本，许多功能将会丢失，例如“开始”菜单、标题栏和新增的主题。</s:String>
+    <s:String x:Key="update_warning_question">仍要开启更新检查吗？</s:String>
     <s:String x:Key="use_themed_volume">使用主题化的音量窗口</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">静音(_M)</s:String>

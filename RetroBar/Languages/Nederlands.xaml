@@ -173,6 +173,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Vensters</s:String>
+    <s:String x:Key="update_warning_text">Updates komen van de oorspronkelijke RetroBar en niet van deze fork. Als u er een installeert, wordt deze versie vervangen en gaan veel functies verloren, zoals het menu Start, de titelbalken en de toegevoegde thema's.</s:String>
+    <s:String x:Key="update_warning_question">Wilt u het controleren op updates toch inschakelen?</s:String>
     <s:String x:Key="use_themed_volume">Een volumevenster met thema gebruiken</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Dempen</s:String>

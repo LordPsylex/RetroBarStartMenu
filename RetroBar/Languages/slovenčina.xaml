@@ -247,6 +247,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Okná</s:String>
+    <s:String x:Key="update_warning_text">Aktualizácie pochádzajú z pôvodného programu RetroBar, nie z tejto odnože. Inštaláciou sa nahradí táto verzia a mnohé jej funkcie sa stratia, napríklad ponuka Štart, záhlavia okien a pridané motívy.</s:String>
+    <s:String x:Key="update_warning_question">Chcete napriek tomu zapnúť kontrolu aktualizácií?</s:String>
     <s:String x:Key="use_themed_volume">Použiť okno hlasitosti s motívom</s:String>
     <s:String x:Key="volume_title">Hlasitosť</s:String>
     <s:String x:Key="volume_mute">_Stlmiť</s:String>

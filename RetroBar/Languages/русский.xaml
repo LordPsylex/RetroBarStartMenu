@@ -314,6 +314,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Окна</s:String>
+    <s:String x:Key="update_warning_text">Обновления берутся из оригинального RetroBar, а не из этого форка. Установка обновления заменит эту версию, и многие её функции будут утрачены, например меню «Пуск», заголовки окон и добавленные темы.</s:String>
+    <s:String x:Key="update_warning_question">Всё равно включить проверку обновлений?</s:String>
     <s:String x:Key="use_themed_volume">Использовать окно громкости с темой</s:String>
     <s:String x:Key="volume_title">Громкость</s:String>
     <s:String x:Key="volume_mute">_Выкл.</s:String>

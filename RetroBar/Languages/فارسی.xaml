@@ -226,6 +226,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">پنجره‌ها</s:String>
+    <s:String x:Key="update_warning_text">به‌روزرسانی‌ها از RetroBar اصلی می‌آیند، نه از این فورک. نصب آن‌ها جایگزین این نسخه می‌شود و بسیاری از ویژگی‌های آن از دست می‌رود، مانند منوی شروع، نوارهای عنوان و طرح‌های زمینه افزوده‌شده.</s:String>
+    <s:String x:Key="update_warning_question">با این حال بررسی به‌روزرسانی‌ها روشن شود؟</s:String>
     <s:String x:Key="use_themed_volume">استفاده از پنجره صدا با طرح زمینه</s:String>
     <s:String x:Key="volume_title">حجم صدا</s:String>
     <s:String x:Key="volume_mute">بی‌صدا</s:String>

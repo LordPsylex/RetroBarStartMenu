@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Ventanas</s:String>
+    <s:String x:Key="update_warning_text">Las actualizaciones provienen del RetroBar original, no de esta bifurcación. Si instala una, se reemplazará esta versión y se perderán muchas de sus funciones, como el menú Inicio, las barras de título y los temas añadidos.</s:String>
+    <s:String x:Key="update_warning_question">¿Quiere activar la búsqueda de actualizaciones de todos modos?</s:String>
     <s:String x:Key="use_themed_volume">Usar una ventana de volumen con temas</s:String>
     <s:String x:Key="volume_title">Volumen</s:String>
     <s:String x:Key="volume_mute">_Silencio</s:String>

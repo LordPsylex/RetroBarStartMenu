@@ -328,6 +328,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Prozori</s:String>
+    <s:String x:Key="update_warning_text">Ažuriranja dolaze iz izvornog RetroBara, a ne iz ove inačice (forka). Instaliranje ažuriranja zamjenjuje ovu verziju i mnoge će se značajke izgubiti, kao što su izbornik Start, naslovne trake i dodane teme.</s:String>
+    <s:String x:Key="update_warning_question">Želite li ipak uključiti provjeru ažuriranja?</s:String>
     <s:String x:Key="use_themed_volume">Koristi prozor glasnoće s temom</s:String>
     <s:String x:Key="volume_title">Glasnoća</s:String>
     <s:String x:Key="volume_mute">_Isključi zvuk</s:String>

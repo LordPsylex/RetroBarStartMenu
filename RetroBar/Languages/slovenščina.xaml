@@ -314,6 +314,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Okna</s:String>
+    <s:String x:Key="update_warning_text">Posodobitve prihajajo iz izvirnega programa RetroBar, ne iz te razvejitve. Namestitev posodobitve zamenja to različico in številne funkcije bodo izgubljene, na primer meni Start, naslovne vrstice in dodane teme.</s:String>
+    <s:String x:Key="update_warning_question">Ali želite vseeno vklopiti preverjanje posodobitev?</s:String>
     <s:String x:Key="use_themed_volume">Uporabi okno za glasnost s temo</s:String>
     <s:String x:Key="volume_title">Glasnost</s:String>
     <s:String x:Key="volume_mute">_Izklopi zvok</s:String>

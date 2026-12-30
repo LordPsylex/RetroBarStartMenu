@@ -240,6 +240,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">視窗</s:String>
+    <s:String x:Key="update_warning_text">更新來自原版 RetroBar，而不是此分支。安裝更新會取代此版本，許多功能將會遺失，例如 [開始] 功能表、標題列和新增的佈景主題。</s:String>
+    <s:String x:Key="update_warning_question">仍要開啟更新檢查嗎？</s:String>
     <s:String x:Key="use_themed_volume">使用佈景主題化的音量視窗</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">靜音(_M)</s:String>

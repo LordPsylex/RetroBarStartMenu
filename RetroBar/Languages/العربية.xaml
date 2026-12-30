@@ -318,6 +318,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">النوافذ</s:String>
+    <s:String x:Key="update_warning_text">تأتي التحديثات من RetroBar الأصلي وليس من هذه النسخة المشتقة. يؤدي تثبيت أحدها إلى استبدال هذا الإصدار وفقدان العديد من ميزاته، مثل قائمة ابدأ وأشرطة العناوين والأنساق المضافة.</s:String>
+    <s:String x:Key="update_warning_question">هل تريد تشغيل التحقق من التحديثات على أي حال؟</s:String>
     <s:String x:Key="use_themed_volume">استخدام نافذة مستوى صوت ذات نسق</s:String>
     <s:String x:Key="volume_title">مستوى الصوت</s:String>
     <s:String x:Key="volume_mute">كتم</s:String>

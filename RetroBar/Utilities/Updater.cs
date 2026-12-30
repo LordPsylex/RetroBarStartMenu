@@ -33,7 +33,7 @@ namespace RetroBar.Utilities
 
         private void Settings_PropertyChanged(object sender, PropertyChangedEventArgs e)
         {
-            if (e.PropertyName == nameof(Settings.CheckForUpdates))
+            if (e.PropertyName == nameof(Settings.CheckForOriginalUpdates))
             {
                 SetTimer();
             }
@@ -41,7 +41,7 @@ namespace RetroBar.Utilities
 
         private void SetTimer()
         {
-            if (Settings.Instance.CheckForUpdates)
+            if (Settings.Instance.CheckForOriginalUpdates)
             {
                 if (updateCheck == null)
                 {
@@ -76,7 +76,8 @@ namespace RetroBar.Utilities
 
         public void Dispose()
         {
-            updateCheck?.Stop();
+            updateCheck?.Dispose();
+            httpClient.Dispose();
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
         }
 
@@ -86,7 +87,7 @@ namespace RetroBar.Utilities
             {
                 VersionInfo versionInfo = await httpClient.GetFromJsonAsync<VersionInfo>(_versionUrl);
 
-                if (Version.TryParse(versionInfo.Version, out Version newVersion))
+                if (Version.TryParse(versionInfo?.Version, out Version newVersion))
                 {
                     if (newVersion > _currentVersion)
                     {

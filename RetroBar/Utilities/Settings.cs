@@ -379,11 +379,13 @@ namespace RetroBar.Utilities
             set => SetEnum(ref _clockClickAction, value);
         }
 
-        private bool _checkForUpdates = true;
-        public bool CheckForUpdates
+        // These come from the original RetroBar and would replace this fork, so this is off.
+        // It is not CheckForUpdates like there, because that is on in the settings that people already have.
+        private bool _checkForOriginalUpdates = false;
+        public bool CheckForOriginalUpdates
         {
-            get => _checkForUpdates;
-            set => Set(ref _checkForUpdates, value);
+            get => _checkForOriginalUpdates;
+            set => Set(ref _checkForOriginalUpdates, value);
         }
 
         private bool _showExitMenuItem = true;

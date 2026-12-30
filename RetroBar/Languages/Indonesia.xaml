@@ -213,6 +213,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Jendela</s:String>
+    <s:String x:Key="update_warning_text">Pembaruan berasal dari RetroBar asli, bukan dari fork ini. Memasangnya akan menggantikan versi ini, dan banyak fiturnya akan hilang, seperti menu Start, bilah judul, dan tema tambahan.</s:String>
+    <s:String x:Key="update_warning_question">Tetap aktifkan pemeriksaan pembaruan?</s:String>
     <s:String x:Key="use_themed_volume">Gunakan jendela volume bertema</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Bisukan</s:String>

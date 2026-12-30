@@ -208,6 +208,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">חלונות</s:String>
+    <s:String x:Key="update_warning_text">העדכונים מגיעים מ-RetroBar המקורי ולא מהפיצול הזה. התקנת עדכון תחליף את הגרסה הזו, ותכונות רבות שלה יאבדו, כגון תפריט התחל, שורות הכותרת וערכות הנושא שנוספו.</s:String>
+    <s:String x:Key="update_warning_question">האם להפעיל בכל זאת את בדיקת העדכונים?</s:String>
     <s:String x:Key="use_themed_volume">השתמש בחלון עוצמת קול עם ערכת נושא</s:String>
     <s:String x:Key="volume_title">עוצמת קול</s:String>
     <s:String x:Key="volume_mute">השתק</s:String>

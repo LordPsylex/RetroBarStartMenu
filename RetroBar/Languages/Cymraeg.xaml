@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Ffenestri</s:String>
+    <s:String x:Key="update_warning_text">Daw'r diweddariadau o'r RetroBar gwreiddiol, nid o'r fforc hon. Bydd gosod un yn disodli'r fersiwn hon, a chollir llawer o'i nodweddion, fel y ddewislen Cychwyn, y bariau teitl a'r themâu ychwanegol.</s:String>
+    <s:String x:Key="update_warning_question">Ydych chi am droi'r gwiriad ymlaen beth bynnag?</s:String>
     <s:String x:Key="use_themed_volume">Defnyddio ffenestr sain â thema</s:String>
     <s:String x:Key="volume_title">Sain</s:String>
     <s:String x:Key="volume_mute">_Tewi</s:String>

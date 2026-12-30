@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Gluggar</s:String>
+    <s:String x:Key="update_warning_text">Uppfærslur koma frá upprunalega RetroBar, ekki frá þessari grein. Ef þú setur eina upp kemur hún í stað þessarar útgáfu og margir eiginleikar tapast, svo sem Start-valmyndin, titilstikurnar og viðbættu þemun.</s:String>
+    <s:String x:Key="update_warning_question">Viltu samt kveikja á leit að uppfærslum?</s:String>
     <s:String x:Key="use_themed_volume">Nota hljóðstyrksglugga með þema</s:String>
     <s:String x:Key="volume_title">Hljóðstyrkur</s:String>
     <s:String x:Key="volume_mute">_Þagga</s:String>

@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Vinduer</s:String>
+    <s:String x:Key="update_warning_text">Oppdateringer kommer fra den opprinnelige RetroBar, ikke fra denne forken. Hvis du installerer en, erstattes denne versjonen, og mange av funksjonene går tapt, for eksempel startmenyen, tittellinjene og de ekstra temaene.</s:String>
+    <s:String x:Key="update_warning_question">Vil du slå på oppdateringssjekken likevel?</s:String>
     <s:String x:Key="use_themed_volume">Bruk et volumvindu med tema</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Demp</s:String>

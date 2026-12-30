@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Ferestre</s:String>
+    <s:String x:Key="update_warning_text">Actualizările provin de la RetroBar original, nu de la acest fork. Instalarea uneia înlocuiește această versiune și multe dintre funcțiile ei se vor pierde, cum ar fi meniul Start, barele de titlu și temele adăugate.</s:String>
+    <s:String x:Key="update_warning_question">Doriți totuși să activați verificarea actualizărilor?</s:String>
     <s:String x:Key="use_themed_volume">Utilizează o fereastră de volum cu temă</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Fără sunet</s:String>

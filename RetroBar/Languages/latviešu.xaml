@@ -245,6 +245,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Logi</s:String>
+    <s:String x:Key="update_warning_text">Atjauninājumi nāk no sākotnējā RetroBar, nevis no šī atzara. Instalējot kādu no tiem, šī versija tiks aizstāta un daudzas tās funkcijas zudīs, piemēram, izvēlne Sākt, virsrakstjoslas un pievienotie motīvi.</s:String>
+    <s:String x:Key="update_warning_question">Vai tomēr vēlaties ieslēgt atjauninājumu pārbaudi?</s:String>
     <s:String x:Key="use_themed_volume">Lietot skaļuma logu ar motīvu</s:String>
     <s:String x:Key="volume_title">Skaļums</s:String>
     <s:String x:Key="volume_mute">_Izslēgt skaņu</s:String>

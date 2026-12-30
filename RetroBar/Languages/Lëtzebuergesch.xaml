@@ -252,6 +252,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Fënsteren</s:String>
+    <s:String x:Key="update_warning_text">D'Updates kommen vum originale RetroBar an net vun dësem Fork. Wann Dir een installéiert, gëtt dës Versioun ersat a vill Funktioune ginn verluer, zum Beispill de Startmenü, d'Titelläischten an déi zousätzlech Themen.</s:String>
+    <s:String x:Key="update_warning_question">Wëllt Dir d'Sich no Updates trotzdeem aschalten?</s:String>
     <s:String x:Key="use_themed_volume">Eng Lautstäerktfënster mat Design benotzen</s:String>
     <s:String x:Key="volume_title">Lautstäerkt</s:String>
     <s:String x:Key="volume_mute">_Stomm</s:String>

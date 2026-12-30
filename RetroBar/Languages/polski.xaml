@@ -313,6 +313,8 @@
 
     <!-- Windows and Firefox tabs -->
     <s:String x:Key="windows_tab">Okna</s:String>
+    <s:String x:Key="update_warning_text">Aktualizacje pochodzą z oryginalnego programu RetroBar, a nie z tego forka. Zainstalowanie aktualizacji zastąpi tę wersję, a wiele jej funkcji zostanie utraconych, na przykład menu Start, paski tytułu i dodane motywy.</s:String>
+    <s:String x:Key="update_warning_question">Czy mimo to włączyć sprawdzanie aktualizacji?</s:String>
     <s:String x:Key="use_themed_volume">Użyj okna głośności z motywem</s:String>
     <s:String x:Key="volume_title">Głośność</s:String>
     <s:String x:Key="volume_mute">_Wycisz</s:String>
