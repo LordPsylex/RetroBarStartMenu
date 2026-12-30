@@ -22,6 +22,7 @@ RetroBar
 
 ##Task Bar:
 - XP taskbar notification arrow closes on its own(when clicking elsewhere) instead of staying open until clicked again
+- Volume, Network and Defender icons based on theme
 - Right-click menu is now theme based
 - Properties window is now theme based
 - Can drag notification icons into the hidden box and from it
