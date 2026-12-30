@@ -329,7 +329,7 @@ namespace RetroBar.Controls
                 // If a notification was received before we started listening, it will be here. Show the first one that is not expired.
                 NotificationBalloon firstUnexpiredNotification = TrayIcon.MissedNotifications.FirstOrDefault(balloon => balloon.Received.AddMilliseconds(balloon.Timeout) > DateTime.Now);
 
-                if (firstUnexpiredNotification != null && Host != null && Host.Screen.Primary)
+                if (firstUnexpiredNotification != null && Host != null && ShowsBalloons)
                 {
                     BalloonControl.Show(firstUnexpiredNotification, NotifyIconBorder);
                     TrayIcon.MissedNotifications.Remove(firstUnexpiredNotification);
@@ -351,9 +351,11 @@ namespace RetroBar.Controls
             isLoaded = false;
         }
 
+        private bool ShowsBalloons => Host.Screen.Primary && Settings.Instance.GetDisplay(Host.Screen)?.ShowNotifyIcons != false;
+
         private void TrayIcon_NotificationBalloonShown(object sender, NotificationBalloonEventArgs e)
         {
-            if (Host == null || !Host.Screen.Primary)
+            if (Host == null || !ShowsBalloons)
             {
                 return;
             }

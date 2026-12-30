@@ -216,6 +216,36 @@
     <s:String x:Key="update_warning_text">Pembaruan berasal dari RetroBar asli, bukan dari fork ini. Memasangnya akan menggantikan versi ini, dan banyak fiturnya akan hilang, seperti menu Start, bilah judul, dan tema tambahan.</s:String>
     <s:String x:Key="update_warning_question">Tetap aktifkan pemeriksaan pembaruan?</s:String>
     <s:String x:Key="use_themed_volume">Gunakan jendela volume bertema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Aktifkan dan nonaktifkan sembunyi otomatis dengan Alt+T</s:String>
+    <s:String x:Key="task_grouping">Kelompokkan tombol bilah tugas yang serupa:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Jangan pernah</s:String>
+        <s:String>Saat bilah tugas penuh</s:String>
+        <s:String>Selalu</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimalkan Grup</s:String>
+    <s:String x:Key="close_group">Tutup Grup</s:String>
+    <s:String x:Key="sort_tasks_by_program">Urutkan tombol bilah tugas menurut program</s:String>
+    <s:String x:Key="buttons_tab">Tombol</s:String>
+    <s:String x:Key="quick_launch_heading">Luncur Cepat</s:String>
+    <s:String x:Key="quick_launch_position">Letak:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Di samping tombol Mulai</s:String>
+        <s:String>Di samping area notifikasi</s:String>
+        <s:String>Di baris pada tepi layar</s:String>
+        <s:String>Di baris pada sisi lainnya</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Ikon terbanyak yang ditampilkan:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Semua yang muat</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Isi baris dari kiri ke kanan</s:String>
+    <s:String x:Key="hide_on_display">Sembunyikan di layar ini</s:String>
+    <s:String x:Key="displays_open">Pengaturan berbeda untuk setiap layar...</s:String>
+    <s:String x:Key="displays_display">Layar:</s:String>
+    <s:String x:Key="displays_primary">(utama)</s:String>
+    <s:String x:Key="displays_start_button">Tampilkan tombol Mulai</s:String>
+    <s:String x:Key="displays_notify_icons">Tampilkan ikon area notifikasi</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Tampilkan lagi ikon Luncur Cepat yang tersembunyi</s:String>
+    <s:String x:Key="displays_reset">Sama seperti layar lainnya</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Bisukan</s:String>
     <s:String x:Key="use_themed_tray_menus">Gunakan menu bertema untuk volume, jaringan, dan keamanan</s:String>

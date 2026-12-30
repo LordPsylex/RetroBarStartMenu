@@ -317,6 +317,36 @@
     <s:String x:Key="update_warning_text">Абнаўленні паходзяць з арыгінальнага RetroBar, а не з гэтага форка. Усталяванне абнаўлення заменіць гэту версію, і многія яе функцыі будуць страчаны, напрыклад меню «Пуск», загалоўкі акон і дададзеныя тэмы.</s:String>
     <s:String x:Key="update_warning_question">Усё роўна ўключыць праверку абнаўленняў?</s:String>
     <s:String x:Key="use_themed_volume">Выкарыстоўваць акно гучнасці з тэмай</s:String>
+    <s:String x:Key="auto_hide_hotkey">Уключаць і выключаць аўтаматычнае хаванне клавішамі Alt+T</s:String>
+    <s:String x:Key="task_grouping">Групаваць падобныя кнопкі панэлі задач:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Ніколі</s:String>
+        <s:String>Калі панэль задач запоўнена</s:String>
+        <s:String>Заўсёды</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Згарнуць групу</s:String>
+    <s:String x:Key="close_group">Закрыць групу</s:String>
+    <s:String x:Key="sort_tasks_by_program">Сартаваць кнопкі панэлі задач па праграмах</s:String>
+    <s:String x:Key="buttons_tab">Кнопкі</s:String>
+    <s:String x:Key="quick_launch_heading">Хуткі запуск</s:String>
+    <s:String x:Key="quick_launch_position">Месца:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Побач з кнопкай «Пуск»</s:String>
+        <s:String>Побач з вобласцю апавяшчэнняў</s:String>
+        <s:String>У радку каля краю экрана</s:String>
+        <s:String>У радку з іншага боку</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Найбольшая колькасць значкоў:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Усе, што змяшчаюцца</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Запаўняць радкі злева направа</s:String>
+    <s:String x:Key="hide_on_display">Схаваць на гэтым экране</s:String>
+    <s:String x:Key="displays_open">Розныя налады для кожнага экрана...</s:String>
+    <s:String x:Key="displays_display">Экран:</s:String>
+    <s:String x:Key="displays_primary">(асноўны)</s:String>
+    <s:String x:Key="displays_start_button">Паказваць кнопку «Пуск»</s:String>
+    <s:String x:Key="displays_notify_icons">Паказваць значкі вобласці апавяшчэнняў</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Зноў паказаць схаваныя значкі хуткага запуску</s:String>
+    <s:String x:Key="displays_reset">Гэтак жа, як на іншых экранах</s:String>
     <s:String x:Key="volume_title">Гучнасць</s:String>
     <s:String x:Key="volume_mute">_Без гуку</s:String>
     <s:String x:Key="use_themed_tray_menus">Выкарыстоўваць меню з тэмай для гучнасці, сеткі і бяспекі</s:String>

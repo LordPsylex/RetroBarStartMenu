@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Gli aggiornamenti provengono dal RetroBar originale, non da questo fork. Installandone uno si sostituisce questa versione e molte delle sue funzioni andranno perse, come il menu Start, le barre del titolo e i temi aggiunti.</s:String>
     <s:String x:Key="update_warning_question">Vuoi attivare comunque la verifica degli aggiornamenti?</s:String>
     <s:String x:Key="use_themed_volume">Usa una finestra del volume con tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Attiva e disattiva Nascondi automaticamente con Alt+T</s:String>
+    <s:String x:Key="task_grouping">Raggruppa pulsanti simili della barra delle applicazioni:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Mai</s:String>
+        <s:String>Quando la barra delle applicazioni è piena</s:String>
+        <s:String>Sempre</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Riduci gruppo a icona</s:String>
+    <s:String x:Key="close_group">Chiudi gruppo</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ordina i pulsanti della barra delle applicazioni per programma</s:String>
+    <s:String x:Key="buttons_tab">Pulsanti</s:String>
+    <s:String x:Key="quick_launch_heading">Avvio veloce</s:String>
+    <s:String x:Key="quick_launch_position">Posizione:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Accanto al pulsante Start</s:String>
+        <s:String>Accanto all'area di notifica</s:String>
+        <s:String>In una riga sul bordo dello schermo</s:String>
+        <s:String>In una riga sull'altro lato</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Numero massimo di icone:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Tutte quelle che ci stanno</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Riempi le righe da sinistra a destra</s:String>
+    <s:String x:Key="hide_on_display">Nascondi su questo schermo</s:String>
+    <s:String x:Key="displays_open">Impostazioni diverse per ogni schermo...</s:String>
+    <s:String x:Key="displays_display">Schermo:</s:String>
+    <s:String x:Key="displays_primary">(principale)</s:String>
+    <s:String x:Key="displays_start_button">Mostra il pulsante Start</s:String>
+    <s:String x:Key="displays_notify_icons">Mostra le icone dell'area di notifica</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Mostra di nuovo le icone nascoste di Avvio veloce</s:String>
+    <s:String x:Key="displays_reset">Come gli altri schermi</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Disattiva</s:String>
     <s:String x:Key="use_themed_tray_menus">Usa menu con tema per volume, rete e sicurezza</s:String>

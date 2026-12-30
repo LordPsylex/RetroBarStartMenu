@@ -3,6 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:RetroBar.Controls"
              xmlns:converters="clr-namespace:RetroBar.Converters"
+             xmlns:utilities="clr-namespace:RetroBar.Utilities"
              xmlns:dd="urn:gong-wpf-dragdrop"
              IsVisibleChanged="UserControl_IsVisibleChanged"
              Loaded="UserControl_Loaded"
@@ -22,6 +23,26 @@
                          RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
             </DockPanel.Dock>
         </Thumb>
+        <!-- Opens a menu with the icons that do not fit -->
+        <Button x:Name="OverflowButton"
+                Focusable="False"
+                Padding="0"
+                Style="{DynamicResource ToolbarButton}"
+                Visibility="Collapsed"
+                Click="OverflowButton_OnClick">
+            <DockPanel.Dock>
+                <Binding Converter="{StaticResource dockOrientationConverter}"
+                         ConverterParameter="trailing"
+                         Path="Orientation"
+                         RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
+            </DockPanel.Dock>
+            <Path Margin="1,4"
+                  HorizontalAlignment="Center"
+                  VerticalAlignment="Center"
+                  Data="M0,0 L3,3 L0,6 M4,0 L7,3 L4,6"
+                  Stroke="{DynamicResource ClockForeground}"
+                  StrokeThickness="1.5" />
+        </Button>
         <ItemsControl x:Name="ToolbarItems"
                       Focusable="False"
                       Style="{DynamicResource ToolbarItems}"
@@ -31,16 +52,32 @@
                       dd:DragDrop.DragDropContext="Toolbar">
             <ItemsControl.ItemsPanel>
                 <ItemsPanelTemplate>
-                    <WrapPanel Background="Transparent">
-                        <WrapPanel.Orientation>
-                            <MultiBinding Converter="{StaticResource iconsOrientation}">
-                                <Binding Path="Orientation"
-                                         RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
-                                <Binding Path="Rows"
-                                         RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
-                            </MultiBinding>
-                        </WrapPanel.Orientation>
-                    </WrapPanel>
+                    <local:QuickLaunchPanel Background="Transparent"
+                                            Loaded="Panel_OnLoaded"
+                                            Rows="{Binding Path=Rows, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=local:Toolbar}}"
+                                            Limit="{Binding Source={x:Static utilities:Settings.Instance}, Path=QuickLaunchLimit}">
+                        <local:QuickLaunchPanel.Style>
+                            <Style TargetType="local:QuickLaunchPanel">
+                                <Setter Property="Orientation">
+                                    <Setter.Value>
+                                        <MultiBinding Converter="{StaticResource iconsOrientation}">
+                                            <Binding Path="Orientation"
+                                                     RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
+                                            <Binding Path="Rows"
+                                                     RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=local:Toolbar}" />
+                                        </MultiBinding>
+                                    </Setter.Value>
+                                </Setter>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding Source={x:Static utilities:Settings.Instance}, Path=QuickLaunchFillsRows}"
+                                                 Value="True">
+                                        <Setter Property="Orientation"
+                                                Value="Horizontal" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </local:QuickLaunchPanel.Style>
+                    </local:QuickLaunchPanel>
                 </ItemsPanelTemplate>
             </ItemsControl.ItemsPanel>
             <ItemsControl.ItemTemplate>

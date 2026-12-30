@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Οι ενημερώσεις προέρχονται από το αρχικό RetroBar και όχι από αυτό το fork. Η εγκατάσταση μιας ενημέρωσης αντικαθιστά αυτήν την έκδοση και πολλές λειτουργίες της θα χαθούν, όπως το μενού Έναρξη, οι γραμμές τίτλου και τα πρόσθετα θέματα.</s:String>
     <s:String x:Key="update_warning_question">Θέλετε παρ' όλα αυτά να ενεργοποιήσετε τον έλεγχο για ενημερώσεις;</s:String>
     <s:String x:Key="use_themed_volume">Χρήση παραθύρου έντασης ήχου με θέμα</s:String>
+    <s:String x:Key="auto_hide_hotkey">Ενεργοποίηση και απενεργοποίηση της αυτόματης απόκρυψης με Alt+T</s:String>
+    <s:String x:Key="task_grouping">Ομαδοποίηση παρόμοιων κουμπιών της γραμμής εργασιών:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Ποτέ</s:String>
+        <s:String>Όταν η γραμμή εργασιών είναι γεμάτη</s:String>
+        <s:String>Πάντα</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Ελαχιστοποίηση ομάδας</s:String>
+    <s:String x:Key="close_group">Κλείσιμο ομάδας</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ταξινόμηση κουμπιών της γραμμής εργασιών ανά πρόγραμμα</s:String>
+    <s:String x:Key="buttons_tab">Κουμπιά</s:String>
+    <s:String x:Key="quick_launch_heading">Γρήγορη εκκίνηση</s:String>
+    <s:String x:Key="quick_launch_position">Θέση:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Δίπλα στο κουμπί Έναρξη</s:String>
+        <s:String>Δίπλα στην περιοχή ειδοποιήσεων</s:String>
+        <s:String>Σε μια σειρά στην άκρη της οθόνης</s:String>
+        <s:String>Σε μια σειρά στην άλλη πλευρά</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Μέγιστος αριθμός εικονιδίων:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Όλα όσα χωράνε</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Γέμισμα σειρών από αριστερά προς τα δεξιά</s:String>
+    <s:String x:Key="hide_on_display">Απόκρυψη σε αυτήν την οθόνη</s:String>
+    <s:String x:Key="displays_open">Διαφορετικές ρυθμίσεις για κάθε οθόνη...</s:String>
+    <s:String x:Key="displays_display">Οθόνη:</s:String>
+    <s:String x:Key="displays_primary">(κύρια)</s:String>
+    <s:String x:Key="displays_start_button">Εμφάνιση του κουμπιού Έναρξη</s:String>
+    <s:String x:Key="displays_notify_icons">Εμφάνιση των εικονιδίων της περιοχής ειδοποιήσεων</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Εμφάνιση ξανά των κρυφών εικονιδίων Γρήγορης εκκίνησης</s:String>
+    <s:String x:Key="displays_reset">Ίδιες με τις άλλες οθόνες</s:String>
     <s:String x:Key="volume_title">Ένταση</s:String>
     <s:String x:Key="volume_mute">_Σίγαση</s:String>
     <s:String x:Key="use_themed_tray_menus">Χρήση μενού με θέμα για ένταση, δίκτυο και ασφάλεια</s:String>

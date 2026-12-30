@@ -32,6 +32,7 @@ namespace RetroBar.Utilities
 
         public const int MaxStartMenuPinnedLimit = 50;
         public const int MaxStartMenuRecentLimit = 30;
+        public const int MaxQuickLaunchLimit = 30;
 
         private bool _migrationPerformed = false;
         public bool MigrationPerformed { get => _migrationPerformed; }
@@ -334,6 +335,69 @@ namespace RetroBar.Utilities
         {
             get => _autoHideHotkey;
             set => Set(ref _autoHideHotkey, value);
+        }
+
+        private QuickLaunchPositionOption _quickLaunchPosition = QuickLaunchPositionOption.Start;
+        public QuickLaunchPositionOption QuickLaunchPosition
+        {
+            get => _quickLaunchPosition;
+            set => SetEnum(ref _quickLaunchPosition, value);
+        }
+
+        // The most icons to show, or 0 for all that fit. A menu has the others.
+        private int _quickLaunchLimit = 0;
+        public int QuickLaunchLimit
+        {
+            get => _quickLaunchLimit;
+            set => Set(ref _quickLaunchLimit, Math.Clamp(value, 0, MaxQuickLaunchLimit));
+        }
+
+        // With several rows, instead of column by column
+        private bool _quickLaunchFillsRows = false;
+        public bool QuickLaunchFillsRows
+        {
+            get => _quickLaunchFillsRows;
+            set => Set(ref _quickLaunchFillsRows, value);
+        }
+
+        // Only for displays that have something different
+        private List<DisplaySettings> _displays = [];
+        public List<DisplaySettings> Displays
+        {
+            get => _displays;
+            set => Set(ref _displays, value ?? []);
+        }
+
+        /// <summary>
+        /// Gets what a display has different, or null if there is nothing.
+        /// </summary>
+        public DisplaySettings GetDisplay(AppBarScreen screen)
+        {
+            return ShowMultiMon && screen != null ? GetDisplay(MonitorIdentifier.GetMonitorId(screen.DeviceName)) : null;
+        }
+
+        public DisplaySettings GetDisplay(string monitor)
+        {
+            return _displays.Find(display => display.Monitor == monitor);
+        }
+
+        /// <summary>
+        /// Changes what a display has different.
+        /// </summary>
+        public void ChangeDisplay(string monitor, Action<DisplaySettings> change)
+        {
+            DisplaySettings display = GetDisplay(monitor)?.Clone() ?? new DisplaySettings { Monitor = monitor };
+            change(display);
+            // A new list, because that is how everything else finds out
+            Displays = [.. _displays.FindAll(other => other.Monitor != monitor), display];
+        }
+
+        /// <summary>
+        /// Makes a display the same as the others again.
+        /// </summary>
+        public void ResetDisplay(string monitor)
+        {
+            Displays = _displays.FindAll(other => other.Monitor != monitor);
         }
 
         private TaskGroupingOption _taskGrouping = TaskGroupingOption.Never;
@@ -701,6 +765,15 @@ namespace RetroBar.Utilities
     {
         DoNothing,
         ShowHideWindow
+    }
+
+    public enum QuickLaunchPositionOption
+    {
+        Start,
+        End,
+        // A row of its own, or a column if the taskbar is on the left or right
+        RowAtEdge,
+        RowAtCenter
     }
 
     public enum TaskGroupingOption

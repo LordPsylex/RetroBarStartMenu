@@ -250,6 +250,36 @@
     <s:String x:Key="update_warning_text">Aktualizácie pochádzajú z pôvodného programu RetroBar, nie z tejto odnože. Inštaláciou sa nahradí táto verzia a mnohé jej funkcie sa stratia, napríklad ponuka Štart, záhlavia okien a pridané motívy.</s:String>
     <s:String x:Key="update_warning_question">Chcete napriek tomu zapnúť kontrolu aktualizácií?</s:String>
     <s:String x:Key="use_themed_volume">Použiť okno hlasitosti s motívom</s:String>
+    <s:String x:Key="auto_hide_hotkey">Zapínať a vypínať automatické skrývanie klávesmi Alt+T</s:String>
+    <s:String x:Key="task_grouping">Zoskupiť podobné tlačidlá na paneli úloh:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nikdy</s:String>
+        <s:String>Keď je panel úloh plný</s:String>
+        <s:String>Vždy</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimalizovať skupinu</s:String>
+    <s:String x:Key="close_group">Zavrieť skupinu</s:String>
+    <s:String x:Key="sort_tasks_by_program">Zoradiť tlačidlá na paneli úloh podľa programu</s:String>
+    <s:String x:Key="buttons_tab">Tlačidlá</s:String>
+    <s:String x:Key="quick_launch_heading">Rýchle spustenie</s:String>
+    <s:String x:Key="quick_launch_position">Miesto:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Vedľa tlačidla Štart</s:String>
+        <s:String>Vedľa oblasti oznámení</s:String>
+        <s:String>V riadku pri okraji obrazovky</s:String>
+        <s:String>V riadku na druhej strane</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Najviac zobrazených ikon:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Všetky, ktoré sa zmestia</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Vypĺňať riadky zľava doprava</s:String>
+    <s:String x:Key="hide_on_display">Skryť na tejto obrazovke</s:String>
+    <s:String x:Key="displays_open">Rôzne nastavenia pre každú obrazovku...</s:String>
+    <s:String x:Key="displays_display">Obrazovka:</s:String>
+    <s:String x:Key="displays_primary">(hlavná)</s:String>
+    <s:String x:Key="displays_start_button">Zobraziť tlačidlo Štart</s:String>
+    <s:String x:Key="displays_notify_icons">Zobraziť ikony v oblasti oznámení</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Znova zobraziť skryté ikony Rýchleho spustenia</s:String>
+    <s:String x:Key="displays_reset">Rovnako ako ostatné obrazovky</s:String>
     <s:String x:Key="volume_title">Hlasitosť</s:String>
     <s:String x:Key="volume_mute">_Stlmiť</s:String>
     <s:String x:Key="use_themed_tray_menus">Použiť ponuky s motívom pre hlasitosť, sieť a zabezpečenie</s:String>

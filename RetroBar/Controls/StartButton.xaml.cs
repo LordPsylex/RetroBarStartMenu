@@ -93,7 +93,7 @@ namespace RetroBar.Controls
             {
                 StartMenuMonitor.ShowThemedStartMenu(Host);
             }
-            else if (Host != null && StartMenuMonitor != null && Settings.Instance.ShowMultiMon && Settings.Instance.ShowStartButtonMultiMon)
+            else if (Host != null && StartMenuMonitor != null && Settings.Instance.ShowMultiMon && (Settings.Instance.ShowStartButtonMultiMon || !Host.Screen.Primary))
             {
                 StartMenuMonitor.ShowStartMenu(Host.Handle);
             }

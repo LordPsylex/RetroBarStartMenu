@@ -331,6 +331,36 @@
     <s:String x:Key="update_warning_text">Ažuriranja dolaze iz izvornog RetroBara, a ne iz ove inačice (forka). Instaliranje ažuriranja zamjenjuje ovu verziju i mnoge će se značajke izgubiti, kao što su izbornik Start, naslovne trake i dodane teme.</s:String>
     <s:String x:Key="update_warning_question">Želite li ipak uključiti provjeru ažuriranja?</s:String>
     <s:String x:Key="use_themed_volume">Koristi prozor glasnoće s temom</s:String>
+    <s:String x:Key="auto_hide_hotkey">Uključi i isključi automatsko skrivanje tipkama Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupiraj slične gumbe na programskoj traci:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nikad</s:String>
+        <s:String>Kad je programska traka puna</s:String>
+        <s:String>Uvijek</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimiziraj grupu</s:String>
+    <s:String x:Key="close_group">Zatvori grupu</s:String>
+    <s:String x:Key="sort_tasks_by_program">Poredaj gumbe na programskoj traci prema programu</s:String>
+    <s:String x:Key="buttons_tab">Gumbi</s:String>
+    <s:String x:Key="quick_launch_heading">Brzo pokretanje</s:String>
+    <s:String x:Key="quick_launch_position">Mjesto:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Pokraj gumba Start</s:String>
+        <s:String>Pokraj područja obavijesti</s:String>
+        <s:String>U retku uz rub zaslona</s:String>
+        <s:String>U retku na drugoj strani</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Najviše prikazanih ikona:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Sve koje stanu</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Popuni retke slijeva nadesno</s:String>
+    <s:String x:Key="hide_on_display">Sakrij na ovom zaslonu</s:String>
+    <s:String x:Key="displays_open">Različite postavke za svaki zaslon...</s:String>
+    <s:String x:Key="displays_display">Zaslon:</s:String>
+    <s:String x:Key="displays_primary">(glavni)</s:String>
+    <s:String x:Key="displays_start_button">Prikaži gumb Start</s:String>
+    <s:String x:Key="displays_notify_icons">Prikaži ikone područja obavijesti</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Ponovno prikaži skrivene ikone Brzog pokretanja</s:String>
+    <s:String x:Key="displays_reset">Isto kao drugi zasloni</s:String>
     <s:String x:Key="volume_title">Glasnoća</s:String>
     <s:String x:Key="volume_mute">_Isključi zvuk</s:String>
     <s:String x:Key="use_themed_tray_menus">Koristi izbornike s temom za glasnoću, mrežu i sigurnost</s:String>

@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Aktualizacje pochodzą z oryginalnego programu RetroBar, a nie z tego forka. Zainstalowanie aktualizacji zastąpi tę wersję, a wiele jej funkcji zostanie utraconych, na przykład menu Start, paski tytułu i dodane motywy.</s:String>
     <s:String x:Key="update_warning_question">Czy mimo to włączyć sprawdzanie aktualizacji?</s:String>
     <s:String x:Key="use_themed_volume">Użyj okna głośności z motywem</s:String>
+    <s:String x:Key="auto_hide_hotkey">Włączaj i wyłączaj autoukrywanie klawiszami Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupuj podobne przyciski paska zadań:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nigdy</s:String>
+        <s:String>Gdy pasek zadań jest pełny</s:String>
+        <s:String>Zawsze</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimalizuj grupę</s:String>
+    <s:String x:Key="close_group">Zamknij grupę</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sortuj przyciski paska zadań według programu</s:String>
+    <s:String x:Key="buttons_tab">Przyciski</s:String>
+    <s:String x:Key="quick_launch_heading">Szybkie uruchamianie</s:String>
+    <s:String x:Key="quick_launch_position">Miejsce:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Obok przycisku Start</s:String>
+        <s:String>Obok obszaru powiadomień</s:String>
+        <s:String>W wierszu przy krawędzi ekranu</s:String>
+        <s:String>W wierszu po drugiej stronie</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Najwięcej wyświetlanych ikon:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Wszystkie, które się zmieszczą</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Wypełniaj wiersze od lewej do prawej</s:String>
+    <s:String x:Key="hide_on_display">Ukryj na tym ekranie</s:String>
+    <s:String x:Key="displays_open">Inne ustawienia dla każdego ekranu...</s:String>
+    <s:String x:Key="displays_display">Ekran:</s:String>
+    <s:String x:Key="displays_primary">(główny)</s:String>
+    <s:String x:Key="displays_start_button">Pokaż przycisk Start</s:String>
+    <s:String x:Key="displays_notify_icons">Pokaż ikony obszaru powiadomień</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Pokaż ponownie ukryte ikony szybkiego uruchamiania</s:String>
+    <s:String x:Key="displays_reset">Tak samo jak na innych ekranach</s:String>
     <s:String x:Key="volume_title">Głośność</s:String>
     <s:String x:Key="volume_mute">_Wycisz</s:String>
     <s:String x:Key="use_themed_tray_menus">Użyj menu z motywem dla głośności, sieci i zabezpieczeń</s:String>

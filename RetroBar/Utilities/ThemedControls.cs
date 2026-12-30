@@ -1,9 +1,11 @@
+using ManagedShell.AppBar;
 using ManagedShell.Interop;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
 using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Interop;
@@ -67,6 +69,44 @@ namespace RetroBar.Utilities
                 Converter = (IValueConverter)Application.Current.FindResource("menuTextRenderingModeConverter")
             });
             return menu;
+        }
+
+        /// <summary>
+        /// Opens a menu next to something on the taskbar.
+        /// </summary>
+        public static void OpenMenu(ContextMenu menu, FrameworkElement target, Taskbar taskbar)
+        {
+            menu.PlacementTarget = target;
+            menu.Placement = Settings.Instance.Edge switch
+            {
+                AppBarEdge.Left => PlacementMode.Right,
+                AppBarEdge.Right => PlacementMode.Left,
+                AppBarEdge.Top => PlacementMode.Bottom,
+                _ => PlacementMode.Top
+            };
+
+            if (taskbar != null)
+            {
+                // Keeps the taskbar from hiding
+                taskbar.AddOpenMenu();
+                menu.Closed += (sender, e) => taskbar.RemoveOpenMenu();
+            }
+
+            menu.IsOpen = true;
+        }
+
+        /// <summary>
+        /// Creates a menu item with a small icon.
+        /// </summary>
+        /// <param name="source">What has the text and icon.</param>
+        public static MenuItem CreateMenuItem(object source, string textPath, string iconPath)
+        {
+            Image icon = new Image { Width = 16, Height = 16 };
+            icon.SetBinding(Image.SourceProperty, new Binding(iconPath) { Source = source, Mode = BindingMode.OneWay });
+            // Not the text itself, because an underscore in it would be taken for an access key
+            TextBlock text = new TextBlock { MaxWidth = 300, TextTrimming = TextTrimming.CharacterEllipsis };
+            text.SetBinding(TextBlock.TextProperty, new Binding(textPath) { Source = source, Mode = BindingMode.OneWay });
+            return new MenuItem { Header = text, Icon = icon };
         }
 
         /// <summary>

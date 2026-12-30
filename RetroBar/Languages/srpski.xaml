@@ -331,6 +331,36 @@
     <s:String x:Key="update_warning_text">Ažuriranja dolaze od originalnog RetroBara, a ne od ovog forka. Instaliranje ažuriranja zamenjuje ovu verziju i mnoge njene funkcije će biti izgubljene, kao što su Start meni, naslovne trake i dodate teme.</s:String>
     <s:String x:Key="update_warning_question">Želite li ipak da uključite proveru ažuriranja?</s:String>
     <s:String x:Key="use_themed_volume">Koristi prozor za jačinu zvuka sa temom</s:String>
+    <s:String x:Key="auto_hide_hotkey">Uključi i isključi automatsko skrivanje pomoću Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupiši slične dugmiće na traci zadataka:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nikad</s:String>
+        <s:String>Kad je traka zadataka puna</s:String>
+        <s:String>Uvek</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Umanji grupu</s:String>
+    <s:String x:Key="close_group">Zatvori grupu</s:String>
+    <s:String x:Key="sort_tasks_by_program">Poređaj dugmiće na traci zadataka po programu</s:String>
+    <s:String x:Key="buttons_tab">Dugmad</s:String>
+    <s:String x:Key="quick_launch_heading">Brzo pokretanje</s:String>
+    <s:String x:Key="quick_launch_position">Mesto:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Pored dugmeta Start</s:String>
+        <s:String>Pored oblasti za obaveštenja</s:String>
+        <s:String>U redu uz ivicu ekrana</s:String>
+        <s:String>U redu na drugoj strani</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Najviše prikazanih ikona:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Sve koje stanu</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Popuni redove sleva nadesno</s:String>
+    <s:String x:Key="hide_on_display">Sakrij na ovom ekranu</s:String>
+    <s:String x:Key="displays_open">Različita podešavanja za svaki ekran...</s:String>
+    <s:String x:Key="displays_display">Ekran:</s:String>
+    <s:String x:Key="displays_primary">(glavni)</s:String>
+    <s:String x:Key="displays_start_button">Prikaži dugme Start</s:String>
+    <s:String x:Key="displays_notify_icons">Prikaži ikone oblasti za obaveštenja</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Ponovo prikaži skrivene ikone Brzog pokretanja</s:String>
+    <s:String x:Key="displays_reset">Isto kao drugi ekrani</s:String>
     <s:String x:Key="volume_title">Jačina zvuka</s:String>
     <s:String x:Key="volume_mute">_Isključi zvuk</s:String>
     <s:String x:Key="use_themed_tray_menus">Koristi menije sa temom za jačinu zvuka, mrežu i bezbednost</s:String>

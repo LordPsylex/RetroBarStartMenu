@@ -318,6 +318,36 @@
     <s:String x:Key="update_warning_text">Các bản cập nhật đến từ RetroBar gốc, không phải từ bản fork này. Cài đặt một bản cập nhật sẽ thay thế phiên bản này và nhiều tính năng sẽ bị mất, chẳng hạn như menu Start, thanh tiêu đề và các chủ đề được thêm vào.</s:String>
     <s:String x:Key="update_warning_question">Bạn vẫn muốn bật kiểm tra cập nhật?</s:String>
     <s:String x:Key="use_themed_volume">Dùng cửa sổ âm lượng theo chủ đề</s:String>
+    <s:String x:Key="auto_hide_hotkey">Bật và tắt tự động ẩn bằng Alt+T</s:String>
+    <s:String x:Key="task_grouping">Nhóm các nút tương tự trên thanh tác vụ:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Không bao giờ</s:String>
+        <s:String>Khi thanh tác vụ đầy</s:String>
+        <s:String>Luôn luôn</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Thu nhỏ nhóm</s:String>
+    <s:String x:Key="close_group">Đóng nhóm</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sắp xếp các nút trên thanh tác vụ theo chương trình</s:String>
+    <s:String x:Key="buttons_tab">Nút</s:String>
+    <s:String x:Key="quick_launch_heading">Khởi động nhanh</s:String>
+    <s:String x:Key="quick_launch_position">Vị trí:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Cạnh nút Bắt đầu</s:String>
+        <s:String>Cạnh khu vực thông báo</s:String>
+        <s:String>Trên một hàng ở cạnh màn hình</s:String>
+        <s:String>Trên một hàng ở phía bên kia</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Số biểu tượng tối đa:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Tất cả nếu đủ chỗ</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Lấp đầy hàng từ trái sang phải</s:String>
+    <s:String x:Key="hide_on_display">Ẩn trên màn hình này</s:String>
+    <s:String x:Key="displays_open">Cài đặt khác nhau cho từng màn hình...</s:String>
+    <s:String x:Key="displays_display">Màn hình:</s:String>
+    <s:String x:Key="displays_primary">(chính)</s:String>
+    <s:String x:Key="displays_start_button">Hiện nút Bắt đầu</s:String>
+    <s:String x:Key="displays_notify_icons">Hiện biểu tượng khu vực thông báo</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Hiện lại các biểu tượng Khởi động nhanh đã ẩn</s:String>
+    <s:String x:Key="displays_reset">Giống các màn hình khác</s:String>
     <s:String x:Key="volume_title">Âm lượng</s:String>
     <s:String x:Key="volume_mute">Tắ_t tiếng</s:String>
     <s:String x:Key="use_themed_tray_menus">Dùng menu theo chủ đề cho âm lượng, mạng và bảo mật</s:String>

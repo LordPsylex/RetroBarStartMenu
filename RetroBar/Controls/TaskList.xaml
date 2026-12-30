@@ -15,7 +15,8 @@
         </ResourceDictionary>
     </UserControl.Resources>
     <DockPanel>
-        <Thumb Style="{DynamicResource ToolbarThumb}">
+        <Thumb Style="{DynamicResource ToolbarThumb}"
+               DragDelta="Thumb_OnDragDelta">
             <DockPanel.Dock>
                 <Binding Converter="{StaticResource dockOrientationConverter}"
                              ConverterParameter="leading"

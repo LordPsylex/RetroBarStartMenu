@@ -330,6 +330,36 @@
     <s:String x:Key="update_warning_text">Updates kommen vom ursprünglichen RetroBar und nicht von diesem Fork. Wenn Sie eines installieren, wird diese Version ersetzt, und viele ihrer Funktionen gehen verloren, zum Beispiel das Startmenü, die Titelleisten und die zusätzlichen Themen.</s:String>
     <s:String x:Key="update_warning_question">Möchten Sie die Suche nach Updates trotzdem einschalten?</s:String>
     <s:String x:Key="use_themed_volume">Lautstärkefenster im Design von RetroBar verwenden</s:String>
+    <s:String x:Key="auto_hide_hotkey">Automatisches Ausblenden mit Alt+T ein- und ausschalten</s:String>
+    <s:String x:Key="task_grouping">Ähnliche Taskleistenschaltflächen gruppieren:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nie</s:String>
+        <s:String>Wenn die Taskleiste voll ist</s:String>
+        <s:String>Immer</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Gruppe minimieren</s:String>
+    <s:String x:Key="close_group">Gruppe schließen</s:String>
+    <s:String x:Key="sort_tasks_by_program">Taskleistenschaltflächen nach Programm sortieren</s:String>
+    <s:String x:Key="buttons_tab">Schaltflächen</s:String>
+    <s:String x:Key="quick_launch_heading">Schnellstartleiste</s:String>
+    <s:String x:Key="quick_launch_position">Position:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Neben der Startschaltfläche</s:String>
+        <s:String>Neben dem Infobereich</s:String>
+        <s:String>In einer Reihe am Bildschirmrand</s:String>
+        <s:String>In einer Reihe auf der anderen Seite</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Höchstens angezeigte Symbole:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Alle, die passen</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Reihen von links nach rechts füllen</s:String>
+    <s:String x:Key="hide_on_display">Auf diesem Bildschirm ausblenden</s:String>
+    <s:String x:Key="displays_open">Andere Einstellungen für jeden Bildschirm...</s:String>
+    <s:String x:Key="displays_display">Bildschirm:</s:String>
+    <s:String x:Key="displays_primary">(Hauptbildschirm)</s:String>
+    <s:String x:Key="displays_start_button">Startschaltfläche anzeigen</s:String>
+    <s:String x:Key="displays_notify_icons">Symbole im Infobereich anzeigen</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Ausgeblendete Schnellstartsymbole wieder anzeigen</s:String>
+    <s:String x:Key="displays_reset">Wie die anderen Bildschirme</s:String>
     <s:String x:Key="volume_title">Lautstärke</s:String>
     <s:String x:Key="volume_mute">_Ton aus</s:String>
     <s:String x:Key="use_themed_tray_menus">Menüs für Lautstärke, Netzwerk und Sicherheit im Design von RetroBar verwenden</s:String>

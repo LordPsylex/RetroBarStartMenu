@@ -291,6 +291,36 @@
     <s:String x:Key="update_warning_text">Les actualitzacions venen del RetroBar original, no d'aquesta bifurcació. Si n'instal·leu una, se substituirà aquesta versió i es perdran moltes de les seves funcions, com ara el menú Inici, les barres de títol i els temes afegits.</s:String>
     <s:String x:Key="update_warning_question">Voleu activar la cerca d'actualitzacions de totes maneres?</s:String>
     <s:String x:Key="use_themed_volume">Utilitza una finestra de volum amb tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Activa i desactiva l'ocultació automàtica amb Alt+T</s:String>
+    <s:String x:Key="task_grouping">Agrupa els botons semblants de la barra de tasques:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Mai</s:String>
+        <s:String>Quan la barra de tasques sigui plena</s:String>
+        <s:String>Sempre</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimitza el grup</s:String>
+    <s:String x:Key="close_group">Tanca el grup</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ordena els botons de la barra de tasques per programa</s:String>
+    <s:String x:Key="buttons_tab">Botons</s:String>
+    <s:String x:Key="quick_launch_heading">Inici ràpid</s:String>
+    <s:String x:Key="quick_launch_position">Lloc:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Al costat del botó Inicia</s:String>
+        <s:String>Al costat de l'àrea de notificacions</s:String>
+        <s:String>En una fila a la vora de la pantalla</s:String>
+        <s:String>En una fila a l'altre costat</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Màxim d'icones que es mostren:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Totes les que hi càpiguen</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Omple les files d'esquerra a dreta</s:String>
+    <s:String x:Key="hide_on_display">Amaga en aquesta pantalla</s:String>
+    <s:String x:Key="displays_open">Configuració diferent per a cada pantalla...</s:String>
+    <s:String x:Key="displays_display">Pantalla:</s:String>
+    <s:String x:Key="displays_primary">(principal)</s:String>
+    <s:String x:Key="displays_start_button">Mostra el botó Inicia</s:String>
+    <s:String x:Key="displays_notify_icons">Mostra les icones de l'àrea de notificacions</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Torna a mostrar les icones amagades de l'Inici ràpid</s:String>
+    <s:String x:Key="displays_reset">Igual que les altres pantalles</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Silenci</s:String>
     <s:String x:Key="use_themed_tray_menus">Utilitza menús amb tema per al volum, la xarxa i la seguretat</s:String>

@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Uppfærslur koma frá upprunalega RetroBar, ekki frá þessari grein. Ef þú setur eina upp kemur hún í stað þessarar útgáfu og margir eiginleikar tapast, svo sem Start-valmyndin, titilstikurnar og viðbættu þemun.</s:String>
     <s:String x:Key="update_warning_question">Viltu samt kveikja á leit að uppfærslum?</s:String>
     <s:String x:Key="use_themed_volume">Nota hljóðstyrksglugga með þema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Kveikja og slökkva á sjálfvirkri felun með Alt+T</s:String>
+    <s:String x:Key="task_grouping">Hópa svipaða hnappa á verkstikunni:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Aldrei</s:String>
+        <s:String>Þegar verkstikan er full</s:String>
+        <s:String>Alltaf</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minnka hóp</s:String>
+    <s:String x:Key="close_group">Loka hópi</s:String>
+    <s:String x:Key="sort_tasks_by_program">Raða hnöppum á verkstikunni eftir forriti</s:String>
+    <s:String x:Key="buttons_tab">Hnappar</s:String>
+    <s:String x:Key="quick_launch_heading">Flýtiræsing</s:String>
+    <s:String x:Key="quick_launch_position">Staður:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Við hliðina á Start-hnappinum</s:String>
+        <s:String>Við hliðina á tilkynningasvæðinu</s:String>
+        <s:String>Í röð við jaðar skjásins</s:String>
+        <s:String>Í röð hinum megin</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Mesti fjöldi tákna:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Öll sem komast fyrir</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Fylla raðir frá vinstri til hægri</s:String>
+    <s:String x:Key="hide_on_display">Fela á þessum skjá</s:String>
+    <s:String x:Key="displays_open">Mismunandi stillingar fyrir hvern skjá...</s:String>
+    <s:String x:Key="displays_display">Skjár:</s:String>
+    <s:String x:Key="displays_primary">(aðalskjár)</s:String>
+    <s:String x:Key="displays_start_button">Sýna Start-hnappinn</s:String>
+    <s:String x:Key="displays_notify_icons">Sýna tákn á tilkynningasvæðinu</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Sýna falin flýtiræsingartákn aftur</s:String>
+    <s:String x:Key="displays_reset">Eins og hinir skjáirnir</s:String>
     <s:String x:Key="volume_title">Hljóðstyrkur</s:String>
     <s:String x:Key="volume_mute">_Þagga</s:String>
     <s:String x:Key="use_themed_tray_menus">Nota valmyndir með þema fyrir hljóðstyrk, net og öryggi</s:String>

@@ -216,6 +216,36 @@
     <s:String x:Key="update_warning_text">Naujinimai gaunami iš pradinės „RetroBar“, o ne iš šios atšakos. Įdiegus naujinimą ši versija bus pakeista ir daug jos funkcijų bus prarasta, pavyzdžiui, meniu Pradėti, antraštės juostos ir pridėtos temos.</s:String>
     <s:String x:Key="update_warning_question">Ar vis tiek norite įjungti naujinimų tikrinimą?</s:String>
     <s:String x:Key="use_themed_volume">Naudoti garsumo langą su tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Įjungti ir išjungti automatinį slėpimą klavišais Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupuoti panašius užduočių juostos mygtukus:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Niekada</s:String>
+        <s:String>Kai užduočių juosta pilna</s:String>
+        <s:String>Visada</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Sumažinti grupę</s:String>
+    <s:String x:Key="close_group">Uždaryti grupę</s:String>
+    <s:String x:Key="sort_tasks_by_program">Rikiuoti užduočių juostos mygtukus pagal programą</s:String>
+    <s:String x:Key="buttons_tab">Mygtukai</s:String>
+    <s:String x:Key="quick_launch_heading">Sparčioji paleistis</s:String>
+    <s:String x:Key="quick_launch_position">Vieta:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Šalia mygtuko Pradėti</s:String>
+        <s:String>Šalia pranešimų srities</s:String>
+        <s:String>Eilutėje prie ekrano krašto</s:String>
+        <s:String>Eilutėje kitoje pusėje</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Daugiausia rodomų piktogramų:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Visos, kurios telpa</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Pildyti eilutes iš kairės į dešinę</s:String>
+    <s:String x:Key="hide_on_display">Slėpti šiame ekrane</s:String>
+    <s:String x:Key="displays_open">Skirtingi kiekvieno ekrano parametrai...</s:String>
+    <s:String x:Key="displays_display">Ekranas:</s:String>
+    <s:String x:Key="displays_primary">(pagrindinis)</s:String>
+    <s:String x:Key="displays_start_button">Rodyti mygtuką Pradėti</s:String>
+    <s:String x:Key="displays_notify_icons">Rodyti pranešimų srities piktogramas</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Vėl rodyti paslėptas sparčiosios paleisties piktogramas</s:String>
+    <s:String x:Key="displays_reset">Taip pat kaip kituose ekranuose</s:String>
     <s:String x:Key="volume_title">Garsumas</s:String>
     <s:String x:Key="volume_mute">_Nutildyti</s:String>
     <s:String x:Key="use_themed_tray_menus">Naudoti meniu su tema garsumui, tinklui ir saugai</s:String>

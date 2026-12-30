@@ -243,6 +243,36 @@
     <s:String x:Key="update_warning_text">更新來自原版 RetroBar，而不是此分支。安裝更新會取代此版本，許多功能將會遺失，例如 [開始] 功能表、標題列和新增的佈景主題。</s:String>
     <s:String x:Key="update_warning_question">仍要開啟更新檢查嗎？</s:String>
     <s:String x:Key="use_themed_volume">使用佈景主題化的音量視窗</s:String>
+    <s:String x:Key="auto_hide_hotkey">使用 Alt+T 開啟和關閉自動隱藏</s:String>
+    <s:String x:Key="task_grouping">將相似的工作列按鈕組成群組:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>永不</s:String>
+        <s:String>工作列已滿時</s:String>
+        <s:String>一律</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">最小化群組</s:String>
+    <s:String x:Key="close_group">關閉群組</s:String>
+    <s:String x:Key="sort_tasks_by_program">依程式排序工作列按鈕</s:String>
+    <s:String x:Key="buttons_tab">按鈕</s:String>
+    <s:String x:Key="quick_launch_heading">快速啟動</s:String>
+    <s:String x:Key="quick_launch_position">位置:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>「開始」按鈕旁</s:String>
+        <s:String>通知區域旁</s:String>
+        <s:String>螢幕邊緣的單獨一列</s:String>
+        <s:String>另一側的單獨一列</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">最多顯示的圖示數:</s:String>
+    <s:String x:Key="quick_launch_limit_none">所有能容納的圖示</s:String>
+    <s:String x:Key="quick_launch_fills_rows">由左至右填滿各列</s:String>
+    <s:String x:Key="hide_on_display">在此顯示器上隱藏</s:String>
+    <s:String x:Key="displays_open">每個顯示器使用不同的設定...</s:String>
+    <s:String x:Key="displays_display">顯示器:</s:String>
+    <s:String x:Key="displays_primary">(主要)</s:String>
+    <s:String x:Key="displays_start_button">顯示「開始」按鈕</s:String>
+    <s:String x:Key="displays_notify_icons">顯示通知區域圖示</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">重新顯示隱藏的快速啟動圖示</s:String>
+    <s:String x:Key="displays_reset">與其他顯示器相同</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">靜音(_M)</s:String>
     <s:String x:Key="use_themed_tray_menus">音量、網路和安全性使用佈景主題化的功能表</s:String>

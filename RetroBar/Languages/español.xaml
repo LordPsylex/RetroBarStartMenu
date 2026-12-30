@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Las actualizaciones provienen del RetroBar original, no de esta bifurcación. Si instala una, se reemplazará esta versión y se perderán muchas de sus funciones, como el menú Inicio, las barras de título y los temas añadidos.</s:String>
     <s:String x:Key="update_warning_question">¿Quiere activar la búsqueda de actualizaciones de todos modos?</s:String>
     <s:String x:Key="use_themed_volume">Usar una ventana de volumen con temas</s:String>
+    <s:String x:Key="auto_hide_hotkey">Activar y desactivar la ocultación automática con Alt+T</s:String>
+    <s:String x:Key="task_grouping">Agrupar los botones similares de la barra de tareas:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nunca</s:String>
+        <s:String>Cuando la barra de tareas esté llena</s:String>
+        <s:String>Siempre</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimizar grupo</s:String>
+    <s:String x:Key="close_group">Cerrar grupo</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ordenar los botones de la barra de tareas por programa</s:String>
+    <s:String x:Key="buttons_tab">Botones</s:String>
+    <s:String x:Key="quick_launch_heading">Inicio rápido</s:String>
+    <s:String x:Key="quick_launch_position">Lugar:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Junto al botón Inicio</s:String>
+        <s:String>Junto al área de notificación</s:String>
+        <s:String>En una fila en el borde de la pantalla</s:String>
+        <s:String>En una fila en el otro lado</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Máximo de iconos que se muestran:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Todos los que quepan</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Llenar las filas de izquierda a derecha</s:String>
+    <s:String x:Key="hide_on_display">Ocultar en esta pantalla</s:String>
+    <s:String x:Key="displays_open">Configuración diferente para cada pantalla...</s:String>
+    <s:String x:Key="displays_display">Pantalla:</s:String>
+    <s:String x:Key="displays_primary">(principal)</s:String>
+    <s:String x:Key="displays_start_button">Mostrar el botón Inicio</s:String>
+    <s:String x:Key="displays_notify_icons">Mostrar los iconos del área de notificación</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Volver a mostrar los iconos ocultos de Inicio rápido</s:String>
+    <s:String x:Key="displays_reset">Igual que las otras pantallas</s:String>
     <s:String x:Key="volume_title">Volumen</s:String>
     <s:String x:Key="volume_mute">_Silencio</s:String>
     <s:String x:Key="use_themed_tray_menus">Usar menús con temas para volumen, red y seguridad</s:String>

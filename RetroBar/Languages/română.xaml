@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Actualizările provin de la RetroBar original, nu de la acest fork. Instalarea uneia înlocuiește această versiune și multe dintre funcțiile ei se vor pierde, cum ar fi meniul Start, barele de titlu și temele adăugate.</s:String>
     <s:String x:Key="update_warning_question">Doriți totuși să activați verificarea actualizărilor?</s:String>
     <s:String x:Key="use_themed_volume">Utilizează o fereastră de volum cu temă</s:String>
+    <s:String x:Key="auto_hide_hotkey">Activează și dezactivează ascunderea automată cu Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupează butoanele similare din bara de activități:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Niciodată</s:String>
+        <s:String>Când bara de activități este plină</s:String>
+        <s:String>Întotdeauna</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimizează grupul</s:String>
+    <s:String x:Key="close_group">Închide grupul</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sortează butoanele din bara de activități după program</s:String>
+    <s:String x:Key="buttons_tab">Butoane</s:String>
+    <s:String x:Key="quick_launch_heading">Lansare rapidă</s:String>
+    <s:String x:Key="quick_launch_position">Loc:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Lângă butonul Start</s:String>
+        <s:String>Lângă zona de notificare</s:String>
+        <s:String>Pe un rând la marginea ecranului</s:String>
+        <s:String>Pe un rând în partea cealaltă</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Numărul maxim de pictograme:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Toate care încap</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Umple rândurile de la stânga la dreapta</s:String>
+    <s:String x:Key="hide_on_display">Ascunde pe acest ecran</s:String>
+    <s:String x:Key="displays_open">Setări diferite pentru fiecare ecran...</s:String>
+    <s:String x:Key="displays_display">Ecran:</s:String>
+    <s:String x:Key="displays_primary">(principal)</s:String>
+    <s:String x:Key="displays_start_button">Afișează butonul Start</s:String>
+    <s:String x:Key="displays_notify_icons">Afișează pictogramele din zona de notificare</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Afișează din nou pictogramele ascunse din Lansare rapidă</s:String>
+    <s:String x:Key="displays_reset">La fel ca celelalte ecrane</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Fără sunet</s:String>
     <s:String x:Key="use_themed_tray_menus">Utilizează meniuri cu temă pentru volum, rețea și securitate</s:String>

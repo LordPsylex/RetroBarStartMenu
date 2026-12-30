@@ -321,6 +321,36 @@
     <s:String x:Key="update_warning_text">تأتي التحديثات من RetroBar الأصلي وليس من هذه النسخة المشتقة. يؤدي تثبيت أحدها إلى استبدال هذا الإصدار وفقدان العديد من ميزاته، مثل قائمة ابدأ وأشرطة العناوين والأنساق المضافة.</s:String>
     <s:String x:Key="update_warning_question">هل تريد تشغيل التحقق من التحديثات على أي حال؟</s:String>
     <s:String x:Key="use_themed_volume">استخدام نافذة مستوى صوت ذات نسق</s:String>
+    <s:String x:Key="auto_hide_hotkey">تشغيل الإخفاء التلقائي وإيقافه باستخدام Alt+T</s:String>
+    <s:String x:Key="task_grouping">تجميع الأزرار المتشابهة في شريط المهام:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>أبدًا</s:String>
+        <s:String>عند امتلاء شريط المهام</s:String>
+        <s:String>دائمًا</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">تصغير المجموعة</s:String>
+    <s:String x:Key="close_group">إغلاق المجموعة</s:String>
+    <s:String x:Key="sort_tasks_by_program">فرز أزرار شريط المهام حسب البرنامج</s:String>
+    <s:String x:Key="buttons_tab">الأزرار</s:String>
+    <s:String x:Key="quick_launch_heading">التشغيل السريع</s:String>
+    <s:String x:Key="quick_launch_position">المكان:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>بجانب زر البدء</s:String>
+        <s:String>بجانب منطقة الإعلام</s:String>
+        <s:String>في صف عند حافة الشاشة</s:String>
+        <s:String>في صف على الجانب الآخر</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">أقصى عدد من الأيقونات:</s:String>
+    <s:String x:Key="quick_launch_limit_none">كل ما يتسع له المكان</s:String>
+    <s:String x:Key="quick_launch_fills_rows">ملء الصفوف من اليسار إلى اليمين</s:String>
+    <s:String x:Key="hide_on_display">إخفاء على هذه الشاشة</s:String>
+    <s:String x:Key="displays_open">إعدادات مختلفة لكل شاشة...</s:String>
+    <s:String x:Key="displays_display">الشاشة:</s:String>
+    <s:String x:Key="displays_primary">(الرئيسية)</s:String>
+    <s:String x:Key="displays_start_button">إظهار زر البدء</s:String>
+    <s:String x:Key="displays_notify_icons">إظهار أيقونات منطقة الإعلام</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">إظهار أيقونات التشغيل السريع المخفية مرة أخرى</s:String>
+    <s:String x:Key="displays_reset">مثل الشاشات الأخرى</s:String>
     <s:String x:Key="volume_title">مستوى الصوت</s:String>
     <s:String x:Key="volume_mute">كتم</s:String>
     <s:String x:Key="use_themed_tray_menus">استخدام قوائم ذات نسق لمستوى الصوت والشبكة والأمان</s:String>

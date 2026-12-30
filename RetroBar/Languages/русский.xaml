@@ -317,6 +317,36 @@
     <s:String x:Key="update_warning_text">Обновления берутся из оригинального RetroBar, а не из этого форка. Установка обновления заменит эту версию, и многие её функции будут утрачены, например меню «Пуск», заголовки окон и добавленные темы.</s:String>
     <s:String x:Key="update_warning_question">Всё равно включить проверку обновлений?</s:String>
     <s:String x:Key="use_themed_volume">Использовать окно громкости с темой</s:String>
+    <s:String x:Key="auto_hide_hotkey">Включать и отключать автоматическое скрытие клавишами Alt+T</s:String>
+    <s:String x:Key="task_grouping">Группировать похожие кнопки панели задач:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Никогда</s:String>
+        <s:String>Когда панель задач заполнена</s:String>
+        <s:String>Всегда</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Свернуть группу</s:String>
+    <s:String x:Key="close_group">Закрыть группу</s:String>
+    <s:String x:Key="sort_tasks_by_program">Сортировать кнопки панели задач по программам</s:String>
+    <s:String x:Key="buttons_tab">Кнопки</s:String>
+    <s:String x:Key="quick_launch_heading">Быстрый запуск</s:String>
+    <s:String x:Key="quick_launch_position">Место:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Рядом с кнопкой «Пуск»</s:String>
+        <s:String>Рядом с областью уведомлений</s:String>
+        <s:String>В строке у края экрана</s:String>
+        <s:String>В строке с другой стороны</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Наибольшее число значков:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Все, что помещаются</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Заполнять строки слева направо</s:String>
+    <s:String x:Key="hide_on_display">Скрыть на этом экране</s:String>
+    <s:String x:Key="displays_open">Разные настройки для каждого экрана...</s:String>
+    <s:String x:Key="displays_display">Экран:</s:String>
+    <s:String x:Key="displays_primary">(основной)</s:String>
+    <s:String x:Key="displays_start_button">Показывать кнопку «Пуск»</s:String>
+    <s:String x:Key="displays_notify_icons">Показывать значки области уведомлений</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Снова показать скрытые значки быстрого запуска</s:String>
+    <s:String x:Key="displays_reset">Так же, как на других экранах</s:String>
     <s:String x:Key="volume_title">Громкость</s:String>
     <s:String x:Key="volume_mute">_Выкл.</s:String>
     <s:String x:Key="use_themed_tray_menus">Использовать меню с темой для громкости, сети и безопасности</s:String>

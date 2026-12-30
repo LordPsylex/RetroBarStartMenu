@@ -179,6 +179,36 @@
     <s:String x:Key="update_warning_text">Päivitykset tulevat alkuperäisestä RetroBarista, eivät tästä haarasta. Päivityksen asentaminen korvaa tämän version, ja monet sen ominaisuudet menetetään, kuten Käynnistä-valikko, otsikkorivit ja lisätyt teemat.</s:String>
     <s:String x:Key="update_warning_question">Haluatko silti ottaa päivitysten tarkistuksen käyttöön?</s:String>
     <s:String x:Key="use_themed_volume">Käytä teemallista äänenvoimakkuusikkunaa</s:String>
+    <s:String x:Key="auto_hide_hotkey">Ota automaattinen piilotus käyttöön ja poista se käytöstä painamalla Alt+T</s:String>
+    <s:String x:Key="task_grouping">Ryhmittele samankaltaiset tehtäväpalkin painikkeet:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Ei koskaan</s:String>
+        <s:String>Kun tehtäväpalkki on täynnä</s:String>
+        <s:String>Aina</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Pienennä ryhmä</s:String>
+    <s:String x:Key="close_group">Sulje ryhmä</s:String>
+    <s:String x:Key="sort_tasks_by_program">Lajittele tehtäväpalkin painikkeet ohjelman mukaan</s:String>
+    <s:String x:Key="buttons_tab">Painikkeet</s:String>
+    <s:String x:Key="quick_launch_heading">Pikakäynnistys</s:String>
+    <s:String x:Key="quick_launch_position">Paikka:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Käynnistä-painikkeen vieressä</s:String>
+        <s:String>Ilmaisinalueen vieressä</s:String>
+        <s:String>Omalla rivillä näytön reunassa</s:String>
+        <s:String>Omalla rivillä toisella puolella</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Kuvakkeita enintään:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Kaikki, jotka mahtuvat</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Täytä rivit vasemmalta oikealle</s:String>
+    <s:String x:Key="hide_on_display">Piilota tässä näytössä</s:String>
+    <s:String x:Key="displays_open">Eri asetukset kullekin näytölle...</s:String>
+    <s:String x:Key="displays_display">Näyttö:</s:String>
+    <s:String x:Key="displays_primary">(päänäyttö)</s:String>
+    <s:String x:Key="displays_start_button">Näytä Käynnistä-painike</s:String>
+    <s:String x:Key="displays_notify_icons">Näytä ilmaisinalueen kuvakkeet</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Näytä piilotetut pikakäynnistyskuvakkeet uudelleen</s:String>
+    <s:String x:Key="displays_reset">Samat kuin muissa näytöissä</s:String>
     <s:String x:Key="volume_title">Voimakkuus</s:String>
     <s:String x:Key="volume_mute">_Mykistä</s:String>
     <s:String x:Key="use_themed_tray_menus">Käytä teemallisia valikoita äänelle, verkolle ja suojaukselle</s:String>

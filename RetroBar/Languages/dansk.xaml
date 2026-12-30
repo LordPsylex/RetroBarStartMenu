@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Opdateringer kommer fra den oprindelige RetroBar og ikke fra denne fork. Hvis du installerer en, erstattes denne version, og mange af dens funktioner går tabt, f.eks. menuen Start, titellinjerne og de tilføjede temaer.</s:String>
     <s:String x:Key="update_warning_question">Vil du slå søgning efter opdateringer til alligevel?</s:String>
     <s:String x:Key="use_themed_volume">Brug et lydstyrkevindue med tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Slå skjul automatisk til og fra med Alt+T</s:String>
+    <s:String x:Key="task_grouping">Gruppér ens knapper på proceslinjen:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Aldrig</s:String>
+        <s:String>Når proceslinjen er fuld</s:String>
+        <s:String>Altid</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimer gruppe</s:String>
+    <s:String x:Key="close_group">Luk gruppe</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sortér knapperne på proceslinjen efter program</s:String>
+    <s:String x:Key="buttons_tab">Knapper</s:String>
+    <s:String x:Key="quick_launch_heading">Hurtig start</s:String>
+    <s:String x:Key="quick_launch_position">Placering:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Ved siden af knappen Start</s:String>
+        <s:String>Ved siden af meddelelsesområdet</s:String>
+        <s:String>I en række ved kanten af skærmen</s:String>
+        <s:String>I en række på den anden side</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Højst antal ikoner:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Alle, der er plads til</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Udfyld rækker fra venstre mod højre</s:String>
+    <s:String x:Key="hide_on_display">Skjul på denne skærm</s:String>
+    <s:String x:Key="displays_open">Forskellige indstillinger for hver skærm...</s:String>
+    <s:String x:Key="displays_display">Skærm:</s:String>
+    <s:String x:Key="displays_primary">(primær)</s:String>
+    <s:String x:Key="displays_start_button">Vis knappen Start</s:String>
+    <s:String x:Key="displays_notify_icons">Vis ikonerne i meddelelsesområdet</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Vis skjulte ikoner i Hurtig start igen</s:String>
+    <s:String x:Key="displays_reset">Samme som de andre skærme</s:String>
     <s:String x:Key="volume_title">Lydstyrke</s:String>
     <s:String x:Key="volume_mute">_Slå lyd fra</s:String>
     <s:String x:Key="use_themed_tray_menus">Brug menuer med tema til lydstyrke, netværk og sikkerhed</s:String>

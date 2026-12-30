@@ -43,9 +43,32 @@ namespace RetroBar
 
         public int Rows
         {
-            get => Settings.Instance.RowCount;
-            set => Settings.Instance.RowCount = value;
+            get => Settings.Instance.GetDisplay(Screen)?.RowCount ?? Settings.Instance.RowCount;
+            set
+            {
+                if (Settings.Instance.GetDisplay(Screen)?.RowCount is not int rows)
+                {
+                    Settings.Instance.RowCount = value;
+                }
+                else if (rows != value)
+                {
+                    Settings.Instance.ChangeDisplay(MonitorIdentifier.GetMonitorId(Screen.DeviceName), display => display.RowCount = value);
+                }
+            }
         }
+
+        /// <summary>
+        /// The rows that are left for the task buttons.
+        /// </summary>
+        public int TaskRows => Orientation == Orientation.Horizontal && HasQuickLaunchRow ? Rows - 1 : Rows;
+
+        /// <summary>
+        /// Whether the Quick Launch has a row or column of its own. This needs at least two.
+        /// </summary>
+        private bool HasQuickLaunchRow => ShowsQuickLaunch && (Settings.Instance.QuickLaunchPosition is QuickLaunchPositionOption.RowAtEdge or QuickLaunchPositionOption.RowAtCenter) &&
+            (Orientation == Orientation.Horizontal ? Rows : Settings.Instance.TaskbarWidth) > 1;
+
+        private bool ShowsQuickLaunch => Settings.Instance.GetDisplay(Screen)?.ShowQuickLaunch ?? Settings.Instance.ShowQuickLaunch;
 
         private bool _startMenuOpen;
 
@@ -104,17 +127,12 @@ namespace RetroBar
 
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
 
-            if (Settings.Instance.ShowQuickLaunch)
-            {
-                QuickLaunchToolbar.Visibility = Visibility.Visible;
-            }
-
             if (Settings.Instance.ShowDesktopButton)
             {
                 ShowDesktopButtonTray.Visibility = Visibility.Visible;
             }
 
-            UpdateStartButton();
+            UpdateParts();
 
             AutoHideElement = TaskbarContentControl;
 
@@ -177,16 +195,22 @@ namespace RetroBar
                 UpdateGlass();
                 PeekDuringAutoHide();
                 RecalculateSize();
+                UpdateParts();
                 UpdateMaximizedWindowTimer();
             }
-            else if (e.PropertyName == nameof(Settings.ShowQuickLaunch))
+            else if (e.PropertyName is nameof(Settings.ShowQuickLaunch) or nameof(Settings.QuickLaunchPosition) or nameof(Settings.ShowClock) or nameof(Settings.ShowStartButtonMultiMon))
             {
-                QuickLaunchToolbar.Visibility = Settings.Instance.ShowQuickLaunch ? Visibility.Visible : Visibility.Collapsed;
+                UpdateParts();
+            }
+            else if (e.PropertyName is nameof(Settings.Displays) or nameof(Settings.ShowMultiMon))
+            {
+                UpdateRows();
             }
             else if (e.PropertyName == nameof(Settings.Edge))
             {
                 PeekDuringAutoHide();
                 AppBarEdge = Settings.Instance.Edge;
+                UpdateParts();
                 UpdatePosition();
             }
             else if (e.PropertyName == nameof(Settings.Language))
@@ -208,6 +232,7 @@ namespace RetroBar
             {
                 PeekDuringAutoHide();
                 RecalculateSize();
+                UpdateParts();
                 OnPropertyChanged(nameof(IsScaled));
             }
             else if (e.PropertyName == nameof(Settings.AutoHide))
@@ -233,18 +258,13 @@ namespace RetroBar
             }
             else if (e.PropertyName == nameof(Settings.RowCount))
             {
-                PeekDuringAutoHide();
-                RecalculateSize();
-                OnPropertyChanged(nameof(Rows));
+                UpdateRows();
             }
             else if (e.PropertyName == nameof(Settings.TaskbarWidth))
             {
                 PeekDuringAutoHide();
                 RecalculateSize();
-            }
-            else if (e.PropertyName == nameof(Settings.ShowStartButtonMultiMon))
-            {
-                UpdateStartButton();
+                UpdateParts();
             }
             else if (e.PropertyName == nameof(Settings.AutoHideTransparent))
             {
@@ -390,6 +410,9 @@ namespace RetroBar
 
         protected override void SetScreenProperties(ScreenSetupReason reason)
         {
+            // The displays may have other names now
+            MonitorIdentifier.ClearCache();
+
             if (reason == ScreenSetupReason.DpiChange)
             {
                 // DPI change is per-monitor, update ourselves
@@ -649,7 +672,8 @@ namespace RetroBar
         public void OnScreenUpdated()
         {
             // This display may have become the main one, or no longer be it
-            UpdateStartButton();
+            MonitorIdentifier.ClearCache();
+            UpdateRows();
             UpdateTrayPosition();
             ScreenUpdated?.Invoke(this, EventArgs.Empty);
         }
@@ -684,9 +708,83 @@ namespace RetroBar
             }
         }
 
-        private void UpdateStartButton()
+        private void UpdateRows()
         {
-            StartButton.Visibility = Screen.Primary || Settings.Instance.ShowStartButtonMultiMon ? Visibility.Visible : Visibility.Collapsed;
+            PeekDuringAutoHide();
+            RecalculateSize();
+            OnPropertyChanged(nameof(Rows));
+            UpdateParts();
+        }
+
+        /// <summary>
+        /// Shows, hides and places the parts that can differ for each display.
+        /// </summary>
+        private void UpdateParts()
+        {
+            DisplaySettings display = Settings.Instance.GetDisplay(Screen);
+            bool showsIcons = display?.ShowNotifyIcons ?? true;
+            bool showsClock = display?.ShowClock ?? Settings.Instance.ShowClock;
+
+            StartButton.Visibility = GetVisibility(display?.ShowStartButton ?? (Screen.Primary || Settings.Instance.ShowStartButtonMultiMon));
+            QuickLaunchToolbar.Visibility = GetVisibility(ShowsQuickLaunch);
+            TrayIcons.Visibility = GetVisibility(showsIcons);
+            TrayClock.IsShown = showsClock;
+            Tray.Visibility = GetVisibility(showsIcons || showsClock);
+            PlaceQuickLaunch();
+        }
+
+        private static Visibility GetVisibility(bool isVisible)
+        {
+            return isVisible ? Visibility.Visible : Visibility.Collapsed;
+        }
+
+        private void PlaceQuickLaunch()
+        {
+            bool isHorizontal = Orientation == Orientation.Horizontal;
+            bool hasRow = HasQuickLaunchRow;
+            bool isAtEnd = !hasRow && Settings.Instance.QuickLaunchPosition == QuickLaunchPositionOption.End;
+            DockPanel panel = hasRow ? TaskParts : Parts;
+            Dock dock;
+
+            if (hasRow)
+            {
+                bool isAtEdge = Settings.Instance.QuickLaunchPosition == QuickLaunchPositionOption.RowAtEdge;
+                // Left and right are the other way around in languages that are read from right to left
+                bool isFirst = ((AppBarEdge is AppBarEdge.Top or AppBarEdge.Left) == isAtEdge) != (!isHorizontal && FlowDirection == FlowDirection.RightToLeft);
+                dock = isHorizontal ? (isFirst ? Dock.Top : Dock.Bottom) : (isFirst ? Dock.Left : Dock.Right);
+            }
+            else
+            {
+                dock = isHorizontal ? (isAtEnd ? Dock.Right : Dock.Left) : (isAtEnd ? Dock.Bottom : Dock.Top);
+            }
+
+            // What comes first in the panel is the closest to its edge. The task buttons are last, and get the space that is left.
+            UIElement after = hasRow || isAtEnd ? null : StartButton;
+            int index = after != null ? panel.Children.IndexOf(after) + 1 : panel.Children.Count - 1;
+
+            if (QuickLaunchToolbar.Parent != panel || panel.Children.IndexOf(QuickLaunchToolbar) != (after != null ? index : index - 1))
+            {
+                // This loads the icons again, so only when needed
+                ((DockPanel)QuickLaunchToolbar.Parent).Children.Remove(QuickLaunchToolbar);
+                panel.Children.Insert(after != null ? panel.Children.IndexOf(after) + 1 : panel.Children.Count - 1, QuickLaunchToolbar);
+            }
+
+            DockPanel.SetDock(QuickLaunchToolbar, dock);
+            // The size without the scale, because the whole content is scaled
+            double rowSize = DesiredRowHeight / Settings.Instance.TaskbarScale;
+            QuickLaunchToolbar.Height = hasRow && isHorizontal ? rowSize : double.NaN;
+            QuickLaunchToolbar.Width = hasRow && !isHorizontal ? rowSize : double.NaN;
+            QuickLaunchToolbar.Rows = !isHorizontal ? 0 : hasRow ? 1 : Rows;
+            OnPropertyChanged(nameof(TaskRows));
+        }
+
+        public void ResizeQuickLaunch(double change)
+        {
+            // Otherwise it is not next to the edge that is dragged
+            if (!IsLocked && Settings.Instance.QuickLaunchPosition == QuickLaunchPositionOption.Start)
+            {
+                QuickLaunchToolbar.ResizeBy(change);
+            }
         }
 
         private bool HasFullScreenApp()

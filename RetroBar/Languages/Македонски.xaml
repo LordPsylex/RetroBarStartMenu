@@ -317,6 +317,36 @@
     <s:String x:Key="update_warning_text">Ажурирањата доаѓаат од оригиналниот RetroBar, а не од оваа верзија (fork). Инсталирањето ажурирање ја заменува оваа верзија и многу нејзини функции ќе се изгубат, како што се менито Start, насловните ленти и додадените теми.</s:String>
     <s:String x:Key="update_warning_question">Дали сепак сакате да ја вклучите проверката за ажурирања?</s:String>
     <s:String x:Key="use_themed_volume">Користи прозорец за јачина на звук со тема</s:String>
+    <s:String x:Key="auto_hide_hotkey">Вклучувај и исклучувај автоматско криење со Alt+T</s:String>
+    <s:String x:Key="task_grouping">Групирај слични копчиња на лентата со задачи:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Никогаш</s:String>
+        <s:String>Кога лентата со задачи е полна</s:String>
+        <s:String>Секогаш</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Минимизирај група</s:String>
+    <s:String x:Key="close_group">Затвори група</s:String>
+    <s:String x:Key="sort_tasks_by_program">Подреди ги копчињата на лентата со задачи по програма</s:String>
+    <s:String x:Key="buttons_tab">Копчиња</s:String>
+    <s:String x:Key="quick_launch_heading">Брзо стартување</s:String>
+    <s:String x:Key="quick_launch_position">Место:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>До копчето Старт</s:String>
+        <s:String>До областа за известувања</s:String>
+        <s:String>Во ред до работ на екранот</s:String>
+        <s:String>Во ред од другата страна</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Најмногу прикажани икони:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Сите што се собираат</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Пополнувај редови од лево кон десно</s:String>
+    <s:String x:Key="hide_on_display">Сокриј на овој екран</s:String>
+    <s:String x:Key="displays_open">Различни поставки за секој екран...</s:String>
+    <s:String x:Key="displays_display">Екран:</s:String>
+    <s:String x:Key="displays_primary">(главен)</s:String>
+    <s:String x:Key="displays_start_button">Прикажи го копчето Старт</s:String>
+    <s:String x:Key="displays_notify_icons">Прикажи ги иконите во областа за известувања</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Повторно прикажи ги скриените икони за брзо стартување</s:String>
+    <s:String x:Key="displays_reset">Исто како другите екрани</s:String>
     <s:String x:Key="volume_title">Јачина</s:String>
     <s:String x:Key="volume_mute">_Без звук</s:String>
     <s:String x:Key="use_themed_tray_menus">Користи менија со тема за звук, мрежа и безбедност</s:String>

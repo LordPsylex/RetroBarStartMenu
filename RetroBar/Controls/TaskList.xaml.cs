@@ -167,7 +167,7 @@ namespace RetroBar.Controls
             }
 
             double width = (DefaultButtonWidth / 2) + TaskButtonLeftMargin + TaskButtonRightMargin;
-            return Math.Ceiling((double)buttons / Host.Rows) * width > ActualWidth;
+            return Math.Ceiling((double)buttons / Host.TaskRows) * width > ActualWidth;
         }
 
         private void SetSorting()
@@ -324,7 +324,7 @@ namespace RetroBar.Controls
             }
 
             double height = ActualHeight;
-            int rows = Host.Rows;
+            int rows = Host.TaskRows;
 
             int taskCount = TasksList.Items.Count;
             TasksList.AlternationCount = taskCount; // keep in sync for correct AlternationIndex
@@ -365,6 +365,12 @@ namespace RetroBar.Controls
 
             TasksScrollViewer.VerticalScrollBarVisibility = canScroll ? ScrollBarVisibility.Auto : ScrollBarVisibility.Disabled;
             isScrollable = canScroll;
+        }
+
+        private void Thumb_OnDragDelta(object sender, System.Windows.Controls.Primitives.DragDeltaEventArgs e)
+        {
+            // The part before this is the one that gets another size
+            Host?.ResizeQuickLaunch(Host.Orientation == Orientation.Vertical ? e.VerticalChange : e.HorizontalChange);
         }
 
         private void TasksScrollViewer_PreviewMouseWheel(object sender, System.Windows.Input.MouseWheelEventArgs e)

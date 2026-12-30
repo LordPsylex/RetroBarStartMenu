@@ -332,6 +332,36 @@
     <s:String x:Key="update_warning_text">更新来自原版 RetroBar，而不是此分支。安装更新会替换此版本，许多功能将会丢失，例如“开始”菜单、标题栏和新增的主题。</s:String>
     <s:String x:Key="update_warning_question">仍要开启更新检查吗？</s:String>
     <s:String x:Key="use_themed_volume">使用主题化的音量窗口</s:String>
+    <s:String x:Key="auto_hide_hotkey">使用 Alt+T 打开和关闭自动隐藏</s:String>
+    <s:String x:Key="task_grouping">合并相似的任务栏按钮:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>从不</s:String>
+        <s:String>任务栏已满时</s:String>
+        <s:String>始终</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">最小化组</s:String>
+    <s:String x:Key="close_group">关闭组</s:String>
+    <s:String x:Key="sort_tasks_by_program">按程序对任务栏按钮排序</s:String>
+    <s:String x:Key="buttons_tab">按钮</s:String>
+    <s:String x:Key="quick_launch_heading">快速启动</s:String>
+    <s:String x:Key="quick_launch_position">位置:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>“开始”按钮旁边</s:String>
+        <s:String>通知区域旁边</s:String>
+        <s:String>屏幕边缘的单独一行</s:String>
+        <s:String>另一侧的单独一行</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">最多显示的图标数:</s:String>
+    <s:String x:Key="quick_launch_limit_none">所有能容纳的图标</s:String>
+    <s:String x:Key="quick_launch_fills_rows">从左到右填充各行</s:String>
+    <s:String x:Key="hide_on_display">在此显示器上隐藏</s:String>
+    <s:String x:Key="displays_open">每个显示器使用不同的设置...</s:String>
+    <s:String x:Key="displays_display">显示器:</s:String>
+    <s:String x:Key="displays_primary">(主)</s:String>
+    <s:String x:Key="displays_start_button">显示“开始”按钮</s:String>
+    <s:String x:Key="displays_notify_icons">显示通知区域图标</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">重新显示隐藏的快速启动图标</s:String>
+    <s:String x:Key="displays_reset">与其他显示器相同</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">静音(_M)</s:String>
     <s:String x:Key="use_themed_tray_menus">为音量、网络和安全使用主题化菜单</s:String>

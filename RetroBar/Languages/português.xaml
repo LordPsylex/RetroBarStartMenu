@@ -279,6 +279,36 @@
     <s:String x:Key="update_warning_text">As atualizações vêm do RetroBar original, não deste fork. Instalar uma delas substitui esta versão, e muitos dos seus recursos serão perdidos, como o menu Iniciar, as barras de título e os temas adicionados.</s:String>
     <s:String x:Key="update_warning_question">Deseja ativar a verificação de atualizações mesmo assim?</s:String>
     <s:String x:Key="use_themed_volume">Usar uma janela de volume com tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Ativar e desativar a ocultação automática com Alt+T</s:String>
+    <s:String x:Key="task_grouping">Agrupar botões semelhantes da barra de tarefas:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nunca</s:String>
+        <s:String>Quando a barra de tarefas estiver cheia</s:String>
+        <s:String>Sempre</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimizar grupo</s:String>
+    <s:String x:Key="close_group">Fechar grupo</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ordenar os botões da barra de tarefas por programa</s:String>
+    <s:String x:Key="buttons_tab">Botões</s:String>
+    <s:String x:Key="quick_launch_heading">Inicialização rápida</s:String>
+    <s:String x:Key="quick_launch_position">Local:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Ao lado do botão Iniciar</s:String>
+        <s:String>Ao lado da área de notificação</s:String>
+        <s:String>Em uma linha na borda da tela</s:String>
+        <s:String>Em uma linha do outro lado</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Máximo de ícones a mostrar:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Todos os que couberem</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Preencher as linhas da esquerda para a direita</s:String>
+    <s:String x:Key="hide_on_display">Ocultar nesta tela</s:String>
+    <s:String x:Key="displays_open">Configurações diferentes para cada tela...</s:String>
+    <s:String x:Key="displays_display">Tela:</s:String>
+    <s:String x:Key="displays_primary">(principal)</s:String>
+    <s:String x:Key="displays_start_button">Mostrar o botão Iniciar</s:String>
+    <s:String x:Key="displays_notify_icons">Mostrar os ícones da área de notificação</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Mostrar novamente os ícones ocultos da Inicialização rápida</s:String>
+    <s:String x:Key="displays_reset">Igual às outras telas</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Mudo</s:String>
     <s:String x:Key="use_themed_tray_menus">Usar menus com tema para volume, rede e segurança</s:String>

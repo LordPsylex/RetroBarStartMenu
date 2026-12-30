@@ -6,12 +6,10 @@ using System.Linq;
 using System.Runtime.InteropServices;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Controls.Primitives;
 using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Media.Animation;
 using System.Windows.Threading;
-using ManagedShell.AppBar;
 using ManagedShell.Common.Helpers;
 using ManagedShell.Interop;
 using ManagedShell.WindowsTasks;
@@ -58,7 +56,6 @@ namespace RetroBar.Controls
 
         // More would not fit on most displays
         private const int MaxThumbnails = 6;
-        private const int IconSize = 16;
 
         private static readonly List<TaskButton> LoadedButtons = [];
         // The first one, if this is a group
@@ -445,30 +442,13 @@ namespace RetroBar.Controls
 
             foreach (ApplicationWindow window in _windows)
             {
-                Image icon = new Image { Width = IconSize, Height = IconSize };
-                icon.SetBinding(Image.SourceProperty, new Binding(nameof(ApplicationWindow.Icon)) { Source = window, Mode = BindingMode.OneWay });
-                // Not the title itself, because an underscore in it would be taken for an access key
-                TextBlock title = new TextBlock { MaxWidth = 300, TextTrimming = TextTrimming.CharacterEllipsis };
-                title.SetBinding(TextBlock.TextProperty, new Binding(nameof(ApplicationWindow.Title)) { Source = window, Mode = BindingMode.OneWay });
-                MenuItem item = new MenuItem { Header = title, Icon = icon };
+                MenuItem item = ThemedControls.CreateMenuItem(window, nameof(ApplicationWindow.Title), nameof(ApplicationWindow.Icon));
                 item.Click += (sender, e) => WindowBorderService.Restore(window.Handle, () => window.BringToFront());
                 menu.Items.Add(item);
             }
 
-            menu.PlacementTarget = AppButton;
-            menu.Placement = Settings.Instance.Edge switch
-            {
-                AppBarEdge.Left => PlacementMode.Right,
-                AppBarEdge.Right => PlacementMode.Left,
-                AppBarEdge.Top => PlacementMode.Bottom,
-                _ => PlacementMode.Top
-            };
-
-            Taskbar taskbar = _taskbar;
-            taskbar?.AddOpenMenu();
             menu.Closed += (sender, e) =>
             {
-                taskbar?.RemoveOpenMenu();
                 _isGroupMenuOpen = false;
                 _groupMenuClosedAt = DateTime.UtcNow;
                 UpdateState();
@@ -476,7 +456,7 @@ namespace RetroBar.Controls
 
             _isGroupMenuOpen = true;
             UpdateState();
-            menu.IsOpen = true;
+            ThemedControls.OpenMenu(menu, AppButton, _taskbar);
         }
 
         private void AppButton_OnClick(object sender, RoutedEventArgs e)

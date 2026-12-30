@@ -319,6 +319,36 @@
     <s:String x:Key="update_warning_text">更新は元の RetroBar のもので、このフォークのものではありません。インストールするとこのバージョンが置き換えられ、スタート メニュー、タイトル バー、追加されたテーマなど、多くの機能が失われます。</s:String>
     <s:String x:Key="update_warning_question">それでも更新の確認を有効にしますか?</s:String>
     <s:String x:Key="use_themed_volume">テーマに合わせた音量ウィンドウを使う</s:String>
+    <s:String x:Key="auto_hide_hotkey">Alt+T で自動的に隠す機能のオンとオフを切り替える</s:String>
+    <s:String x:Key="task_grouping">同様のタスク バー ボタンをグループ化する:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>しない</s:String>
+        <s:String>タスク バーに入りきらない場合</s:String>
+        <s:String>常に</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">グループを最小化</s:String>
+    <s:String x:Key="close_group">グループを閉じる</s:String>
+    <s:String x:Key="sort_tasks_by_program">タスク バー ボタンをプログラム順に並べる</s:String>
+    <s:String x:Key="buttons_tab">ボタン</s:String>
+    <s:String x:Key="quick_launch_heading">クイック起動</s:String>
+    <s:String x:Key="quick_launch_position">場所:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>スタート ボタンの隣</s:String>
+        <s:String>通知領域の隣</s:String>
+        <s:String>画面の端の行</s:String>
+        <s:String>反対側の行</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">表示するアイコンの最大数:</s:String>
+    <s:String x:Key="quick_launch_limit_none">入るものすべて</s:String>
+    <s:String x:Key="quick_launch_fills_rows">行を左から右に埋める</s:String>
+    <s:String x:Key="hide_on_display">このディスプレイで非表示にする</s:String>
+    <s:String x:Key="displays_open">ディスプレイごとに異なる設定...</s:String>
+    <s:String x:Key="displays_display">ディスプレイ:</s:String>
+    <s:String x:Key="displays_primary">(メイン)</s:String>
+    <s:String x:Key="displays_start_button">スタート ボタンを表示する</s:String>
+    <s:String x:Key="displays_notify_icons">通知領域のアイコンを表示する</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">非表示のクイック起動アイコンを再表示する</s:String>
+    <s:String x:Key="displays_reset">他のディスプレイと同じにする</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">ミュート(_M)</s:String>
     <s:String x:Key="use_themed_tray_menus">音量、ネットワーク、セキュリティにテーマに合わせたメニューを使う</s:String>

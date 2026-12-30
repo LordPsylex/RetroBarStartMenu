@@ -48,6 +48,26 @@
         <s:String>When the taskbar is full</s:String>
         <s:String>Always</s:String>
     </x:Array>
+    <s:String x:Key="buttons_tab">Buttons</s:String>
+    <s:String x:Key="quick_launch_heading">Quick Launch</s:String>
+    <s:String x:Key="quick_launch_position">Place:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Next to the Start button</s:String>
+        <s:String>Next to the notification area</s:String>
+        <s:String>In a row at the edge of the screen</s:String>
+        <s:String>In a row on the other side</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Most icons to show:</s:String>
+    <s:String x:Key="quick_launch_limit_none">All that fit</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Fill rows from left to right</s:String>
+    <s:String x:Key="hide_on_display">Hide on this display</s:String>
+    <s:String x:Key="displays_open">Different settings for each display...</s:String>
+    <s:String x:Key="displays_display">_Display:</s:String>
+    <s:String x:Key="displays_primary">(main)</s:String>
+    <s:String x:Key="displays_start_button">Show the Start button</s:String>
+    <s:String x:Key="displays_notify_icons">Show the notification area icons</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Show hidden Quick Launch icons again</s:String>
+    <s:String x:Key="displays_reset">Same as the other displays</s:String>
     <s:String x:Key="minimize_group">Mi_nimize Group</s:String>
     <s:String x:Key="close_group">_Close Group</s:String>
     <s:String x:Key="sort_tasks_by_program">Sort taskbar buttons by program</s:String>

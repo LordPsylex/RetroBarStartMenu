@@ -54,7 +54,7 @@
                             CenterX="0"
                             CenterY="0" />
         </ContentControl.LayoutTransform>
-        <DockPanel>
+        <DockPanel x:Name="Parts">
             <Button Visibility="Collapsed" x:Name="FocusDummyButton" />
             <controls:StartButton x:Name="StartButton"
                                   Host="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=Window}}">
@@ -65,17 +65,11 @@
                              RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
                 </DockPanel.Dock>
             </controls:StartButton>
+            <!-- PlaceQuickLaunch moves this -->
             <controls:Toolbar x:Name="QuickLaunchToolbar"
                               Visibility="Collapsed"
                               Path="{Binding Source={x:Static utilities:Settings.Instance}, Path=QuickLaunchPath}"
-                              Host="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=Window}}">
-                <DockPanel.Dock>
-                    <Binding Converter="{StaticResource dockOrientationConverter}"
-                             ConverterParameter="leading"
-                             Path="Orientation"
-                             RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
-                </DockPanel.Dock>
-            </controls:Toolbar>
+                              Host="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=Window}}" />
             <controls:ShowDesktopButton x:Name="ShowDesktopButtonTray"
                                         TasksService="{Binding TasksService}"
                                         Visibility="Collapsed">
@@ -86,7 +80,8 @@
                              RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
                 </DockPanel.Dock>
             </controls:ShowDesktopButton>
-            <GroupBox Style="{DynamicResource Tray}">
+            <GroupBox x:Name="Tray"
+                      Style="{DynamicResource Tray}">
                 <GroupBox.ContextMenu>
                     <ContextMenu>
                         <TextOptions.TextRenderingMode>
@@ -116,8 +111,10 @@
                                  Path="Orientation"
                                  RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
                     </StackPanel.Orientation>
-                    <controls:NotifyIconList NotificationArea="{Binding NotificationArea}" />
-                    <controls:Clock VerticalAlignment="Center" />
+                    <controls:NotifyIconList x:Name="TrayIcons"
+                                             NotificationArea="{Binding NotificationArea}" />
+                    <controls:Clock x:Name="TrayClock"
+                                    VerticalAlignment="Center" />
                 </StackPanel>
             </GroupBox>
             <controls:InputLanguage VerticalAlignment="Stretch"
@@ -130,9 +127,11 @@
                              RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=Window}" />
                 </DockPanel.Dock>
             </controls:InputLanguage>
-            <controls:TaskList VerticalAlignment="Stretch"
-                               Host="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=Window}}"
-                               Tasks="{Binding Tasks}"></controls:TaskList>
+            <DockPanel x:Name="TaskParts">
+                <controls:TaskList VerticalAlignment="Stretch"
+                                   Host="{Binding RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=Window}}"
+                                   Tasks="{Binding Tasks}" />
+            </DockPanel>
         </DockPanel>
     </ContentControl>
     <appbar:AppBarWindow.ContextMenu>

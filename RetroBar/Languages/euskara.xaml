@@ -254,6 +254,36 @@
     <s:String x:Key="update_warning_text">Eguneratzeak jatorrizko RetroBarretik datoz, ez adar honetatik. Bat instalatzeak bertsio hau ordezkatzen du, eta eginbide asko galduko dira, hala nola Hasi menua, titulu-barrak eta gehitutako gaiak.</s:String>
     <s:String x:Key="update_warning_question">Hala ere, eguneratzeen egiaztapena aktibatu nahi duzu?</s:String>
     <s:String x:Key="use_themed_volume">Erabili gaidun bolumen-leihoa</s:String>
+    <s:String x:Key="auto_hide_hotkey">Aktibatu eta desaktibatu ezkutatze automatikoa Alt+T sakatuta</s:String>
+    <s:String x:Key="task_grouping">Taldekatu ataza-barrako antzeko botoiak:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Inoiz ez</s:String>
+        <s:String>Ataza-barra beteta dagoenean</s:String>
+        <s:String>Beti</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimizatu taldea</s:String>
+    <s:String x:Key="close_group">Itxi taldea</s:String>
+    <s:String x:Key="sort_tasks_by_program">Ordenatu ataza-barrako botoiak programaren arabera</s:String>
+    <s:String x:Key="buttons_tab">Botoiak</s:String>
+    <s:String x:Key="quick_launch_heading">Abiarazte bizkorra</s:String>
+    <s:String x:Key="quick_launch_position">Lekua:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Hasi botoiaren ondoan</s:String>
+        <s:String>Jakinarazpen-arearen ondoan</s:String>
+        <s:String>Errenkada batean pantailaren ertzean</s:String>
+        <s:String>Errenkada batean beste aldean</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Gehienez erakutsiko diren ikonoak:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Kabitzen diren guztiak</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Bete errenkadak ezkerretik eskuinera</s:String>
+    <s:String x:Key="hide_on_display">Ezkutatu pantaila honetan</s:String>
+    <s:String x:Key="displays_open">Ezarpen desberdinak pantaila bakoitzerako...</s:String>
+    <s:String x:Key="displays_display">Pantaila:</s:String>
+    <s:String x:Key="displays_primary">(nagusia)</s:String>
+    <s:String x:Key="displays_start_button">Erakutsi Hasi botoia</s:String>
+    <s:String x:Key="displays_notify_icons">Erakutsi jakinarazpen-areako ikonoak</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Erakutsi berriro Abiarazte bizkorreko ikono ezkutuak</s:String>
+    <s:String x:Key="displays_reset">Beste pantailen berdina</s:String>
     <s:String x:Key="volume_title">Bolumena</s:String>
     <s:String x:Key="volume_mute">_Mututu</s:String>
     <s:String x:Key="use_themed_tray_menus">Erabili gaidun menuak bolumen, sare eta segurtasunerako</s:String>

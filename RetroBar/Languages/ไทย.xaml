@@ -257,6 +257,36 @@
     <s:String x:Key="update_warning_text">การอัปเดตมาจาก RetroBar ต้นฉบับ ไม่ใช่จากฟอร์กนี้ การติดตั้งอัปเดตจะแทนที่เวอร์ชันนี้ และคุณลักษณะหลายอย่างจะหายไป เช่น เมนูเริ่ม แถบชื่อเรื่อง และธีมที่เพิ่มเข้ามา</s:String>
     <s:String x:Key="update_warning_question">ยังต้องการเปิดการตรวจหาการอัปเดตหรือไม่</s:String>
     <s:String x:Key="use_themed_volume">ใช้หน้าต่างระดับเสียงตามธีม</s:String>
+    <s:String x:Key="auto_hide_hotkey">เปิดและปิดการซ่อนอัตโนมัติด้วย Alt+T</s:String>
+    <s:String x:Key="task_grouping">จัดกลุ่มปุ่มแถบงานที่คล้ายกัน:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>ไม่เลย</s:String>
+        <s:String>เมื่อแถบงานเต็ม</s:String>
+        <s:String>เสมอ</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">ย่อกลุ่มให้เล็กสุด</s:String>
+    <s:String x:Key="close_group">ปิดกลุ่ม</s:String>
+    <s:String x:Key="sort_tasks_by_program">เรียงปุ่มแถบงานตามโปรแกรม</s:String>
+    <s:String x:Key="buttons_tab">ปุ่ม</s:String>
+    <s:String x:Key="quick_launch_heading">เปิดใช้ด่วน</s:String>
+    <s:String x:Key="quick_launch_position">ตำแหน่ง:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>ข้างปุ่มเริ่ม</s:String>
+        <s:String>ข้างพื้นที่แจ้งให้ทราบ</s:String>
+        <s:String>ในแถวที่ขอบหน้าจอ</s:String>
+        <s:String>ในแถวอีกด้านหนึ่ง</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">จำนวนไอคอนสูงสุด:</s:String>
+    <s:String x:Key="quick_launch_limit_none">ทั้งหมดที่ใส่ได้</s:String>
+    <s:String x:Key="quick_launch_fills_rows">เติมแถวจากซ้ายไปขวา</s:String>
+    <s:String x:Key="hide_on_display">ซ่อนบนจอแสดงผลนี้</s:String>
+    <s:String x:Key="displays_open">การตั้งค่าที่ต่างกันสำหรับแต่ละจอแสดงผล...</s:String>
+    <s:String x:Key="displays_display">จอแสดงผล:</s:String>
+    <s:String x:Key="displays_primary">(หลัก)</s:String>
+    <s:String x:Key="displays_start_button">แสดงปุ่มเริ่ม</s:String>
+    <s:String x:Key="displays_notify_icons">แสดงไอคอนพื้นที่แจ้งให้ทราบ</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">แสดงไอคอนเปิดใช้ด่วนที่ซ่อนอยู่อีกครั้ง</s:String>
+    <s:String x:Key="displays_reset">เหมือนจอแสดงผลอื่น</s:String>
     <s:String x:Key="volume_title">ระดับเสียง</s:String>
     <s:String x:Key="volume_mute">ปิดเสียง</s:String>
     <s:String x:Key="use_themed_tray_menus">ใช้เมนูตามธีมสำหรับระดับเสียง เครือข่าย และความปลอดภัย</s:String>

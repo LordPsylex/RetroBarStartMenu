@@ -298,20 +298,6 @@
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowTaskBadges, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource show_badges}" />
                             </CheckBox>
-                            <DockPanel>
-                                <Label VerticalAlignment="Center"
-                                       Target="{Binding ElementName=cboTaskGrouping}">
-                                    <AccessText Text="{DynamicResource task_grouping}" />
-                                </Label>
-                                <ComboBox x:Name="cboTaskGrouping"
-                                          ItemsSource="{DynamicResource task_grouping_values}"
-                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=TaskGrouping, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
-                                          SelectionChanged="CboTaskGrouping_SelectionChanged" />
-                            </DockPanel>
-                            <CheckBox x:Name="cbSortTasksByProgram"
-                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=SortTasksByProgram, UpdateSourceTrigger=PropertyChanged}">
-                                <Label Content="{DynamicResource sort_tasks_by_program}" />
-                            </CheckBox>
                             <CheckBox x:Name="cbShowWindowPreviews"
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowTaskThumbnails, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource show_window_previews}" />
@@ -355,6 +341,56 @@
                                     </MultiBinding>
                                 </TextBlock.Text>
                             </TextBlock>
+                        </StackPanel>
+                    </GroupBox>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="{DynamicResource buttons_tab}">
+                <StackPanel Orientation="Vertical"
+                            Margin="10"
+                            MinHeight="{Binding ElementName=FirstTabContent, Path=ActualHeight}">
+                    <GroupBox Header="{DynamicResource taskbar_tab}">
+                        <StackPanel Orientation="Vertical">
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboTaskGrouping}">
+                                    <AccessText Text="{DynamicResource task_grouping}" />
+                                </Label>
+                                <ComboBox x:Name="cboTaskGrouping"
+                                          ItemsSource="{DynamicResource task_grouping_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=TaskGrouping, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboTaskGrouping_SelectionChanged" />
+                            </DockPanel>
+                            <CheckBox x:Name="cbSortTasksByProgram"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=SortTasksByProgram, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource sort_tasks_by_program}" />
+                            </CheckBox>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Header="{DynamicResource quick_launch_heading}">
+                        <StackPanel Orientation="Vertical">
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboQuickLaunchPosition}">
+                                    <AccessText Text="{DynamicResource quick_launch_position}" />
+                                </Label>
+                                <ComboBox x:Name="cboQuickLaunchPosition"
+                                          ItemsSource="{DynamicResource quick_launch_position_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=QuickLaunchPosition, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboQuickLaunchPosition_SelectionChanged" />
+                            </DockPanel>
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboQuickLaunchLimit}">
+                                    <AccessText Text="{DynamicResource quick_launch_limit}" />
+                                </Label>
+                                <ComboBox x:Name="cboQuickLaunchLimit" />
+                            </DockPanel>
+                            <CheckBox x:Name="cbQuickLaunchFillsRows"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=QuickLaunchFillsRows, UpdateSourceTrigger=PropertyChanged}"
+                                      Visibility="{Binding Source={x:Static Settings:Settings.Instance}, Path=Edge, Converter={StaticResource edgeOrientationVisibilityConverter}, ConverterParameter='horizontal'}">
+                                <Label Content="{DynamicResource quick_launch_fills_rows}" />
+                            </CheckBox>
                         </StackPanel>
                     </GroupBox>
                 </StackPanel>
@@ -850,6 +886,11 @@
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowStartButtonMultiMon, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource show_start_button_multi_mon}" />
                             </CheckBox>
+                            <Button Margin="0,5"
+                                    HorizontalAlignment="Left"
+                                    Content="{DynamicResource displays_open}"
+                                    IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowMultiMon, UpdateSourceTrigger=PropertyChanged}"
+                                    Click="Displays_OnClick" />
                             <DockPanel>
                                 <Label VerticalAlignment="Center"
                                        Target="{Binding ElementName=cboMultiMonMode}">

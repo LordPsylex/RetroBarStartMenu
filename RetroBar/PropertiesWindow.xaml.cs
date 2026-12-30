@@ -120,7 +120,7 @@ namespace RetroBar
             {
                 LoadAppInfo();
                 LoadClockActions();
-                LoadStartMenuOptionNames();
+                LoadFirstItems();
                 LoadWindowBordersOptionNames();
             }
         }
@@ -198,6 +198,17 @@ namespace RetroBar
             {
                 cboRowCount.Items.Add(i.ToString());
             }
+
+            // The text comes from LoadFirstItems
+            cboQuickLaunchLimit.Items.Add("");
+
+            for (int i = 1; i <= Settings.MaxQuickLaunchLimit; i++)
+            {
+                cboQuickLaunchLimit.Items.Add(i.ToString());
+            }
+
+            // There was nothing to select before. Dragging the edge of the Quick Launch changes this too.
+            cboQuickLaunchLimit.SetBinding(System.Windows.Controls.Primitives.Selector.SelectedIndexProperty, new System.Windows.Data.Binding(nameof(Settings.QuickLaunchLimit)) { Source = Settings.Instance });
         }
 
         private void LoadAppInfo()
@@ -390,7 +401,7 @@ namespace RetroBar
             cboStartMenuTheme.SelectedIndex = Settings.Instance.StartMenuTheme == "" ? 0 : Math.Max(0, cboStartMenuTheme.Items.IndexOf(Settings.Instance.StartMenuTheme));
             cboStartMenuRecentLimit.SelectedIndex = Settings.Instance.StartMenuRecentLimit;
             cboStartMenuPinnedLimit.SelectedIndex = Settings.Instance.StartMenuPinnedLimit - 1;
-            LoadStartMenuOptionNames();
+            LoadFirstItems();
             LoadStartMenuThemeOptions();
         }
 
@@ -404,10 +415,11 @@ namespace RetroBar
             pnlStartMenuSubmenuStyle.Visibility = StartMenuTheme.GetFlag("StartMenuHasSubmenuStyles") ? Visibility.Visible : Visibility.Collapsed;
         }
 
-        private void LoadStartMenuOptionNames()
+        private void LoadFirstItems()
         {
             SetFirstItem(cboStartMenuTheme, (string)FindResource("start_menu_theme_same"));
             SetFirstItem(cboStartMenuRecentLimit, (string)FindResource("start_menu_recent_automatic"));
+            SetFirstItem(cboQuickLaunchLimit, (string)FindResource("quick_launch_limit_none"));
         }
 
         private static void SetFirstItem(System.Windows.Controls.ComboBox comboBox, string name)
@@ -651,6 +663,31 @@ namespace RetroBar
             if (cboClockAction.SelectedItem == null)
             {
                 cboClockAction.SelectedValue = cboClockAction.Items[(int)Settings.Instance.ClockClickAction];
+            }
+        }
+
+        private void Displays_OnClick(object sender, RoutedEventArgs e)
+        {
+            DisplaysWindow.Open(this);
+        }
+
+        private void CboQuickLaunchPosition_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboQuickLaunchPosition.SelectedItem == null)
+            {
+                cboQuickLaunchPosition.SelectedValue = cboQuickLaunchPosition.Items[(int)Settings.Instance.QuickLaunchPosition];
+            }
+            else if (e.RemovedItems.Count > 0 && cboQuickLaunchPosition.SelectedIndex >= (int)QuickLaunchPositionOption.RowAtEdge)
+            {
+                // A row of its own needs a second one
+                if (Settings.Instance.Edge is AppBarEdge.Top or AppBarEdge.Bottom)
+                {
+                    Settings.Instance.RowCount = Math.Max(2, Settings.Instance.RowCount);
+                }
+                else
+                {
+                    Settings.Instance.TaskbarWidth = Math.Max(2, Settings.Instance.TaskbarWidth);
+                }
             }
         }
 

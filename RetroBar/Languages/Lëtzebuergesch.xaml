@@ -255,6 +255,36 @@
     <s:String x:Key="update_warning_text">D'Updates kommen vum originale RetroBar an net vun dësem Fork. Wann Dir een installéiert, gëtt dës Versioun ersat a vill Funktioune ginn verluer, zum Beispill de Startmenü, d'Titelläischten an déi zousätzlech Themen.</s:String>
     <s:String x:Key="update_warning_question">Wëllt Dir d'Sich no Updates trotzdeem aschalten?</s:String>
     <s:String x:Key="use_themed_volume">Eng Lautstäerktfënster mat Design benotzen</s:String>
+    <s:String x:Key="auto_hide_hotkey">Automatescht Verstoppen mat Alt+T un- an ausschalten</s:String>
+    <s:String x:Key="task_grouping">Ähnlech Knäppercher an der Taskleescht gruppéieren:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Ni</s:String>
+        <s:String>Wann d'Taskleescht voll ass</s:String>
+        <s:String>Ëmmer</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Grupp miniméieren</s:String>
+    <s:String x:Key="close_group">Grupp zoumaachen</s:String>
+    <s:String x:Key="sort_tasks_by_program">Knäppercher an der Taskleescht no Programm sortéieren</s:String>
+    <s:String x:Key="buttons_tab">Knäppercher</s:String>
+    <s:String x:Key="quick_launch_heading">Schnellstart</s:String>
+    <s:String x:Key="quick_launch_position">Plaz:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Nieft dem Startknäppchen</s:String>
+        <s:String>Nieft dem Notifikatiounsberäich</s:String>
+        <s:String>An enger Rei um Rand vum Ecran</s:String>
+        <s:String>An enger Rei op der anerer Säit</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Héchstzuel u Symboler:</s:String>
+    <s:String x:Key="quick_launch_limit_none">All déi passen</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Reie vu lénks no riets fëllen</s:String>
+    <s:String x:Key="hide_on_display">Op dësem Ecran verstoppen</s:String>
+    <s:String x:Key="displays_open">Aner Astellunge fir all Ecran...</s:String>
+    <s:String x:Key="displays_display">Ecran:</s:String>
+    <s:String x:Key="displays_primary">(Haaptecran)</s:String>
+    <s:String x:Key="displays_start_button">Startknäppche weisen</s:String>
+    <s:String x:Key="displays_notify_icons">Symboler am Notifikatiounsberäich weisen</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Verstoppte Schnellstart-Symboler erëm weisen</s:String>
+    <s:String x:Key="displays_reset">D'selwecht wéi déi aner Ecranen</s:String>
     <s:String x:Key="volume_title">Lautstäerkt</s:String>
     <s:String x:Key="volume_mute">_Stomm</s:String>
     <s:String x:Key="use_themed_tray_menus">Menüe mat Design fir Lautstäerkt, Netzwierk a Sécherheet benotzen</s:String>

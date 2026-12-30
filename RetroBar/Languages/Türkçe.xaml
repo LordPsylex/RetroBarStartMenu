@@ -317,6 +317,36 @@
     <s:String x:Key="update_warning_text">Güncelleştirmeler bu çatallamadan değil, özgün RetroBar'dan gelir. Birini yüklemek bu sürümün yerini alır ve Başlat menüsü, başlık çubukları ve eklenen temalar gibi birçok özellik kaybolur.</s:String>
     <s:String x:Key="update_warning_question">Güncelleştirme denetimini yine de açmak istiyor musunuz?</s:String>
     <s:String x:Key="use_themed_volume">Temalı ses penceresi kullan</s:String>
+    <s:String x:Key="auto_hide_hotkey">Otomatik gizlemeyi Alt+T ile aç ve kapat</s:String>
+    <s:String x:Key="task_grouping">Benzer görev çubuğu düğmelerini gruplandır:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Hiçbir zaman</s:String>
+        <s:String>Görev çubuğu dolduğunda</s:String>
+        <s:String>Her zaman</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Grubu simge durumuna küçült</s:String>
+    <s:String x:Key="close_group">Grubu kapat</s:String>
+    <s:String x:Key="sort_tasks_by_program">Görev çubuğu düğmelerini programa göre sırala</s:String>
+    <s:String x:Key="buttons_tab">Düğmeler</s:String>
+    <s:String x:Key="quick_launch_heading">Hızlı Başlat</s:String>
+    <s:String x:Key="quick_launch_position">Konum:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Başlat düğmesinin yanında</s:String>
+        <s:String>Bildirim alanının yanında</s:String>
+        <s:String>Ekranın kenarında bir satırda</s:String>
+        <s:String>Diğer tarafta bir satırda</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">En fazla simge sayısı:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Sığanların tümü</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Satırları soldan sağa doldur</s:String>
+    <s:String x:Key="hide_on_display">Bu ekranda gizle</s:String>
+    <s:String x:Key="displays_open">Her ekran için farklı ayarlar...</s:String>
+    <s:String x:Key="displays_display">Ekran:</s:String>
+    <s:String x:Key="displays_primary">(ana)</s:String>
+    <s:String x:Key="displays_start_button">Başlat düğmesini göster</s:String>
+    <s:String x:Key="displays_notify_icons">Bildirim alanı simgelerini göster</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Gizli Hızlı Başlat simgelerini yeniden göster</s:String>
+    <s:String x:Key="displays_reset">Diğer ekranlarla aynı</s:String>
     <s:String x:Key="volume_title">Ses</s:String>
     <s:String x:Key="volume_mute">Se_ssiz</s:String>
     <s:String x:Key="use_themed_tray_menus">Ses, ağ ve güvenlik için temalı menüler kullan</s:String>

@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">A frissítések az eredeti RetroBarból származnak, nem ebből az elágazásból. Egy frissítés telepítése lecseréli ezt a verziót, és számos funkciója elvész, például a Start menü, a címsorok és a hozzáadott témák.</s:String>
     <s:String x:Key="update_warning_question">Mégis bekapcsolja a frissítések keresését?</s:String>
     <s:String x:Key="use_themed_volume">Témával ellátott hangerőablak használata</s:String>
+    <s:String x:Key="auto_hide_hotkey">Automatikus elrejtés be- és kikapcsolása az Alt+T billentyűkkel</s:String>
+    <s:String x:Key="task_grouping">Hasonló tálcagombok csoportosítása:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Soha</s:String>
+        <s:String>Ha a tálca megtelt</s:String>
+        <s:String>Mindig</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Csoport kis méretre állítása</s:String>
+    <s:String x:Key="close_group">Csoport bezárása</s:String>
+    <s:String x:Key="sort_tasks_by_program">Tálcagombok rendezése program szerint</s:String>
+    <s:String x:Key="buttons_tab">Gombok</s:String>
+    <s:String x:Key="quick_launch_heading">Gyorsindítás</s:String>
+    <s:String x:Key="quick_launch_position">Hely:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>A Start gomb mellett</s:String>
+        <s:String>Az értesítési terület mellett</s:String>
+        <s:String>Külön sorban a képernyő szélén</s:String>
+        <s:String>Külön sorban a másik oldalon</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Legtöbb megjelenített ikon:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Amennyi elfér</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Sorok kitöltése balról jobbra</s:String>
+    <s:String x:Key="hide_on_display">Elrejtés ezen a kijelzőn</s:String>
+    <s:String x:Key="displays_open">Eltérő beállítások minden kijelzőhöz...</s:String>
+    <s:String x:Key="displays_display">Kijelző:</s:String>
+    <s:String x:Key="displays_primary">(fő)</s:String>
+    <s:String x:Key="displays_start_button">A Start gomb megjelenítése</s:String>
+    <s:String x:Key="displays_notify_icons">Az értesítési terület ikonjainak megjelenítése</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">A rejtett gyorsindítási ikonok újbóli megjelenítése</s:String>
+    <s:String x:Key="displays_reset">Ugyanaz, mint a többi kijelzőn</s:String>
     <s:String x:Key="volume_title">Hangerő</s:String>
     <s:String x:Key="volume_mute">_Némítás</s:String>
     <s:String x:Key="use_themed_tray_menus">Témával ellátott menük a hangerőhöz, hálózathoz és biztonsághoz</s:String>

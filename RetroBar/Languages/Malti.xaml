@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">L-aġġornamenti jiġu mir-RetroBar oriġinali, mhux minn din il-fork. Jekk tinstalla wieħed, dan jieħu post din il-verżjoni u jintilfu ħafna mill-funzjonijiet tagħha, bħall-menu Start, il-bars tat-titlu u t-temi miżjuda.</s:String>
     <s:String x:Key="update_warning_question">Trid tixgħel il-verifika għal aġġornamenti xorta waħda?</s:String>
     <s:String x:Key="use_themed_volume">Uża tieqa tal-volum bit-tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Ixgħel u itfi l-ħabi awtomatiku b'Alt+T</s:String>
+    <s:String x:Key="task_grouping">Iggruppa buttuni simili tat-taskbar:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Qatt</s:String>
+        <s:String>Meta t-taskbar tkun mimlija</s:String>
+        <s:String>Dejjem</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Imminimizza l-grupp</s:String>
+    <s:String x:Key="close_group">Agħlaq il-grupp</s:String>
+    <s:String x:Key="sort_tasks_by_program">Issortja l-buttuni tat-taskbar skont il-programm</s:String>
+    <s:String x:Key="buttons_tab">Buttuni</s:String>
+    <s:String x:Key="quick_launch_heading">Tnedija Mgħaġġla</s:String>
+    <s:String x:Key="quick_launch_position">Post:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Ħdejn il-buttuna Ibda</s:String>
+        <s:String>Ħdejn iż-żona tan-notifiki</s:String>
+        <s:String>F'ringiela fit-tarf tal-iskrin</s:String>
+        <s:String>F'ringiela fuq in-naħa l-oħra</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">L-aktar ikoni li jintwerew:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Dawk kollha li joqogħdu</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Imla r-ringieli mix-xellug għal-lemin</s:String>
+    <s:String x:Key="hide_on_display">Aħbi fuq dan l-iskrin</s:String>
+    <s:String x:Key="displays_open">Settings differenti għal kull skrin...</s:String>
+    <s:String x:Key="displays_display">Skrin:</s:String>
+    <s:String x:Key="displays_primary">(prinċipali)</s:String>
+    <s:String x:Key="displays_start_button">Uri l-buttuna Ibda</s:String>
+    <s:String x:Key="displays_notify_icons">Uri l-ikoni taż-żona tan-notifiki</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Erġa' uri l-ikoni moħbija tat-Tnedija Mgħaġġla</s:String>
+    <s:String x:Key="displays_reset">L-istess bħall-iskrins l-oħra</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Siekta</s:String>
     <s:String x:Key="use_themed_tray_menus">Uża menus bit-tema għall-volum, in-netwerk u s-sigurtà</s:String>

@@ -176,6 +176,36 @@
     <s:String x:Key="update_warning_text">Updates komen van de oorspronkelijke RetroBar en niet van deze fork. Als u er een installeert, wordt deze versie vervangen en gaan veel functies verloren, zoals het menu Start, de titelbalken en de toegevoegde thema's.</s:String>
     <s:String x:Key="update_warning_question">Wilt u het controleren op updates toch inschakelen?</s:String>
     <s:String x:Key="use_themed_volume">Een volumevenster met thema gebruiken</s:String>
+    <s:String x:Key="auto_hide_hotkey">Automatisch verbergen in- en uitschakelen met Alt+T</s:String>
+    <s:String x:Key="task_grouping">Vergelijkbare taakbalkknoppen groeperen:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nooit</s:String>
+        <s:String>Als de taakbalk vol is</s:String>
+        <s:String>Altijd</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Groep minimaliseren</s:String>
+    <s:String x:Key="close_group">Groep sluiten</s:String>
+    <s:String x:Key="sort_tasks_by_program">Taakbalkknoppen sorteren op programma</s:String>
+    <s:String x:Key="buttons_tab">Knoppen</s:String>
+    <s:String x:Key="quick_launch_heading">Snel starten</s:String>
+    <s:String x:Key="quick_launch_position">Plaats:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Naast de startknop</s:String>
+        <s:String>Naast het systeemvak</s:String>
+        <s:String>In een rij aan de rand van het scherm</s:String>
+        <s:String>In een rij aan de andere kant</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Maximaal aantal pictogrammen:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Alle die passen</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Rijen van links naar rechts vullen</s:String>
+    <s:String x:Key="hide_on_display">Verbergen op dit beeldscherm</s:String>
+    <s:String x:Key="displays_open">Andere instellingen voor elk beeldscherm...</s:String>
+    <s:String x:Key="displays_display">Beeldscherm:</s:String>
+    <s:String x:Key="displays_primary">(hoofdscherm)</s:String>
+    <s:String x:Key="displays_start_button">De startknop weergeven</s:String>
+    <s:String x:Key="displays_notify_icons">De pictogrammen in het systeemvak weergeven</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Verborgen pictogrammen van Snel starten weer weergeven</s:String>
+    <s:String x:Key="displays_reset">Hetzelfde als de andere beeldschermen</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Dempen</s:String>
     <s:String x:Key="use_themed_tray_menus">Menu's met thema gebruiken voor volume, netwerk en beveiliging</s:String>

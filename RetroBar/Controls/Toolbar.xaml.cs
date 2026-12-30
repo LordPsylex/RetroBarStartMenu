@@ -24,7 +24,8 @@ namespace RetroBar.Controls
 
         private enum MenuItem : uint
         {
-            OpenParentFolder = CommonContextMenuItem.Paste + 1
+            OpenParentFolder = CommonContextMenuItem.Paste + 1,
+            HideOnDisplay
         }
 
         public static DependencyProperty PathProperty = DependencyProperty.Register(nameof(Path), typeof(string), typeof(Toolbar), new PropertyMetadata(OnPathChanged));
@@ -44,6 +45,19 @@ namespace RetroBar.Controls
             get { return (Taskbar)GetValue(HostProperty); }
             set { SetValue(HostProperty, value); }
         }
+
+        public static DependencyProperty RowsProperty = DependencyProperty.Register(nameof(Rows), typeof(int), typeof(Toolbar), new PropertyMetadata(1));
+
+        /// <summary>
+        /// The most rows for the icons, or 0 for a taskbar on the left or right, where the width decides.
+        /// </summary>
+        public int Rows
+        {
+            get => (int)GetValue(RowsProperty);
+            set => SetValue(RowsProperty, value);
+        }
+
+        private QuickLaunchPanel _panel;
 
         public ToolbarDropHandler DropHandler { get; set; }
 
@@ -76,7 +90,7 @@ namespace RetroBar.Controls
 
                 Refresh();
             }
-            else if (e.PropertyName == nameof(Settings.TaskbarScale) || e.PropertyName == nameof(Settings.RowCount))
+            else if (e.PropertyName is nameof(Settings.TaskbarScale) or nameof(Settings.RowCount) or nameof(Settings.Displays))
             {
                 Refresh();
             }
@@ -118,6 +132,23 @@ namespace RetroBar.Controls
                 ToolbarItems.ItemsSource = Folder.Files;
                 ListCollectionView cvs = (ListCollectionView)CollectionViewSource.GetDefaultView(Folder.Files);
                 cvs.CustomSort = new ToolbarSorter(this);
+                cvs.Filter = ShowsFile;
+            }
+        }
+
+        private bool ShowsFile(object item)
+        {
+            return item is not ShellFile file || Settings.Instance.GetDisplay(Host?.Screen)?.HiddenQuickLaunchItems?.Contains(file.Path) != true;
+        }
+
+        /// <summary>
+        /// Shows more or fewer icons, for the size that the user drags this to.
+        /// </summary>
+        public void ResizeBy(double change)
+        {
+            if (_panel != null && _panel.IsVisible)
+            {
+                Settings.Instance.QuickLaunchLimit = _panel.GetLimit((Rows > 0 ? _panel.ActualWidth : _panel.ActualHeight) + change);
             }
         }
 
@@ -129,6 +160,9 @@ namespace RetroBar.Controls
             {
                 itemPaths.Add(file.Path);
             }
+
+            // Those that are hidden on this display keep a place too
+            itemPaths = itemPaths.Union(Folder.Files.Select(file => file.Path)).ToList();
 
             // small optimization, only other toolbars with this folder need to reload when the setting is saved.
             _ignoreNextUpdate = true;
@@ -164,6 +198,50 @@ namespace RetroBar.Controls
                 }
             }
         }
+
+        #region Hidden icons
+        private void Panel_OnLoaded(object sender, RoutedEventArgs e)
+        {
+            if (_panel != null)
+            {
+                _panel.HiddenItemsChanged -= Panel_HiddenItemsChanged;
+            }
+
+            _panel = (QuickLaunchPanel)sender;
+            _panel.HiddenItemsChanged += Panel_HiddenItemsChanged;
+            UpdateOverflowButton();
+        }
+
+        private void Panel_HiddenItemsChanged(object sender, EventArgs e)
+        {
+            Dispatcher.BeginInvoke(new Action(UpdateOverflowButton));
+        }
+
+        private void UpdateOverflowButton()
+        {
+            OverflowButton.Visibility = _panel?.HiddenItems.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
+        }
+
+        private void OverflowButton_OnClick(object sender, RoutedEventArgs e)
+        {
+            ContextMenu menu = ThemedControls.CreateMenu();
+
+            foreach (ShellFile file in _panel.HiddenItems.OfType<ShellFile>())
+            {
+                System.Windows.Controls.MenuItem item = ThemedControls.CreateMenuItem(file, nameof(ShellFile.DisplayName), nameof(ShellFile.SmallIcon));
+                item.Click += (s, args) => InvokeLater(file, false);
+                item.PreviewMouseRightButtonUp += (s, args) =>
+                {
+                    args.Handled = true;
+                    menu.IsOpen = false;
+                    InvokeLater(file, true);
+                };
+                menu.Items.Add(item);
+            }
+
+            ThemedControls.OpenMenu(menu, OverflowButton, Host);
+        }
+        #endregion
 
         #region Events
         private static void OnPathChanged(DependencyObject sender, DependencyPropertyChangedEventArgs e)
@@ -211,11 +289,16 @@ namespace RetroBar.Controls
                 return;
             }
 
-            // The menu, and what is chosen in it, keep this from returning.
-            // Finish handling the click and let go of the mouse first, so that nothing is left in between.
             e.Handled = true;
             Mouse.Capture(null);
-            Dispatcher.BeginInvoke(new Action(() => InvokeContextMenu(file, true)));
+            InvokeLater(file, true);
+        }
+
+        private void InvokeLater(ShellFile file, bool isInteractive)
+        {
+            // The menu, and what is chosen in it, keep this from returning.
+            // Finish handling the click and let go of the mouse first, so that nothing is left in between.
+            Dispatcher.BeginInvoke(new Action(() => InvokeContextMenu(file, isInteractive)));
         }
 
         private void UserControl_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
@@ -274,6 +357,16 @@ namespace RetroBar.Controls
                 UID = (uint)MenuItem.OpenParentFolder
             });
 
+            if (Settings.Instance.ShowMultiMon)
+            {
+                builder.AddCommand(new ShellMenuCommand
+                {
+                    Flags = MFT.BYCOMMAND,
+                    Label = (string)FindResource("hide_on_display"),
+                    UID = (uint)MenuItem.HideOnDisplay
+                });
+            }
+
             return builder;
         }
 
@@ -296,6 +389,13 @@ namespace RetroBar.Controls
                 return true;
             }
 
+            if (action == ((uint)MenuItem.HideOnDisplay).ToString())
+            {
+                Settings.Instance.ChangeDisplay(MonitorIdentifier.GetMonitorId(Host.Screen.DeviceName), display =>
+                    display.HiddenQuickLaunchItems = (display.HiddenQuickLaunchItems ?? []).Union(items.Select(item => item.Path)).ToList());
+                return true;
+            }
+
             return false;
         }
         #endregion
@@ -308,6 +408,8 @@ namespace RetroBar.Controls
                 Host.hotkeyManager.TaskbarHotkeyPressed += Toolbar_TaskbarHotkeyPressed;
 
                 _isLoaded = true;
+                // Which icons show depends on the display
+                Refresh();
             }
         }
 

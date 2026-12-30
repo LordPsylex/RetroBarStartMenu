@@ -30,6 +30,30 @@ namespace RetroBar.Controls
             set => SetValue(NowProperty, value);
         }
 
+        private bool _isShown = Settings.Instance.ShowClock;
+
+        /// <summary>
+        /// Whether the display that this is on shows the clock.
+        /// </summary>
+        public bool IsShown
+        {
+            get => _isShown;
+            set
+            {
+                if (value == _isShown)
+                {
+                    return;
+                }
+
+                _isShown = value;
+
+                if (_isLoaded)
+                {
+                    UpdateVisibility();
+                }
+            }
+        }
+
         private readonly DispatcherTimer _clock = new DispatcherTimer(DispatcherPriority.Normal);
         private bool _isLoaded;
 
@@ -46,19 +70,24 @@ namespace RetroBar.Controls
         private void Initialize()
         {
             UpdateUserCulture();
-            if (Settings.Instance.ShowClock)
-            {
-                StartClock();
-            }
-            else
-            {
-                Visibility = Visibility.Collapsed;
-            }
+            UpdateVisibility();
 
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
             SystemEvents.TimeChanged += TimeChanged;
             SystemEvents.UserPreferenceChanged += UserPreferenceChanged;
             TextScaler.Update(this);
+        }
+
+        private void UpdateVisibility()
+        {
+            if (_isShown)
+            {
+                StartClock();
+            }
+            else
+            {
+                StopClock();
+            }
         }
 
         private void StartClock()
@@ -82,13 +111,10 @@ namespace RetroBar.Controls
             switch (e.PropertyName)
             {
                 case nameof(Settings.ShowClock):
-                    if (Settings.Instance.ShowClock)
+                    // The taskbar decides this for each display, but previews have no display
+                    if (Window.GetWindow(this) is not Taskbar)
                     {
-                        StartClock();
-                    }
-                    else
-                    {
-                        StopClock();
+                        IsShown = Settings.Instance.ShowClock;
                     }
                     break;
                 case nameof(Settings.ShowClockSeconds):

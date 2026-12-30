@@ -211,6 +211,36 @@
     <s:String x:Key="update_warning_text">העדכונים מגיעים מ-RetroBar המקורי ולא מהפיצול הזה. התקנת עדכון תחליף את הגרסה הזו, ותכונות רבות שלה יאבדו, כגון תפריט התחל, שורות הכותרת וערכות הנושא שנוספו.</s:String>
     <s:String x:Key="update_warning_question">האם להפעיל בכל זאת את בדיקת העדכונים?</s:String>
     <s:String x:Key="use_themed_volume">השתמש בחלון עוצמת קול עם ערכת נושא</s:String>
+    <s:String x:Key="auto_hide_hotkey">הפעל וכבה הסתרה אוטומטית באמצעות Alt+T</s:String>
+    <s:String x:Key="task_grouping">קבץ לחצנים דומים בשורת המשימות:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>אף פעם</s:String>
+        <s:String>כאשר שורת המשימות מלאה</s:String>
+        <s:String>תמיד</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">מזער קבוצה</s:String>
+    <s:String x:Key="close_group">סגור קבוצה</s:String>
+    <s:String x:Key="sort_tasks_by_program">מיין את לחצני שורת המשימות לפי תוכנית</s:String>
+    <s:String x:Key="buttons_tab">לחצנים</s:String>
+    <s:String x:Key="quick_launch_heading">הפעלה מהירה</s:String>
+    <s:String x:Key="quick_launch_position">מיקום:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>ליד לחצן התחל</s:String>
+        <s:String>ליד אזור ההודעות</s:String>
+        <s:String>בשורה בקצה המסך</s:String>
+        <s:String>בשורה בצד השני</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">מספר הסמלים המרבי:</s:String>
+    <s:String x:Key="quick_launch_limit_none">כל מה שנכנס</s:String>
+    <s:String x:Key="quick_launch_fills_rows">מלא שורות משמאל לימין</s:String>
+    <s:String x:Key="hide_on_display">הסתר בצג זה</s:String>
+    <s:String x:Key="displays_open">הגדרות שונות לכל צג...</s:String>
+    <s:String x:Key="displays_display">צג:</s:String>
+    <s:String x:Key="displays_primary">(ראשי)</s:String>
+    <s:String x:Key="displays_start_button">הצג את לחצן התחל</s:String>
+    <s:String x:Key="displays_notify_icons">הצג את סמלי אזור ההודעות</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">הצג שוב סמלי הפעלה מהירה מוסתרים</s:String>
+    <s:String x:Key="displays_reset">כמו בצגים האחרים</s:String>
     <s:String x:Key="volume_title">עוצמת קול</s:String>
     <s:String x:Key="volume_mute">השתק</s:String>
     <s:String x:Key="use_themed_tray_menus">השתמש בתפריטים עם ערכת נושא עבור עוצמת קול, רשת ואבטחה</s:String>

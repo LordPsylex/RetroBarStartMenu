@@ -216,6 +216,36 @@
     <s:String x:Key="update_warning_text">Aktualizace pocházejí z původního programu RetroBar, ne z tohoto forku. Instalací se tato verze nahradí a mnoho jejích funkcí se ztratí, například nabídka Start, záhlaví oken a přidané motivy.</s:String>
     <s:String x:Key="update_warning_question">Chcete přesto zapnout kontrolu aktualizací?</s:String>
     <s:String x:Key="use_themed_volume">Použít okno hlasitosti s motivem</s:String>
+    <s:String x:Key="auto_hide_hotkey">Zapínat a vypínat automatické skrývání klávesami Alt+T</s:String>
+    <s:String x:Key="task_grouping">Seskupit podobná tlačítka na hlavním panelu:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nikdy</s:String>
+        <s:String>Když je hlavní panel plný</s:String>
+        <s:String>Vždy</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimalizovat skupinu</s:String>
+    <s:String x:Key="close_group">Zavřít skupinu</s:String>
+    <s:String x:Key="sort_tasks_by_program">Seřadit tlačítka na hlavním panelu podle programu</s:String>
+    <s:String x:Key="buttons_tab">Tlačítka</s:String>
+    <s:String x:Key="quick_launch_heading">Snadné spuštění</s:String>
+    <s:String x:Key="quick_launch_position">Místo:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Vedle tlačítka Start</s:String>
+        <s:String>Vedle oznamovací oblasti</s:String>
+        <s:String>V řádku u okraje obrazovky</s:String>
+        <s:String>V řádku na druhé straně</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Nejvíce zobrazených ikon:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Všechny, které se vejdou</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Vyplňovat řádky zleva doprava</s:String>
+    <s:String x:Key="hide_on_display">Skrýt na této obrazovce</s:String>
+    <s:String x:Key="displays_open">Různá nastavení pro každou obrazovku...</s:String>
+    <s:String x:Key="displays_display">Obrazovka:</s:String>
+    <s:String x:Key="displays_primary">(hlavní)</s:String>
+    <s:String x:Key="displays_start_button">Zobrazit tlačítko Start</s:String>
+    <s:String x:Key="displays_notify_icons">Zobrazit ikony v oznamovací oblasti</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Znovu zobrazit skryté ikony Snadného spuštění</s:String>
+    <s:String x:Key="displays_reset">Stejně jako ostatní obrazovky</s:String>
     <s:String x:Key="volume_title">Hlasitost</s:String>
     <s:String x:Key="volume_mute">_Ztlumit</s:String>
     <s:String x:Key="use_themed_tray_menus">Použít nabídky s motivem pro hlasitost, síť a zabezpečení</s:String>

@@ -319,6 +319,36 @@
     <s:String x:Key="update_warning_text">업데이트는 이 포크가 아니라 원본 RetroBar에서 제공됩니다. 업데이트를 설치하면 이 버전이 대체되고 시작 메뉴, 제목 표시줄, 추가된 테마 등 많은 기능이 사라집니다.</s:String>
     <s:String x:Key="update_warning_question">그래도 업데이트 확인을 켜시겠습니까?</s:String>
     <s:String x:Key="use_themed_volume">테마가 적용된 볼륨 창 사용</s:String>
+    <s:String x:Key="auto_hide_hotkey">Alt+T로 자동 숨기기 켜고 끄기</s:String>
+    <s:String x:Key="task_grouping">비슷한 작업 표시줄 단추 그룹화:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>안 함</s:String>
+        <s:String>작업 표시줄이 꽉 찼을 때</s:String>
+        <s:String>항상</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">그룹 최소화</s:String>
+    <s:String x:Key="close_group">그룹 닫기</s:String>
+    <s:String x:Key="sort_tasks_by_program">작업 표시줄 단추를 프로그램별로 정렬</s:String>
+    <s:String x:Key="buttons_tab">단추</s:String>
+    <s:String x:Key="quick_launch_heading">빠른 실행</s:String>
+    <s:String x:Key="quick_launch_position">위치:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>시작 단추 옆</s:String>
+        <s:String>알림 영역 옆</s:String>
+        <s:String>화면 가장자리의 한 줄</s:String>
+        <s:String>반대쪽의 한 줄</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">표시할 최대 아이콘 수:</s:String>
+    <s:String x:Key="quick_launch_limit_none">들어가는 만큼 모두</s:String>
+    <s:String x:Key="quick_launch_fills_rows">왼쪽에서 오른쪽으로 줄 채우기</s:String>
+    <s:String x:Key="hide_on_display">이 디스플레이에서 숨기기</s:String>
+    <s:String x:Key="displays_open">디스플레이마다 다른 설정...</s:String>
+    <s:String x:Key="displays_display">디스플레이:</s:String>
+    <s:String x:Key="displays_primary">(주)</s:String>
+    <s:String x:Key="displays_start_button">시작 단추 표시</s:String>
+    <s:String x:Key="displays_notify_icons">알림 영역 아이콘 표시</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">숨긴 빠른 실행 아이콘 다시 표시</s:String>
+    <s:String x:Key="displays_reset">다른 디스플레이와 동일</s:String>
     <s:String x:Key="volume_title">볼륨</s:String>
     <s:String x:Key="volume_mute">음소거(_M)</s:String>
     <s:String x:Key="use_themed_tray_menus">볼륨, 네트워크, 보안에 테마 메뉴 사용</s:String>

@@ -248,6 +248,36 @@
     <s:String x:Key="update_warning_text">Atjauninājumi nāk no sākotnējā RetroBar, nevis no šī atzara. Instalējot kādu no tiem, šī versija tiks aizstāta un daudzas tās funkcijas zudīs, piemēram, izvēlne Sākt, virsrakstjoslas un pievienotie motīvi.</s:String>
     <s:String x:Key="update_warning_question">Vai tomēr vēlaties ieslēgt atjauninājumu pārbaudi?</s:String>
     <s:String x:Key="use_themed_volume">Lietot skaļuma logu ar motīvu</s:String>
+    <s:String x:Key="auto_hide_hotkey">Ieslēgt un izslēgt automātisko paslēpšanu ar Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupēt līdzīgas uzdevumjoslas pogas:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Nekad</s:String>
+        <s:String>Kad uzdevumjosla ir pilna</s:String>
+        <s:String>Vienmēr</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimizēt grupu</s:String>
+    <s:String x:Key="close_group">Aizvērt grupu</s:String>
+    <s:String x:Key="sort_tasks_by_program">Kārtot uzdevumjoslas pogas pēc programmas</s:String>
+    <s:String x:Key="buttons_tab">Pogas</s:String>
+    <s:String x:Key="quick_launch_heading">Ātrā palaišana</s:String>
+    <s:String x:Key="quick_launch_position">Vieta:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Blakus pogai Sākt</s:String>
+        <s:String>Blakus paziņojumu apgabalam</s:String>
+        <s:String>Rindā pie ekrāna malas</s:String>
+        <s:String>Rindā otrā pusē</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Lielākais ikonu skaits:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Visas, kam pietiek vietas</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Aizpildīt rindas no kreisās uz labo pusi</s:String>
+    <s:String x:Key="hide_on_display">Paslēpt šajā displejā</s:String>
+    <s:String x:Key="displays_open">Atšķirīgi iestatījumi katram displejam...</s:String>
+    <s:String x:Key="displays_display">Displejs:</s:String>
+    <s:String x:Key="displays_primary">(galvenais)</s:String>
+    <s:String x:Key="displays_start_button">Rādīt pogu Sākt</s:String>
+    <s:String x:Key="displays_notify_icons">Rādīt paziņojumu apgabala ikonas</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Atkal rādīt paslēptās ātrās palaišanas ikonas</s:String>
+    <s:String x:Key="displays_reset">Tāpat kā citi displeji</s:String>
     <s:String x:Key="volume_title">Skaļums</s:String>
     <s:String x:Key="volume_mute">_Izslēgt skaņu</s:String>
     <s:String x:Key="use_themed_tray_menus">Lietot izvēlnes ar motīvu skaļumam, tīklam un drošībai</s:String>

@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Daw'r diweddariadau o'r RetroBar gwreiddiol, nid o'r fforc hon. Bydd gosod un yn disodli'r fersiwn hon, a chollir llawer o'i nodweddion, fel y ddewislen Cychwyn, y bariau teitl a'r themâu ychwanegol.</s:String>
     <s:String x:Key="update_warning_question">Ydych chi am droi'r gwiriad ymlaen beth bynnag?</s:String>
     <s:String x:Key="use_themed_volume">Defnyddio ffenestr sain â thema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Troi cuddio awtomatig ymlaen a'i ddiffodd gydag Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grwpio botymau tebyg y bar tasgau:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Byth</s:String>
+        <s:String>Pan fydd y bar tasgau'n llawn</s:String>
+        <s:String>Bob amser</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Lleihau'r grŵp</s:String>
+    <s:String x:Key="close_group">Cau'r grŵp</s:String>
+    <s:String x:Key="sort_tasks_by_program">Trefnu botymau'r bar tasgau yn ôl rhaglen</s:String>
+    <s:String x:Key="buttons_tab">Botymau</s:String>
+    <s:String x:Key="quick_launch_heading">Lansio Cyflym</s:String>
+    <s:String x:Key="quick_launch_position">Lleoliad:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Wrth ymyl y botwm Cychwyn</s:String>
+        <s:String>Wrth ymyl yr ardal hysbysu</s:String>
+        <s:String>Mewn rhes wrth ymyl y sgrin</s:String>
+        <s:String>Mewn rhes ar yr ochr arall</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Uchafswm eiconau i'w dangos:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Pob un sy'n ffitio</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Llenwi rhesi o'r chwith i'r dde</s:String>
+    <s:String x:Key="hide_on_display">Cuddio ar y sgrin hon</s:String>
+    <s:String x:Key="displays_open">Gosodiadau gwahanol ar gyfer pob sgrin...</s:String>
+    <s:String x:Key="displays_display">Sgrin:</s:String>
+    <s:String x:Key="displays_primary">(prif)</s:String>
+    <s:String x:Key="displays_start_button">Dangos y botwm Cychwyn</s:String>
+    <s:String x:Key="displays_notify_icons">Dangos eiconau'r ardal hysbysu</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Dangos eiconau Lansio Cyflym cudd eto</s:String>
+    <s:String x:Key="displays_reset">Yr un fath â'r sgriniau eraill</s:String>
     <s:String x:Key="volume_title">Sain</s:String>
     <s:String x:Key="volume_mute">_Tewi</s:String>
     <s:String x:Key="use_themed_tray_menus">Defnyddio dewislenni â thema ar gyfer sain, rhwydwaith a diogelwch</s:String>

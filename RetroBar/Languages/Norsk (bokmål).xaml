@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Oppdateringer kommer fra den opprinnelige RetroBar, ikke fra denne forken. Hvis du installerer en, erstattes denne versjonen, og mange av funksjonene går tapt, for eksempel startmenyen, tittellinjene og de ekstra temaene.</s:String>
     <s:String x:Key="update_warning_question">Vil du slå på oppdateringssjekken likevel?</s:String>
     <s:String x:Key="use_themed_volume">Bruk et volumvindu med tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Slå automatisk skjuling av og på med Alt+T</s:String>
+    <s:String x:Key="task_grouping">Grupper lignende knapper på oppgavelinjen:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Aldri</s:String>
+        <s:String>Når oppgavelinjen er full</s:String>
+        <s:String>Alltid</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimer gruppe</s:String>
+    <s:String x:Key="close_group">Lukk gruppe</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sorter knappene på oppgavelinjen etter program</s:String>
+    <s:String x:Key="buttons_tab">Knapper</s:String>
+    <s:String x:Key="quick_launch_heading">Hurtigstart</s:String>
+    <s:String x:Key="quick_launch_position">Plassering:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Ved siden av Start-knappen</s:String>
+        <s:String>Ved siden av systemstatusfeltet</s:String>
+        <s:String>På en rad ved kanten av skjermen</s:String>
+        <s:String>På en rad på den andre siden</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Maks antall ikoner:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Alle som får plass</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Fyll rader fra venstre mot høyre</s:String>
+    <s:String x:Key="hide_on_display">Skjul på denne skjermen</s:String>
+    <s:String x:Key="displays_open">Ulike innstillinger for hver skjerm...</s:String>
+    <s:String x:Key="displays_display">Skjerm:</s:String>
+    <s:String x:Key="displays_primary">(hovedskjerm)</s:String>
+    <s:String x:Key="displays_start_button">Vis Start-knappen</s:String>
+    <s:String x:Key="displays_notify_icons">Vis ikonene i systemstatusfeltet</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Vis skjulte hurtigstartikoner igjen</s:String>
+    <s:String x:Key="displays_reset">Samme som de andre skjermene</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Demp</s:String>
     <s:String x:Key="use_themed_tray_menus">Bruk menyer med tema for volum, nettverk og sikkerhet</s:String>

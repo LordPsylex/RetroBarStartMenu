@@ -316,6 +316,36 @@
     <s:String x:Key="update_warning_text">Uppdateringar kommer från det ursprungliga RetroBar, inte från den här förgreningen. Om du installerar en ersätts den här versionen och många av dess funktioner går förlorade, till exempel Start-menyn, namnlisterna och de tillagda temana.</s:String>
     <s:String x:Key="update_warning_question">Vill du aktivera sökningen efter uppdateringar ändå?</s:String>
     <s:String x:Key="use_themed_volume">Använd ett volymfönster med tema</s:String>
+    <s:String x:Key="auto_hide_hotkey">Slå på och av Dölj automatiskt med Alt+T</s:String>
+    <s:String x:Key="task_grouping">Gruppera liknande knappar i Aktivitetsfältet:</s:String>
+    <x:Array x:Key="task_grouping_values" Type="s:String">
+        <s:String>Aldrig</s:String>
+        <s:String>När Aktivitetsfältet är fullt</s:String>
+        <s:String>Alltid</s:String>
+    </x:Array>
+    <s:String x:Key="minimize_group">Minimera grupp</s:String>
+    <s:String x:Key="close_group">Stäng grupp</s:String>
+    <s:String x:Key="sort_tasks_by_program">Sortera knapparna i Aktivitetsfältet efter program</s:String>
+    <s:String x:Key="buttons_tab">Knappar</s:String>
+    <s:String x:Key="quick_launch_heading">Snabbstart</s:String>
+    <s:String x:Key="quick_launch_position">Plats:</s:String>
+    <x:Array x:Key="quick_launch_position_values" Type="s:String">
+        <s:String>Bredvid Startknappen</s:String>
+        <s:String>Bredvid meddelandefältet</s:String>
+        <s:String>På en rad vid skärmens kant</s:String>
+        <s:String>På en rad på andra sidan</s:String>
+    </x:Array>
+    <s:String x:Key="quick_launch_limit">Högsta antal ikoner:</s:String>
+    <s:String x:Key="quick_launch_limit_none">Alla som får plats</s:String>
+    <s:String x:Key="quick_launch_fills_rows">Fyll rader från vänster till höger</s:String>
+    <s:String x:Key="hide_on_display">Dölj på den här skärmen</s:String>
+    <s:String x:Key="displays_open">Olika inställningar för varje skärm...</s:String>
+    <s:String x:Key="displays_display">Skärm:</s:String>
+    <s:String x:Key="displays_primary">(huvudskärm)</s:String>
+    <s:String x:Key="displays_start_button">Visa Startknappen</s:String>
+    <s:String x:Key="displays_notify_icons">Visa ikonerna i meddelandefältet</s:String>
+    <s:String x:Key="displays_show_quick_launch_items">Visa dolda Snabbstart-ikoner igen</s:String>
+    <s:String x:Key="displays_reset">Samma som de andra skärmarna</s:String>
     <s:String x:Key="volume_title">Volym</s:String>
     <s:String x:Key="volume_mute">_Ljud av</s:String>
     <s:String x:Key="use_themed_tray_menus">Använd menyer med tema för volym, nätverk och säkerhet</s:String>
