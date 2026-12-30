@@ -20,6 +20,8 @@ namespace RetroBar.Volume
 
         private static readonly Guid EndpointVolumeId = typeof(IAudioEndpointVolume).GUID;
 
+        private static IMMDeviceEnumerator _enumerator;
+
         private readonly IMMDevice _device;
         private IAudioEndpointVolume _volume;
 
@@ -102,8 +104,17 @@ namespace RetroBar.Volume
         /// </summary>
         public static AudioOutput GetDefault()
         {
-            CreateEnumerator().GetDefaultAudioEndpoint(Render, Roles[1], out IMMDevice device);
-            return new AudioOutput(device);
+            try
+            {
+                Enumerator.GetDefaultAudioEndpoint(Render, Roles[1], out IMMDevice device);
+                return new AudioOutput(device);
+            }
+            catch
+            {
+                // To have a new one if this is because Windows Audio was restarted
+                _enumerator = null;
+                throw;
+            }
         }
 
         /// <summary>
@@ -112,7 +123,7 @@ namespace RetroBar.Volume
         public static List<AudioOutput> GetAll()
         {
             List<AudioOutput> outputs = new List<AudioOutput>();
-            CreateEnumerator().EnumAudioEndpoints(Render, ActiveState, out IMMDeviceCollection devices);
+            Enumerator.EnumAudioEndpoints(Render, ActiveState, out IMMDeviceCollection devices);
             devices.GetCount(out uint count);
 
             for (uint i = 0; i < count; i++)
@@ -137,10 +148,8 @@ namespace RetroBar.Volume
             }
         }
 
-        private static IMMDeviceEnumerator CreateEnumerator()
-        {
-            return (IMMDeviceEnumerator)Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("BCDE0395-E52F-467C-8E3D-C4579291692E"), true));
-        }
+        private static IMMDeviceEnumerator Enumerator => _enumerator ??=
+            (IMMDeviceEnumerator)Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("BCDE0395-E52F-467C-8E3D-C4579291692E"), true));
 
         #region Windows
         // The methods have to be in this order. Those that come after the last one used are left out.

@@ -28,6 +28,9 @@ namespace RetroBar.Volume
 
         private AudioOutput _output;
         private bool _isShowingVolume;
+        // What the text and pictures are for. The volume is -1 when they have to be set again.
+        private double _shownVolume = -1;
+        private bool _isShownMuted;
 
         private VolumeWindow(Taskbar taskbar, FrameworkElement icon, AudioOutput output) : base(taskbar, icon)
         {
@@ -61,7 +64,7 @@ namespace RetroBar.Volume
             }
 
             ShowDevicesArrow();
-            LoadOutput(output);
+            Try(() => LoadOutput(output));
             _timer.Tick += Timer_Tick;
         }
 
@@ -110,6 +113,7 @@ namespace RetroBar.Volume
         {
             _output = output;
             Title = output.GetName();
+            _shownVolume = -1;
             ShowVolume();
             LoadDevices();
         }
@@ -123,6 +127,13 @@ namespace RetroBar.Volume
             _slider.Value = volume;
             _isShowingVolume = false;
 
+            if (volume == _shownVolume && isMuted == _isShownMuted)
+            {
+                return;
+            }
+
+            _shownVolume = volume;
+            _isShownMuted = isMuted;
             txtVolume.Text = volume.ToString();
             _slider.ToolTip = $"{Title}: {volume}";
             btnMute.IsChecked = isMuted;

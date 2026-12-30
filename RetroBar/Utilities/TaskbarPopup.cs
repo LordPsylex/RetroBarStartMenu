@@ -82,9 +82,13 @@ namespace RetroBar.Utilities
 
         protected void Open()
         {
-            _current = this;
             Show();
-            Activate();
+
+            if (!_isClosing)
+            {
+                _current = this;
+                Activate();
+            }
         }
 
         protected void CloseOnce()

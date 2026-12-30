@@ -18,7 +18,6 @@ namespace RetroBar.Utilities
         private const int WSC_SECURITY_PROVIDER_ALL = 0xF;
         private const int WSC_SECURITY_PROVIDER_HEALTH_GOOD = 0;
         private const int WSC_SECURITY_PROVIDER_HEALTH_POOR = 2;
-        private const int E_NOTFOUND = unchecked((int)0x80070490);
 
         private static readonly Guid NetworkGuid = new Guid(NotificationArea.NETWORK_GUID);
         private static readonly Guid VolumeGuid = new Guid(NotificationArea.VOLUME_GUID);
@@ -50,7 +49,7 @@ namespace RetroBar.Utilities
 
             if (UsesMuteState(icon))
             {
-                return FindImage((IsMuted() ? "VolumeMutedIconImage" : "VolumeIconImage") + size);
+                return FindImage((MuteMonitor.IsMuted ? "VolumeMutedIconImage" : "VolumeIconImage") + size);
             }
 
             if (UsesNetworkActivity(icon))
@@ -105,26 +104,6 @@ namespace RetroBar.Utilities
         private static ImageSource FindImage(string key)
         {
             return Application.Current.TryFindResource(key) as ImageSource;
-        }
-
-        private static bool IsMuted()
-        {
-            try
-            {
-                return AudioOutput.GetDefault().IsMuted;
-            }
-            catch (Exception e)
-            {
-                if (e.HResult == E_NOTFOUND)
-                {
-                    // There is no audio device
-                    return true;
-                }
-
-                // Such as when the device is just being changed. This is asked again soon.
-                ShellLogger.Debug($"ThemeNotifyIcons: Unable to get mute state: {e.Message}");
-                return false;
-            }
         }
 
         #region Windows Security

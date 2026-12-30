@@ -102,7 +102,7 @@ namespace RetroBar.Calendar
 
         private Brush GetBrush(object color)
         {
-            return color is string text ? (Brush)new BrushConverter().ConvertFromString(text) : (Brush)FindResource(color);
+            return color is string text ? new SolidColorBrush((Color)ColorConverter.ConvertFromString(text)) : (Brush)FindResource(color);
         }
 
         /// <summary>

@@ -7,7 +7,6 @@ using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
-using System.Windows.Threading;
 using ManagedShell.Common.Helpers;
 using ManagedShell.Interop;
 using ManagedShell.WindowsTray;
@@ -26,7 +25,7 @@ namespace RetroBar.Controls
         private bool isUsingThemeIcon;
         private bool wasOnLight;
         private bool isWatchingNetwork;
-        private DispatcherTimer muteTimer;
+        private bool isWatchingMute;
         private Taskbar subscribedHost;
         private ManagedShell.WindowsTray.NotifyIcon TrayIcon;
 
@@ -101,7 +100,15 @@ namespace RetroBar.Controls
             // Windows updates the icon or tooltip whenever the volume, audio device or security state changes
             if (e.PropertyName == nameof(TrayIcon.Icon) || e.PropertyName == nameof(TrayIcon.Title))
             {
-                Dispatcher.BeginInvoke(new Action(UpdateThemeIcon));
+                Dispatcher.BeginInvoke(new Action(() =>
+                {
+                    if (isWatchingMute)
+                    {
+                        MuteMonitor.Refresh();
+                    }
+
+                    UpdateThemeIcon();
+                }));
             }
         }
 
@@ -110,6 +117,7 @@ namespace RetroBar.Controls
             if (e.PropertyName == nameof(Settings.Theme))
             {
                 WatchNetwork(ThemeNotifyIcons.UsesNetworkActivity(TrayIcon));
+                WatchMute(ThemeNotifyIcons.UsesMuteState(TrayIcon));
                 UpdateThemeIcon();
             }
         }
@@ -120,11 +128,27 @@ namespace RetroBar.Controls
             Dispatcher.BeginInvoke(new Action(UpdateThemeIcon));
         }
 
-        private void MuteTimer_Tick(object sender, EventArgs e)
+        private void MuteMonitor_MuteChanged(object sender, EventArgs e)
         {
-            if (ThemeNotifyIcons.UsesMuteState(TrayIcon))
+            UpdateThemeIcon();
+        }
+
+        private void WatchMute(bool watch)
+        {
+            if (watch == isWatchingMute)
             {
-                UpdateThemeIcon();
+                return;
+            }
+
+            isWatchingMute = watch;
+
+            if (watch)
+            {
+                MuteMonitor.MuteChanged += MuteMonitor_MuteChanged;
+            }
+            else
+            {
+                MuteMonitor.MuteChanged -= MuteMonitor_MuteChanged;
             }
         }
 
@@ -170,23 +194,15 @@ namespace RetroBar.Controls
                 subscribedHost.PropertyChanged += Host_PropertyChanged;
             }
 
-            if (ThemeNotifyIcons.IsVolume(TrayIcon))
-            {
-                // Windows can update its icon before the new state can be read, and doesn't always do it again after
-                muteTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(0.5) };
-                muteTimer.Tick += MuteTimer_Tick;
-                muteTimer.Start();
-            }
-
             WatchNetwork(ThemeNotifyIcons.UsesNetworkActivity(TrayIcon));
+            WatchMute(ThemeNotifyIcons.UsesMuteState(TrayIcon));
             UpdateThemeIcon();
         }
 
         private void UnsubscribeThemeIcon()
         {
             WatchNetwork(false);
-            muteTimer?.Stop();
-            muteTimer = null;
+            WatchMute(false);
 
             if (TrayIcon != null)
             {

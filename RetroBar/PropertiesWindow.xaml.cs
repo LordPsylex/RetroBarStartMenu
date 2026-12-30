@@ -370,7 +370,7 @@ namespace RetroBar
         {
             // The first item of these two gets its name below
             cboStartMenuTheme.Items.Add("");
-            foreach (var theme in _dictionaryManager.GetThemes())
+            foreach (var theme in cboThemeSelect.Items)
             {
                 cboStartMenuTheme.Items.Add(theme);
             }
@@ -446,7 +446,7 @@ namespace RetroBar
         {
             // The first item gets its name below
             cboWindowBordersTheme.Items.Add("");
-            foreach (var theme in _dictionaryManager.GetThemes())
+            foreach (var theme in cboThemeSelect.Items)
             {
                 cboWindowBordersTheme.Items.Add(theme);
             }
