@@ -1,0 +1,75 @@
+/* DarkMatter Nexsys - for personal use only, please do not share */
+:root {
+  --rb-scheme: dark;
+  --rb-title: linear-gradient(#ff7a1e 1.667%, #591c0e 5%, #35110a 45%, #300f0a 48.33%, #180705 51.67%, #170605 55%, #290c07 98.33%);
+  --rb-title-off: linear-gradient(#5a2818 1.667%, #241210 5%, #120706 98.33%);
+  --rb-title-color: #290c07;
+  --rb-title-color-off: #120706;
+  --rb-title-text: #ffb35c;
+  --rb-title-text-off: #86685a;
+  --rb-title-shadow: 1px 1px 1px #8a1a00;
+  --rb-left: linear-gradient(to right, #c04a18 0px 1px, #3a140c 1px 2px, #1c0a07 2px 3px, #0a0302 3px 4px);
+  --rb-right: linear-gradient(to right, #0a0302 0px 1px, #1c0a07 1px 2px, #3a140c 2px 3px, #c04a18 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #0a0302 0px 1px, #1c0a07 1px 2px, #3a140c 2px 3px, #c04a18 3px 4px);
+  --rb-left-off: linear-gradient(to right, #4a2418 0px 1px, #20100c 1px 2px, #140907 2px 3px, #0a0302 3px 4px);
+  --rb-right-off: linear-gradient(to right, #0a0302 0px 1px, #140907 1px 2px, #20100c 2px 3px, #4a2418 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #0a0302 0px 1px, #140907 1px 2px, #20100c 2px 3px, #4a2418 3px 4px);
+  --rb-body: #1c0e0b;
+  --rb-text: #f6dcc2;
+  --rb-bar-top: #271a17;
+  --rb-bar-bottom: #1a0d0a;
+  --rb-tab-top: #3d312e;
+  --rb-field: #120907;
+  --rb-field-text: #f6dcc2;
+  --rb-edge: #6a3826;
+  --rb-accent: #ff7a1e;
+  --rb-accent-text: #000000;
+  --rb-mark: #ffb683;
+  --rb-mark-text: #000000;
+  --rb-link: #ffb683;
+  --rb-tab-radius: 3px;
+  --rb-title-under: linear-gradient(to right, #290c07, #290c07);
+  --rb-title-under-off: linear-gradient(to right, #120706, #120706);
+  --rb-tab-tint: #ffb35c;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#44261d 2.381%, #392018 7.143%, #23110c 45.24%, #0f0504 50%, #180907 88.1%, #1b0a08 92.86%, #260f0b 97.62%);
+  --rb-button-edge: #8a3a1e;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffb35c'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffb35c'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffb35c'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffb35c'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.titlebar-spacer[type="pre-tabs"] {
+  background: url("pictures/nexatom.png") center / auto 28px no-repeat !important;
+}
+
+/* The picture stands behind the tabs, the toolbar and the bookmarks together, at the size that they have room for */
+:root {
+  --rb-art-height: 72px;
+  --rb-art-right: 309px;
+  --rb-scene-bottom: -32px;
+
+  &:has(#PersonalToolbar:not([collapsed])) {
+    --rb-art-height: 100px;
+    --rb-art-right: 295px;
+    --rb-scene-bottom: 0px;
+  }
+}
+
+#navigator-toolbox {
+  background-image: url("pictures/nexseye.webp"), url("pictures/nexskulls.webp") !important;
+  background-repeat: no-repeat !important;
+  background-position: right var(--rb-art-right) bottom 2px, right bottom var(--rb-scene-bottom) !important;
+  background-size: auto var(--rb-art-height), auto 106px !important;
+}
+
+#nav-bar,
+#PersonalToolbar {
+  background: rgb(28 14 11 / 0.35) !important;
+}
+
+#nav-bar {
+  --toolbar-field-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+  --urlbar-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+}

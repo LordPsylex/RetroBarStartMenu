@@ -1,0 +1,41 @@
+/* Ember */
+:root {
+  --rb-scheme: dark;
+  --rb-title: linear-gradient(#f07344 1.667%, #86291d 5%, #43160f 58.33%, #40150f 61.67%, #31100c 98.33%);
+  --rb-title-off: linear-gradient(#65524c 1.667%, #3c2d29 5%, #271a18 98.33%);
+  --rb-title-color: #31100c;
+  --rb-title-color-off: #271a18;
+  --rb-title-text: #ffffff;
+  --rb-title-text-off: #8f7870;
+  --rb-title-shadow: 1px 1px 1px #000000;
+  --rb-left: linear-gradient(to right, #e8472f 0px 1px, #3d140e 1px 2px, #30100c 2px 3px, #270d0a 3px 4px);
+  --rb-right: linear-gradient(to right, #270d0a 0px 1px, #30100c 1px 2px, #3d140e 2px 3px, #e8472f 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #270d0a 0px 1px, #30100c 1px 2px, #3d140e 2px 3px, #e8472f 3px 4px);
+  --rb-left-off: linear-gradient(to right, #65524c 0px 1px, #271a18 1px 2px, #271a18 2px 3px, #271a18 3px 4px);
+  --rb-right-off: linear-gradient(to right, #271a18 0px 1px, #271a18 1px 2px, #271a18 2px 3px, #65524c 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #271a18 0px 1px, #271a18 1px 2px, #271a18 2px 3px, #65524c 3px 4px);
+  --rb-body: #2d1f1d;
+  --rb-text: #f3e7e2;
+  --rb-bar-top: #382a28;
+  --rb-bar-bottom: #2a1d1b;
+  --rb-tab-top: #4b3f3e;
+  --rb-field: #1d1413;
+  --rb-field-text: #f3e7e2;
+  --rb-edge: #5d4b45;
+  --rb-accent: #ac3524;
+  --rb-accent-text: #ffffff;
+  --rb-mark: #d19087;
+  --rb-mark-text: #000000;
+  --rb-link: #d19087;
+  --rb-tab-radius: 5px;
+  --rb-title-under: linear-gradient(to right, #31100c, #31100c);
+  --rb-title-under-off: linear-gradient(to right, #271a18, #271a18);
+  --rb-tab-tint: #ffffff;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#e97e65 2.381%, #e8775d 11.9%, #e55b35 78.57%, #d6502c 97.62%);
+  --rb-button-edge: #ffffff;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}

@@ -625,6 +625,79 @@
                     </GroupBox>
                 </StackPanel>
             </TabItem>
+            <TabItem Header="{DynamicResource firefox_tab}">
+                <StackPanel x:Name="pnlFirefox"
+                            Orientation="Vertical"
+                            Margin="10"
+                            MinHeight="{Binding ElementName=FirstTabContent, Path=ActualHeight}"
+                            Loaded="FirefoxTab_OnLoaded">
+                    <GroupBox Header="{DynamicResource firefox_theme_heading}">
+                        <StackPanel Orientation="Vertical">
+                            <StackPanel x:Name="pnlFirefoxTheme"
+                                        Orientation="Vertical">
+                                <DockPanel>
+                                    <Label VerticalAlignment="Center"
+                                           Target="{Binding ElementName=cboFirefoxProfile}">
+                                        <AccessText Text="{DynamicResource firefox_profile_option}" />
+                                    </Label>
+                                    <ComboBox x:Name="cboFirefoxProfile"
+                                              SelectionChanged="CboFirefoxProfile_SelectionChanged" />
+                                </DockPanel>
+                                <DockPanel>
+                                    <Label VerticalAlignment="Center"
+                                           Target="{Binding ElementName=cboFirefoxTheme}">
+                                        <AccessText Text="{DynamicResource firefox_theme_option}" />
+                                    </Label>
+                                    <ComboBox x:Name="cboFirefoxTheme"
+                                              SelectionChanged="CboFirefoxTheme_SelectionChanged" />
+                                </DockPanel>
+                                <Border Style="{StaticResource PreviewBorder}"
+                                        Margin="0,5">
+                                    <Image x:Name="imgFirefoxPreview"
+                                           Width="333"
+                                           Height="143"
+                                           RenderOptions.BitmapScalingMode="HighQuality"
+                                           Stretch="Fill" />
+                                </Border>
+                            </StackPanel>
+                            <DockPanel Margin="0,0,0,5">
+                                <Button x:Name="btnApplyFirefoxTheme"
+                                        DockPanel.Dock="Right"
+                                        Content="{DynamicResource firefox_apply}"
+                                        Click="ApplyFirefoxTheme_OnClick" />
+                                <TextBlock x:Name="txtFirefoxStatus"
+                                           MaxWidth="250"
+                                           Margin="0,0,10,0"
+                                           HorizontalAlignment="Left"
+                                           TextWrapping="Wrap" />
+                            </DockPanel>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Header="{DynamicResource firefox_backups_heading}">
+                        <StackPanel Orientation="Vertical">
+                            <ComboBox x:Name="cboFirefoxBackup"
+                                      Width="335"
+                                      Margin="0,5" />
+                            <StackPanel Orientation="Horizontal"
+                                        HorizontalAlignment="Right"
+                                        Margin="0,0,0,5">
+                                <Button x:Name="btnOpenFirefoxFolder"
+                                        Content="{DynamicResource firefox_open_folder}"
+                                        Click="OpenFirefoxFolder_OnClick" />
+                                <Button x:Name="btnRestoreFirefoxBackup"
+                                        Margin="5,0,0,0"
+                                        Content="{DynamicResource firefox_restore}"
+                                        Click="RestoreFirefoxBackup_OnClick" />
+                            </StackPanel>
+                            <TextBlock MaxWidth="335"
+                                       Margin="0,0,0,5"
+                                       HorizontalAlignment="Left"
+                                       Text="{DynamicResource firefox_backup_note}"
+                                       TextWrapping="Wrap" />
+                        </StackPanel>
+                    </GroupBox>
+                </StackPanel>
+            </TabItem>
             <TabItem Header="{DynamicResource advanced_tab}">
                 <DockPanel Margin="10"
                            MinHeight="{Binding ElementName=FirstTabContent, Path=ActualHeight}">

@@ -1,0 +1,41 @@
+/* Aurora */
+:root {
+  --rb-scheme: dark;
+  --rb-title: linear-gradient(#53dbc0 1.667%, #137261 5%, #0b3932 58.33%, #092a26 98.33%);
+  --rb-title-off: linear-gradient(#4b5f5f 1.667%, #283738 5%, #162324 98.33%);
+  --rb-title-color: #092a26;
+  --rb-title-color-off: #162324;
+  --rb-title-text: #ffffff;
+  --rb-title-text-off: #6d8887;
+  --rb-title-shadow: 1px 1px 1px #000000;
+  --rb-left: linear-gradient(to right, #1fc7a6 0px 1px, #0a342e 1px 2px, #092925 2px 3px, #08211f 3px 4px);
+  --rb-right: linear-gradient(to right, #08211f 0px 1px, #092925 1px 2px, #0a342e 2px 3px, #1fc7a6 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #08211f 0px 1px, #092925 1px 2px, #0a342e 2px 3px, #1fc7a6 3px 4px);
+  --rb-left-off: linear-gradient(to right, #4b5f5f 0px 1px, #162324 1px 2px, #162324 2px 3px, #162324 3px 4px);
+  --rb-right-off: linear-gradient(to right, #162324 0px 1px, #162324 1px 2px, #162324 2px 3px, #4b5f5f 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #162324 0px 1px, #162324 1px 2px, #162324 2px 3px, #4b5f5f 3px 4px);
+  --rb-body: #1c292a;
+  --rb-text: #e1efef;
+  --rb-bar-top: #273435;
+  --rb-bar-bottom: #1a2727;
+  --rb-tab-top: #3d4849;
+  --rb-field: #121b1b;
+  --rb-field-text: #e1efef;
+  --rb-edge: #445757;
+  --rb-accent: #18937c;
+  --rb-accent-text: #ffffff;
+  --rb-mark: #80c4b7;
+  --rb-mark-text: #000000;
+  --rb-link: #80c4b7;
+  --rb-tab-radius: 5px;
+  --rb-title-under: linear-gradient(to right, #092a26, #092a26);
+  --rb-title-under-off: linear-gradient(to right, #162324, #162324);
+  --rb-tab-tint: #ffffff;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#e97e65 2.381%, #e8775d 11.9%, #e55b35 78.57%, #d6502c 97.62%);
+  --rb-button-edge: #ffffff;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}

@@ -1,0 +1,254 @@
+/* RetroBar look for Firefox: the shapes that all themes share. The colors come from the file in "themes".
+   Made for Firefox 164 (Nova look). To undo everything, remove the "chrome" folder and restart Firefox. */
+
+/* ---------- Colors ---------- */
+:root[windowtype="navigator:browser"] {
+  color-scheme: var(--rb-scheme) !important;
+
+  --toolbox-background-color: var(--rb-title-color) !important;
+  --toolbox-background-color-inactive: var(--rb-title-color-off) !important;
+  --toolbox-background-image: none !important;
+  --toolbox-text-color: var(--rb-title-text) !important;
+  --toolbox-text-color-inactive: var(--rb-title-text-off) !important;
+
+  --toolbar-background-color: var(--rb-body) !important;
+  --toolbar-text-color: var(--rb-text) !important;
+  --toolbar-field-background-color: var(--rb-field) !important;
+  --toolbar-field-background-color-focus: var(--rb-field) !important;
+  --toolbar-field-text-color: var(--rb-field-text) !important;
+  --toolbar-field-text-color-focus: var(--rb-field-text) !important;
+  --toolbar-field-border-color: var(--rb-edge) !important;
+  --toolbar-field-border-color-focus: var(--rb-accent) !important;
+  --tabs-navbar-separator-style: none !important;
+  --chrome-content-separator-color: var(--rb-edge) !important;
+
+  --toolbarbutton-icon-fill: var(--rb-text) !important;
+  --toolbarbutton-icon-fill-hover: var(--rb-text) !important;
+  --toolbarbutton-icon-fill-active: var(--rb-text) !important;
+  --toolbarbutton-background-color-hover: color-mix(in srgb, var(--rb-accent) 32%, transparent) !important;
+  --toolbarbutton-background-color-active: color-mix(in srgb, var(--rb-accent) 52%, transparent) !important;
+  --toolbarbutton-border-radius: 3px !important;
+
+  --tab-min-height: 28px !important;
+  --tabstrip-min-height: 36px !important;
+  --tab-border-radius: var(--rb-tab-radius) !important;
+  --tab-background-color-selected: var(--rb-bar-top) !important;
+  --tab-text-color: var(--rb-title-text) !important;
+  --tab-text-color-hover: var(--rb-title-text) !important;
+  --tab-text-color-selected: var(--rb-text) !important;
+  --tab-icon-fill-loading: var(--rb-accent) !important;
+
+  --text-color: var(--rb-text) !important;
+  --background-color-box: var(--rb-body) !important;
+  --background-color-canvas: var(--rb-body) !important;
+  --popup-background-color: var(--rb-body) !important;
+  --popup-text-color: var(--rb-text) !important;
+  --popup-border-color: var(--rb-edge) !important;
+  --popup-border-radius: 3px !important;
+  --panel-border-radius: 3px !important;
+  --panel-menuitem-border-radius: 2px !important;
+  --sidebar-background-color: var(--rb-body) !important;
+  --sidebar-text-color: var(--rb-text) !important;
+  --sidebar-border-color: var(--rb-edge) !important;
+
+  --color-accent-primary: var(--rb-mark) !important;
+  --color-accent-primary-hover: color-mix(in srgb, var(--rb-mark) 85%, var(--rb-text)) !important;
+  --color-accent-primary-active: color-mix(in srgb, var(--rb-mark) 70%, var(--rb-text)) !important;
+  --button-text-color-primary: var(--rb-mark-text) !important;
+  --button-text-color-primary-hover: var(--rb-mark-text) !important;
+  --button-text-color-primary-active: var(--rb-mark-text) !important;
+  --button-text-color: var(--rb-text) !important;
+  --button-border-radius: 3px !important;
+  --focus-outline-color: var(--rb-mark) !important;
+  --link-color: var(--rb-link) !important;
+
+  --urlbar-border-radius: 3px !important;
+  --urlbarview-border-radius: 3px !important;
+  --urlbarview-background-color-hover: color-mix(in srgb, var(--rb-accent) 28%, transparent) !important;
+  --urlbarview-background-color-selected: var(--rb-accent) !important;
+  --urlbarview-text-color-selected: var(--rb-accent-text) !important;
+  --urlbarview-text-color-action: var(--rb-link) !important;
+}
+
+/* The title bar is the row with the tabs, or the menu bar when that is always shown */
+:root {
+  --rb-title-height: 36px;
+
+  &:has(#toolbar-menubar:not([autohide], [collapsed])) {
+    --rb-title-height: 30px;
+  }
+}
+
+#toolbar-menubar:not([autohide], [collapsed]) {
+  min-height: 30px !important;
+  align-items: stretch !important;
+
+  #menubar-items {
+    justify-content: center !important;
+  }
+}
+
+/* ---------- Window: the title bar and the 4 lines at each side ---------- */
+:root[windowtype="navigator:browser"]:not([mini-window]) body {
+  box-sizing: border-box !important;
+  color: var(--rb-title-text) !important;
+  background-color: var(--rb-title-color) !important;
+  background-image: var(--rb-title), var(--rb-title-under) !important;
+  background-position: 0 0 !important;
+  background-size: 100% var(--rb-title-height), 100% 100% !important;
+  background-repeat: no-repeat !important;
+
+  &:-moz-window-inactive {
+    color: var(--rb-title-text-off) !important;
+    background-color: var(--rb-title-color-off) !important;
+    background-image: var(--rb-title-off), var(--rb-title-under-off) !important;
+  }
+}
+
+:root[windowtype="navigator:browser"][customtitlebar][sizemode="normal"]:not([mini-window]) body {
+  padding: 0 4px 4px !important;
+  background-image: var(--rb-title), var(--rb-bottom), var(--rb-left), var(--rb-right), var(--rb-title-under) !important;
+  background-position: 0 0, 0 100%, 0 0, 100% 0, 0 0 !important;
+  background-size: 100% var(--rb-title-height), 100% 4px, 4px 100%, 4px 100%, 100% 100% !important;
+
+  &:-moz-window-inactive {
+    background-image: var(--rb-title-off), var(--rb-bottom-off), var(--rb-left-off), var(--rb-right-off), var(--rb-title-under-off) !important;
+  }
+}
+
+#navigator-toolbox {
+  border-top: none !important;
+  background: none !important;
+}
+
+/* The theme has its own colors for a window that is not in use, so nothing has to fade */
+.browser-titlebar {
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+#TabsToolbar {
+  --toolbarbutton-icon-fill: var(--rb-title-text) !important;
+  --toolbarbutton-icon-fill-hover: var(--rb-title-text) !important;
+  --toolbarbutton-icon-fill-active: var(--rb-title-text) !important;
+  box-shadow: inset 0 -1px var(--rb-edge) !important;
+
+  &:-moz-window-inactive {
+    --toolbarbutton-icon-fill: var(--rb-title-text-off) !important;
+    --tab-text-color: var(--rb-title-text-off) !important;
+  }
+}
+
+/* ---------- Tabs ---------- */
+#tabbrowser-tabs[orient="horizontal"] {
+  .tab-background {
+    margin-block: 8px 0 !important;
+    border: 1px solid color-mix(in srgb, var(--rb-edge) 75%, transparent) !important;
+    border-bottom: none !important;
+    border-radius: var(--rb-tab-radius) var(--rb-tab-radius) 0 0 !important;
+    outline: none !important;
+    background: linear-gradient(color-mix(in srgb, var(--rb-tab-tint) 20%, transparent), color-mix(in srgb, var(--rb-tab-tint) 7%, transparent)) !important;
+    box-shadow: inset 0 -1px var(--rb-edge) !important;
+  }
+
+  .tab-content {
+    margin-top: 8px !important;
+  }
+
+  .tabbrowser-tab:hover > .tab-stack > .tab-background:not([selected], [multiselected]) {
+    background: linear-gradient(color-mix(in srgb, var(--rb-tab-tint) 38%, transparent), color-mix(in srgb, var(--rb-tab-tint) 14%, transparent)) !important;
+  }
+
+  .tab-background:is([selected], [multiselected]) {
+    border-color: var(--rb-edge) !important;
+    background: linear-gradient(var(--rb-tab-top), var(--rb-bar-top)) !important;
+    box-shadow: inset 0 2px var(--rb-accent) !important;
+  }
+
+  .tab-content:not([selected], [multiselected]) .tab-label {
+    text-shadow: var(--rb-title-shadow) !important;
+  }
+}
+
+/* ---------- Toolbars ---------- */
+#nav-bar {
+  background: linear-gradient(var(--rb-bar-top), var(--rb-body)) !important;
+}
+
+#PersonalToolbar {
+  background: linear-gradient(var(--rb-body), var(--rb-bar-bottom)) !important;
+}
+
+/* ---------- Window buttons ---------- */
+.titlebar-buttonbox-container {
+  align-items: stretch !important;
+}
+
+.titlebar-buttonbox {
+  align-items: stretch !important;
+  padding-inline: 8px 5px !important;
+
+  :root:not([sizemode="normal"]) & {
+    padding-inline-end: 2px !important;
+  }
+}
+
+/* The whole height answers to the mouse, so a maximized window still closes from the corner of the screen */
+.titlebar-button {
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 1px !important;
+  background: none !important;
+
+  &::before {
+    content: "" !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    flex: none !important;
+    width: 21px !important;
+    height: 21px !important;
+    border: 1px solid var(--rb-button-edge) !important;
+    border-radius: 3px !important;
+    background: var(--rb-glyph) center / 100% 100% no-repeat border-box, var(--rb-button) border-box !important;
+  }
+
+  &:-moz-window-inactive:not(:hover)::before {
+    opacity: 0.6 !important;
+  }
+
+  &:hover::before {
+    filter: brightness(1.25) !important;
+    box-shadow: inset 0 0 0 20px rgb(255 255 255 / 0.16) !important;
+  }
+
+  &:hover:active::before {
+    filter: brightness(0.75) !important;
+    box-shadow: none !important;
+  }
+}
+
+.titlebar-min { --rb-glyph: var(--rb-glyph-min); }
+.titlebar-max { --rb-glyph: var(--rb-glyph-max); }
+.titlebar-restore { --rb-glyph: var(--rb-glyph-restore); }
+.titlebar-close { --rb-glyph: var(--rb-glyph-close); --rb-button: var(--rb-button-close); }
+
+/* ---------- Menus and panels ---------- */
+menupopup,
+panel {
+  color-scheme: var(--rb-scheme) !important;
+}
+
+/* Not for every panel: Firefox has some of its own shape, such as the round one for scrolling with the middle button */
+menupopup {
+  --panel-background-color: var(--rb-body) !important;
+  --panel-text-color: var(--rb-text) !important;
+  --panel-border-color: var(--rb-edge) !important;
+  --panel-border-radius: 3px !important;
+  --panel-separator-color: color-mix(in srgb, var(--rb-text) 28%, transparent) !important;
+  --menuitem-border-radius: 2px !important;
+}
+
+:is(menu, menuitem)[_moz-menuactive]:not([disabled]) {
+  color: var(--rb-accent-text) !important;
+  background-color: var(--rb-accent) !important;
+}

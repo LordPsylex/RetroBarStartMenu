@@ -1,0 +1,66 @@
+/* Windows Longhorn Aero */
+:root {
+  --rb-scheme: light;
+  --rb-title: linear-gradient(#d4e2ee 1.613%, #bdd3e7 4.839%, #b5cee3 20.97%, #acc6dd 50%, #bbd2e6 98.39%);
+  --rb-title-off: linear-gradient(#dee8f1 1.613%, #ceddea 4.839%, #cedcea 8.065%, #cedcea 98.39%);
+  --rb-title-color: #bbd2e6;
+  --rb-title-color-off: #cedcea;
+  --rb-title-text: #000000;
+  --rb-title-text-off: #3c3c3c;
+  --rb-title-shadow: 0 0 6px #ffffffc0;
+  --rb-left: linear-gradient(to right, #2f3b46 0px 1px, #e5edf5 1px 2px, #acc6dd 2px 3px, #acc6dd 3px 4px);
+  --rb-right: linear-gradient(to right, #acc6dd 0px 1px, #acc6dd 1px 2px, #e5edf5 2px 3px, #2f3b46 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #acc6dd 0px 1px, #acc6dd 1px 2px, #e5edf5 2px 3px, #2f3b46 3px 4px);
+  --rb-left-off: linear-gradient(to right, #363f48 0px 1px, #f0f4f8 1px 2px, #cedcea 2px 3px, #cedcea 3px 4px);
+  --rb-right-off: linear-gradient(to right, #cedcea 0px 1px, #cedcea 1px 2px, #f0f4f8 2px 3px, #363f48 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #cedcea 0px 1px, #cedcea 1px 2px, #f0f4f8 2px 3px, #363f48 3px 4px);
+  --rb-body: #f0f0f0;
+  --rb-text: #000000;
+  --rb-bar-top: #f5f5f5;
+  --rb-bar-bottom: #e2e2e2;
+  --rb-tab-top: #fbfbfb;
+  --rb-field: #ffffff;
+  --rb-field-text: #000000;
+  --rb-edge: #49729e;
+  --rb-accent: #3399ff;
+  --rb-accent-text: #000000;
+  --rb-mark: #297acc;
+  --rb-mark-text: #ffffff;
+  --rb-link: #0046c8;
+  --rb-tab-radius: 5px;
+  --rb-title-under: linear-gradient(to right, #bbd2e6, #bbd2e6);
+  --rb-title-under-off: linear-gradient(to right, #cedcea, #cedcea);
+  --rb-tab-tint: #ffffff;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#e6a99c 2.381%, #d07665 45.24%, #a92f1c 50%, #cf6a4c 97.62%);
+  --rb-button-edge: #20283090;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23303840' stroke-opacity='.95'%3E%3Cpath d='M6 14h7' stroke-width='3.4'/%3E%3C/g%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 14h7' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23303840' stroke-opacity='.95'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='2.04'/%3E%3Cpath d='M6 6.68h9' stroke-width='3.4'/%3E%3C/g%3E%3Cg stroke='%23ffffff'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.08'/%3E%3Cpath d='M6 6.36h9' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23303840' stroke-opacity='.95'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='2.04'/%3E%3Cpath d='M8.5 6.68h6.5' stroke-width='3.4'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='2.04'/%3E%3Cpath d='M6 9.68h6.5' stroke-width='3.4'/%3E%3C/g%3E%3Cg stroke='%23ffffff'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.08'/%3E%3Cpath d='M8.5 6.36h6.5' stroke-width='1.8'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.08'/%3E%3Cpath d='M6 9.36h6.5' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23303840' stroke-opacity='.95'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='3.4'/%3E%3C/g%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ---------- Window buttons of Windows Vista and 7 ---------- */
+.titlebar-button {
+  align-items: flex-start !important;
+  padding: 0 !important;
+  margin-inline-start: -1px !important;
+
+  &::before {
+    width: 29px !important;
+    height: 20px !important;
+    border-top: none !important;
+    border-radius: 0 !important;
+    background: var(--rb-glyph) center / 21px 21px no-repeat, var(--rb-button) border-box !important;
+  }
+
+  &:hover::before {
+    filter: none !important;
+    box-shadow: none !important;
+  }
+}
+
+.titlebar-min::before { border-end-start-radius: 5px !important; }
+.titlebar-close::before { width: 48px !important; border-end-end-radius: 5px !important; }
+.titlebar-button:hover { --rb-button: linear-gradient(#e0f2ffe0, #9cd2f5c0 48%, #3c98d8c0 50%, #80e0ffc0); }
+.titlebar-close:hover { --rb-button: linear-gradient(#f7c0b4, #ec7560 48%, #d82e14 50%, #f8b060); }

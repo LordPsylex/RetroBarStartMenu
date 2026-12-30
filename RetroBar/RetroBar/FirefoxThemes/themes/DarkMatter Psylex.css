@@ -1,0 +1,75 @@
+/* DarkMatter Psylex - for personal use only, please do not share */
+:root {
+  --rb-scheme: dark;
+  --rb-title: linear-gradient(#e23a2a 1.667%, #494f57 5%, #2c3036 45%, #282c31 48.33%, #121418 51.67%, #111215 55%, #231012 98.33%);
+  --rb-title-off: linear-gradient(#4a5058 1.667%, #24272c 5%, #121417 98.33%);
+  --rb-title-color: #231012;
+  --rb-title-color-off: #121417;
+  --rb-title-text: #ffffff;
+  --rb-title-text-off: #767e88;
+  --rb-title-shadow: 1px 1px 1px #8a120c;
+  --rb-left: linear-gradient(to right, #a02a20 0px 1px, #3a4048 1px 2px, #1d2025 2px 3px, #08090b 3px 4px);
+  --rb-right: linear-gradient(to right, #08090b 0px 1px, #1d2025 1px 2px, #3a4048 2px 3px, #a02a20 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #08090b 0px 1px, #1d2025 1px 2px, #3a4048 2px 3px, #a02a20 3px 4px);
+  --rb-left-off: linear-gradient(to right, #3e444c 0px 1px, #24272c 1px 2px, #15171a 2px 3px, #08090b 3px 4px);
+  --rb-right-off: linear-gradient(to right, #08090b 0px 1px, #15171a 1px 2px, #24272c 2px 3px, #3e444c 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #08090b 0px 1px, #15171a 1px 2px, #24272c 2px 3px, #3e444c 3px 4px);
+  --rb-body: #17191d;
+  --rb-text: #d5dae0;
+  --rb-bar-top: #232428;
+  --rb-bar-bottom: #16181b;
+  --rb-tab-top: #393a3e;
+  --rb-field: #0f1013;
+  --rb-field-text: #d5dae0;
+  --rb-edge: #565d66;
+  --rb-accent: #e23a2a;
+  --rb-accent-text: #ffffff;
+  --rb-mark: #ef938a;
+  --rb-mark-text: #000000;
+  --rb-link: #ef938a;
+  --rb-tab-radius: 3px;
+  --rb-title-under: linear-gradient(to right, #231012, #231012);
+  --rb-title-under-off: linear-gradient(to right, #121417, #121417);
+  --rb-tab-tint: #ffffff;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#4b515a 2.381%, #393f47 7.143%, #22262c 45.24%, #0e1013 50%, #171a1e 88.1%, #1a1d22 92.86%, #262a31 97.62%);
+  --rb-button-edge: #767f8a;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ff6a58'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.titlebar-spacer[type="pre-tabs"] {
+  background: url("pictures/psyatom.png") center / auto 28px no-repeat !important;
+}
+
+/* The picture stands behind the tabs, the toolbar and the bookmarks together, at the size that they have room for */
+:root {
+  --rb-art-height: 72px;
+  --rb-art-right: 291px;
+  --rb-scene-bottom: -32px;
+
+  &:has(#PersonalToolbar:not([collapsed])) {
+    --rb-art-height: 100px;
+    --rb-art-right: 270px;
+    --rb-scene-bottom: 0px;
+  }
+}
+
+#navigator-toolbox {
+  background-image: url("pictures/psywidow.webp"), url("pictures/psyplanet.webp") !important;
+  background-repeat: no-repeat !important;
+  background-position: right var(--rb-art-right) bottom 2px, right bottom var(--rb-scene-bottom) !important;
+  background-size: auto var(--rb-art-height), auto 106px !important;
+}
+
+#nav-bar,
+#PersonalToolbar {
+  background: rgb(23 25 29 / 0.22) !important;
+}
+
+#nav-bar {
+  --toolbar-field-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+  --urlbar-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+}

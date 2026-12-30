@@ -1,0 +1,45 @@
+/* DarkMatter Solar Flare - for personal use only, please do not share */
+:root {
+  --rb-scheme: light;
+  --rb-title: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAAeCAIAAABMu1duAAAA1ElEQVR42u3T0QqCMBSA4S16WOlZ85lOF5rp3GQIEdj3XchxrjDan4fhkWaRKiLi8zRiP0Sxbz0WT6u3y3W9pbqhcd28Sc+1dXs8969cVc65dbvM01DcFuubcbW980v2b1JZSLnzR93H8Xnix6fjVg4P+vu4f4aIaX0eto8q+1tD5/o32rhkBpVjtTv0+8OaGwf84HriIz3v3/On3BL8MQEgABAACAAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAA/NALfon8afub68cAAAAASUVORK5CYII=");
+  --rb-title-off: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAAeCAIAAABMu1duAAAA1ElEQVR42u3T0QqCMBSA4S16WOlZ85lOF5rp3GQIEdj3XchxrjDan4fhkWaRKiLi8zRiP0Sxbz0WT6u3y3W9pbqhcd28Sc+1dXs8969cVc65dbvM01DcFuubcbW980v2b1JZSLnzR93H8Xnix6fjVg4P+vu4f4aIaX0eto8q+1tD5/o32rhkBpVjtTv0+8OaGwf84HriIz3v3/On3BL8MQEgABAACAAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAA/NALfon8afub68cAAAAASUVORK5CYII=");
+  --rb-title-color: #09090b;
+  --rb-title-color-off: #09090b;
+  --rb-title-text: #ffc857;
+  --rb-title-text-off: #707070;
+  --rb-title-shadow: 1px 1px 1px #b04c00;
+  --rb-left: linear-gradient(to right, #3a3a3e 0px 1px, #121214 1px 2px, #0c0c0e 2px 3px, #050506 3px 4px);
+  --rb-right: linear-gradient(to right, #050506 0px 1px, #0c0c0e 1px 2px, #121214 2px 3px, #3a3a3e 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #050506 0px 1px, #0c0c0e 1px 2px, #121214 2px 3px, #3a3a3e 3px 4px);
+  --rb-left-off: linear-gradient(to right, #29292c 0px 1px, #0f0f11 1px 2px, #0c0c0e 2px 3px, #050506 3px 4px);
+  --rb-right-off: linear-gradient(to right, #050506 0px 1px, #0c0c0e 1px 2px, #0f0f11 2px 3px, #29292c 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #050506 0px 1px, #0c0c0e 1px 2px, #0f0f11 2px 3px, #29292c 3px 4px);
+  --rb-body: #d1d0d2;
+  --rb-text: #000000;
+  --rb-bar-top: #e1e0e2;
+  --rb-bar-bottom: #c4c4c5;
+  --rb-tab-top: #f3f3f3;
+  --rb-field: #ffffff;
+  --rb-field-text: #000000;
+  --rb-edge: #7b5339;
+  --rb-accent: #b04c00;
+  --rb-accent-text: #ffffff;
+  --rb-mark: #8d3d00;
+  --rb-mark-text: #ffffff;
+  --rb-link: #0046c8;
+  --rb-tab-radius: 3px;
+  --rb-title-under: linear-gradient(to right, #353536, #363637, #303031, #252527, #1b1b1d, #121214, #0c0c0e, #09090b, #09090b, #09090b, #09090b, #09090b, #0b0b0d, #121214, #1a1a1c, #212123, #202022);
+  --rb-title-under-off: linear-gradient(to right, #353536, #363637, #303031, #252527, #1b1b1d, #121214, #0c0c0e, #09090b, #09090b, #09090b, #09090b, #09090b, #0b0b0d, #121214, #1a1a1c, #212123, #202022);
+  --rb-tab-tint: #ffc857;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#39393b 2.381%, #1e1e20 45.24%, #000000 54.76%, #000000 97.62%);
+  --rb-button-edge: #4c4c50;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffc857'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffc857'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffc857'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffd05e'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.titlebar-spacer[type="pre-tabs"] {
+  background: url("pictures/dmsolarflareatom.png") center / auto 28px no-repeat !important;
+}

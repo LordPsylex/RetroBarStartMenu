@@ -1,0 +1,75 @@
+/* DarkMatter SnowLynx - for personal use only, please do not share */
+:root {
+  --rb-scheme: light;
+  --rb-title: linear-gradient(#c79a3c 1.667%, #fffefe 5%, #f8f2e7 45%, #f7f0e3 48.33%, #efe4d2 51.67%, #efe4d1 55%, #f8f1e5 98.33%);
+  --rb-title-off: linear-gradient(#d9ccb2 1.667%, #fdfbf7 5%, #f4eee4 98.33%);
+  --rb-title-color: #f8f1e5;
+  --rb-title-color-off: #f4eee4;
+  --rb-title-text: #2c54ab;
+  --rb-title-text-off: #82796a;
+  --rb-title-shadow: 1px 1px 1px #ffffff;
+  --rb-left: linear-gradient(to right, #c79a3c 0px 1px, #fff3d2 1px 2px, #f3e8d5 2px 3px, #e4d5b8 3px 4px);
+  --rb-right: linear-gradient(to right, #e4d5b8 0px 1px, #f3e8d5 1px 2px, #fff3d2 2px 3px, #c79a3c 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #e4d5b8 0px 1px, #f3e8d5 1px 2px, #fff3d2 2px 3px, #c79a3c 3px 4px);
+  --rb-left-off: linear-gradient(to right, #d9ccb2 0px 1px, #fbf7ef 1px 2px, #f4eee4 2px 3px, #e9dfcd 3px 4px);
+  --rb-right-off: linear-gradient(to right, #e9dfcd 0px 1px, #f4eee4 1px 2px, #fbf7ef 2px 3px, #d9ccb2 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #e9dfcd 0px 1px, #f4eee4 1px 2px, #fbf7ef 2px 3px, #d9ccb2 3px 4px);
+  --rb-body: #f7f1e7;
+  --rb-text: #443a2f;
+  --rb-bar-top: #faf6ef;
+  --rb-bar-bottom: #e8e3d9;
+  --rb-tab-top: #fdfbf9;
+  --rb-field: #ffffff;
+  --rb-field-text: #443a2f;
+  --rb-edge: #847251;
+  --rb-accent: #c79a3c;
+  --rb-accent-text: #000000;
+  --rb-mark: #9f7b30;
+  --rb-mark-text: #ffffff;
+  --rb-link: #0046c8;
+  --rb-tab-radius: 3px;
+  --rb-title-under: linear-gradient(to right, #f8f1e5, #f8f1e5);
+  --rb-title-under-off: linear-gradient(to right, #f4eee4, #f4eee4);
+  --rb-tab-tint: #ffffff;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#fffefb 2.381%, #fefcf8 7.143%, #f8f1e5 45.24%, #ebdfca 50%, #f2e9d9 88.1%, #f4ebdd 92.86%, #f9f2e8 97.62%);
+  --rb-button-edge: #c79a3c;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%232c54ab'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%232c54ab'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%232c54ab'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%232c54ab'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.titlebar-spacer[type="pre-tabs"] {
+  background: url("pictures/lynxatom.png") center / auto 28px no-repeat !important;
+}
+
+/* The picture stands behind the tabs, the toolbar and the bookmarks together, at the size that they have room for */
+:root {
+  --rb-art-height: 72px;
+  --rb-art-right: 309px;
+  --rb-scene-bottom: -32px;
+
+  &:has(#PersonalToolbar:not([collapsed])) {
+    --rb-art-height: 100px;
+    --rb-art-right: 295px;
+    --rb-scene-bottom: 0px;
+  }
+}
+
+#navigator-toolbox {
+  background-image: url("pictures/lynxflake.webp"), url("pictures/lynxclouds.webp") !important;
+  background-repeat: no-repeat !important;
+  background-position: right var(--rb-art-right) bottom 2px, right bottom var(--rb-scene-bottom) !important;
+  background-size: auto var(--rb-art-height), auto 106px !important;
+}
+
+#nav-bar,
+#PersonalToolbar {
+  background: rgb(247 241 231 / 0.3) !important;
+}
+
+#nav-bar {
+  --toolbar-field-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+  --urlbar-background-color: color-mix(in srgb, var(--rb-field) 55%, transparent) !important;
+}

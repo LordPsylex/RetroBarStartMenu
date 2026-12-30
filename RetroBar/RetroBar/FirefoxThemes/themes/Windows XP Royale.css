@@ -1,0 +1,41 @@
+/* Windows XP Royale */
+:root {
+  --rb-scheme: light;
+  --rb-title: linear-gradient(#99c6f1 1.667%, #99c6f1 5%, #7fbeec 8.333%, #5a98e0 38.33%, #5896df 41.67%, #5896df 51.67%, #387bce 55%, #2d57b2 88.33%, #2c55b1 95%, #254394 98.33%);
+  --rb-title-off: linear-gradient(#b8cee6 1.667%, #b8cee6 5%, #aacae3 8.333%, #98b7dc 38.33%, #97b6dc 51.67%, #88a9d4 55%, #8197c7 88.33%, #8196c6 95%, #7e8cb7 98.33%);
+  --rb-title-color: #5896df;
+  --rb-title-color-off: #97b6dc;
+  --rb-title-text: #ffffff;
+  --rb-title-text-off: #494949;
+  --rb-title-shadow: 1px 1px 1px #1b2f6b;
+  --rb-left: linear-gradient(to right, #2b54a6 0px 1px, #397dd0 1px 2px, #5896df 2px 3px, #4284d4 3px 4px);
+  --rb-right: linear-gradient(to right, #3f82d3 0px 1px, #336cbe 1px 2px, #2a52a3 2px 3px, #254394 3px 4px);
+  --rb-bottom: linear-gradient(to bottom, #3f82d3 0px 1px, #336cbe 1px 2px, #2a52a3 2px 3px, #254394 3px 4px);
+  --rb-left-off: linear-gradient(to right, #8095c0 0px 1px, #88aad5 1px 2px, #97b6dc 2px 3px, #8cadd7 3px 4px);
+  --rb-right-off: linear-gradient(to right, #8aacd6 0px 1px, #84a1cc 1px 2px, #8094be 2px 3px, #7e8cb7 3px 4px);
+  --rb-bottom-off: linear-gradient(to bottom, #8aacd6 0px 1px, #84a1cc 1px 2px, #8094be 2px 3px, #7e8cb7 3px 4px);
+  --rb-body: #ebe9ed;
+  --rb-text: #000000;
+  --rb-bar-top: #f2f1f3;
+  --rb-bar-bottom: #dddbdf;
+  --rb-tab-top: #faf9fa;
+  --rb-field: #ffffff;
+  --rb-field-text: #000000;
+  --rb-edge: #495a7c;
+  --rb-accent: #335ea8;
+  --rb-accent-text: #ffffff;
+  --rb-mark: #335ea8;
+  --rb-mark-text: #ffffff;
+  --rb-link: #0046c8;
+  --rb-tab-radius: 5px;
+  --rb-title-under: linear-gradient(to right, #5896df, #5896df);
+  --rb-title-under-off: linear-gradient(to right, #97b6dc, #97b6dc);
+  --rb-tab-tint: #000000;
+  --rb-button: linear-gradient(#ffffff70, #ffffff30 50%, #ffffff10);
+  --rb-button-close: linear-gradient(#e97e65 2.381%, #e8775d 11.9%, #e55b35 78.57%, #d6502c 97.62%);
+  --rb-button-edge: #ffffff;
+  --rb-glyph-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 14h7' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='6' y='6' width='9' height='9' stroke-width='1.2'/%3E%3Cpath d='M6 6.4h9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Crect x='8.5' y='6' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M8.5 6.4h6.5' stroke-width='2'/%3E%3Crect x='6' y='9' width='6.5' height='6' stroke-width='1.2'/%3E%3Cpath d='M6 9.4h6.5' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  --rb-glyph-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cg stroke='%23ffffff'%3E%3Cpath d='M6 6l9 9M15 6l-9 9' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
