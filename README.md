@@ -26,9 +26,9 @@ RetroBar
 ##Bug Fixes:
 - All bugs from original repo up to Dec, 29, 2026 have been looked at and have possible fixes applied.
 
-![Local Image](xp.png)
+![ScreenShot](xp.png)
 
-![Local Image](vista.png)
+![ScreenShot](vista.png)
 
 Pining for simpler times? RetroBar teleports you back in time by replacing your modern Windows taskbar with the classic Windows 95, 98, Me, 2000, XP, or Vista style.
 
