@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
 using ManagedShell.Common.Helpers;
+using RetroBar.StartMenu;
 using RetroBar.Utilities;
 using System.Windows;
 using ManagedShell.Common.Logging;
@@ -77,6 +78,7 @@ namespace RetroBar
             _screen = screen;
 
             InitializeComponent();
+            ThemedControls.Attach(this);
 
             LoadPreviewHeight();
             LoadAutoStart();
@@ -101,11 +103,18 @@ namespace RetroBar
             else if (e.PropertyName == nameof(Settings.Theme))
             {
                 LoadPreviewHeight();
+                // The new theme may not be loaded yet
+                Dispatcher.BeginInvoke(LoadStartMenuThemeOptions);
+            }
+            else if (e.PropertyName == nameof(Settings.StartMenuTheme))
+            {
+                LoadStartMenuThemeOptions();
             }
             else if (e.PropertyName == nameof(Settings.Language))
             {
                 LoadAppInfo();
                 LoadClockActions();
+                LoadStartMenuOptionNames();
             }
         }
 
@@ -146,19 +155,11 @@ namespace RetroBar
         {
             try
             {
-                RegistryKey rKey = Registry.CurrentUser.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run", false);
-                List<string> rKeyValueNames = rKey?.GetValueNames().ToList();
+                using RegistryKey rKey = Registry.CurrentUser.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run", false);
 
-                if (rKeyValueNames != null)
+                if (rKey != null)
                 {
-                    if (rKeyValueNames.Contains("RetroBar"))
-                    {
-                        cbAutoStart.IsChecked = true;
-                    }
-                    else
-                    {
-                        cbAutoStart.IsChecked = false;
-                    }
+                    cbAutoStart.IsChecked = rKey.GetValue("RetroBar") != null;
                 }
             }
             catch (Exception e)
@@ -209,6 +210,9 @@ namespace RetroBar
             {
                 cboThemeSelect.Items.Add(theme);
             }
+
+            LoadStartMenuOptions();
+
             try
             {
                 string path = _dictionaryManager.GetThemeInstallDir();
@@ -230,29 +234,13 @@ namespace RetroBar
         private void ThemesWatcher_Created(object sender, FileSystemEventArgs e)
         {
             string newTheme = Path.GetFileNameWithoutExtension(e.FullPath);
-            Dispatcher.BeginInvoke(() => 
-            {
-                if (!cboThemeSelect.Items.Contains(newTheme))
-                {
-                    cboThemeSelect.Items.Add(newTheme);
-                }
-            });
+            Dispatcher.BeginInvoke(() => AddTheme(newTheme));
         }
 
         private void ThemesWatcher_Deleted(object sender, FileSystemEventArgs e)
         {
             string removedTheme = Path.GetFileNameWithoutExtension(e.FullPath);
-            Dispatcher.BeginInvoke(() =>
-            {
-                if (cboThemeSelect.Items.Contains(removedTheme))
-                {
-                    if (cboThemeSelect.SelectedItem is string selected && selected == removedTheme)
-                    {
-                        cboThemeSelect.SelectedIndex = 0;
-                    }
-                    cboThemeSelect.Items.Remove(removedTheme);
-                }
-            });
+            Dispatcher.BeginInvoke(() => RemoveTheme(removedTheme));
         }
 
         private void ThemesWatcher_Renamed(object sender, RenamedEventArgs e)
@@ -261,19 +249,35 @@ namespace RetroBar
             string newTheme = Path.GetFileNameWithoutExtension(e.FullPath);
             Dispatcher.BeginInvoke(() =>
             {
-                if (cboThemeSelect.Items.Contains(removedTheme))
-                {
-                    if (cboThemeSelect.SelectedItem is string selected && selected == removedTheme)
-                    {
-                        cboThemeSelect.SelectedIndex = 0;
-                    }
-                    cboThemeSelect.Items.Remove(removedTheme);
-                }
-                if (!cboThemeSelect.Items.Contains(newTheme))
-                {
-                    cboThemeSelect.Items.Add(newTheme);
-                }
+                RemoveTheme(removedTheme);
+                AddTheme(newTheme);
             });
+        }
+
+        private void AddTheme(string theme)
+        {
+            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme })
+            {
+                if (!comboBox.Items.Contains(theme))
+                {
+                    comboBox.Items.Add(theme);
+                }
+            }
+        }
+
+        private void RemoveTheme(string theme)
+        {
+            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme })
+            {
+                if (comboBox.Items.Contains(theme))
+                {
+                    if (comboBox.SelectedItem is string selected && selected == theme)
+                    {
+                        comboBox.SelectedIndex = 0;
+                    }
+                    comboBox.Items.Remove(theme);
+                }
+            }
         }
 
         private void UpdateWindowPosition()
@@ -306,7 +310,7 @@ namespace RetroBar
 
         private void SetQuickLaunchLocation_OnClick(object sender, RoutedEventArgs e)
         {
-            FolderBrowserDialog fbd = new FolderBrowserDialog();
+            using FolderBrowserDialog fbd = new FolderBrowserDialog();
             fbd.Description = (string)FindResource("quick_launch_folder");
 #if NETCOREAPP3_0_OR_GREATER
             fbd.UseDescriptionForTitle = true;
@@ -328,16 +332,161 @@ namespace RetroBar
                 _themesWatcher.Created -= ThemesWatcher_Created;
                 _themesWatcher.Deleted -= ThemesWatcher_Deleted;
                 _themesWatcher.Renamed -= ThemesWatcher_Renamed;
+                _themesWatcher.Dispose();
+                _themesWatcher = null;
             }
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
         }
 
         private void PropertiesWindow_OnLoaded(object sender, RoutedEventArgs e)
         {
+            StartMenuUser.PictureChanged += StartMenuUser_PictureChanged;
+            Closed += (closed, args) => StartMenuUser.PictureChanged -= StartMenuUser_PictureChanged;
+            // Programs can be removed in the Start menu while this window is open
+            Activated += (activated, args) => UpdateStartMenuTab();
+            LoadStartMenuPicture();
+
             Left = 10;
             Top = (ScreenHelper.PrimaryMonitorDeviceSize.Height / DpiHelper.DpiScale) - Height - 40;
             UpdateWindowPosition();
         }
+
+        #region Start menu
+        private void UpdateStartMenuTab()
+        {
+            btnRestoreStartMenuPrograms.IsEnabled = StartMenuStore.HasHidden;
+            btnResetStartMenuPicture.IsEnabled = StartMenuUser.HasCustomPicture;
+        }
+
+        private void LoadStartMenuOptions()
+        {
+            // The first item of these two gets its name below
+            cboStartMenuTheme.Items.Add("");
+            foreach (var theme in _dictionaryManager.GetThemes())
+            {
+                cboStartMenuTheme.Items.Add(theme);
+            }
+
+            cboStartMenuRecentLimit.Items.Add("");
+            for (int i = 1; i <= Settings.MaxStartMenuRecentLimit; i++)
+            {
+                cboStartMenuRecentLimit.Items.Add(i);
+            }
+
+            for (int i = 1; i <= Settings.MaxStartMenuPinnedLimit; i++)
+            {
+                cboStartMenuPinnedLimit.Items.Add(i);
+            }
+
+            // Not found, and so the first item, if the theme has been removed
+            cboStartMenuTheme.SelectedIndex = Settings.Instance.StartMenuTheme == "" ? 0 : Math.Max(0, cboStartMenuTheme.Items.IndexOf(Settings.Instance.StartMenuTheme));
+            cboStartMenuRecentLimit.SelectedIndex = Settings.Instance.StartMenuRecentLimit;
+            cboStartMenuPinnedLimit.SelectedIndex = Settings.Instance.StartMenuPinnedLimit - 1;
+            LoadStartMenuOptionNames();
+            LoadStartMenuThemeOptions();
+        }
+
+        private void LoadStartMenuThemeOptions()
+        {
+            StartMenuTheme.Update();
+            cbShowStartMenuUserName.Visibility = StartMenuTheme.GetFlag("StartMenuHasLogo") ? Visibility.Visible : Visibility.Collapsed;
+            cbAnimateStartMenuBackground.Visibility = StartMenuTheme.GetScene() != null ? Visibility.Visible : Visibility.Collapsed;
+            pnlStartMenuLayout.Visibility = StartMenuTheme.GetFlag("StartMenuHasLayouts") ? Visibility.Visible : Visibility.Collapsed;
+            pnlStartMenuSubmenuStyle.Visibility = StartMenuTheme.GetFlag("StartMenuHasSubmenuStyles") ? Visibility.Visible : Visibility.Collapsed;
+        }
+
+        private void LoadStartMenuOptionNames()
+        {
+            SetFirstItem(cboStartMenuTheme, (string)FindResource("start_menu_theme_same"));
+            SetFirstItem(cboStartMenuRecentLimit, (string)FindResource("start_menu_recent_automatic"));
+        }
+
+        private static void SetFirstItem(System.Windows.Controls.ComboBox comboBox, string name)
+        {
+            // Replacing the selected item clears the selection
+            int selected = comboBox.SelectedIndex;
+            comboBox.Items[0] = name;
+            comboBox.SelectedIndex = selected;
+        }
+
+        private void CboStartMenuTheme_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuTheme.SelectedIndex >= 0)
+            {
+                Settings.Instance.StartMenuTheme = cboStartMenuTheme.SelectedIndex == 0 ? "" : (string)cboStartMenuTheme.SelectedItem;
+            }
+        }
+
+        private void CboStartMenuRecentLimit_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuRecentLimit.SelectedIndex >= 0)
+            {
+                Settings.Instance.StartMenuRecentLimit = cboStartMenuRecentLimit.SelectedIndex;
+            }
+        }
+
+        private void CboStartMenuPinnedLimit_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuPinnedLimit.SelectedIndex >= 0)
+            {
+                Settings.Instance.StartMenuPinnedLimit = cboStartMenuPinnedLimit.SelectedIndex + 1;
+            }
+        }
+
+        private async void LoadStartMenuPicture()
+        {
+            UpdateStartMenuTab();
+            imgStartMenuPicture.Source = await System.Threading.Tasks.Task.Run(() => StartMenuUser.GetCustomPicture()?.Frames[0] ?? StartMenuUser.GetPicture());
+        }
+
+        private void StartMenuUser_PictureChanged(object sender, EventArgs e)
+        {
+            LoadStartMenuPicture();
+        }
+
+        private void CboStartMenuLayout_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuLayout.SelectedItem == null)
+            {
+                // The names were replaced, because another language was chosen
+                cboStartMenuLayout.SelectedIndex = Math.Max(0, (int)Settings.Instance.StartMenuLayout);
+            }
+        }
+
+        private void CboStartMenuSubmenuStyle_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuSubmenuStyle.SelectedItem == null)
+            {
+                // The names were replaced, because another language was chosen
+                cboStartMenuSubmenuStyle.SelectedIndex = Math.Max(0, (int)Settings.Instance.StartMenuSubmenuStyle);
+            }
+        }
+
+        private void CboStartMenuProgramOrder_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboStartMenuProgramOrder.SelectedItem == null)
+            {
+                // The names were replaced, because another language was chosen
+                cboStartMenuProgramOrder.SelectedIndex = Math.Max(0, (int)Settings.Instance.StartMenuProgramOrder);
+            }
+        }
+
+        private void RestoreStartMenuPrograms_OnClick(object sender, RoutedEventArgs e)
+        {
+            StartMenuStore.ClearHidden();
+            UpdateStartMenuTab();
+        }
+
+        private async void ChangeStartMenuPicture_OnClick(object sender, RoutedEventArgs e)
+        {
+            await StartMenuUser.ChoosePicture(this);
+        }
+
+        private void ResetStartMenuPicture_OnClick(object sender, RoutedEventArgs e)
+        {
+            StartMenuUser.ResetPicture();
+        }
+        #endregion
 
         private void PropertiesWindow_OnContentRendered(object sender, EventArgs e)
         {
@@ -348,12 +497,12 @@ namespace RetroBar
         {
             try
             {
-                RegistryKey rKey = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run");
+                using RegistryKey rKey = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Run");
                 var chkBox = (System.Windows.Controls.CheckBox)sender;
 
                 if (chkBox.IsChecked.Equals(false))
                 {
-                    rKey?.DeleteValue("RetroBar");
+                    rKey?.DeleteValue("RetroBar", false);
                 }
                 else
                 {

@@ -11,6 +11,8 @@
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="Languages/English.xaml" />
+                <ResourceDictionary Source="StartMenu/StartMenuResources.xaml" />
+                <ResourceDictionary Source="Controls/WindowFrames.xaml" />
                 <ResourceDictionary Source="Themes/System.xaml" />
             </ResourceDictionary.MergedDictionaries>
             <converters:BoolToTextRenderingModeConverter x:Key="menuTextRenderingModeConverter" />

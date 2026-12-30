@@ -5,10 +5,13 @@ using ManagedShell.Common.Logging;
 using ManagedShell.Interop;
 using ManagedShell.WindowsTasks;
 using ManagedShell.WindowsTray;
+using RetroBar.StartMenu;
 using RetroBar.Utilities;
 using System;
 using System.ComponentModel;
 using System.Diagnostics;
+using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -90,7 +93,7 @@ namespace RetroBar
             
             RecalculateSize(false);
 
-            AllowsTransparency = mode == AppBarMode.AutoHide || (Application.Current.FindResource("AllowsTransparency") as bool? ?? false);
+            AllowsTransparency = mode == AppBarMode.AutoHide || ThemeResources.GetFlag("AllowsTransparency");
 
             FlowDirection = Application.Current.FindResource("flow_direction") as FlowDirection? ?? FlowDirection.LeftToRight;
 
@@ -132,11 +135,11 @@ namespace RetroBar
                 return;
             }
 
-            for (int i = 0; i < _fullScreenHelper.FullScreenApps.Count; i++)
+            foreach (FullScreenApp app in _fullScreenHelper.FullScreenApps)
             {
-                if (_fullScreenHelper.FullScreenApps[i].hWnd == e.Window.Handle)
+                if (app.hWnd == e.Window.Handle)
                 {
-                    OnFullScreenEnter(_fullScreenHelper.FullScreenApps[i]);
+                    OnFullScreenEnter(app);
                     return;
                 }
             }
@@ -157,7 +160,7 @@ namespace RetroBar
         {
             if (e.PropertyName == nameof(Settings.Theme))
             {
-                bool newTransparency = AppBarMode == AppBarMode.AutoHide || (Application.Current.FindResource("AllowsTransparency") as bool? ?? false);
+                bool newTransparency = AppBarMode == AppBarMode.AutoHide || ThemeResources.GetFlag("AllowsTransparency");
 
                 if (AllowsTransparency != newTransparency && Screen.Primary)
                 {
@@ -166,21 +169,14 @@ namespace RetroBar
                     return;
                 }
 
-                SetBlur(AllowsBlur());
+                UpdateGlass();
                 PeekDuringAutoHide();
                 RecalculateSize();
                 UpdateMaximizedWindowTimer();
             }
             else if (e.PropertyName == nameof(Settings.ShowQuickLaunch))
             {
-                if (Settings.Instance.ShowQuickLaunch)
-                {
-                    QuickLaunchToolbar.Visibility = Visibility.Visible;
-                }
-                else
-                {
-                    QuickLaunchToolbar.Visibility = Visibility.Collapsed;
-                }
+                QuickLaunchToolbar.Visibility = Settings.Instance.ShowQuickLaunch ? Visibility.Visible : Visibility.Collapsed;
             }
             else if (e.PropertyName == nameof(Settings.Edge))
             {
@@ -201,14 +197,7 @@ namespace RetroBar
             }
             else if (e.PropertyName == nameof(Settings.ShowDesktopButton))
             {
-                if (Settings.Instance.ShowDesktopButton)
-                {
-                    ShowDesktopButtonTray.Visibility = Visibility.Visible;
-                }
-                else
-                {
-                    ShowDesktopButtonTray.Visibility = Visibility.Collapsed;
-                }
+                ShowDesktopButtonTray.Visibility = Settings.Instance.ShowDesktopButton ? Visibility.Visible : Visibility.Collapsed;
             }
             else if (e.PropertyName == nameof(Settings.TaskbarScale))
             {
@@ -218,7 +207,7 @@ namespace RetroBar
             }
             else if (e.PropertyName == nameof(Settings.AutoHide))
             {
-                bool newTransparency = Settings.Instance.AutoHide || (Application.Current.FindResource("AllowsTransparency") as bool? ?? false);
+                bool newTransparency = Settings.Instance.AutoHide || ThemeResources.GetFlag("AllowsTransparency");
 
                 if (AllowsTransparency == newTransparency)
                 {
@@ -258,7 +247,7 @@ namespace RetroBar
             }
             else if (e.PropertyName == nameof(Settings.AllowBlurBehind))
             {
-                SetBlur(AllowsBlur());
+                UpdateGlass();
             }
             else if (e.PropertyName == nameof(Settings.AllowAlternateMaximizedAppearance))
             {
@@ -282,7 +271,7 @@ namespace RetroBar
         private bool AlternatesAppearanceWhenMaximized()
         {
             return Settings.Instance.AllowAlternateMaximizedAppearance &&
-                   Application.Current.TryFindResource("AlternatesAppearanceWhenMaximized") is bool b && b;
+                   ThemeResources.GetFlag("AlternatesAppearanceWhenMaximized");
         }
 
         public bool ShowsTask(ApplicationWindow window)
@@ -335,7 +324,7 @@ namespace RetroBar
             base.OnSourceInitialized(sender, e);
 
             SetLayoutRounding();
-            SetBlur(AllowsBlur());
+            UpdateGlass();
             UpdateTrayPosition();
         }
             
@@ -343,18 +332,30 @@ namespace RetroBar
         {
             base.WndProc(hwnd, msg, wParam, lParam, ref handled);
 
-            if ((msg == (int)NativeMethods.WM.SYSCOLORCHANGE || 
-                    msg == (int)NativeMethods.WM.SETTINGCHANGE) && 
+            if (msg == (int)NativeMethods.WM.SETTINGCHANGE && lParam != IntPtr.Zero && Marshal.PtrToStringAuto(lParam) == "Environment")
+            {
+                // Programs started from here get a copy of our environment variables, so keep them current
+                EnvironmentRefresher.Refresh();
+            }
+            else if (msg == (int)NativeMethods.WM.SETTINGCHANGE && wParam == (IntPtr)NativeMethods.SPI.SETWORKAREA)
+            {
+                if (Settings.Instance.ShowMultiMon)
+                {
+                    windowManager.NotifyWorkAreaChange();
+                }
+            }
+            else if ((msg == (int)NativeMethods.WM.SYSCOLORCHANGE || msg == (int)NativeMethods.WM.SETTINGCHANGE) &&
                 Settings.Instance.Theme.StartsWith(DictionaryManager.THEME_DEFAULT))
             {
                 handled = true;
+                StartMenuTheme.MarkOutdated();
 
                 // If the color scheme changes, re-apply the current theme to get updated colors.
-                _dictionaryManager.SetThemeFromSettings();
+                _dictionaryManager.QueueThemeRefresh();
             }
-            else if (msg == (int)NativeMethods.WM.SETTINGCHANGE && wParam == (IntPtr)NativeMethods.SPI.SETWORKAREA && Settings.Instance.ShowMultiMon)
+            else if (msg == (int)NativeMethods.WM.SYSCOLORCHANGE || msg == (int)NativeMethods.WM.SETTINGCHANGE)
             {
-                windowManager.NotifyWorkAreaChange();
+                StartMenuTheme.MarkOutdated();
             }
 
             return IntPtr.Zero;
@@ -374,6 +375,7 @@ namespace RetroBar
                 _maximizedWindowTimer = null;
             }
 
+            StopMouseDragHook();
             QuickLaunchToolbar.Visibility = Visibility.Collapsed;
 
             Settings.Instance.PropertyChanged -= Settings_PropertyChanged;
@@ -429,6 +431,11 @@ namespace RetroBar
         protected override void OnAutoHideAnimationComplete(bool isHiding)
         {
             base.OnAutoHideAnimationComplete(isHiding);
+
+            if (!isHiding)
+            {
+                RefreshGlass();
+            }
 
             if (isHiding && Settings.Instance.AutoHideTransparent && AllowsTransparency && AllowAutoHide)
             {
@@ -494,14 +501,8 @@ namespace RetroBar
                 UpdateAvailableMenuItem.Visibility = Visibility.Visible;
             }
 
-            if (NativeMethods.GetAsyncKeyState((int)System.Windows.Forms.Keys.ShiftKey) < 0 && Settings.Instance.ShowExitMenuItem)
-            {
-                RestartMenuItem.Visibility = Visibility.Visible;
-            }
-            else
-            {
-                RestartMenuItem.Visibility = Visibility.Collapsed;
-            }
+            bool isShiftPressed = NativeMethods.GetAsyncKeyState((int)System.Windows.Forms.Keys.ShiftKey) < 0;
+            RestartMenuItem.Visibility = isShiftPressed && Settings.Instance.ShowExitMenuItem ? Visibility.Visible : Visibility.Collapsed;
         }
 
         private void SetTimeMenuItem_OnClick(object sender, RoutedEventArgs e)
@@ -510,6 +511,11 @@ namespace RetroBar
         }
 
         private void CustomizeNotificationsMenuItem_OnClick(object sender, RoutedEventArgs e)
+        {
+            CustomizeNotifications();
+        }
+
+        internal void CustomizeNotifications()
         {
             PropertiesWindow propWindow = PropertiesWindow.Open(_shellManager.NotificationArea, _dictionaryManager, Screen, DpiScale, Orientation == Orientation.Horizontal ? DesiredHeight : DesiredWidth);
             propWindow.OpenCustomizeNotifications();
@@ -528,7 +534,7 @@ namespace RetroBar
                 UseShellExecute = true
             };
 
-            Process.Start(psi);
+            using Process process = Process.Start(psi);
         }
 
         private void PropertiesMenuItem_OnClick(object sender, RoutedEventArgs e)
@@ -585,14 +591,7 @@ namespace RetroBar
         private void SetLayoutRounding()
         {
             // Layout rounding causes incorrect sizing on non-integer scales
-            if (DpiScale % 1 != 0)
-            {
-                UseLayoutRounding = false;
-            }
-            else
-            {
-                UseLayoutRounding = true;
-            }
+            UseLayoutRounding = DpiScale % 1 == 0;
         }
 
         public void SetStartMenuOpen(bool isOpen)
@@ -637,6 +636,41 @@ namespace RetroBar
             }
         }
 
+        /// <summary>
+        /// Raised when this taskbar was given another display, or its display changed.
+        /// </summary>
+        public event EventHandler ScreenUpdated;
+
+        public void OnScreenUpdated()
+        {
+            // This display may have become the main one, or no longer be it
+            UpdateStartButton();
+            UpdateTrayPosition();
+            ScreenUpdated?.Invoke(this, EventArgs.Empty);
+        }
+
+        /// <summary>
+        /// Call when the owner of an open context menu goes away, such as the button of a window that closes.
+        /// The app bar is then never told that the menu closed, and would not hide automatically anymore.
+        /// </summary>
+        public void OnContextMenuAbandoned()
+        {
+            FieldInfo field = typeof(AppBarWindow).GetField("_isContextMenuOpen", BindingFlags.Instance | BindingFlags.NonPublic);
+
+            if (field?.GetValue(this) is not true)
+            {
+                return;
+            }
+
+            bool currentAutoHide = AllowAutoHide;
+            field.SetValue(this, false);
+
+            if (AllowAutoHide != currentAutoHide)
+            {
+                OnPropertyChanged(nameof(AllowAutoHide));
+            }
+        }
+
         private void UpdateTrayPosition()
         {
             if (Screen.Primary)
@@ -647,35 +681,45 @@ namespace RetroBar
 
         private void UpdateStartButton()
         {
-            if (!Screen.Primary && !Settings.Instance.ShowStartButtonMultiMon)
-            {
-                StartButton.Visibility = Visibility.Collapsed;
-                return;
-            }
-
-            StartButton.Visibility = Visibility.Visible;
+            StartButton.Visibility = Screen.Primary || Settings.Instance.ShowStartButtonMultiMon ? Visibility.Visible : Visibility.Collapsed;
         }
 
         private bool HasFullScreenApp()
         {
-            bool hasFullScreenApp = false;
-
             foreach (var app in _fullScreenHelper.FullScreenApps)
             {
                 if (app.screen.DeviceName == Screen.DeviceName || app.screen.IsVirtualScreen)
                 {
-                    hasFullScreenApp = true;
-                    break;
+                    return true;
                 }
             }
 
-            return hasFullScreenApp;
+            return false;
+        }
+
+        private void UpdateGlass()
+        {
+            SetBlur(AllowsBlur());
+            RefreshGlass();
+        }
+
+        /// <summary>
+        /// Uses the kind of blur that the theme asks for, since the app bar itself only knows one.
+        /// </summary>
+        private void RefreshGlass()
+        {
+            bool isHidden = AppBarMode == AppBarMode.AutoHide && AllowAutoHide;
+
+            if (AllowsTransparency && Handle != IntPtr.Zero && AllowsBlur() && !isHidden)
+            {
+                GlassHelper.SetBlur(Handle, true);
+            }
         }
 
         private bool AllowsBlur()
         {
             return Settings.Instance.AllowBlurBehind &&
-                   (Application.Current.FindResource("AllowsTransparency") as bool? ?? false);
+                   ThemeResources.GetFlag("AllowsTransparency");
         }
 
         #region Unlocked taskbar drag hook
@@ -842,7 +886,7 @@ namespace RetroBar
                 return;
             }
 
-            _mouseDragHook = new LowLevelMouseHook();
+            _mouseDragHook = new LowLevelMouseHook { IncludesMovement = true };
             _mouseDragHook.LowLevelMouseEvent += MouseDragHook_LowLevelMouseEvent;
             _mouseDragHook.Initialize();
             _mouseDragStart = new Point(System.Windows.Forms.Cursor.Position.X, System.Windows.Forms.Cursor.Position.Y);
@@ -853,6 +897,11 @@ namespace RetroBar
 
         private void StopMouseDragHook()
         {
+            if (_mouseDragHook == null)
+            {
+                return;
+            }
+
             _mouseDragHook.LowLevelMouseEvent -= MouseDragHook_LowLevelMouseEvent;
             _mouseDragHook.Dispose();
             _mouseDragHook = null;

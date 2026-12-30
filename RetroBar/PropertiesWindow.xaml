@@ -340,6 +340,139 @@
                     </GroupBox>
                 </StackPanel>
             </TabItem>
+            <TabItem Header="{DynamicResource start_menu_tab}">
+                <StackPanel Orientation="Vertical"
+                            Margin="10"
+                            MinHeight="{Binding ElementName=FirstTabContent, Path=ActualHeight}">
+                    <GroupBox Header="{DynamicResource general_heading}">
+                        <StackPanel Orientation="Vertical">
+                            <CheckBox x:Name="cbUseThemedStartMenu"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource use_themed_start_menu}" />
+                            </CheckBox>
+                            <CheckBox x:Name="cbThemedStartMenuWindowsKey"
+                                      IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ThemedStartMenuWindowsKey, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource themed_start_menu_windows_key}" />
+                            </CheckBox>
+                            <DockPanel IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuTheme}">
+                                    <AccessText Text="{DynamicResource start_menu_theme_option}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuTheme"
+                                          SelectionChanged="CboStartMenuTheme_SelectionChanged" />
+                            </DockPanel>
+                            <!-- These four are only there for themes that have them -->
+                            <DockPanel x:Name="pnlStartMenuLayout"
+                                       IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuLayout}">
+                                    <AccessText Text="{DynamicResource start_menu_layout_option}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuLayout"
+                                          ItemsSource="{DynamicResource start_menu_layout_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=StartMenuLayout, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboStartMenuLayout_SelectionChanged" />
+                            </DockPanel>
+                            <DockPanel x:Name="pnlStartMenuSubmenuStyle"
+                                       IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuSubmenuStyle}">
+                                    <AccessText Text="{DynamicResource start_menu_submenu_style_option}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuSubmenuStyle"
+                                          ItemsSource="{DynamicResource start_menu_submenu_style_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=StartMenuSubmenuStyle, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboStartMenuSubmenuStyle_SelectionChanged" />
+                            </DockPanel>
+                            <CheckBox x:Name="cbAnimateStartMenuBackground"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=AnimateStartMenuBackground, UpdateSourceTrigger=PropertyChanged}"
+                                      IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_animate_option}" />
+                            </CheckBox>
+                            <CheckBox x:Name="cbShowStartMenuUserName"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowStartMenuUserName, UpdateSourceTrigger=PropertyChanged}"
+                                      IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_user_name_option}" />
+                            </CheckBox>
+                            <CheckBox x:Name="cbShowStartMenuShutDownDialog"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowStartMenuShutDownDialog, UpdateSourceTrigger=PropertyChanged}"
+                                      IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_shut_down_dialog_option}" />
+                            </CheckBox>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Header="{DynamicResource start_menu_programs}"
+                              IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                        <StackPanel Orientation="Vertical">
+                            <CheckBox x:Name="cbShowStartMenuRecentPrograms"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowStartMenuRecentPrograms, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_show_recent}" />
+                            </CheckBox>
+                            <DockPanel IsEnabled="{Binding ElementName=cbShowStartMenuRecentPrograms, Path=IsChecked}">
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuRecentLimit}">
+                                    <AccessText Text="{DynamicResource start_menu_recent_limit}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuRecentLimit"
+                                          SelectionChanged="CboStartMenuRecentLimit_SelectionChanged" />
+                            </DockPanel>
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuPinnedLimit}">
+                                    <AccessText Text="{DynamicResource start_menu_pinned_limit}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuPinnedLimit"
+                                          SelectionChanged="CboStartMenuPinnedLimit_SelectionChanged" />
+                            </DockPanel>
+                            <CheckBox x:Name="cbOpenAllProgramsInFlyout"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=OpenAllProgramsInFlyout, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_flyout_option}" />
+                            </CheckBox>
+                            <DockPanel>
+                                <Label VerticalAlignment="Center"
+                                       Target="{Binding ElementName=cboStartMenuProgramOrder}">
+                                    <AccessText Text="{DynamicResource start_menu_organize_option}" />
+                                </Label>
+                                <ComboBox x:Name="cboStartMenuProgramOrder"
+                                          ItemsSource="{DynamicResource start_menu_organize_values}"
+                                          SelectedIndex="{Binding Source={x:Static Settings:Settings.Instance}, Path=StartMenuProgramOrder, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource enumConverter}}"
+                                          SelectionChanged="CboStartMenuProgramOrder_SelectionChanged" />
+                            </DockPanel>
+                            <Button x:Name="btnRestoreStartMenuPrograms"
+                                    HorizontalAlignment="Left"
+                                    Margin="0,5"
+                                    Content="{DynamicResource start_menu_restore_removed}"
+                                    Click="RestoreStartMenuPrograms_OnClick" />
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Header="{DynamicResource start_menu_picture_heading}"
+                              IsEnabled="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedStartMenu, UpdateSourceTrigger=PropertyChanged}">
+                        <DockPanel Margin="0,0,0,5">
+                            <Border DockPanel.Dock="Left"
+                                    Margin="0,0,10,0"
+                                    BorderBrush="#99000000"
+                                    BorderThickness="1">
+                                <Image x:Name="imgStartMenuPicture"
+                                       Width="48"
+                                       Height="48"
+                                       RenderOptions.BitmapScalingMode="HighQuality"
+                                       Stretch="UniformToFill" />
+                            </Border>
+                            <StackPanel Orientation="Horizontal"
+                                        VerticalAlignment="Center">
+                                <Button Content="{DynamicResource start_menu_change_picture}"
+                                        Click="ChangeStartMenuPicture_OnClick" />
+                                <Button x:Name="btnResetStartMenuPicture"
+                                        Margin="5,0,0,0"
+                                        Content="{DynamicResource start_menu_reset_picture}"
+                                        Click="ResetStartMenuPicture_OnClick" />
+                            </StackPanel>
+                        </DockPanel>
+                    </GroupBox>
+                </StackPanel>
+            </TabItem>
             <TabItem Header="{DynamicResource notification_area}">
                 <StackPanel Orientation="Vertical"
                             Margin="10"
@@ -594,15 +727,25 @@
                         <TextBlock x:Name="txtVersion"
                                    DockPanel.Dock="Left"
                                    Margin="0,0,10,0" />
-                        <TextBlock DockPanel.Dock="Right"
-                                   TextAlignment="Right">
+                        <StackPanel DockPanel.Dock="Right">
+                            <TextBlock TextAlignment="Right">
                                 <Hyperlink NavigateUri="https://github.com/dremin/RetroBar"
                                            RequestNavigate="Hyperlink_RequestNavigate">
                                     <Hyperlink.Inlines>
                                         <Run Text="{DynamicResource visit_on_github}" />
                                     </Hyperlink.Inlines>
                                 </Hyperlink>
-                        </TextBlock>
+                            </TextBlock>
+                            <TextBlock Margin="0,4,0,0"
+                                       TextAlignment="Right">
+                                <Hyperlink NavigateUri="https://github.com/LordPsylex/RetroBar"
+                                           RequestNavigate="Hyperlink_RequestNavigate">
+                                    <Hyperlink.Inlines>
+                                        <Run Text="{DynamicResource fork_on_github}" />
+                                    </Hyperlink.Inlines>
+                                </Hyperlink>
+                            </TextBlock>
+                        </StackPanel>
                     </DockPanel>
                     <TextBlock Margin="0,10,0,0"
                                TextAlignment="Right"

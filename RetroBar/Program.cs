@@ -6,8 +6,8 @@ namespace RetroBar
     internal sealed class Program
     {
         private const string MutexName = "RetroBar";
-        private const int MutexAttempts = 10;
-        private const int MutexWaitMs = 1000;
+        private const int MutexAttempts = 100;
+        private const int MutexWaitMs = 100;
 
         private static System.Threading.Mutex _retroBarMutex;
 

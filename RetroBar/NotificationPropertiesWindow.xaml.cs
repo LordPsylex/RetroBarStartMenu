@@ -20,6 +20,7 @@ namespace RetroBar
             _notificationArea = notificationArea;
 
             InitializeComponent();
+            ThemedControls.Attach(this);
 
             DataContext = _notificationArea;
             Settings.Instance.PropertyChanged += Settings_PropertyChanged;
