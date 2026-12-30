@@ -25,7 +25,7 @@ RetroBar
 - Right-click menu is now theme based
 - Properties window is now theme based
 - Can drag notification icons into the hidden box and from it
-- Themed volume slider
+- Themed right-click menus in notification area(Volume, network, defender)
 
 ##Bug Fixes:
 - All bugs from original repo up to Dec, 29, 2026 have been looked at and have possible fixes applied.
