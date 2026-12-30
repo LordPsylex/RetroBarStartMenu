@@ -216,6 +216,17 @@
     <s:String x:Key="use_themed_volume">Gunakan jendela volume bertema</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Bisukan</s:String>
+    <s:String x:Key="use_themed_tray_menus">Gunakan menu bertema untuk volume, jaringan, dan keamanan</s:String>
+    <s:String x:Key="tray_sound_settings">Buka pengaturan Suara</s:String>
+    <s:String x:Key="tray_volume_mixer">Buka pencampur Volume</s:String>
+    <s:String x:Key="tray_sounds">Suara</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Pecahkan masalah suara</s:String>
+    <s:String x:Key="tray_troubleshoot">Pecahkan masalah</s:String>
+    <s:String x:Key="tray_network_settings">Buka pengaturan Jaringan &amp; Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Lihat dasbor keamanan</s:String>
+    <s:String x:Key="tray_security_scan">Jalankan pemindaian cepat</s:String>
+    <s:String x:Key="tray_security_updates">Periksa pembaruan perlindungan</s:String>
+    <s:String x:Key="tray_security_notifications">Lihat opsi pemberitahuan</s:String>
     <s:String x:Key="show_window_borders">Terapkan tema pada _bilah judul semua jendela</s:String>
     <s:String x:Key="window_borders_note">Program yang menggambar bilah judulnya sendiri tetap seperti semula.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

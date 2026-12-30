@@ -216,6 +216,17 @@
     <s:String x:Key="use_themed_volume">Použít okno hlasitosti s motivem</s:String>
     <s:String x:Key="volume_title">Hlasitost</s:String>
     <s:String x:Key="volume_mute">_Ztlumit</s:String>
+    <s:String x:Key="use_themed_tray_menus">Použít nabídky s motivem pro hlasitost, síť a zabezpečení</s:String>
+    <s:String x:Key="tray_sound_settings">Otevřít nastavení zvuku</s:String>
+    <s:String x:Key="tray_volume_mixer">Otevřít směšovač hlasitosti</s:String>
+    <s:String x:Key="tray_sounds">Zvuky</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Řešit potíže se zvukem</s:String>
+    <s:String x:Key="tray_troubleshoot">Řešit potíže</s:String>
+    <s:String x:Key="tray_network_settings">Otevřít nastavení sítě a internetu</s:String>
+    <s:String x:Key="tray_security_dashboard">Zobrazit řídicí panel zabezpečení</s:String>
+    <s:String x:Key="tray_security_scan">Spustit rychlou kontrolu</s:String>
+    <s:String x:Key="tray_security_updates">Vyhledat aktualizace ochrany</s:String>
+    <s:String x:Key="tray_security_notifications">Zobrazit možnosti oznámení</s:String>
     <s:String x:Key="show_window_borders">Použít motiv na _záhlaví všech oken</s:String>
     <s:String x:Key="window_borders_note">Programy, které si záhlaví kreslí samy, zůstanou beze změny.</s:String>
     <s:String x:Key="firefox_theme_heading">Motiv</s:String>

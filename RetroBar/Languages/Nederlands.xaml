@@ -175,6 +175,17 @@
     <s:String x:Key="use_themed_volume">Een volumevenster met thema gebruiken</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Dempen</s:String>
+    <s:String x:Key="use_themed_tray_menus">Menu's met thema gebruiken voor volume, netwerk en beveiliging</s:String>
+    <s:String x:Key="tray_sound_settings">Geluidsinstellingen openen</s:String>
+    <s:String x:Key="tray_volume_mixer">Volumemixer openen</s:String>
+    <s:String x:Key="tray_sounds">Geluiden</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Geluidsproblemen oplossen</s:String>
+    <s:String x:Key="tray_troubleshoot">Problemen oplossen</s:String>
+    <s:String x:Key="tray_network_settings">Netwerk- en internetinstellingen openen</s:String>
+    <s:String x:Key="tray_security_dashboard">Beveiligingsdashboard weergeven</s:String>
+    <s:String x:Key="tray_security_scan">Snelle scan uitvoeren</s:String>
+    <s:String x:Key="tray_security_updates">Controleren op beveiligingsupdates</s:String>
+    <s:String x:Key="tray_security_notifications">Meldingsopties weergeven</s:String>
     <s:String x:Key="show_window_borders">Titel_balken van alle vensters in het thema weergeven</s:String>
     <s:String x:Key="window_borders_note">Programma's die hun titelbalk zelf tekenen, blijven zoals ze zijn.</s:String>
     <s:String x:Key="firefox_theme_heading">Thema</s:String>

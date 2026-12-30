@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Témával ellátott hangerőablak használata</s:String>
     <s:String x:Key="volume_title">Hangerő</s:String>
     <s:String x:Key="volume_mute">_Némítás</s:String>
+    <s:String x:Key="use_themed_tray_menus">Témával ellátott menük a hangerőhöz, hálózathoz és biztonsághoz</s:String>
+    <s:String x:Key="tray_sound_settings">Hangbeállítások megnyitása</s:String>
+    <s:String x:Key="tray_volume_mixer">Hangerőkeverő megnyitása</s:String>
+    <s:String x:Key="tray_sounds">Hangok</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Hangproblémák elhárítása</s:String>
+    <s:String x:Key="tray_troubleshoot">Problémák elhárítása</s:String>
+    <s:String x:Key="tray_network_settings">Hálózati és internetbeállítások megnyitása</s:String>
+    <s:String x:Key="tray_security_dashboard">Biztonsági irányítópult megtekintése</s:String>
+    <s:String x:Key="tray_security_scan">Gyors ellenőrzés futtatása</s:String>
+    <s:String x:Key="tray_security_updates">Védelmi frissítések keresése</s:String>
+    <s:String x:Key="tray_security_notifications">Értesítési beállítások megtekintése</s:String>
     <s:String x:Key="show_window_borders">Téma alkalmazása minden ablak _címsorára</s:String>
     <s:String x:Key="window_borders_note">A saját címsort rajzoló programok változatlanok maradnak.</s:String>
     <s:String x:Key="firefox_theme_heading">Téma</s:String>

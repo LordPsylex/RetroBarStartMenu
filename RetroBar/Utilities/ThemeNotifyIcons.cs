@@ -82,7 +82,7 @@ namespace RetroBar.Utilities
             return IsNetwork(icon) && HasImage("NetworkIdleIconImageSmall");
         }
 
-        private static bool IsNetwork(NotifyIcon icon)
+        public static bool IsNetwork(NotifyIcon icon)
         {
             return icon?.GUID == NetworkGuid;
         }

@@ -243,6 +243,17 @@
     <s:String x:Key="use_themed_volume">使用佈景主題化的音量視窗</s:String>
     <s:String x:Key="volume_title">音量</s:String>
     <s:String x:Key="volume_mute">靜音(_M)</s:String>
+    <s:String x:Key="use_themed_tray_menus">音量、網路和安全性使用佈景主題化的功能表</s:String>
+    <s:String x:Key="tray_sound_settings">開啟音效設定</s:String>
+    <s:String x:Key="tray_volume_mixer">開啟音量混音程式</s:String>
+    <s:String x:Key="tray_sounds">音效</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">疑難排解音效問題</s:String>
+    <s:String x:Key="tray_troubleshoot">疑難排解問題</s:String>
+    <s:String x:Key="tray_network_settings">開啟 [網路和網際網路] 設定</s:String>
+    <s:String x:Key="tray_security_dashboard">檢視安全性儀表板</s:String>
+    <s:String x:Key="tray_security_scan">執行快速掃描</s:String>
+    <s:String x:Key="tray_security_updates">檢查保護更新</s:String>
+    <s:String x:Key="tray_security_notifications">檢視通知選項</s:String>
     <s:String x:Key="show_window_borders">為所有視窗的標題列套用佈景主題(_B)</s:String>
     <s:String x:Key="window_borders_note">自行繪製標題列的程式會維持原樣。</s:String>
     <s:String x:Key="firefox_theme_heading">佈景主題</s:String>

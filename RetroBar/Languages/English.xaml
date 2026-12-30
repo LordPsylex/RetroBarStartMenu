@@ -334,6 +334,17 @@
     <s:String x:Key="use_themed_volume">Use a themed _volume window</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Mute</s:String>
+    <s:String x:Key="use_themed_tray_menus">Use themed _menus for volume, network and security</s:String>
+    <s:String x:Key="tray_sound_settings">Open Sound settings</s:String>
+    <s:String x:Key="tray_volume_mixer">Open Volume mixer</s:String>
+    <s:String x:Key="tray_sounds">Sounds</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Troubleshoot sound problems</s:String>
+    <s:String x:Key="tray_troubleshoot">Troubleshoot problems</s:String>
+    <s:String x:Key="tray_network_settings">Open Network &amp; Internet settings</s:String>
+    <s:String x:Key="tray_security_dashboard">View security dashboard</s:String>
+    <s:String x:Key="tray_security_scan">Run quick scan</s:String>
+    <s:String x:Key="tray_security_updates">Check for protection updates</s:String>
+    <s:String x:Key="tray_security_notifications">View notification options</s:String>
     <s:String x:Key="show_window_borders">Theme the title _bars of all windows</s:String>
     <s:String x:Key="window_borders_note">Programs that draw their own title bar stay as they are.</s:String>
     <s:String x:Key="firefox_tab">Firefox</s:String>

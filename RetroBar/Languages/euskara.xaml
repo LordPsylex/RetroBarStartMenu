@@ -254,6 +254,17 @@
     <s:String x:Key="use_themed_volume">Erabili gaidun bolumen-leihoa</s:String>
     <s:String x:Key="volume_title">Bolumena</s:String>
     <s:String x:Key="volume_mute">_Mututu</s:String>
+    <s:String x:Key="use_themed_tray_menus">Erabili gaidun menuak bolumen, sare eta segurtasunerako</s:String>
+    <s:String x:Key="tray_sound_settings">Ireki soinu-ezarpenak</s:String>
+    <s:String x:Key="tray_volume_mixer">Ireki bolumen-nahasgailua</s:String>
+    <s:String x:Key="tray_sounds">Soinuak</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Konpondu soinu-arazoak</s:String>
+    <s:String x:Key="tray_troubleshoot">Konpondu arazoak</s:String>
+    <s:String x:Key="tray_network_settings">Ireki sareko eta Interneteko ezarpenak</s:String>
+    <s:String x:Key="tray_security_dashboard">Ikusi segurtasun-panela</s:String>
+    <s:String x:Key="tray_security_scan">Exekutatu azterketa bizkorra</s:String>
+    <s:String x:Key="tray_security_updates">Bilatu babes-eguneratzeak</s:String>
+    <s:String x:Key="tray_security_notifications">Ikusi jakinarazpen-aukerak</s:String>
     <s:String x:Key="show_window_borders">Erabili gaia leiho guztien titulu-_barretan</s:String>
     <s:String x:Key="window_borders_note">Beren titulu-barra marrazten duten programak dauden bezala geratzen dira.</s:String>
     <s:String x:Key="firefox_theme_heading">Gaia</s:String>

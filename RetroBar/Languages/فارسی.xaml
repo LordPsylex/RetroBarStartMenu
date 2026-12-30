@@ -229,6 +229,17 @@
     <s:String x:Key="use_themed_volume">استفاده از پنجره صدا با طرح زمینه</s:String>
     <s:String x:Key="volume_title">حجم صدا</s:String>
     <s:String x:Key="volume_mute">بی‌صدا</s:String>
+    <s:String x:Key="use_themed_tray_menus">استفاده از منوهای دارای طرح زمینه برای صدا، شبکه و امنیت</s:String>
+    <s:String x:Key="tray_sound_settings">باز کردن تنظیمات صدا</s:String>
+    <s:String x:Key="tray_volume_mixer">باز کردن میکسر صدا</s:String>
+    <s:String x:Key="tray_sounds">صداها</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">عیب‌یابی مشکلات صدا</s:String>
+    <s:String x:Key="tray_troubleshoot">عیب‌یابی مشکلات</s:String>
+    <s:String x:Key="tray_network_settings">باز کردن تنظیمات شبکه و اینترنت</s:String>
+    <s:String x:Key="tray_security_dashboard">مشاهده داشبورد امنیت</s:String>
+    <s:String x:Key="tray_security_scan">اجرای اسکن سریع</s:String>
+    <s:String x:Key="tray_security_updates">بررسی به‌روزرسانی‌های محافظت</s:String>
+    <s:String x:Key="tray_security_notifications">مشاهده گزینه‌های اعلان</s:String>
     <s:String x:Key="show_window_borders">اعمال تم روی نوار عنوان همه پنجره‌ها</s:String>
     <s:String x:Key="window_borders_note">برنامه‌هایی که نوار عنوان خود را رسم می‌کنند همان‌طور که هستند می‌مانند.</s:String>
     <s:String x:Key="firefox_theme_heading">تم</s:String>

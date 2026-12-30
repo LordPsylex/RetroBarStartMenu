@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Uża tieqa tal-volum bit-tema</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Siekta</s:String>
+    <s:String x:Key="use_themed_tray_menus">Uża menus bit-tema għall-volum, in-netwerk u s-sigurtà</s:String>
+    <s:String x:Key="tray_sound_settings">Iftaħ is-settings tal-ħoss</s:String>
+    <s:String x:Key="tray_volume_mixer">Iftaħ il-mixer tal-volum</s:String>
+    <s:String x:Key="tray_sounds">Ħsejjes</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Solvi problemi tal-ħoss</s:String>
+    <s:String x:Key="tray_troubleshoot">Solvi l-problemi</s:String>
+    <s:String x:Key="tray_network_settings">Iftaħ is-settings tan-netwerk u l-internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Ara d-dashboard tas-sigurtà</s:String>
+    <s:String x:Key="tray_security_scan">Agħmel skennjar ta' malajr</s:String>
+    <s:String x:Key="tray_security_updates">Iċċekkja għal aġġornamenti tal-protezzjoni</s:String>
+    <s:String x:Key="tray_security_notifications">Ara l-għażliet tan-notifiki</s:String>
     <s:String x:Key="show_window_borders">Uża t-tema fuq il-_vireg tat-titlu tat-twieqi kollha</s:String>
     <s:String x:Key="window_borders_note">Programmi li jpinġu l-virga tat-titlu tagħhom stess jibqgħu kif inhuma.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

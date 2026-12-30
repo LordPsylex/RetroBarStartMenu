@@ -316,6 +316,17 @@
     <s:String x:Key="use_themed_volume">Temalı ses penceresi kullan</s:String>
     <s:String x:Key="volume_title">Ses</s:String>
     <s:String x:Key="volume_mute">Se_ssiz</s:String>
+    <s:String x:Key="use_themed_tray_menus">Ses, ağ ve güvenlik için temalı menüler kullan</s:String>
+    <s:String x:Key="tray_sound_settings">Ses ayarlarını aç</s:String>
+    <s:String x:Key="tray_volume_mixer">Ses karıştırıcısını aç</s:String>
+    <s:String x:Key="tray_sounds">Sesler</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Ses sorunlarını gider</s:String>
+    <s:String x:Key="tray_troubleshoot">Sorunları gider</s:String>
+    <s:String x:Key="tray_network_settings">Ağ ve İnternet ayarlarını aç</s:String>
+    <s:String x:Key="tray_security_dashboard">Güvenlik panosunu görüntüle</s:String>
+    <s:String x:Key="tray_security_scan">Hızlı tarama çalıştır</s:String>
+    <s:String x:Key="tray_security_updates">Koruma güncelleştirmelerini denetle</s:String>
+    <s:String x:Key="tray_security_notifications">Bildirim seçeneklerini görüntüle</s:String>
     <s:String x:Key="show_window_borders">Temayı tüm pencerelerin _başlık çubuklarına uygula</s:String>
     <s:String x:Key="window_borders_note">Kendi başlık çubuğunu çizen programlar olduğu gibi kalır.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

@@ -216,6 +216,17 @@
     <s:String x:Key="use_themed_volume">Gunakan tetingkap kelantangan bertema</s:String>
     <s:String x:Key="volume_title">Kelantangan</s:String>
     <s:String x:Key="volume_mute">_Senyap</s:String>
+    <s:String x:Key="use_themed_tray_menus">Gunakan menu bertema untuk kelantangan, rangkaian dan keselamatan</s:String>
+    <s:String x:Key="tray_sound_settings">Buka tetapan Bunyi</s:String>
+    <s:String x:Key="tray_volume_mixer">Buka pengadun Kelantangan</s:String>
+    <s:String x:Key="tray_sounds">Bunyi</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Selesaikan masalah bunyi</s:String>
+    <s:String x:Key="tray_troubleshoot">Selesaikan masalah</s:String>
+    <s:String x:Key="tray_network_settings">Buka tetapan Rangkaian &amp; Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Lihat papan pemuka keselamatan</s:String>
+    <s:String x:Key="tray_security_scan">Jalankan imbasan pantas</s:String>
+    <s:String x:Key="tray_security_updates">Semak kemas kini perlindungan</s:String>
+    <s:String x:Key="tray_security_notifications">Lihat pilihan pemberitahuan</s:String>
     <s:String x:Key="show_window_borders">Gunakan tema pada _bar tajuk semua tetingkap</s:String>
     <s:String x:Key="window_borders_note">Program yang melukis bar tajuknya sendiri kekal seperti sedia ada.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

@@ -316,6 +316,17 @@
     <s:String x:Key="use_themed_volume">Использовать окно громкости с темой</s:String>
     <s:String x:Key="volume_title">Громкость</s:String>
     <s:String x:Key="volume_mute">_Выкл.</s:String>
+    <s:String x:Key="use_themed_tray_menus">Использовать меню с темой для громкости, сети и безопасности</s:String>
+    <s:String x:Key="tray_sound_settings">Открыть параметры звука</s:String>
+    <s:String x:Key="tray_volume_mixer">Открыть микшер громкости</s:String>
+    <s:String x:Key="tray_sounds">Звуки</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Устранение неполадок со звуком</s:String>
+    <s:String x:Key="tray_troubleshoot">Диагностика неполадок</s:String>
+    <s:String x:Key="tray_network_settings">Открыть параметры сети и Интернета</s:String>
+    <s:String x:Key="tray_security_dashboard">Просмотреть панель мониторинга безопасности</s:String>
+    <s:String x:Key="tray_security_scan">Запустить быструю проверку</s:String>
+    <s:String x:Key="tray_security_updates">Проверить наличие обновлений защиты</s:String>
+    <s:String x:Key="tray_security_notifications">Просмотреть параметры уведомлений</s:String>
     <s:String x:Key="show_window_borders">Применить тему к _заголовкам всех окон</s:String>
     <s:String x:Key="window_borders_note">Программы, которые сами рисуют свой заголовок, остаются без изменений.</s:String>
     <s:String x:Key="firefox_theme_heading">Тема оформления</s:String>

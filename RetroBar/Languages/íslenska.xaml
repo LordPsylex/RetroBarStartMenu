@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Nota hljóðstyrksglugga með þema</s:String>
     <s:String x:Key="volume_title">Hljóðstyrkur</s:String>
     <s:String x:Key="volume_mute">_Þagga</s:String>
+    <s:String x:Key="use_themed_tray_menus">Nota valmyndir með þema fyrir hljóðstyrk, net og öryggi</s:String>
+    <s:String x:Key="tray_sound_settings">Opna hljóðstillingar</s:String>
+    <s:String x:Key="tray_volume_mixer">Opna hljóðblöndun</s:String>
+    <s:String x:Key="tray_sounds">Hljóð</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Leysa hljóðvandamál</s:String>
+    <s:String x:Key="tray_troubleshoot">Leysa vandamál</s:String>
+    <s:String x:Key="tray_network_settings">Opna net- og internetstillingar</s:String>
+    <s:String x:Key="tray_security_dashboard">Skoða öryggisyfirlit</s:String>
+    <s:String x:Key="tray_security_scan">Keyra hraðskönnun</s:String>
+    <s:String x:Key="tray_security_updates">Leita að varnaruppfærslum</s:String>
+    <s:String x:Key="tray_security_notifications">Skoða tilkynningavalkosti</s:String>
     <s:String x:Key="show_window_borders">Sýna titil_stikur allra glugga í þemanu</s:String>
     <s:String x:Key="window_borders_note">Forrit sem teikna sína eigin titilstiku haldast óbreytt.</s:String>
     <s:String x:Key="firefox_theme_heading">Þema</s:String>

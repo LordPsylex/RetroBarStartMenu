@@ -317,6 +317,17 @@
     <s:String x:Key="use_themed_volume">Dùng cửa sổ âm lượng theo chủ đề</s:String>
     <s:String x:Key="volume_title">Âm lượng</s:String>
     <s:String x:Key="volume_mute">Tắ_t tiếng</s:String>
+    <s:String x:Key="use_themed_tray_menus">Dùng menu theo chủ đề cho âm lượng, mạng và bảo mật</s:String>
+    <s:String x:Key="tray_sound_settings">Mở cài đặt Âm thanh</s:String>
+    <s:String x:Key="tray_volume_mixer">Mở bộ trộn Âm lượng</s:String>
+    <s:String x:Key="tray_sounds">Âm thanh</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Khắc phục sự cố âm thanh</s:String>
+    <s:String x:Key="tray_troubleshoot">Khắc phục sự cố</s:String>
+    <s:String x:Key="tray_network_settings">Mở cài đặt Mạng &amp; Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Xem bảng điều khiển bảo mật</s:String>
+    <s:String x:Key="tray_security_scan">Chạy quét nhanh</s:String>
+    <s:String x:Key="tray_security_updates">Kiểm tra bản cập nhật bảo vệ</s:String>
+    <s:String x:Key="tray_security_notifications">Xem tùy chọn thông báo</s:String>
     <s:String x:Key="show_window_borders">Áp dụng chủ đề cho th_anh tiêu đề của mọi cửa sổ</s:String>
     <s:String x:Key="window_borders_note">Các chương trình tự vẽ thanh tiêu đề vẫn giữ nguyên.</s:String>
     <s:String x:Key="firefox_theme_heading">Chủ đề</s:String>

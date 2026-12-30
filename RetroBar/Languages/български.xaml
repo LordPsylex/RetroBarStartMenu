@@ -217,6 +217,17 @@
     <s:String x:Key="use_themed_volume">Използване на прозорец за звука с тема</s:String>
     <s:String x:Key="volume_title">Звук</s:String>
     <s:String x:Key="volume_mute">_Без звук</s:String>
+    <s:String x:Key="use_themed_tray_menus">Използване на менюта с тема за звук, мрежа и защита</s:String>
+    <s:String x:Key="tray_sound_settings">Отваряне на настройките за звук</s:String>
+    <s:String x:Key="tray_volume_mixer">Отваряне на миксера за звука</s:String>
+    <s:String x:Key="tray_sounds">Звуци</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Отстраняване на проблеми със звука</s:String>
+    <s:String x:Key="tray_troubleshoot">Отстраняване на проблеми</s:String>
+    <s:String x:Key="tray_network_settings">Отваряне на настройките за мрежа и интернет</s:String>
+    <s:String x:Key="tray_security_dashboard">Преглед на таблото за защита</s:String>
+    <s:String x:Key="tray_security_scan">Изпълнение на бързо сканиране</s:String>
+    <s:String x:Key="tray_security_updates">Проверка за актуализации на защитата</s:String>
+    <s:String x:Key="tray_security_notifications">Преглед на опциите за известия</s:String>
     <s:String x:Key="show_window_borders">Прилагане на темата към _заглавните ленти на всички прозорци</s:String>
     <s:String x:Key="window_borders_note">Програмите, които сами рисуват заглавната си лента, остават непроменени.</s:String>
     <s:String x:Key="firefox_theme_heading">Тема</s:String>

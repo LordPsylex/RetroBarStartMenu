@@ -449,4 +449,24 @@
             </Trigger>
         </ControlTemplate.Triggers>
     </ControlTemplate>
+
+    <!-- The line between menu items, for themes with colors of their own. ThemedControls sets the color, because WPF has one that is always white. -->
+    <Style x:Key="ThemedMenuSeparator"
+           TargetType="{x:Type Separator}">
+        <Setter Property="OverridesDefaultStyle"
+                Value="True" />
+        <Setter Property="Focusable"
+                Value="False" />
+        <Setter Property="Margin"
+                Value="2,3" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Separator}">
+                    <Border Height="1"
+                            SnapsToDevicePixels="True"
+                            Background="{TemplateBinding Background}" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
 </ResourceDictionary>

@@ -291,6 +291,17 @@
     <s:String x:Key="use_themed_volume">Використовувати вікно гучності з темою</s:String>
     <s:String x:Key="volume_title">Гучність</s:String>
     <s:String x:Key="volume_mute">_Без звуку</s:String>
+    <s:String x:Key="use_themed_tray_menus">Використовувати меню з темою для гучності, мережі та безпеки</s:String>
+    <s:String x:Key="tray_sound_settings">Відкрити налаштування звуку</s:String>
+    <s:String x:Key="tray_volume_mixer">Відкрити мікшер гучності</s:String>
+    <s:String x:Key="tray_sounds">Звуки</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Виправити неполадки зі звуком</s:String>
+    <s:String x:Key="tray_troubleshoot">Виправити неполадки</s:String>
+    <s:String x:Key="tray_network_settings">Відкрити налаштування мережі й Інтернету</s:String>
+    <s:String x:Key="tray_security_dashboard">Переглянути панель безпеки</s:String>
+    <s:String x:Key="tray_security_scan">Запустити швидку перевірку</s:String>
+    <s:String x:Key="tray_security_updates">Перевірити наявність оновлень захисту</s:String>
+    <s:String x:Key="tray_security_notifications">Переглянути параметри сповіщень</s:String>
     <s:String x:Key="show_window_borders">Застосувати тему до _заголовків усіх вікон</s:String>
     <s:String x:Key="window_borders_note">Програми, які самі малюють свій заголовок, залишаються без змін.</s:String>
     <s:String x:Key="firefox_theme_heading">Тема</s:String>

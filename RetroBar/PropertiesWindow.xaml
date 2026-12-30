@@ -646,6 +646,10 @@
                                       IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedVolume, UpdateSourceTrigger=PropertyChanged}">
                                 <Label Content="{DynamicResource use_themed_volume}" />
                             </CheckBox>
+                            <CheckBox x:Name="cbUseThemedTrayMenus"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=UseThemedTrayMenus, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource use_themed_tray_menus}" />
+                            </CheckBox>
                             <DockPanel>
                                 <CheckBox x:Name="cbCollapseTrayIcons"
                                           IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=CollapseNotifyIcons, UpdateSourceTrigger=PropertyChanged}">

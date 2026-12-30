@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Utiliser une fenêtre de volume avec thème</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Muet</s:String>
+    <s:String x:Key="use_themed_tray_menus">Utiliser des menus avec thème pour le volume, le réseau et la sécurité</s:String>
+    <s:String x:Key="tray_sound_settings">Ouvrir les paramètres de son</s:String>
+    <s:String x:Key="tray_volume_mixer">Ouvrir le mélangeur de volume</s:String>
+    <s:String x:Key="tray_sounds">Sons</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Résoudre les problèmes de son</s:String>
+    <s:String x:Key="tray_troubleshoot">Résoudre les problèmes</s:String>
+    <s:String x:Key="tray_network_settings">Ouvrir les paramètres réseau et Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Afficher le tableau de bord de sécurité</s:String>
+    <s:String x:Key="tray_security_scan">Exécuter une analyse rapide</s:String>
+    <s:String x:Key="tray_security_updates">Rechercher les mises à jour de la protection</s:String>
+    <s:String x:Key="tray_security_notifications">Afficher les options de notification</s:String>
     <s:String x:Key="show_window_borders">Appliquer le thème aux _barres de titre de toutes les fenêtres</s:String>
     <s:String x:Key="window_borders_note">Les programmes qui dessinent leur propre barre de titre restent tels quels.</s:String>
     <s:String x:Key="firefox_theme_heading">Thème</s:String>

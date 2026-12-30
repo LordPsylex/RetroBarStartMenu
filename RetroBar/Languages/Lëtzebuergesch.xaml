@@ -255,6 +255,17 @@
     <s:String x:Key="use_themed_volume">Eng Lautstäerktfënster mat Design benotzen</s:String>
     <s:String x:Key="volume_title">Lautstäerkt</s:String>
     <s:String x:Key="volume_mute">_Stomm</s:String>
+    <s:String x:Key="use_themed_tray_menus">Menüe mat Design fir Lautstäerkt, Netzwierk a Sécherheet benotzen</s:String>
+    <s:String x:Key="tray_sound_settings">Toun-Astellungen opmaachen</s:String>
+    <s:String x:Key="tray_volume_mixer">Lautstäerktmixer opmaachen</s:String>
+    <s:String x:Key="tray_sounds">Téin</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Tounproblemer léisen</s:String>
+    <s:String x:Key="tray_troubleshoot">Problemer léisen</s:String>
+    <s:String x:Key="tray_network_settings">Netzwierk- an Internet-Astellungen opmaachen</s:String>
+    <s:String x:Key="tray_security_dashboard">Sécherheets-Iwwersiicht weisen</s:String>
+    <s:String x:Key="tray_security_scan">Schnelle Scan starten</s:String>
+    <s:String x:Key="tray_security_updates">No Schutz-Updates sichen</s:String>
+    <s:String x:Key="tray_security_notifications">Notifikatiounsoptioune weisen</s:String>
     <s:String x:Key="show_window_borders">Titel_läischte vun alle Fënsteren am Thema weisen</s:String>
     <s:String x:Key="window_borders_note">Programmer, déi hir Titelläischt selwer zeechnen, bleiwe wéi se sinn.</s:String>
     <s:String x:Key="firefox_theme_heading">Thema</s:String>

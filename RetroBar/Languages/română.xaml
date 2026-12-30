@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Utilizează o fereastră de volum cu temă</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Fără sunet</s:String>
+    <s:String x:Key="use_themed_tray_menus">Utilizează meniuri cu temă pentru volum, rețea și securitate</s:String>
+    <s:String x:Key="tray_sound_settings">Deschide setările de sunet</s:String>
+    <s:String x:Key="tray_volume_mixer">Deschide mixerul de volum</s:String>
+    <s:String x:Key="tray_sounds">Sunete</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Depanează problemele de sunet</s:String>
+    <s:String x:Key="tray_troubleshoot">Depanează problemele</s:String>
+    <s:String x:Key="tray_network_settings">Deschide setările de rețea și internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Vizualizează tabloul de bord de securitate</s:String>
+    <s:String x:Key="tray_security_scan">Execută o scanare rapidă</s:String>
+    <s:String x:Key="tray_security_updates">Caută actualizări de protecție</s:String>
+    <s:String x:Key="tray_security_notifications">Vizualizează opțiunile de notificare</s:String>
     <s:String x:Key="show_window_borders">Aplică tema pe _barele de titlu ale tuturor ferestrelor</s:String>
     <s:String x:Key="window_borders_note">Programele care îşi desenează singure bara de titlu rămân neschimbate.</s:String>
     <s:String x:Key="firefox_theme_heading">Temă</s:String>

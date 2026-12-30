@@ -290,6 +290,17 @@
     <s:String x:Key="use_themed_volume">Utilitza una finestra de volum amb tema</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Silenci</s:String>
+    <s:String x:Key="use_themed_tray_menus">Utilitza menús amb tema per al volum, la xarxa i la seguretat</s:String>
+    <s:String x:Key="tray_sound_settings">Obre la configuració del so</s:String>
+    <s:String x:Key="tray_volume_mixer">Obre el mesclador de volum</s:String>
+    <s:String x:Key="tray_sounds">Sons</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Soluciona problemes de so</s:String>
+    <s:String x:Key="tray_troubleshoot">Soluciona problemes</s:String>
+    <s:String x:Key="tray_network_settings">Obre la configuració de xarxa i Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Mostra el tauler de seguretat</s:String>
+    <s:String x:Key="tray_security_scan">Executa una anàlisi ràpida</s:String>
+    <s:String x:Key="tray_security_updates">Cerca actualitzacions de protecció</s:String>
+    <s:String x:Key="tray_security_notifications">Mostra les opcions de notificació</s:String>
     <s:String x:Key="show_window_borders">Aplica el tema a les _barres de títol de totes les finestres</s:String>
     <s:String x:Key="window_borders_note">Els programes que dibuixen la seva pròpia barra de títol es queden com estan.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

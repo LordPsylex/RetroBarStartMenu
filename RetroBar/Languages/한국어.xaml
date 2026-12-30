@@ -318,6 +318,17 @@
     <s:String x:Key="use_themed_volume">테마가 적용된 볼륨 창 사용</s:String>
     <s:String x:Key="volume_title">볼륨</s:String>
     <s:String x:Key="volume_mute">음소거(_M)</s:String>
+    <s:String x:Key="use_themed_tray_menus">볼륨, 네트워크, 보안에 테마 메뉴 사용</s:String>
+    <s:String x:Key="tray_sound_settings">소리 설정 열기</s:String>
+    <s:String x:Key="tray_volume_mixer">볼륨 믹서 열기</s:String>
+    <s:String x:Key="tray_sounds">소리</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">소리 문제 해결</s:String>
+    <s:String x:Key="tray_troubleshoot">문제 해결</s:String>
+    <s:String x:Key="tray_network_settings">네트워크 및 인터넷 설정 열기</s:String>
+    <s:String x:Key="tray_security_dashboard">보안 대시보드 보기</s:String>
+    <s:String x:Key="tray_security_scan">빠른 검사 실행</s:String>
+    <s:String x:Key="tray_security_updates">보호 업데이트 확인</s:String>
+    <s:String x:Key="tray_security_notifications">알림 옵션 보기</s:String>
     <s:String x:Key="show_window_borders">모든 창의 제목 표시줄에 테마 적용(_B)</s:String>
     <s:String x:Key="window_borders_note">제목 표시줄을 직접 그리는 프로그램은 그대로 유지됩니다.</s:String>
     <s:String x:Key="firefox_theme_heading">테마</s:String>

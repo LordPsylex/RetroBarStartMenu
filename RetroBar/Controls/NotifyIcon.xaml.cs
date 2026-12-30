@@ -360,15 +360,26 @@ namespace RetroBar.Controls
         {
             e.Handled = true;
             Host?.SetTrayHost();
-            if (e.ChangedButton != MouseButton.Left)
+            if (e.ChangedButton != MouseButton.Left && !HasThemedMenu(e))
             {
                 TrayIcon?.IconMouseDown(e.ChangedButton, MouseHelper.GetCursorPositionParam(), System.Windows.Forms.SystemInformation.DoubleClickTime);
             }
         }
 
+        private bool HasThemedMenu(MouseButtonEventArgs e)
+        {
+            return e.ChangedButton == MouseButton.Right && Host != null && ThemedTrayMenus.IsAvailable(TrayIcon);
+        }
+
         private void NotifyIcon_OnMouseUp(object sender, MouseButtonEventArgs e)
         {
             e.Handled = true;
+
+            if (HasThemedMenu(e))
+            {
+                ThemedTrayMenus.Show(TrayIcon, Host);
+                return;
+            }
 
             if (e.ChangedButton == MouseButton.Left && Settings.Instance.UseThemedVolume && ThemeNotifyIcons.IsVolume(TrayIcon) && Host != null && VolumeWindow.Toggle(Host, NotifyIconBorder))
             {

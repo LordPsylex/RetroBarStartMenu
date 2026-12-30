@@ -316,6 +316,17 @@
     <s:String x:Key="use_themed_volume">Користи прозорец за јачина на звук со тема</s:String>
     <s:String x:Key="volume_title">Јачина</s:String>
     <s:String x:Key="volume_mute">_Без звук</s:String>
+    <s:String x:Key="use_themed_tray_menus">Користи менија со тема за звук, мрежа и безбедност</s:String>
+    <s:String x:Key="tray_sound_settings">Отвори поставки за звук</s:String>
+    <s:String x:Key="tray_volume_mixer">Отвори миксер за јачина</s:String>
+    <s:String x:Key="tray_sounds">Звуци</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Реши проблеми со звукот</s:String>
+    <s:String x:Key="tray_troubleshoot">Реши проблеми</s:String>
+    <s:String x:Key="tray_network_settings">Отвори поставки за мрежа и интернет</s:String>
+    <s:String x:Key="tray_security_dashboard">Прикажи безбедносна табла</s:String>
+    <s:String x:Key="tray_security_scan">Изврши брзо скенирање</s:String>
+    <s:String x:Key="tray_security_updates">Провери за ажурирања на заштитата</s:String>
+    <s:String x:Key="tray_security_notifications">Прикажи опции за известувања</s:String>
     <s:String x:Key="show_window_borders">Примени ја темата на насловните _ленти на сите прозорци</s:String>
     <s:String x:Key="window_borders_note">Програмите што сами ја цртаат својата насловна лента остануваат такви какви што се.</s:String>
     <s:String x:Key="firefox_theme_heading">Тема</s:String>

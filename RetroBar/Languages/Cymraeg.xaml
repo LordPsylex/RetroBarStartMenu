@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Defnyddio ffenestr sain â thema</s:String>
     <s:String x:Key="volume_title">Sain</s:String>
     <s:String x:Key="volume_mute">_Tewi</s:String>
+    <s:String x:Key="use_themed_tray_menus">Defnyddio dewislenni â thema ar gyfer sain, rhwydwaith a diogelwch</s:String>
+    <s:String x:Key="tray_sound_settings">Agor gosodiadau sain</s:String>
+    <s:String x:Key="tray_volume_mixer">Agor y cymysgydd sain</s:String>
+    <s:String x:Key="tray_sounds">Seiniau</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Datrys problemau sain</s:String>
+    <s:String x:Key="tray_troubleshoot">Datrys problemau</s:String>
+    <s:String x:Key="tray_network_settings">Agor gosodiadau rhwydwaith a rhyngrwyd</s:String>
+    <s:String x:Key="tray_security_dashboard">Gweld y dangosfwrdd diogelwch</s:String>
+    <s:String x:Key="tray_security_scan">Rhedeg sgan cyflym</s:String>
+    <s:String x:Key="tray_security_updates">Gwirio am ddiweddariadau diogelu</s:String>
+    <s:String x:Key="tray_security_notifications">Gweld opsiynau hysbysu</s:String>
     <s:String x:Key="show_window_borders">Rhoi'r thema ar _fariau teitl pob ffenestr</s:String>
     <s:String x:Key="window_borders_note">Mae rhaglenni sy'n lluniadu eu bar teitl eu hunain yn aros fel y maen nhw.</s:String>
     <s:String x:Key="firefox_theme_heading">Thema</s:String>

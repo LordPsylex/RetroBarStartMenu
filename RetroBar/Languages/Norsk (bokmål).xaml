@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Bruk et volumvindu med tema</s:String>
     <s:String x:Key="volume_title">Volum</s:String>
     <s:String x:Key="volume_mute">_Demp</s:String>
+    <s:String x:Key="use_themed_tray_menus">Bruk menyer med tema for volum, nettverk og sikkerhet</s:String>
+    <s:String x:Key="tray_sound_settings">Åpne lydinnstillinger</s:String>
+    <s:String x:Key="tray_volume_mixer">Åpne volummikser</s:String>
+    <s:String x:Key="tray_sounds">Lyder</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Feilsøk lydproblemer</s:String>
+    <s:String x:Key="tray_troubleshoot">Feilsøk problemer</s:String>
+    <s:String x:Key="tray_network_settings">Åpne innstillinger for nettverk og Internett</s:String>
+    <s:String x:Key="tray_security_dashboard">Vis sikkerhetsinstrumentbord</s:String>
+    <s:String x:Key="tray_security_scan">Kjør hurtigskanning</s:String>
+    <s:String x:Key="tray_security_updates">Se etter beskyttelsesoppdateringer</s:String>
+    <s:String x:Key="tray_security_notifications">Vis varslingsalternativer</s:String>
     <s:String x:Key="show_window_borders">Vis tittel_linjer på alle vinduer i temaet</s:String>
     <s:String x:Key="window_borders_note">Programmer som tegner sin egen tittellinje, forblir som de er.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

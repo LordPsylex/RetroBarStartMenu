@@ -257,6 +257,17 @@
     <s:String x:Key="use_themed_volume">ใช้หน้าต่างระดับเสียงตามธีม</s:String>
     <s:String x:Key="volume_title">ระดับเสียง</s:String>
     <s:String x:Key="volume_mute">ปิดเสียง</s:String>
+    <s:String x:Key="use_themed_tray_menus">ใช้เมนูตามธีมสำหรับระดับเสียง เครือข่าย และความปลอดภัย</s:String>
+    <s:String x:Key="tray_sound_settings">เปิดการตั้งค่าเสียง</s:String>
+    <s:String x:Key="tray_volume_mixer">เปิดตัวผสมระดับเสียง</s:String>
+    <s:String x:Key="tray_sounds">เสียง</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">แก้ไขปัญหาเกี่ยวกับเสียง</s:String>
+    <s:String x:Key="tray_troubleshoot">แก้ไขปัญหา</s:String>
+    <s:String x:Key="tray_network_settings">เปิดการตั้งค่าเครือข่ายและอินเทอร์เน็ต</s:String>
+    <s:String x:Key="tray_security_dashboard">ดูแดชบอร์ดความปลอดภัย</s:String>
+    <s:String x:Key="tray_security_scan">เรียกใช้การสแกนด่วน</s:String>
+    <s:String x:Key="tray_security_updates">ตรวจหาการอัปเดตการป้องกัน</s:String>
+    <s:String x:Key="tray_security_notifications">ดูตัวเลือกการแจ้งเตือน</s:String>
     <s:String x:Key="show_window_borders">ใช้ธีมกับแถบชื่อเรื่องของทุกหน้าต่าง</s:String>
     <s:String x:Key="window_borders_note">โปรแกรมที่วาดแถบชื่อเรื่องเองจะยังคงเหมือนเดิม</s:String>
     <s:String x:Key="firefox_theme_heading">ธีม</s:String>

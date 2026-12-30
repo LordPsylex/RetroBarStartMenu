@@ -459,6 +459,13 @@ namespace RetroBar.Utilities
             set => Set(ref _showWindowBorders, value);
         }
 
+        private bool _useThemedTrayMenus = true;
+        public bool UseThemedTrayMenus
+        {
+            get => _useThemedTrayMenus;
+            set => Set(ref _useThemedTrayMenus, value);
+        }
+
         private bool _useThemedVolume = true;
         public bool UseThemedVolume
         {

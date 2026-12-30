@@ -315,6 +315,17 @@
     <s:String x:Key="use_themed_volume">Użyj okna głośności z motywem</s:String>
     <s:String x:Key="volume_title">Głośność</s:String>
     <s:String x:Key="volume_mute">_Wycisz</s:String>
+    <s:String x:Key="use_themed_tray_menus">Użyj menu z motywem dla głośności, sieci i zabezpieczeń</s:String>
+    <s:String x:Key="tray_sound_settings">Otwórz ustawienia dźwięku</s:String>
+    <s:String x:Key="tray_volume_mixer">Otwórz mikser głośności</s:String>
+    <s:String x:Key="tray_sounds">Dźwięki</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Rozwiąż problemy z dźwiękiem</s:String>
+    <s:String x:Key="tray_troubleshoot">Rozwiąż problemy</s:String>
+    <s:String x:Key="tray_network_settings">Otwórz ustawienia sieci i Internetu</s:String>
+    <s:String x:Key="tray_security_dashboard">Wyświetl pulpit zabezpieczeń</s:String>
+    <s:String x:Key="tray_security_scan">Uruchom szybkie skanowanie</s:String>
+    <s:String x:Key="tray_security_updates">Sprawdź aktualizacje ochrony</s:String>
+    <s:String x:Key="tray_security_notifications">Wyświetl opcje powiadomień</s:String>
     <s:String x:Key="show_window_borders">Zastosuj motyw do _pasków tytułu wszystkich okien</s:String>
     <s:String x:Key="window_borders_note">Programy, które same rysują swój pasek tytułu, pozostają bez zmian.</s:String>
     <s:String x:Key="firefox_theme_heading">Motyw</s:String>

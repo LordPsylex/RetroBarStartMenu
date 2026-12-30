@@ -278,6 +278,17 @@
     <s:String x:Key="use_themed_volume">Usar uma janela de volume com tema</s:String>
     <s:String x:Key="volume_title">Volume</s:String>
     <s:String x:Key="volume_mute">_Mudo</s:String>
+    <s:String x:Key="use_themed_tray_menus">Usar menus com tema para volume, rede e segurança</s:String>
+    <s:String x:Key="tray_sound_settings">Abrir configurações de som</s:String>
+    <s:String x:Key="tray_volume_mixer">Abrir mixer de volume</s:String>
+    <s:String x:Key="tray_sounds">Sons</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Solucionar problemas de som</s:String>
+    <s:String x:Key="tray_troubleshoot">Solucionar problemas</s:String>
+    <s:String x:Key="tray_network_settings">Abrir configurações de rede e Internet</s:String>
+    <s:String x:Key="tray_security_dashboard">Exibir painel de segurança</s:String>
+    <s:String x:Key="tray_security_scan">Executar verificação rápida</s:String>
+    <s:String x:Key="tray_security_updates">Verificar atualizações de proteção</s:String>
+    <s:String x:Key="tray_security_notifications">Exibir opções de notificação</s:String>
     <s:String x:Key="show_window_borders">Aplicar o tema às _barras de título de todas as janelas</s:String>
     <s:String x:Key="window_borders_note">Programas que desenham a própria barra de título ficam como estão.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

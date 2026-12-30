@@ -330,6 +330,17 @@
     <s:String x:Key="use_themed_volume">Koristi prozor za jačinu zvuka sa temom</s:String>
     <s:String x:Key="volume_title">Jačina zvuka</s:String>
     <s:String x:Key="volume_mute">_Isključi zvuk</s:String>
+    <s:String x:Key="use_themed_tray_menus">Koristi menije sa temom za jačinu zvuka, mrežu i bezbednost</s:String>
+    <s:String x:Key="tray_sound_settings">Otvori postavke zvuka</s:String>
+    <s:String x:Key="tray_volume_mixer">Otvori mikser jačine zvuka</s:String>
+    <s:String x:Key="tray_sounds">Zvukovi</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Reši probleme sa zvukom</s:String>
+    <s:String x:Key="tray_troubleshoot">Reši probleme</s:String>
+    <s:String x:Key="tray_network_settings">Otvori postavke mreže i interneta</s:String>
+    <s:String x:Key="tray_security_dashboard">Prikaži bezbednosnu kontrolnu tablu</s:String>
+    <s:String x:Key="tray_security_scan">Pokreni brzo skeniranje</s:String>
+    <s:String x:Key="tray_security_updates">Proveri ispravke zaštite</s:String>
+    <s:String x:Key="tray_security_notifications">Prikaži opcije obaveštenja</s:String>
     <s:String x:Key="show_window_borders">Primeni temu na _naslovne trake svih prozora</s:String>
     <s:String x:Key="window_borders_note">Programi koji sami crtaju svoju naslovnu traku ostaju kakvi jesu.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>

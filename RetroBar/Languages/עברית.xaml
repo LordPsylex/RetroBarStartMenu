@@ -211,6 +211,17 @@
     <s:String x:Key="use_themed_volume">השתמש בחלון עוצמת קול עם ערכת נושא</s:String>
     <s:String x:Key="volume_title">עוצמת קול</s:String>
     <s:String x:Key="volume_mute">השתק</s:String>
+    <s:String x:Key="use_themed_tray_menus">השתמש בתפריטים עם ערכת נושא עבור עוצמת קול, רשת ואבטחה</s:String>
+    <s:String x:Key="tray_sound_settings">פתח הגדרות צליל</s:String>
+    <s:String x:Key="tray_volume_mixer">פתח מערבל עוצמת קול</s:String>
+    <s:String x:Key="tray_sounds">צלילים</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">פתור בעיות צליל</s:String>
+    <s:String x:Key="tray_troubleshoot">פתור בעיות</s:String>
+    <s:String x:Key="tray_network_settings">פתח הגדרות רשת ואינטרנט</s:String>
+    <s:String x:Key="tray_security_dashboard">הצג לוח מחוונים של אבטחה</s:String>
+    <s:String x:Key="tray_security_scan">הפעל סריקה מהירה</s:String>
+    <s:String x:Key="tray_security_updates">בדוק אם קיימים עדכוני הגנה</s:String>
+    <s:String x:Key="tray_security_notifications">הצג אפשרויות הודעה</s:String>
     <s:String x:Key="show_window_borders">החל את ערכת הנושא על שורות הכותרת של כל החלונות</s:String>
     <s:String x:Key="window_borders_note">תוכניות שמציירות בעצמן את שורת הכותרת שלהן נשארות כפי שהן.</s:String>
     <s:String x:Key="firefox_theme_heading">ערכת נושא</s:String>

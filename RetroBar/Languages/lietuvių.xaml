@@ -216,6 +216,17 @@
     <s:String x:Key="use_themed_volume">Naudoti garsumo langą su tema</s:String>
     <s:String x:Key="volume_title">Garsumas</s:String>
     <s:String x:Key="volume_mute">_Nutildyti</s:String>
+    <s:String x:Key="use_themed_tray_menus">Naudoti meniu su tema garsumui, tinklui ir saugai</s:String>
+    <s:String x:Key="tray_sound_settings">Atidaryti garso parametrus</s:String>
+    <s:String x:Key="tray_volume_mixer">Atidaryti garsumo maišytuvą</s:String>
+    <s:String x:Key="tray_sounds">Garsai</s:String>
+    <s:String x:Key="tray_troubleshoot_sound">Šalinti garso problemas</s:String>
+    <s:String x:Key="tray_troubleshoot">Šalinti problemas</s:String>
+    <s:String x:Key="tray_network_settings">Atidaryti tinklo ir interneto parametrus</s:String>
+    <s:String x:Key="tray_security_dashboard">Peržiūrėti saugos ataskaitų sritį</s:String>
+    <s:String x:Key="tray_security_scan">Vykdyti greitąjį nuskaitymą</s:String>
+    <s:String x:Key="tray_security_updates">Ieškoti apsaugos naujinimų</s:String>
+    <s:String x:Key="tray_security_notifications">Peržiūrėti pranešimų parinktis</s:String>
     <s:String x:Key="show_window_borders">Taikyti temą visų langų _antraštės juostoms</s:String>
     <s:String x:Key="window_borders_note">Programos, kurios pačios piešia savo antraštės juostą, lieka nepakeistos.</s:String>
     <s:String x:Key="firefox_theme_heading">Tema</s:String>
