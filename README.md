@@ -6,7 +6,8 @@
 RetroBar
 
 ##This fork specific:
-Added Start Menu themes!
+- Added Start Menu themes!
+- Window Borders
 
 ##New Themes:
 - Darkmatter(4 Variants)
