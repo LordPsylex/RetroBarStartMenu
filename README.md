@@ -6,6 +6,7 @@
 RetroBar
 
 ##This fork specific:
+
 ##New Themes:
 - Darkmatter(4 Variants)
 - Diablo style themes(Heaven/Hell)
