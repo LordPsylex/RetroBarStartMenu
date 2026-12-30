@@ -1,0 +1,42 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib"
+                    xmlns:startMenu="clr-namespace:RetroBar.StartMenu;assembly=RetroBar">
+
+    <!-- Everything that isn't in this file comes from this theme -->
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://siteoforigin:,,,/Themes/Windows XP Blue.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <!-- The kind of buttons and frame: Luna (Windows XP), Aero (Windows 7) or Classic -->
+    <system:String x:Key="WindowFrameStyle">Luna</system:String>
+
+    <!-- The window you are using -->
+    <LinearGradientBrush x:Key="TitleBarBackground" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#6fe0d2" Offset="0" />
+        <GradientStop Color="#2f9e97" Offset="0.1" />
+        <GradientStop Color="#1c6266" Offset="0.6" />
+        <GradientStop Color="#14474a" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="TitleBarForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="TitleBarShadow" Color="#0c2a2d" />
+    <SolidColorBrush x:Key="WindowFrameLeft" Color="#1c6266" />
+    <SolidColorBrush x:Key="WindowFrameRight" Color="#1c6266" />
+    <SolidColorBrush x:Key="WindowFrameBottom" Color="#1c6266" />
+
+    <!-- All the other windows -->
+    <SolidColorBrush x:Key="TitleBarInactiveBackground" Color="#5f7d80" />
+    <SolidColorBrush x:Key="TitleBarInactiveForeground" Color="#d5e2e2" />
+    <SolidColorBrush x:Key="WindowFrameInactiveLeft" Color="#5f7d80" />
+    <SolidColorBrush x:Key="WindowFrameInactiveRight" Color="#5f7d80" />
+    <SolidColorBrush x:Key="WindowFrameInactiveBottom" Color="#5f7d80" />
+
+    <!-- The buttons -->
+    <SolidColorBrush x:Key="TitleBarCloseBackground" Color="#d1495b" />
+    <SolidColorBrush x:Key="TitleBarCloseForeground" Color="#ffffff" />
+    <SolidColorBrush x:Key="TitleBarCloseBorder" Color="#d9f5f1" />
+
+    <!-- How round the top corners are: top left, top right. Keep the two zeros. -->
+    <CornerRadius x:Key="TitleBarCornerRadius">7,7,0,0</CornerRadius>
+
+</ResourceDictionary>
