@@ -67,6 +67,7 @@
         <s:String>Otvori aero kalendar</s:String>
         <s:String>Otvori moderni kalendar</s:String>
         <s:String>Otvori centar za obavijesti</s:String>
+        <s:String>Otvori kalendar s temom</s:String>
     </x:Array>
     <s:String x:Key="task_wheel_action">Akcija kotača _miša:</s:String>
     <x:Array x:Key="task_wheel_action_values" Type="s:String">

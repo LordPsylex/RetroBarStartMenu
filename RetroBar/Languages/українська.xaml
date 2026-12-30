@@ -64,6 +64,7 @@
         <s:String>Відкрити Aero-календар</s:String>
         <s:String>Відкрити Modern-календар</s:String>
         <s:String>Відкрити центр сповіщень</s:String>
+        <s:String>Відкрити календар з темою</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Сховати лінію панелі при автоприховуванні</s:String>
     <s:String x:Key="version">Версія {0}</s:String>

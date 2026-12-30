@@ -8,6 +8,7 @@
         <s:String>Open Aero calendar</s:String>
         <s:String>Open Modern calendar</s:String>
         <s:String>Open Notification Centre</s:String>
+        <s:String>Open themed calendar</s:String>
     </x:Array>
 
     <s:String x:Key="customize_notifications">Customise Notifications</s:String>

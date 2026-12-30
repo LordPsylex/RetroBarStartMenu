@@ -2,6 +2,7 @@
 using ManagedShell.Common.Logging;
 using ManagedShell.UWPInterop;
 using Microsoft.Win32;
+using RetroBar.Calendar;
 using RetroBar.Utilities;
 using System;
 using System.Globalization;
@@ -133,7 +134,10 @@ namespace RetroBar.Controls
             }
         }
 
-        private void UpdateUserCulture()
+        /// <summary>
+        /// Gets the regional format that is chosen in Windows, as a copy that can be changed.
+        /// </summary>
+        internal static CultureInfo GetUserCulture()
         {
             CultureInfo userCulture;
 
@@ -158,10 +162,12 @@ namespace RetroBar.Controls
                 userCulture = CultureInfo.CurrentCulture;
             }
 
-            if (userCulture.IsReadOnly)
-            {
-                userCulture = (CultureInfo)userCulture.Clone();
-            }
+            return userCulture.IsReadOnly ? (CultureInfo)userCulture.Clone() : userCulture;
+        }
+
+        private void UpdateUserCulture()
+        {
+            CultureInfo userCulture = GetUserCulture();
 
             if (Settings.Instance.ShowClockSeconds)
             {
@@ -257,6 +263,12 @@ namespace RetroBar.Controls
                 case ClockClickOption.OpenAeroCalendar:
                     IntPtr hWnd = (PresentationSource.FromVisual(this) as System.Windows.Interop.HwndSource).Handle;
                     ClockFlyoutLauncher.ShowAeroClockFlyout(hWnd);
+                    break;
+                case ClockClickOption.OpenThemedCalendar:
+                    if (Window.GetWindow(this) is Taskbar taskbar)
+                    {
+                        CalendarWindow.Toggle(taskbar, this);
+                    }
                     break;
                 case ClockClickOption.OpenNotificationCenter:
                     if (EnvironmentHelper.IsWindows10RS4OrBetter)

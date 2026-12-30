@@ -101,6 +101,7 @@
         <s:String>Open Aero calendar</s:String>
         <s:String>Open Modern calendar</s:String>
         <s:String>Open Notification Center</s:String>
+        <s:String>Open themed calendar</s:String>
     </x:Array>
     <s:String x:Key="task_wheel_action">M_ouse wheel action:</s:String>
     <x:Array x:Key="task_wheel_action_values" Type="s:String">

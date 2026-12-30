@@ -1,0 +1,188 @@
+<utilities:TaskbarPopup x:Class="RetroBar.Calendar.CalendarWindow"
+                        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                        xmlns:utilities="clr-namespace:RetroBar.Utilities"
+                        SizeToContent="WidthAndHeight"
+                        ResizeMode="NoResize"
+                        ShowInTaskbar="False"
+                        Topmost="True"
+                        WindowStartupLocation="Manual"
+                        FlowDirection="{DynamicResource flow_direction}"
+                        Style="{DynamicResource PropertiesWindow}"
+                        Loaded="Window_Loaded"
+                        PreviewMouseWheel="Window_PreviewMouseWheel">
+    <Window.Resources>
+        <ResourceDictionary>
+            <!-- The colors that start with Calendar are set by the code, because they depend on the kind of theme -->
+            <ControlTemplate x:Key="SunkenBox"
+                             TargetType="{x:Type ContentControl}">
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"
+                        BorderThickness="1,1,0,0"
+                        Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}">
+                    <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
+                            BorderThickness="0,0,1,1">
+                        <ContentPresenter />
+                    </Border>
+                </Border>
+            </ControlTemplate>
+            <ControlTemplate x:Key="LineBox"
+                             TargetType="{x:Type ContentControl}">
+                <Border BorderBrush="#7f9db9"
+                        BorderThickness="1"
+                        Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}">
+                    <ContentPresenter />
+                </Border>
+            </ControlTemplate>
+            <Style x:Key="MonthButton"
+                   TargetType="{x:Type ButtonBase}"
+                   BasedOn="{StaticResource PopupPictureButton}">
+                <Setter Property="Width"
+                        Value="22" />
+                <Setter Property="Height"
+                        Value="20" />
+            </Style>
+        </ResourceDictionary>
+    </Window.Resources>
+    <DockPanel>
+        <TextBlock x:Name="txtDate"
+                   DockPanel.Dock="Top"
+                   Margin="10,9,10,7"
+                   HorizontalAlignment="Center"
+                   FontWeight="Bold"
+                   Foreground="{DynamicResource CalendarDate}" />
+        <Border x:Name="Footer"
+                DockPanel.Dock="Bottom"
+                Margin="10,0"
+                BorderBrush="{DynamicResource CalendarLine}"
+                BorderThickness="0,1,0,0">
+            <Button Margin="0,7,0,8"
+                    HorizontalAlignment="Center"
+                    Cursor="Hand"
+                    Click="Settings_OnClick">
+                <Button.Template>
+                    <ControlTemplate TargetType="{x:Type Button}">
+                        <Border Background="Transparent">
+                            <AccessText Foreground="{DynamicResource CalendarLink}"
+                                        Text="{DynamicResource set_time}"
+                                        TextDecorations="Underline" />
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </Border>
+        <StackPanel Margin="10,0,10,9"
+                    HorizontalAlignment="Center"
+                    Orientation="Horizontal">
+            <ContentControl x:Name="CalendarBox"
+                            VerticalAlignment="Center"
+                            Focusable="False">
+                <StackPanel Width="182"
+                            Margin="5,2,5,5">
+                    <DockPanel Height="22">
+                        <Button DockPanel.Dock="Left"
+                                Style="{StaticResource MonthButton}"
+                                Click="PreviousMonth_OnClick">
+                            <Path Data="M5,0 L0,4.5 L5,9 Z"
+                                  Fill="{DynamicResource {x:Static SystemColors.WindowTextBrushKey}}" />
+                        </Button>
+                        <Button DockPanel.Dock="Right"
+                                Style="{StaticResource MonthButton}"
+                                Click="NextMonth_OnClick">
+                            <Path Data="M0,0 L5,4.5 L0,9 Z"
+                                  Fill="{DynamicResource {x:Static SystemColors.WindowTextBrushKey}}" />
+                        </Button>
+                        <!-- A click goes back to today -->
+                        <TextBlock x:Name="txtMonth"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   FontWeight="Bold"
+                                   Foreground="{DynamicResource {x:Static SystemColors.WindowTextBrushKey}}"
+                                   MouseLeftButtonUp="Month_MouseLeftButtonUp" />
+                    </DockPanel>
+                    <Border Margin="0,0,0,2"
+                            BorderBrush="{DynamicResource CalendarLine}"
+                            BorderThickness="0,0,0,1">
+                        <UniformGrid x:Name="WeekDays"
+                                     Height="18"
+                                     Columns="7" />
+                    </Border>
+                    <UniformGrid x:Name="Days"
+                                 Height="108"
+                                 Rows="6"
+                                 Columns="7" />
+                </StackPanel>
+            </ContentControl>
+            <StackPanel Margin="14,0,0,0"
+                        VerticalAlignment="Center">
+                <!-- Clocks run the same way in all languages -->
+                <Canvas x:Name="Face"
+                        Width="116"
+                        Height="116"
+                        FlowDirection="LeftToRight"
+                        UseLayoutRounding="False">
+                    <Ellipse x:Name="Rim"
+                             Width="116"
+                             Height="116"
+                             Fill="{DynamicResource CalendarFace}"
+                             Stroke="{DynamicResource CalendarRim}"
+                             StrokeThickness="2" />
+                    <Canvas x:Name="Marks" />
+                    <Line X1="58"
+                          Y1="62"
+                          X2="58"
+                          Y2="30"
+                          Stroke="{DynamicResource CalendarHand}"
+                          StrokeThickness="3.2"
+                          StrokeStartLineCap="Round"
+                          StrokeEndLineCap="Round">
+                        <Line.RenderTransform>
+                            <RotateTransform x:Name="HourHand"
+                                             CenterX="58"
+                                             CenterY="58" />
+                        </Line.RenderTransform>
+                    </Line>
+                    <Line X1="58"
+                          Y1="63"
+                          X2="58"
+                          Y2="16"
+                          Stroke="{DynamicResource CalendarHand}"
+                          StrokeThickness="2.2"
+                          StrokeStartLineCap="Round"
+                          StrokeEndLineCap="Round">
+                        <Line.RenderTransform>
+                            <RotateTransform x:Name="MinuteHand"
+                                             CenterX="58"
+                                             CenterY="58" />
+                        </Line.RenderTransform>
+                    </Line>
+                    <Line X1="58"
+                          Y1="66"
+                          X2="58"
+                          Y2="13"
+                          Stroke="{DynamicResource CalendarSecondHand}"
+                          StrokeThickness="1">
+                        <Line.RenderTransform>
+                            <RotateTransform x:Name="SecondHand"
+                                             CenterX="58"
+                                             CenterY="58" />
+                        </Line.RenderTransform>
+                    </Line>
+                    <Ellipse Canvas.Left="55.6"
+                             Canvas.Top="55.6"
+                             Width="4.8"
+                             Height="4.8"
+                             Fill="{DynamicResource CalendarHand}" />
+                </Canvas>
+                <ContentControl x:Name="TimeBox"
+                                Margin="4,7,4,0"
+                                HorizontalContentAlignment="Stretch"
+                                Focusable="False">
+                    <TextBlock x:Name="txtTime"
+                               Margin="4,2"
+                               TextAlignment="Center"
+                               Foreground="{DynamicResource {x:Static SystemColors.WindowTextBrushKey}}" />
+                </ContentControl>
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</utilities:TaskbarPopup>

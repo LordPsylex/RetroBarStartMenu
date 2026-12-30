@@ -66,6 +66,7 @@
         <s:String>Адкрыць Aero-каляндар</s:String>
         <s:String>Адкрыць Modern-каляндар</s:String>
         <s:String>Адкрыць Цэнтр апавяшчэньняў</s:String>
+        <s:String>Адкрыць каляндар з тэмай</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Схаваць лінію панэлі задач пры аўтасхоўваньні</s:String>
     <s:String x:Key="version">Версія {0}</s:String>

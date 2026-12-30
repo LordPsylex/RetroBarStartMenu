@@ -67,6 +67,7 @@
         <s:String>Aero-Kalender öffnen</s:String>
         <s:String>Modernen Kalender öffnen</s:String>
         <s:String>Benachrichtigungszentrum öffnen</s:String>
+        <s:String>Kalender im Design von RetroBar öffnen</s:String>
     </x:Array>
     <s:String x:Key="task_wheel_action">Funkti_on des Mausrads:</s:String>
     <x:Array x:Key="task_wheel_action_values" Type="s:String">

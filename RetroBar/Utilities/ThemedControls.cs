@@ -100,10 +100,15 @@ namespace RetroBar.Utilities
             }
 
             // A line has to be lighter than a dark menu, and darker than a light one
-            bool isDark = theme[SystemColors.MenuBrushKey] is SolidColorBrush menu && menu.Color.R + menu.Color.G + menu.Color.B < 384;
+            bool isDark = IsDark(theme[SystemColors.MenuBrushKey]);
             Style style = new Style(typeof(Separator), (Style)Application.Current.FindResource("ThemedMenuSeparator"));
             style.Setters.Add(new Setter(Control.BackgroundProperty, new DynamicResourceExtension(isDark ? SystemColors.ControlLightLightBrushKey : SystemColors.ControlDarkBrushKey)));
             return style;
+        }
+
+        public static bool IsDark(object brush)
+        {
+            return brush is SolidColorBrush { Color: Color color } && color.R + color.G + color.B < 384;
         }
 
         /// <summary>

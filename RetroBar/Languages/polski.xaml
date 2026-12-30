@@ -66,6 +66,7 @@
         <s:String>Otwórz kalendarz Aero</s:String>
         <s:String>Otwórz kalendarz Modern</s:String>
         <s:String>Otwórz Centrum powiadomień</s:String>
+        <s:String>Otwórz kalendarz z motywem</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Ukryj także linię paska zadań, gdy jest on ukryty przez Autoukrywanie</s:String>
     <s:String x:Key="version">Wersja {0}</s:String>

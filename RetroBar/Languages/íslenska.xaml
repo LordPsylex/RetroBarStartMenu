@@ -66,6 +66,7 @@
         <s:String>Opna "Aero" dagatal</s:String>
         <s:String>Opna "Modern" dagatal</s:String>
         <s:String>Opna tilkynningamiðstöðina</s:String>
+        <s:String>Opna dagatal með þema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Fela _verkstikuna þegar hún er falin með sjálfvirkri fellingu</s:String>
     <s:String x:Key="version">Útgáfa {0}</s:String>

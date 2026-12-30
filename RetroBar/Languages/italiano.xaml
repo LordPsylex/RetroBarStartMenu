@@ -66,6 +66,7 @@
         <s:String>Apri calendario Aero</s:String>
         <s:String>Apri calendario Modern</s:String>
         <s:String>Apri Centro notifiche</s:String>
+        <s:String>Apri calendario con tema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Rendi trasparente la barra quando è nascosta</s:String>
     <s:String x:Key="version">Versione {0}</s:String>

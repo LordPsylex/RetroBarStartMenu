@@ -66,6 +66,7 @@
         <s:String>Отвори го календарот Aero</s:String>
         <s:String>Отвори го календарот Modern</s:String>
         <s:String>Отвори центар за известувања</s:String>
+        <s:String>Отвори го календарот со тема</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Скриј ја плочата со задачи кога е скриена со автоматско скривање</s:String>
     <s:String x:Key="version">Верзија {0}</s:String>

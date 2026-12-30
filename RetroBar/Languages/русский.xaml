@@ -66,6 +66,7 @@
         <s:String>Открыть Aero-календарь</s:String>
         <s:String>Открыть Modern-календарь</s:String>
         <s:String>Открыть центр уведомлений</s:String>
+        <s:String>Открыть календарь с темой</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Не показывать _линию панели задач, когда она скрыта автоматически</s:String>
     <s:String x:Key="version">Версия {0}</s:String>

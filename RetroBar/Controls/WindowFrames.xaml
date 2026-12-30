@@ -469,4 +469,112 @@
             </Setter.Value>
         </Setter>
     </Style>
+
+    <!-- For the windows that open from the taskbar, in TaskbarPopup -->
+    <!-- The glass edge of Windows Vista and 7. ThemedControls makes the backing transparent when there is blur behind the window. -->
+    <ControlTemplate x:Key="PopupGlassFrame"
+                     TargetType="{x:Type Window}">
+        <Border CornerRadius="8"
+                Background="{DynamicResource WindowFrameBacking}">
+            <Border CornerRadius="8"
+                    BorderBrush="#d0101820"
+                    BorderThickness="1">
+                <Border CornerRadius="7"
+                        BorderBrush="#b0ffffff"
+                        BorderThickness="1"
+                        Background="{DynamicResource WindowFrameGlass}">
+                    <Border Margin="5"
+                            BorderBrush="#80203040"
+                            BorderThickness="1"
+                            Background="{TemplateBinding Background}"
+                            RenderOptions.ClearTypeHint="Enabled">
+                        <AdornerDecorator>
+                            <ContentPresenter />
+                        </AdornerDecorator>
+                    </Border>
+                </Border>
+            </Border>
+        </Border>
+    </ControlTemplate>
+
+    <!-- A thin edge, like Windows 10 -->
+    <ControlTemplate x:Key="PopupFlatFrame"
+                     TargetType="{x:Type Window}">
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
+                BorderThickness="1"
+                Background="{TemplateBinding Background}"
+                RenderOptions.ClearTypeHint="Enabled">
+            <AdornerDecorator>
+                <ContentPresenter />
+            </AdornerDecorator>
+        </Border>
+    </ControlTemplate>
+
+    <!-- The raised edge that Windows XP and older versions have around this, without a title bar -->
+    <ControlTemplate x:Key="PopupRaisedFrame"
+                     TargetType="{x:Type Window}">
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkDarkBrushKey}}"
+                BorderThickness="0,0,1,1"
+                Background="{TemplateBinding Background}"
+                RenderOptions.ClearTypeHint="Enabled">
+            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightBrushKey}}"
+                    BorderThickness="1,1,0,0">
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"
+                        BorderThickness="0,0,1,1">
+                    <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
+                            BorderThickness="1,1,0,0">
+                        <AdornerDecorator>
+                            <ContentPresenter />
+                        </AdornerDecorator>
+                    </Border>
+                </Border>
+            </Border>
+        </Border>
+    </ControlTemplate>
+
+    <!-- A button that is only a picture -->
+    <Style x:Key="PopupPictureButton"
+           TargetType="{x:Type ButtonBase}">
+        <Setter Property="OverridesDefaultStyle"
+                Value="True" />
+        <Setter Property="FocusVisualStyle"
+                Value="{x:Null}" />
+        <Setter Property="Width"
+                Value="28" />
+        <Setter Property="Height"
+                Value="28" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type ButtonBase}">
+                    <Border x:Name="Face"
+                            Background="Transparent"
+                            BorderBrush="Transparent"
+                            BorderThickness="1"
+                            CornerRadius="2">
+                        <ContentPresenter HorizontalAlignment="Center"
+                                          VerticalAlignment="Center" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver"
+                                 Value="True">
+                            <Setter TargetName="Face"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}" />
+                            <Setter TargetName="Face"
+                                    Property="Background"
+                                    Value="{DynamicResource {x:Static SystemColors.ControlLightBrushKey}}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="PopupPictureLine"
+           TargetType="{x:Type Path}">
+        <Setter Property="Stroke"
+                Value="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}" />
+        <Setter Property="StrokeThickness"
+                Value="1.5" />
+    </Style>
 </ResourceDictionary>

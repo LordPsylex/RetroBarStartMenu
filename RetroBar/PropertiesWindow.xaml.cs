@@ -586,13 +586,14 @@ namespace RetroBar
                 return;
             }
 
-            // Remove options unsupported prior to Windows 10.
+            // Remove options unsupported prior to Windows 10, and the one after them, because these are chosen by their place in the list.
             var availableClockActions = (FindResource("clock_click_action_values") as Array)?.Cast<object>().ToList();
             if (availableClockActions == null)
             {
                 return;
             }
 
+            availableClockActions.RemoveAt((int)ClockClickOption.OpenThemedCalendar);
             availableClockActions.RemoveAt((int)ClockClickOption.OpenNotificationCenter);
             availableClockActions.RemoveAt((int)ClockClickOption.OpenModernCalendar);
             cboClockAction.ItemsSource = availableClockActions;

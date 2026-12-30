@@ -1,6 +1,7 @@
-<Window x:Class="RetroBar.Volume.VolumeWindow"
+<utilities:TaskbarPopup x:Class="RetroBar.Volume.VolumeWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:utilities="clr-namespace:RetroBar.Utilities"
         Width="330"
         SizeToContent="Height"
         ResizeMode="NoResize"
@@ -10,10 +11,6 @@
         FlowDirection="{DynamicResource flow_direction}"
         Style="{DynamicResource PropertiesWindow}"
         Loaded="Window_Loaded"
-        Closing="Window_Closing"
-        Deactivated="Window_Deactivated"
-        SizeChanged="Window_SizeChanged"
-        PreviewKeyDown="Window_PreviewKeyDown"
         PreviewMouseWheel="Window_PreviewMouseWheel">
     <Window.Resources>
         <ResourceDictionary>
@@ -191,108 +188,6 @@
                     </Setter.Value>
                 </Setter>
             </Style>
-            <!-- The glass edge of Windows Vista and 7. ThemedControls makes the backing transparent when there is blur behind the window. -->
-            <ControlTemplate x:Key="GlassFrame"
-                             TargetType="{x:Type Window}">
-                <Border CornerRadius="8"
-                        Background="{DynamicResource WindowFrameBacking}">
-                    <Border CornerRadius="8"
-                            BorderBrush="#d0101820"
-                            BorderThickness="1">
-                        <Border CornerRadius="7"
-                                BorderBrush="#b0ffffff"
-                                BorderThickness="1"
-                                Background="{DynamicResource WindowFrameGlass}">
-                            <Border Margin="5"
-                                    BorderBrush="#80203040"
-                                    BorderThickness="1"
-                                    Background="{TemplateBinding Background}"
-                                    RenderOptions.ClearTypeHint="Enabled">
-                                <AdornerDecorator>
-                                    <ContentPresenter />
-                                </AdornerDecorator>
-                            </Border>
-                        </Border>
-                    </Border>
-                </Border>
-            </ControlTemplate>
-            <!-- A thin edge, like Windows 10 -->
-            <ControlTemplate x:Key="FlatFrame"
-                             TargetType="{x:Type Window}">
-                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
-                        BorderThickness="1"
-                        Background="{TemplateBinding Background}"
-                        RenderOptions.ClearTypeHint="Enabled">
-                    <AdornerDecorator>
-                        <ContentPresenter />
-                    </AdornerDecorator>
-                </Border>
-            </ControlTemplate>
-            <!-- The raised edge that Windows XP and older versions have around this, without a title bar -->
-            <ControlTemplate x:Key="RaisedFrame"
-                             TargetType="{x:Type Window}">
-                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkDarkBrushKey}}"
-                        BorderThickness="0,0,1,1"
-                        Background="{TemplateBinding Background}"
-                        RenderOptions.ClearTypeHint="Enabled">
-                    <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightBrushKey}}"
-                            BorderThickness="1,1,0,0">
-                        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"
-                                BorderThickness="0,0,1,1">
-                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}"
-                                    BorderThickness="1,1,0,0">
-                                <AdornerDecorator>
-                                    <ContentPresenter />
-                                </AdornerDecorator>
-                            </Border>
-                        </Border>
-                    </Border>
-                </Border>
-            </ControlTemplate>
-            <!-- A button that is only a picture -->
-            <Style x:Key="PictureButton"
-                   TargetType="{x:Type ToggleButton}">
-                <Setter Property="OverridesDefaultStyle"
-                        Value="True" />
-                <Setter Property="FocusVisualStyle"
-                        Value="{x:Null}" />
-                <Setter Property="Width"
-                        Value="28" />
-                <Setter Property="Height"
-                        Value="28" />
-                <Setter Property="Template">
-                    <Setter.Value>
-                        <ControlTemplate TargetType="{x:Type ToggleButton}">
-                            <Border x:Name="Face"
-                                    Background="Transparent"
-                                    BorderBrush="Transparent"
-                                    BorderThickness="1"
-                                    CornerRadius="2">
-                                <ContentPresenter HorizontalAlignment="Center"
-                                                  VerticalAlignment="Center" />
-                            </Border>
-                            <ControlTemplate.Triggers>
-                                <Trigger Property="IsMouseOver"
-                                         Value="True">
-                                    <Setter TargetName="Face"
-                                            Property="BorderBrush"
-                                            Value="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}" />
-                                    <Setter TargetName="Face"
-                                            Property="Background"
-                                            Value="{DynamicResource {x:Static SystemColors.ControlLightBrushKey}}" />
-                                </Trigger>
-                            </ControlTemplate.Triggers>
-                        </ControlTemplate>
-                    </Setter.Value>
-                </Setter>
-            </Style>
-            <Style x:Key="PictureLine"
-                   TargetType="{x:Type Path}">
-                <Setter Property="Stroke"
-                        Value="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}" />
-                <Setter Property="StrokeThickness"
-                        Value="1.5" />
-            </Style>
         </ResourceDictionary>
     </Window.Resources>
     <Grid>
@@ -306,10 +201,10 @@
             <DockPanel MinHeight="28">
                 <ToggleButton x:Name="btnDevices"
                               DockPanel.Dock="Right"
-                              Style="{StaticResource PictureButton}"
+                              Style="{StaticResource PopupPictureButton}"
                               Click="Devices_OnClick">
                     <Path x:Name="DevicesArrow"
-                          Style="{StaticResource PictureLine}"
+                          Style="{StaticResource PopupPictureLine}"
                           Data="M0,4.5 L4.5,0 L9,4.5" />
                 </ToggleButton>
                 <TextBlock Margin="6,0"
@@ -320,7 +215,7 @@
             </DockPanel>
             <DockPanel>
                 <ToggleButton x:Name="btnMute"
-                              Style="{StaticResource PictureButton}"
+                              Style="{StaticResource PopupPictureButton}"
                               Click="Mute_OnClick">
                     <!-- A speaker, with waves or a cross -->
                     <Canvas Width="19"
@@ -329,10 +224,10 @@
                         <Path Data="M0,5 L4,5 L9,0.5 L9,15.5 L4,11 L0,11 Z"
                               Fill="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}" />
                         <Path x:Name="SpeakerWaves"
-                              Style="{StaticResource PictureLine}"
+                              Style="{StaticResource PopupPictureLine}"
                               Data="M11.5,5 A4.5,4.5 0 0 1 11.5,11 M14,2 A9,9 0 0 1 14,14" />
                         <Path x:Name="SpeakerCross"
-                              Style="{StaticResource PictureLine}"
+                              Style="{StaticResource PopupPictureLine}"
                               Data="M12,5 L18,11 M18,5 L12,11"
                               Visibility="Collapsed" />
                     </Canvas>
@@ -382,4 +277,4 @@
             </CheckBox>
         </StackPanel>
     </Grid>
-</Window>
+</utilities:TaskbarPopup>

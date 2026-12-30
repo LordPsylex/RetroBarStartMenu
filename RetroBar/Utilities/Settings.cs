@@ -685,6 +685,7 @@ namespace RetroBar.Utilities
         OpenAeroCalendar,
         OpenModernCalendar,
         OpenNotificationCenter,
+        OpenThemedCalendar,
     }
 
     public enum WinNumHotkeysOption

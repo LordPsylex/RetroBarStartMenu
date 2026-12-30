@@ -66,6 +66,7 @@
         <s:String>Åpne Aero-kalenderen</s:String>
         <s:String>Åpne Modern-kalenderen</s:String>
         <s:String>Åpne varslingssenteret</s:String>
+        <s:String>Åpne kalender med tema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Skjul _oppgavelinjen når den er skjult med automatisk skjuling</s:String>
     <s:String x:Key="version">Versjon {0}</s:String>

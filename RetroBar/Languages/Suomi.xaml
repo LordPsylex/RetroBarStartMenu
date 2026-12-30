@@ -65,6 +65,7 @@
         <s:String>Avaa Aero-kalenteri</s:String>
         <s:String>Avaa Modern-kalenteri</s:String>
         <s:String>Avaa ilmoituskeskus</s:String>
+        <s:String>Avaa teemallinen kalenteri</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Piilota tehtäväpalkin viiva, kun se on piilotettu automaattisen piilotuksen avulla</s:String>
     <s:String x:Key="version">Versio {0}</s:String>

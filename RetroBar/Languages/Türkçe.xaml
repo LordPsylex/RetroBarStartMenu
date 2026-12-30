@@ -66,6 +66,7 @@
         <s:String>Aero takvimi aç</s:String>
         <s:String>Modern takvimi aç</s:String>
         <s:String>Bildirim Merkezini aç</s:String>
+        <s:String>Temalı takvimi aç</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Otomatik gizle ile gizlendiğinde görev ç_ubuğu çizgisini gizle</s:String>
     <s:String x:Key="version">Sürüm {0}</s:String>

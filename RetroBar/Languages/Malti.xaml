@@ -66,6 +66,7 @@
         <s:String>Ftaħ il-kalendarju Aero</s:String>
         <s:String>Ftaħ il-kalendarju Modern</s:String>
         <s:String>Ftaħ iċ-Ċentru tan-Notifiki</s:String>
+        <s:String>Iftaħ il-kalendarju bit-tema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Aħbi l-linja tal-bar tal-kompiti meta tkun moħbija b'moħbija awtomatika</s:String>
     <s:String x:Key="version">Verżjoni {0}</s:String>

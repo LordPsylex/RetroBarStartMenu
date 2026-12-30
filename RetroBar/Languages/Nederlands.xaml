@@ -63,6 +63,7 @@
         <s:String>Open Aero-kalender</s:String>
         <s:String>Open Modern-kalender</s:String>
         <s:String>Open meldingencentrum</s:String>
+        <s:String>Kalender met thema openen</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Hide _taskbar line when hidden with auto-hide</s:String>
     <s:String x:Key="version">Versie {0}</s:String>

@@ -66,6 +66,7 @@
         <s:String>Agor y calendr Aero</s:String>
         <s:String>Agor y calendr Modern</s:String>
         <s:String>Agor y Ganolfan Hysbysiadau</s:String>
+        <s:String>Agor y calendr â thema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Cuddio llinell y bar tasgau pan gaiff ei chuddio gydag awto-uchel</s:String>
     <s:String x:Key="version">Fersiwn {0}</s:String>

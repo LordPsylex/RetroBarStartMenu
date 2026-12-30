@@ -66,6 +66,7 @@
         <s:String>Ανοίξτε το ημερολόγιο «Aero»</s:String>
         <s:String>Ανοίξτε το ημερολόγιο «Modern»</s:String>
         <s:String>Άνοιγμα Κέντρου ειδοποιήσεων</s:String>
+        <s:String>Ανοίξτε το ημερολόγιο με θέμα</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Απόκρυψη γραμμής γραμμής εργασιών όταν είναι κρυμμένη με αυτόματη απόκρυψη</s:String>
     <s:String x:Key="version">Έκδοση {0}</s:String>

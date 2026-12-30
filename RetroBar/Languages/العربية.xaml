@@ -66,6 +66,7 @@
         <s:String>فتح تقويم Aero</s:String>
         <s:String>فتح التقويم الحديث</s:String>
         <s:String>فتح مركز الإشعارات</s:String>
+        <s:String>فتح التقويم ذي النسق</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">إخفاء خط شريط الم_هام عند استخدام الإخفاء التلقائي</s:String>
     <s:String x:Key="version">الإصدار {0}</s:String>

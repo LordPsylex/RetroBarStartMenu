@@ -66,6 +66,7 @@
         <s:String>Ouvrir le calendrier "Aero"</s:String>
         <s:String>Ouvrir le calendrier "Modern"</s:String>
         <s:String>Ouvrir le Centre de notifications</s:String>
+        <s:String>Ouvrir le calendrier avec thème</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">_Masquer la ligne de la barre des tâches lorsque la barre des tâches est auto-masquée</s:String>
     <s:String x:Key="version">Version {0}</s:String>

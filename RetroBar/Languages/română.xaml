@@ -66,6 +66,7 @@
         <s:String>Deschideți calendarul Aero</s:String>
         <s:String>Deschideți calendarul Modern</s:String>
         <s:String>Deschideți Centrul de Notificații</s:String>
+        <s:String>Deschideți calendarul cu temă</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Ascundeți _linia barei de activități atunci când se ascunde automat</s:String>
     <s:String x:Key="version">Versiunea {0}</s:String>

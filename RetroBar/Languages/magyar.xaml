@@ -66,6 +66,7 @@
         <s:String>Megnyitja az Aero naptárat</s:String>
         <s:String>Megnyitja a Modern naptárat</s:String>
         <s:String>Megnyitja az Értesítési központot</s:String>
+        <s:String>Megnyitja a témával ellátott naptárat</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">A tálca sorának elrejtése, ha az automatikus elrejtés funkcióval el van rejtve</s:String>
     <s:String x:Key="version">Verzió {0}</s:String>

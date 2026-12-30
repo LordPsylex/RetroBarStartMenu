@@ -66,6 +66,7 @@
         <s:String>Aero 달력 열기</s:String>
         <s:String>Modern 달력 열기</s:String>
         <s:String>알림 센터 열기</s:String>
+        <s:String>테마 달력 열기</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">자동 숨김 시 작업 표시줄 선 숨기기</s:String>
     <s:String x:Key="version">버전 {0}</s:String>

@@ -66,6 +66,7 @@
         <s:String>Mở lịch với giao diện Aero</s:String>
         <s:String>Mở lịch với giao diện hiện đại</s:String>
         <s:String>Mở Trung tâm Thông báo</s:String>
+        <s:String>Mở lịch theo chủ đề</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Ẩn _dòng kẻ của thanh tác vụ khi ẩn bằng chế độ tự động ẩn</s:String>
     <s:String x:Key="version">Phiên bản {0}</s:String>

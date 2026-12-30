@@ -67,6 +67,7 @@
         <s:String>打开 Aero 样式日历</s:String>
         <s:String>打开现代样式日历</s:String>
         <s:String>打开通知中心</s:String>
+        <s:String>打开主题化日历</s:String>
     </x:Array>
     <s:String x:Key="task_wheel_action">鼠标滚轮动作(_M):</s:String>
     <x:Array x:Key="task_wheel_action_values" Type="s:String">

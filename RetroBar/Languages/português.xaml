@@ -64,6 +64,7 @@
         <s:String>Abrir o calendário Aero</s:String>
         <s:String>Abrir o calendário moderno</s:String>
         <s:String>Abrir a Central de Notificação</s:String>
+        <s:String>Abrir o calendário com tema</s:String>
     </x:Array>
     <s:String x:Key="version">Versão {0}</s:String>
     <s:String x:Key="visit_on_github">Visite a RetroBar no GitHub</s:String>

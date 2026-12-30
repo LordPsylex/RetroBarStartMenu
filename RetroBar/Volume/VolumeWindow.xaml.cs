@@ -1,13 +1,11 @@
 using ManagedShell.AppBar;
 using ManagedShell.Common.Logging;
-using ManagedShell.Interop;
 using RetroBar.Utilities;
 using System;
 using System.Collections.Generic;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
-using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Threading;
 
@@ -16,45 +14,30 @@ namespace RetroBar.Volume
     /// <summary>
     /// Changes the volume, in the look of the theme. It is there instead of the one of Windows, which can't have another look.
     /// </summary>
-    public partial class VolumeWindow : Window
+    public partial class VolumeWindow : TaskbarPopup
     {
-        // The distance to the taskbar and the edges of the display
-        private const double Gap = 6;
         private const double WheelChange = 2;
 
-        private static VolumeWindow _instance;
-        private static DateTime _closedAt;
-
-        private readonly Taskbar _taskbar;
-        // The middle of the icon, in pixels
-        private readonly Point _iconPlace;
         // Other programs and the keyboard can change the volume too
         private readonly DispatcherTimer _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(150) };
 
         // The one of the layout that is in use
         private readonly Slider _slider;
-        private readonly double _gap;
         // Null to have the one of the version of Windows
         private readonly Style _deviceStyle;
 
         private AudioOutput _output;
         private bool _isShowingVolume;
-        private bool _isClosing;
 
-        private VolumeWindow(Taskbar taskbar, Point iconPlace, AudioOutput output)
+        private VolumeWindow(Taskbar taskbar, FrameworkElement icon, AudioOutput output) : base(taskbar, icon)
         {
-            _taskbar = taskbar;
-            _iconPlace = iconPlace;
-
             InitializeComponent();
-            ThemedControls.Attach(this);
+            ApplyTheme();
 
             bool isUpright = IsUpright();
             _slider = isUpright ? sldUpright : sldVolume;
-            _gap = isUpright ? 0 : Gap;
-
-            // None has a title bar, because a click anywhere else closes this
-            Template = (ControlTemplate)FindResource(isUpright ? "RaisedFrame" : GetControlStyle().StartsWith("Aero") ? "GlassFrame" : "FlatFrame");
+            Gap = isUpright ? 0 : 6;
+            SetFrame(isUpright ? "PopupRaisedFrame" : IsAero ? "PopupGlassFrame" : "PopupFlatFrame");
 
             if (isUpright)
             {
@@ -64,14 +47,13 @@ namespace RetroBar.Volume
                 SizeToContent = SizeToContent.WidthAndHeight;
             }
 
-            // Themes with this are not a version of Windows, but have the plain controls of Windows 2000 in colors of their own
-            if (TryFindResource("WindowFrameStyle") != null && GetControlStyle().StartsWith("Classic"))
+            if (HasOwnColors)
             {
                 _slider.Style = (Style)FindResource(isUpright ? "AccentUprightSlider" : "AccentSlider");
                 _deviceStyle = (Style)FindResource("AccentRadioButton");
             }
 
-            if (_taskbar.AppBarEdge == AppBarEdge.Top)
+            if (TaskbarEdge == AppBarEdge.Top)
             {
                 // The list opens down there
                 pnlSideways.Children.Remove(pnlDevices);
@@ -89,7 +71,7 @@ namespace RetroBar.Volume
         /// </summary>
         private bool IsUpright()
         {
-            if (GetControlStyle().StartsWith("Aero"))
+            if (IsAero)
             {
                 return false;
             }
@@ -98,26 +80,14 @@ namespace RetroBar.Volume
             return layout == StartMenuLayout.Theme ? !ThemeResources.GetFlag("StartMenuTenLayout") : layout == StartMenuLayout.WindowsXP;
         }
 
-        private string GetControlStyle()
-        {
-            return TryFindResource("ControlStyle") as string ?? string.Empty;
-        }
-
         /// <summary>
         /// Opens the window next to the volume icon, or closes it if it is open.
         /// </summary>
         /// <returns>Whether this was possible. Without a sound device it is not.</returns>
         public static bool Toggle(Taskbar taskbar, FrameworkElement icon)
         {
-            if (_instance != null)
+            if (CloseIfOpen(typeof(VolumeWindow)))
             {
-                _instance.CloseOnce();
-                return true;
-            }
-
-            if (DateTime.UtcNow - _closedAt < TimeSpan.FromMilliseconds(300))
-            {
-                // The same click has just closed it
                 return true;
             }
 
@@ -125,28 +95,13 @@ namespace RetroBar.Volume
             {
                 // This fails if there is none
                 AudioOutput output = AudioOutput.GetDefault();
-                VolumeWindow window = new VolumeWindow(taskbar, icon.PointToScreen(new Point(icon.ActualWidth / 2, icon.ActualHeight / 2)), output);
-                _instance = window;
-                window.Show();
-                window.Activate();
+                new VolumeWindow(taskbar, icon, output).Open();
                 return true;
             }
             catch (Exception e)
             {
                 ShellLogger.Warning($"VolumeWindow: Unable to open: {e.Message}");
-                VolumeWindow window = _instance;
-                _instance = null;
-                window?.CloseOnce();
                 return false;
-            }
-        }
-
-        private void CloseOnce()
-        {
-            // Closing also deactivates the window, which would close it again
-            if (!_isClosing)
-            {
-                Close();
             }
         }
 
@@ -251,92 +206,17 @@ namespace RetroBar.Volume
         }
         #endregion
 
-        #region Place
-        private void UpdatePlace()
-        {
-            IntPtr handle = new WindowInteropHelper(this).Handle;
-
-            if (handle == IntPtr.Zero || !NativeMethods.GetWindowRect(_taskbar.Handle, out NativeMethods.Rect taskbar))
-            {
-                return;
-            }
-
-            // The window itself can still have its last size at this point, so it is not asked
-            DpiScale scale = VisualTreeHelper.GetDpi(this);
-            int gap = (int)Math.Round(_gap * scale.DpiScaleX);
-            int width = (int)Math.Ceiling(ActualWidth * scale.DpiScaleX);
-            int height = (int)Math.Ceiling(ActualHeight * scale.DpiScaleY);
-            System.Drawing.Rectangle screen = _taskbar.Screen.Bounds;
-            int left = (int)_iconPlace.X - (width / 2);
-            int top = (int)_iconPlace.Y - (height / 2);
-
-            switch (_taskbar.AppBarEdge)
-            {
-                case AppBarEdge.Left:
-                    left = taskbar.Right + gap;
-                    break;
-                case AppBarEdge.Right:
-                    left = taskbar.Left - gap - width;
-                    break;
-                case AppBarEdge.Top:
-                    top = taskbar.Bottom + gap;
-                    break;
-                default:
-                    top = taskbar.Top - gap - height;
-                    break;
-            }
-
-            left = Math.Max(screen.Left + gap, Math.Min(left, screen.Right - gap - width));
-            top = Math.Max(screen.Top + gap, Math.Min(top, screen.Bottom - gap - height));
-            NativeMethods.SetWindowPos(handle, IntPtr.Zero, left, top, 0, 0,
-                (int)NativeMethods.SetWindowPosFlags.SWP_NOSIZE | (int)NativeMethods.SetWindowPosFlags.SWP_NOZORDER | (int)NativeMethods.SetWindowPosFlags.SWP_NOACTIVATE);
-        }
-        #endregion
-
         #region Events
         private void Window_Loaded(object sender, RoutedEventArgs e)
         {
-            UpdatePlace();
             _slider.Focus();
             _timer.Start();
         }
 
-        private void Window_SizeChanged(object sender, SizeChangedEventArgs e)
+        protected override void OnClosing(System.ComponentModel.CancelEventArgs e)
         {
-            UpdatePlace();
-        }
-
-        protected override void OnDpiChanged(DpiScale oldDpi, DpiScale newDpi)
-        {
-            base.OnDpiChanged(oldDpi, newDpi);
-            // On a display with another scale only the size in pixels changes
-            Dispatcher.BeginInvoke(new Action(UpdatePlace));
-        }
-
-        private void Window_Deactivated(object sender, EventArgs e)
-        {
-            CloseOnce();
-        }
-
-        private void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
-        {
-            _isClosing = true;
+            base.OnClosing(e);
             _timer.Stop();
-            _closedAt = DateTime.UtcNow;
-
-            if (_instance == this)
-            {
-                _instance = null;
-            }
-        }
-
-        private void Window_PreviewKeyDown(object sender, KeyEventArgs e)
-        {
-            if (e.Key == Key.Escape)
-            {
-                CloseOnce();
-                e.Handled = true;
-            }
         }
 
         private void Window_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
@@ -379,7 +259,7 @@ namespace RetroBar.Volume
         /// </summary>
         private void ShowDevicesArrow()
         {
-            bool isDown = (btnDevices.IsChecked == true) != (_taskbar.AppBarEdge == AppBarEdge.Top);
+            bool isDown = (btnDevices.IsChecked == true) != (TaskbarEdge == AppBarEdge.Top);
             DevicesArrow.LayoutTransform = isDown ? new ScaleTransform(1, -1) : null;
         }
         #endregion

@@ -66,6 +66,7 @@
         <s:String>Odpri koledar Aero</s:String>
         <s:String>Odpri koledar Modern</s:String>
         <s:String>Odpri center za obvestila</s:String>
+        <s:String>Odpri koledar s temo</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Skrij vrstico opravilne vrstice, ko je skrita z avtomatskim skritjem</s:String>
     <s:String x:Key="allow_alternate_maximized_appearance">Omogoči drugačen videz pri povečanem oknu</s:String>

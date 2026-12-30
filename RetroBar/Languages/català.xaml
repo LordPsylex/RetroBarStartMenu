@@ -64,6 +64,7 @@
         <s:String>Obre el calendari Aero</s:String>
         <s:String>Obre el calendari Modern</s:String>
         <s:String>Obre el centre de notificacions</s:String>
+        <s:String>Obre el calendari amb tema</s:String>
     </x:Array>
     <s:String x:Key="auto_hide_transparent">Amaga _la barra del tot quan s'amagui automàticament</s:String>
     <s:String x:Key="version">Versió {0}</s:String>
