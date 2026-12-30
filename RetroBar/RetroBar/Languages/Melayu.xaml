@@ -1,0 +1,212 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Hartabenda Retrobar</s:String>
+    <s:String x:Key="taskbar_tab">Bar Tugas</s:String>
+    <s:String x:Key="advanced_tab">Lebih Maju</s:String>
+    <s:String x:Key="taskbar_appearance">Paparan Lintangan Tugasan</s:String>
+    <s:String x:Key="notification_area">Bahagian Pemberitahuan</s:String>
+    <s:String x:Key="autostart">Buka secara automatik semasa _log masuk</s:String>
+    <s:String x:Key="language_text">Baha_sa:</s:String>
+    <s:String x:Key="language_tip">Pilih bahasa untuk diguna.</s:String>
+    <s:String x:Key="theme_text">_Tema:</s:String>
+    <s:String x:Key="theme_tip">Pasangkan tema di lipatan Tema.</s:String>
+    <s:String x:Key="location_text">Tem_pat:</s:String>
+    <s:String x:Key="location_tip">Tukar kedudukan lintangan tugasan di paparan.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Kiri</s:String>
+        <s:String>Atas</s:String>
+        <s:String>Kanan</s:String>
+        <s:String>Bawah</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">_Benarkan kelicinan fon</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Benarkan _kelicinan fon dalam menu</s:String>
+    <s:String x:Key="collapse_tray_icons">Jatuhkan kawasan ikon _pemberitahuan</s:String>
+    <s:String x:Key="customize">Ubahsua_i...</s:String>
+    <s:String x:Key="show_clock">Paparkan _jam</s:String>
+    <s:String x:Key="show_multi_mon">Paparkan pada paparan yang _berbilang</s:String>
+    <s:String x:Key="show_quick_launch">Paparkan lancar _segera</s:String>
+    <s:String x:Key="select_location">_Pilih tempat...</s:String>
+    <s:String x:Key="quick_launch_folder">Lancar Segera - Pilih lipatan</s:String>
+    <s:String x:Key="use_software_rendering">_Gunakan terapan dari perisian (software render)</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">Ubahsuai Pemberitahuan</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar memaparkan ikon untuk pemberitahuan yang aktif dan penting, dan sembunyikan yang tidak aktif. Anda juga boleh menetapkan keadaan ini untuk perkara yang disenaraikan dibawah.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Pilih perkara, dan pilih keadaan pemberitahuan:</s:String>
+    <s:String x:Key="hide_when_inactive">Sembunyikan jika tidak aktif</s:String>
+    <s:String x:Key="always_show">Paparkan sentiasa</s:String>
+    <s:String x:Key="name_heading">Nama</s:String>
+    <s:String x:Key="behavior_heading">Keadaan</s:String>
+
+    <s:String x:Key="start_text">Mula</s:String>
+    <s:String x:Key="start_text_xp">mula</s:String>
+    <s:String x:Key="start_button_tip_98">Ketik disini untuk mula.</s:String>
+    <s:String x:Key="start_button_tip">Ketik disini untuk mula</s:String>
+    <s:String x:Key="start_button_tip_vista">Mula</s:String>
+
+    <s:String x:Key="retrobar_title">Lintangan Tugasan RetroBar</s:String>
+    <s:String x:Key="toolbars">_Lintangan Peralatan</s:String>
+    <s:String x:Key="quick_launch">_Lancar Segera</s:String>
+    <s:String x:Key="new_toolbar">_Lintangan Peralatan Baru...</s:String>
+    <s:String x:Key="set_time">_Ubahkan Tarikh/Masa</s:String>
+    <s:String x:Key="show_taskman_2k">Pengurus _Tugasan...</s:String>
+    <s:String x:Key="show_taskman">Pengurus _Tugasan</s:String>
+    <s:String x:Key="tray_properties">Hartab_enda</s:String>
+    <s:String x:Key="update_available">_Pengemaskini tersedia...</s:String>
+    <s:String x:Key="exit_retrobar">_Keluarkan RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">_Ubahsuai Pemberitahuan...</s:String>
+
+    <s:String x:Key="restore">_Kembalikan Semula</s:String>
+    <s:String x:Key="move">_Gerakkan</s:String>
+    <s:String x:Key="size">_Saiz</s:String>
+    <s:String x:Key="minimize">_Turunkan</s:String>
+    <s:String x:Key="maximize">_Naikkan</s:String>
+    <s:String x:Key="close">_Tutup</s:String>
+
+    <s:String x:Key="show_hidden">Paparkan ikon tersembunyi</s:String>
+    <s:String x:Key="hide">Sembunyi</s:String>
+
+    <s:String x:Key="open_folder">&amp;Buka Lipatan</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Mula</s:String>
+    <s:String x:Key="start_menu_picture_heading">Gambar</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Tunjukkan kotak dialog matikan komputer</s:String>
+    <s:String x:Key="start_menu_layout_option">_Susun atur:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Ditetapkan oleh tema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animasikan latar belakang</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">S_ubmenu:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Hitam</s:String>
+        <s:String>Perak</s:String>
+        <s:String>Putih</s:String>
+        <s:String>Kelabu</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Tunjukkan _nama pengguna menggantikan teks dalam logo tema</s:String>
+    <s:String x:Key="start_menu_theme_option">T_ema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Sama seperti bar tugas</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Bilangan maksimum program yang disemat:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Bilangan _maksimum program terkini:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatik</s:String>
+    <s:String x:Key="start_menu_flyout_option">Buka Semua _Program dalam menu berasingan (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Susun Semua P_rogram mengikut:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Folder</s:String>
+        <s:String>Nama</s:String>
+        <s:String>Paling kerap digunakan</s:String>
+        <s:String>Tarikh</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Gunakan menu Mula bertema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Buka _dengan kekunci Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Semua Program</s:String>
+    <s:String x:Key="start_menu_email">E-mel</s:String>
+    <s:String x:Key="start_menu_my_documents">Dokumen Saya</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Dokumen Terkini Saya</s:String>
+    <s:String x:Key="start_menu_my_pictures">Gambar Saya</s:String>
+    <s:String x:Key="start_menu_my_music">Muzik Saya</s:String>
+    <s:String x:Key="start_menu_my_computer">Komputer Saya</s:String>
+    <s:String x:Key="start_menu_control_panel">Panel Kawalan</s:String>
+    <s:String x:Key="start_menu_default_programs">Program Lalai</s:String>
+    <s:String x:Key="start_menu_printers">Pencetak dan Faks</s:String>
+    <s:String x:Key="start_menu_help">Bantuan dan Sokongan</s:String>
+    <s:String x:Key="start_menu_turn_off">Matikan Komputer</s:String>
+    <s:String x:Key="start_menu_programs">Program</s:String>
+    <s:String x:Key="start_menu_settings">Tetapan</s:String>
+    <s:String x:Key="start_menu_search">Cari</s:String>
+    <s:String x:Key="start_menu_run">Jalankan...</s:String>
+    <s:String x:Key="start_menu_log_off">Log Keluar</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Adakah anda pasti mahu log keluar?</s:String>
+    <s:String x:Key="start_menu_shut_down">Matikan...</s:String>
+    <s:String x:Key="start_menu_empty">(Kosong)</s:String>
+    <s:String x:Key="start_menu_loading">Memuatkan...</s:String>
+    <s:String x:Key="start_menu_open">_Buka</s:String>
+    <s:String x:Key="start_menu_start_search">Cari</s:String>
+    <s:String x:Key="start_menu_search_programs">Cari program dan fail</s:String>
+    <s:String x:Key="start_menu_see_more_results">Lihat lebih banyak hasil</s:String>
+    <s:String x:Key="start_menu_devices_printers">Peranti dan Pencetak</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_see_all_results">Lihat lebih banyak hasil</s:String>
+    <s:String x:Key="start_menu_back">Kembali</s:String>
+    <s:String x:Key="start_menu_recent_items">Item Terkini</s:String>
+    <s:String x:Key="start_menu_computer">Komputer</s:String>
+    <s:String x:Key="start_menu_connect_to">Sambung Ke</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Program Lalai</s:String>
+    <s:String x:Key="start_menu_sleep">Tidur</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernasi</s:String>
+    <s:String x:Key="start_menu_lock">Kunci</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Tukar Pengguna</s:String>
+    <s:String x:Key="start_menu_vista_restart">Mulakan Semula</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Pilihan matikan</s:String>
+    <s:String x:Key="start_menu_show_recent">Tun_jukkan program terkini</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Buka _Semua Program dalam menu berasingan</s:String>
+    <s:String x:Key="start_menu_organize_by">Susun mengikut</s:String>
+    <s:String x:Key="start_menu_organize_folder">Folder</s:String>
+    <s:String x:Key="start_menu_organize_name">Nama</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Paling kerap digunakan</s:String>
+    <s:String x:Key="start_menu_organize_date">Tarikh</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Kembalikan program yang dialih keluar</s:String>
+    <s:String x:Key="start_menu_change_picture">Tukar gambar...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Gunakan gambar Windows saya</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Gambar</s:String>
+    <s:String x:Key="start_menu_picture_error">Gambar ini tidak dapat digunakan.</s:String>
+    <s:String x:Key="start_menu_ten_start">Mula</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Baru ditambah</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Paling kerap digunakan</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Disemat</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Jubin anda akan muncul di sini. Klik kanan program dalam senarai dan sematkannya pada menu Mula.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Tiada program ditemui</s:String>
+    <s:String x:Key="start_menu_ten_power">Kuasa</s:String>
+    <s:String x:Key="start_menu_ten_account">Tukar tetapan akaun</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Log Keluar</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_ten_copying">Menyalin jubin daripada menu Mula Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Salin _jubin daripada menu Mula Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Ini menggantikan jubin semasa anda. Teruskan?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Salin jubin daripada menu Mula Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows tidak memberikan jubin untuk disalin.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Namakan kumpulan</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Nyahsemat daripada menu Mula</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Ubah saiz</s:String>
+    <s:String x:Key="start_menu_ten_small">_Kecil</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Sederhana</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Lebar</s:String>
+    <s:String x:Key="start_menu_ten_large">_Besar</s:String>
+    <s:String x:Key="start_menu_account_settings">Akaun Pengguna</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Jalankan sebagai _pentadbir</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Selesaikan masalah keserasian</s:String>
+    <s:String x:Key="start_menu_run_as_user">Jalankan sebagai pengguna lain</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Semat pada bar tugas</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Nyahsemat daripada bar tugas</s:String>
+    <s:String x:Key="start_menu_copy_path">Salin sebagai laluan</s:String>
+    <s:String x:Key="start_menu_previous_versions">Pulihkan versi terdahulu</s:String>
+    <s:String x:Key="start_menu_send_to">Hantar ke</s:String>
+    <s:String x:Key="start_menu_copy">Salin</s:String>
+    <s:String x:Key="start_menu_rename">Namakan semula</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">N_yahpasang</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Adakah anda mahu menyahpasang {0}?</s:String>
+    <s:String x:Key="start_menu_delete">P_adam</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Adakah anda mahu mengalihkan pintasan {0} ke Tong Kitar Semula? Program tidak akan dinyahpasang.</s:String>
+    <s:String x:Key="start_menu_properties">S_ifat</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Matikan Komputer</s:String>
+    <s:String x:Key="start_menu_log_off_title">Log Keluar</s:String>
+    <s:String x:Key="start_menu_stand_by">_Tidur</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Matikan</s:String>
+    <s:String x:Key="start_menu_restart">Mulakan _Semula</s:String>
+    <s:String x:Key="start_menu_switch_user">Tukar _Pengguna</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Log Keluar</s:String>
+    <s:String x:Key="start_menu_cancel">Batal</s:String>
+    <s:String x:Key="start_menu_open_location">Buka _lokasi fail</s:String>
+    <s:String x:Key="start_menu_pin">Semat pada _menu Mula</s:String>
+    <s:String x:Key="start_menu_unpin">Nyahsemat _daripada menu Mula</s:String>
+    <s:String x:Key="start_menu_remove">Ali_h keluar daripada senarai ini</s:String>
+</ResourceDictionary>

@@ -1,0 +1,311 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Propriétés de RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Barre des tâches</s:String>
+    <s:String x:Key="advanced_tab">Paramètres avancés</s:String>
+    <s:String x:Key="taskbar_appearance">Apparence de la barre des tâches</s:String>
+    <s:String x:Key="notification_area">Zone de notifications</s:String>
+    <s:String x:Key="general_heading">Généralités</s:String>
+    <s:String x:Key="clock_heading">Horloge</s:String>
+    <s:String x:Key="autostart">_Démarrer automatiquement à la connexion</s:String>
+    <s:String x:Key="language_text">Lan_gue:</s:String>
+    <s:String x:Key="language_tip">Sélectionnez la langue à utiliser.</s:String>
+    <s:String x:Key="theme_text">_Thème:</s:String>
+    <s:String x:Key="theme_tip">Installez les thèmes dans le dossier "Themes".</s:String>
+    <s:String x:Key="location_text">Posit_ion:</s:String>
+    <s:String x:Key="location_tip">Modifiez l'emplacement de la barre des tâches à l'écran.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>À gauche</s:String>
+        <s:String>En haut</s:String>
+        <s:String>À droite</s:String>
+        <s:String>En bas</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">_Nombre de lignes:</s:String>
+    <s:String x:Key="rowcount_tip">Le nombre de lignes de la barre des tâches quand elle est positionnée en haut ou en bas.</s:String>
+    <s:String x:Key="taskbar_width">Large_ur de la barre des tâches:</s:String>
+    <s:String x:Key="allow_font_smoothing">_Autoriser le lissage des polices</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Autoriser _le lissage des polices dans les menus</s:String>
+    <s:String x:Key="collapse_tray_icons">_Réduire les icônes de la zone de notification</s:String>
+    <s:String x:Key="customize">_Personaliser...</s:String>
+    <s:String x:Key="show_input_language">Afficher l'indicateur de la langue d'_entrée</s:String>
+    <s:String x:Key="show_clock">Afficher l'_horloge</s:String>
+    <s:String x:Key="show_multi_mon">Afficher sur _plusieurs écrans</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Afficher le _bouton "Démarrer" sur toutes les barres des tâches</s:String>
+    <s:String x:Key="show_quick_launch">Afficher la zone de _Lancement rapide</s:String>
+    <s:String x:Key="select_location">_Changer de dossier...</s:String>
+    <s:String x:Key="quick_launch_folder">Lancement rapide - Choisir un dossier</s:String>
+    <s:String x:Key="show_badges">Afficher des _badges d'informations</s:String>
+    <s:String x:Key="show_window_previews">Afficher l'aperçu des _fenêtres (vignettes/thumbnails)</s:String>
+    <s:String x:Key="use_software_rendering">_Utiliser le rendu logiciel</s:String>
+    <s:String x:Key="add_show_desktop_button">Ajouter le bouton "Afficher le _bureau"</s:String>
+    <s:String x:Key="enable_auto_hide">Activer l'auto-_masquage de la barre des tâches (auto-hide)</s:String>
+    <s:String x:Key="lock_taskbar">_Verrouiller la barre des tâches</s:String>
+    <s:String x:Key="multiple_displays">Plusieurs écrans</s:String>
+    <s:String x:Key="show_tasks_on">Afficher des _tâches sur:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Toutes les barres des tâches</s:String>
+        <s:String>La même barre des tâches que la fenêtre</s:String>
+        <s:String>La même barre des tâches que la fenêtre et la barre des tâches primaire</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Si nécessaire par le thème</s:String>
+        <s:String>Toujours</s:String>
+        <s:String>Jamais</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">Action de clic mo_yen:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Ne rien faire</s:String>
+        <s:String>Ouvrir une nouvelle instance</s:String>
+        <s:String>Fermer la tâche</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">Action de clic sur l'_horologe:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Ne rien faire</s:String>
+        <s:String>Ouvrir le calendrier "Aero"</s:String>
+        <s:String>Ouvrir le calendrier "Modern"</s:String>
+        <s:String>Ouvrir le Centre de notifications</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">_Masquer la ligne de la barre des tâches lorsque la barre des tâches est auto-masquée</s:String>
+    <s:String x:Key="version">Version {0}</s:String>
+    <s:String x:Key="visit_on_github">Visiter RetroBar sur GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Échelle de la barre des tâches</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Le réglage actuel: {0}%</s:String>
+    <s:String x:Key="debug_logging">_Activer la journalisation de débogage</s:String>
+    <s:String x:Key="check_for_updates">_Vérifier la disponibilité des mises à jour</s:String>
+    <s:String x:Key="show_exit_menu_item">Afficher l'option "_Quitter RetroBar" dans le menu contextuel sous le clic droit</s:String>
+    <s:String x:Key="show_end_task_button">Afficher l'option "_Forcer l'arrêt" dans le menu contextuel sous le clic droit</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Utiliser l'effet de _glissement au déplacement des boutons</s:String>
+    <s:String x:Key="show_clock_seconds">Afficher des _secondes dans l'horloge</s:String>
+    <s:String x:Key="open_custom_themes_folder">Ouvrir le dossier des thèmes personnalisés ("Themes")</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Action des raccourcis Win+[0-9]:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Défaut Windows</s:String>
+        <s:String>Basculer entre les tâches</s:String>
+        <s:String>Ouvrir un élément du Lancement rapide</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">Raccourcis clavier RetroBar</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar va remplacer les raccourcis clavier de la barre des tâches Windows. Même si RetroBar est fermé, ils ne seront pas restaurés dans Windows jusqu'à ce que vous vous déconnectiez et reconnectiez.</s:String>
+    <s:String x:Key="allow_blur_behind">Autoriser le _flou derrière la barre des tâches transparente</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">Personnaliser les notifications</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar affiche des icônes pour les notifications actives et urgentes et cache des icônes inactives. Vous pouvez modifier le comportement des éléments de la liste ci-dessous.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Sélectionnez un élément, puis modifiez son comportement de notification:</s:String>
+    <s:String x:Key="hide_when_inactive">Masquer quand inactif</s:String>
+    <s:String x:Key="always_show">Toujours afficher</s:String>
+    <s:String x:Key="always_hide">Toujours masquer</s:String>
+    <s:String x:Key="remove">Retirer</s:String>
+    <s:String x:Key="name_heading">Nom</s:String>
+    <s:String x:Key="behavior_heading">Comportement</s:String>
+    <s:String x:Key="invert_heading">Invertir</s:String>
+
+    <s:String x:Key="start_text">Démarrer</s:String>
+    <s:String x:Key="start_text_xp">démarrer</s:String>
+    <s:String x:Key="start_button_tip_98">Cliquez ici pour commencer.</s:String>
+    <s:String x:Key="start_button_tip">Cliquez ici pour commencer</s:String>
+    <s:String x:Key="start_button_tip_vista">Démarrer</s:String>
+
+    <s:String x:Key="retrobar_title">Barre des tâches RetroBar</s:String>
+    <s:String x:Key="toolbars">Barres d'ou_tils</s:String>
+    <s:String x:Key="quick_launch">Lancement _rapide</s:String>
+    <s:String x:Key="new_toolbar">_Nouvelle barre d'outils...</s:String>
+    <s:String x:Key="set_time">Ajuster la _date/l'heure</s:String>
+    <s:String x:Key="cascade">Organiser les fenêtres en _cascade</s:String>
+    <s:String x:Key="horiz_tile">Carreler les fenêtres _horizontalement</s:String>
+    <s:String x:Key="vert_tile">Carreler les fenêtres _verticalement</s:String>
+    <s:String x:Key="toggle_desktop">Afficher le _bureau</s:String>
+    <s:String x:Key="hide_desktop">Afficher les _fenêtres ouvertes</s:String>
+    <s:String x:Key="undo_cascade">Annuler la ca_scade</s:String>
+    <s:String x:Key="undo_tile">Annuler le ca_rrelage</s:String>
+    <s:String x:Key="undo_minimize_all">Annuler l'action de réduire _tout</s:String>
+    <s:String x:Key="show_taskman_2k">_Gestionnaire des tâches...</s:String>
+    <s:String x:Key="show_taskman">_Gestionnaire des tâches</s:String>
+    <s:String x:Key="tray_properties">P_ropriétés</s:String>
+    <s:String x:Key="update_available">_Mise à jour disponible...</s:String>
+    <s:String x:Key="exit_retrobar">_Quitter RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">_Personnaliser les notifications...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Verrouiller la barre des tâches</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Mettre au premier plan/Restaurer le bureau</s:String>
+    <s:String x:Key="show_desktop_tip">Afficher le bureau</s:String>
+    <s:String x:Key="show_desktop_95">_Bureau</s:String>
+    <s:String x:Key="show_desktop">_Afficher le bureau</s:String>
+    <s:String x:Key="peek_at_desktop">_Coup d'oeil a la bureau</s:String>
+
+    <s:String x:Key="restore">_Restaurer</s:String>
+    <s:String x:Key="move">Dép_lacer</s:String>
+    <s:String x:Key="size">_Taille</s:String>
+    <s:String x:Key="minimize">Réd_uire</s:String>
+    <s:String x:Key="maximize">Agra_ndir</s:String>
+    <s:String x:Key="close">_Fermer</s:String>
+    <s:String x:Key="end_task">_Forcer l'arrêt</s:String>
+
+    <s:String x:Key="show_hidden">Afficher les icônes cachées</s:String>
+    <s:String x:Key="hide">Masquer</s:String>
+
+    <s:String x:Key="open_folder">&amp;Ouvrir le dossier</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">Clic droit pour les options IME</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME désactivé</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">Hiragana</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Katakana pleine largeur</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Alphanumérique pleine largeur</s:String>
+    <s:String x:Key="ime_input_katakana">Katakana demi-largeur</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Alphanumérique demi-largeur</s:String>
+    <s:String x:Key="ime_input_direct">Saisie directe</s:String>
+    <s:String x:Key="ime_open_pad">Pad IME</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">Ajouter un mot</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Dictionnaire supplémentaire</s:String>
+    <s:String x:Key="ime_open_properties">Paramètres</s:String>
+    <s:String x:Key="ime_input_key">Méthode de saisie</s:String>
+    <s:String x:Key="ime_input_key_roma">Saisie Romaji</s:String>
+    <s:String x:Key="ime_input_key_kana">Saisie Kana</s:String>
+    <s:String x:Key="ime_conversion">Mode de conversion</s:String>
+    <s:String x:Key="ime_conversion_general">Général</s:String>
+    <s:String x:Key="ime_conversion_none">Aucune conversion</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Démarrer</s:String>
+    <s:String x:Key="start_menu_picture_heading">Image</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Afficher la boîte de dialogue d'arrêt</s:String>
+    <s:String x:Key="start_menu_layout_option">_Disposition :</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Définie par le thème</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">Animer _l'arrière-plan</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Sous-menus :</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Noir</s:String>
+        <s:String>Argent</s:String>
+        <s:String>Blanc</s:String>
+        <s:String>Gris</s:String>
+        <s:String>Carbone</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Afficher le _nom d'utilisateur à la place du texte du logo du thème</s:String>
+    <s:String x:Key="start_menu_theme_option">_Thème:</s:String>
+    <s:String x:Key="start_menu_theme_same">Identique à la barre des tâches</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Nombre _maximal de programmes épinglés :</s:String>
+    <s:String x:Key="start_menu_recent_limit">Nombre maximal de _programmes récents :</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatique</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Ouvrir Tous les programmes dans un menu séparé (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">O_rganiser Tous les programmes par :</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Dossiers</s:String>
+        <s:String>Nom</s:String>
+        <s:String>Les plus utilisés</s:String>
+        <s:String>Date</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Utiliser un menu Démarrer avec thème</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">L'ou_vrir avec la touche Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Tous les programmes</s:String>
+    <s:String x:Key="start_menu_email">Courrier électronique</s:String>
+    <s:String x:Key="start_menu_my_documents">Mes documents</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Mes documents récents</s:String>
+    <s:String x:Key="start_menu_my_pictures">Mes images</s:String>
+    <s:String x:Key="start_menu_my_music">Ma musique</s:String>
+    <s:String x:Key="start_menu_my_computer">Poste de travail</s:String>
+    <s:String x:Key="start_menu_control_panel">Panneau de configuration</s:String>
+    <s:String x:Key="start_menu_default_programs">Programmes par défaut</s:String>
+    <s:String x:Key="start_menu_printers">Imprimantes et télécopieurs</s:String>
+    <s:String x:Key="start_menu_help">Aide et support</s:String>
+    <s:String x:Key="start_menu_turn_off">Arrêter l'ordinateur</s:String>
+    <s:String x:Key="start_menu_programs">Programmes</s:String>
+    <s:String x:Key="start_menu_settings">Paramètres</s:String>
+    <s:String x:Key="start_menu_search">Rechercher</s:String>
+    <s:String x:Key="start_menu_run">Exécuter...</s:String>
+    <s:String x:Key="start_menu_log_off">Fermer la session</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Voulez-vous vraiment fermer la session ?</s:String>
+    <s:String x:Key="start_menu_shut_down">Arrêter...</s:String>
+    <s:String x:Key="start_menu_empty">(Vide)</s:String>
+    <s:String x:Key="start_menu_loading">Chargement...</s:String>
+    <s:String x:Key="start_menu_open">_Ouvrir</s:String>
+    <s:String x:Key="start_menu_start_search">Rechercher</s:String>
+    <s:String x:Key="start_menu_search_programs">Rechercher les programmes et fichiers</s:String>
+    <s:String x:Key="start_menu_see_more_results">Voir plus de résultats</s:String>
+    <s:String x:Key="start_menu_devices_printers">Périphériques et imprimantes</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Arrêter</s:String>
+    <s:String x:Key="start_menu_see_all_results">Voir plus de résultats</s:String>
+    <s:String x:Key="start_menu_back">Retour</s:String>
+    <s:String x:Key="start_menu_recent_items">Éléments récents</s:String>
+    <s:String x:Key="start_menu_computer">Ordinateur</s:String>
+    <s:String x:Key="start_menu_connect_to">Connexion</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programmes par défaut</s:String>
+    <s:String x:Key="start_menu_sleep">Mettre en veille</s:String>
+    <s:String x:Key="start_menu_hibernate">Mettre en veille prolongée</s:String>
+    <s:String x:Key="start_menu_lock">Verrouiller</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Changer d'utilisateur</s:String>
+    <s:String x:Key="start_menu_vista_restart">Redémarrer</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Arrêter</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Options d'arrêt</s:String>
+    <s:String x:Key="start_menu_show_recent">A_fficher les programmes récents</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Ouvrir _Tous les programmes dans un menu séparé</s:String>
+    <s:String x:Key="start_menu_organize_by">Organiser par</s:String>
+    <s:String x:Key="start_menu_organize_folder">Dossiers</s:String>
+    <s:String x:Key="start_menu_organize_name">Nom</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Les plus utilisés</s:String>
+    <s:String x:Key="start_menu_organize_date">Date</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Rétablir les programmes retirés</s:String>
+    <s:String x:Key="start_menu_change_picture">Changer l'image...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Utiliser mon image Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Images</s:String>
+    <s:String x:Key="start_menu_picture_error">Cette image n'a pas pu être utilisée.</s:String>
+    <s:String x:Key="start_menu_ten_start">Démarrer</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Récemment ajoutées</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Les plus utilisés</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Épinglé</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Vos vignettes apparaissent ici. Cliquez avec le bouton droit sur un programme de la liste et épinglez-le au menu Démarrer.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Aucun programme trouvé</s:String>
+    <s:String x:Key="start_menu_ten_power">Marche/Arrêt</s:String>
+    <s:String x:Key="start_menu_ten_account">Modifier les paramètres du compte</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Fermer la session</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Arrêter</s:String>
+    <s:String x:Key="start_menu_ten_copying">Copie de vos vignettes depuis le menu Démarrer de Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Copier les vignettes du menu Démarrer de Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Vos vignettes actuelles seront remplacées. Continuer ?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Copier les vignettes du menu Démarrer de Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows n'a fourni aucune vignette à copier.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Dossier</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Nommer le groupe</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Détacher du menu Démarrer</s:String>
+    <s:String x:Key="start_menu_ten_resize">R_edimensionner</s:String>
+    <s:String x:Key="start_menu_ten_small">_Petite</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Moyenne</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Large</s:String>
+    <s:String x:Key="start_menu_ten_large">_Grande</s:String>
+    <s:String x:Key="start_menu_account_settings">Comptes d'utilisateurs</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Exécuter en tant _qu'administrateur</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Résoudre les problèmes de compatibilité</s:String>
+    <s:String x:Key="start_menu_run_as_user">Exécuter en tant qu'autre utilisateur</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Épingler à la barre des tâches</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Détacher de la barre des tâches</s:String>
+    <s:String x:Key="start_menu_copy_path">Copier en tant que chemin d'accès</s:String>
+    <s:String x:Key="start_menu_previous_versions">Restaurer les versions précédentes</s:String>
+    <s:String x:Key="start_menu_send_to">Envoyer vers</s:String>
+    <s:String x:Key="start_menu_copy">Copier</s:String>
+    <s:String x:Key="start_menu_rename">Renommer</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">D_ésinstaller</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Voulez-vous désinstaller {0} ?</s:String>
+    <s:String x:Key="start_menu_delete">_Supprimer</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Voulez-vous placer le raccourci de {0} dans la Corbeille ? Le programme ne sera pas désinstallé.</s:String>
+    <s:String x:Key="start_menu_properties">_Propriétés</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Arrêter l'ordinateur</s:String>
+    <s:String x:Key="start_menu_log_off_title">Fermer la session</s:String>
+    <s:String x:Key="start_menu_stand_by">_Mettre en veille</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Arrêter</s:String>
+    <s:String x:Key="start_menu_restart">_Redémarrer</s:String>
+    <s:String x:Key="start_menu_switch_user">_Changer d'utilisateur</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Fermer la session</s:String>
+    <s:String x:Key="start_menu_cancel">Annuler</s:String>
+    <s:String x:Key="start_menu_open_location">Ouvrir _l'emplacement du fichier</s:String>
+    <s:String x:Key="start_menu_pin">Épingler _au menu Démarrer</s:String>
+    <s:String x:Key="start_menu_unpin">Détacher du _menu Démarrer</s:String>
+    <s:String x:Key="start_menu_remove">S_upprimer de cette liste</s:String>
+</ResourceDictionary>

@@ -1,0 +1,326 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Svojstva RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Programska traka</s:String>
+    <s:String x:Key="advanced_tab">Napredne postavke</s:String>
+    <s:String x:Key="taskbar_appearance">Izgled programske trake</s:String>
+    <s:String x:Key="notification_area">Područje obavijesti</s:String>
+    <s:String x:Key="general_heading">Općenito</s:String>
+    <s:String x:Key="clock_heading">Sat</s:String>
+    <s:String x:Key="autostart">Auto_matski pokrenuti pri pokretanju</s:String>
+    <s:String x:Key="language_text">Jez_ik:</s:String>
+    <s:String x:Key="language_tip">Odaberi jezik koji ćete koristiti.</s:String>
+    <s:String x:Key="theme_text">_Teme:</s:String>
+    <s:String x:Key="theme_tip">Instaliraj teme u mapu za teme.</s:String>
+    <s:String x:Key="location_text">_Položaj:</s:String>
+    <s:String x:Key="location_tip">Promijenite položaj programske trake.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Lijevo</s:String>
+        <s:String>Vrh</s:String>
+        <s:String>Desno</s:String>
+        <s:String>Dno</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Broj _redova:</s:String>
+    <s:String x:Key="rowcount_tip">Broj redova na programskoj traci kad je na vrhu ili dnu.</s:String>
+    <s:String x:Key="taskbar_width">_Širina programske trake:</s:String>
+    <s:String x:Key="allow_font_smoothing">_Dopusti izglađivanje fonta</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">_Dopusti izglađivanje fonta u izbornicima</s:String>
+    <s:String x:Key="collapse_tray_icons">_Sakrij neaktivne ikone</s:String>
+    <s:String x:Key="customize">P_rilagodi...</s:String>
+    <s:String x:Key="show_input_language">Prikaži raspored _tipkovnice</s:String>
+    <s:String x:Key="show_clock">Prikaži sa_t</s:String>
+    <s:String x:Key="show_multi_mon">Prikaži na _više zaslona</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Prikaži gumb _Start na svim zaslonima</s:String>
+    <s:String x:Key="show_quick_launch">Prikaži _Brzo pokretanje</s:String>
+    <s:String x:Key="select_location">_Odaberi lokaciju...</s:String>
+    <s:String x:Key="quick_launch_folder">Odaberi mapu za brzo pokretanje</s:String>
+    <s:String x:Key="show_badges">Prikaži zna_čke</s:String>
+    <s:String x:Key="show_window_previews">Prikaži prikaz prozora (Umanjena _sličica)</s:String>
+    <s:String x:Key="use_software_rendering">_Koristi softversko renderanje</s:String>
+    <s:String x:Key="add_show_desktop_button">Dodaj _gumb za radnu površinu</s:String>
+    <s:String x:Key="enable_auto_hide">A_utomatski sakrij programsku traku</s:String>
+    <s:String x:Key="lock_taskbar">_Zaključaj programsku traku</s:String>
+    <s:String x:Key="multiple_displays">Više zaslona</s:String>
+    <s:String x:Key="show_tasks_on">P_rikaži programe na:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Sve programske trake</s:String>
+        <s:String>Ista programska traka kao prozor</s:String>
+        <s:String>Ista programska traka kao prozor i primarnoj</s:String>
+    </x:Array>
+    <s:String x:Key="invert_grayscale_colors">_Invertiraj ikonice sivog tona:</s:String>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Po potrebi teme</s:String>
+        <s:String>Uvijek</s:String>
+        <s:String>Nikad</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">_Akcija srednjeg gumba miša:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Ništa</s:String>
+        <s:String>Otvaranje nove instance</s:String>
+        <s:String>Zatvori program</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">_Akcija pritiska na sat:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Ništa</s:String>
+        <s:String>Otvori aero kalendar</s:String>
+        <s:String>Otvori moderni kalendar</s:String>
+        <s:String>Otvori centar za obavijesti</s:String>
+    </x:Array>
+    <s:String x:Key="task_wheel_action">Akcija kotača _miša:</s:String>
+    <x:Array x:Key="task_wheel_action_values" Type="s:String">
+        <s:String>Ništa</s:String>
+        <s:String>Prikaži/sakrij prozor</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Sakrij _crtu programske trake dok je skrivena</s:String>
+    <s:String x:Key="allow_alternate_maximized_appearance">Dopusti drukčiji izg_led kad je prozor maksimiziran</s:String>
+    <s:String x:Key="version">Verzija {0}</s:String>
+    <s:String x:Key="visit_on_github">Posjete RetroBar na GitHubu</s:String>
+    <s:String x:Key="taskbar_scale">Omjer programske trake</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Trenutačne postavke: {0}%</s:String>
+    <s:String x:Key="debug_logging">Omogući _bilježenje</s:String>
+    <s:String x:Key="check_for_updates">Provjeravaj za a_žuriranja</s:String>
+    <s:String x:Key="show_exit_menu_item">Prikaži _Izlaznu opciju u kontekstnom izborniku</s:String>
+    <s:String x:Key="show_end_task_button">Prikaži opciju _Ugasi program u kontekstnom izborniku</s:String>
+    <s:String x:Key="slide_taskbar_buttons">_Klizanje gumbova programske trake</s:String>
+    <s:String x:Key="show_clock_seconds">_Prikaži sekunde na satu</s:String>
+    <s:String x:Key="open_custom_themes_folder">Otvori mapu za prilagođene teme</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Akcije Win+[0-9] _prečaca:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Zadane od Windowsa</s:String>
+        <s:String>Promijeni programe</s:String>
+        <s:String>Otvori stavku Brzog pokretača</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">RetroBar prečaci</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar će nadjačati prečace Windows programske trake. Čak i kada je RetroBar ugašen, prečaci se neće vratiti na zadane postavke sustava Windows dok se ne odjavite i ponovno prijavite.</s:String>
+    <s:String x:Key="allow_blur_behind">Omogući _zamućenje iza prozirne programske trake</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="clock_format_help">Prikaži dostupne opcije za formatiranje sata</s:String>
+    <s:String x:Key="clock_format_warning">Napomena: Prilagođeno formatiranje sata možda neće raditi kao očekivano ako vaša odabrana tema sadrži vlastiti posebni format.</s:String>
+    <s:String x:Key="override_clock_format">_Format prilagoženog sata:</s:String>
+    <s:String x:Key="override_ampm_designators">Prilagođene vremenske _oznake:</s:String>
+    <s:String x:Key="am_designator">AM:</s:String>
+    <s:String x:Key="pm_designator">PM:</s:String>
+
+    <s:String x:Key="customize_notifications">Prilagodi obavijesti</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar prikazuje ikone aktivnih i hitnih obavijesti, a sakriva neaktivne. Takvo ponašanje možete promijeniti za stavke na popisu.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Odaberi stavku, onda odaberite njezino obavijesno ponašanje:</s:String>
+    <s:String x:Key="hide_when_inactive">Sakrij kad je neaktivno</s:String>
+    <s:String x:Key="always_show">Uvijek prikaži</s:String>
+    <s:String x:Key="always_hide">Uvijek sakrij</s:String>
+    <s:String x:Key="remove">Ukloni</s:String>
+    <s:String x:Key="name_heading">Naziv</s:String>
+    <s:String x:Key="behavior_heading">Ponašanje</s:String>
+    <s:String x:Key="invert_heading">Invertiraj</s:String>
+
+    <s:String x:Key="start_text">Start</s:String>
+    <s:String x:Key="start_text_xp">Start</s:String>
+    <s:String x:Key="start_button_tip_98">Pritisnite ovdje za početak.</s:String>
+    <s:String x:Key="start_button_tip">Pritisnite ovdje za početak</s:String>
+    <s:String x:Key="start_button_tip_vista">Početak</s:String>
+
+    <s:String x:Key="retrobar_title">RetroBar programska traka</s:String>
+    <s:String x:Key="toolbars">_Alatne trake</s:String>
+    <s:String x:Key="quick_launch">_Brzo pokretanje</s:String>
+    <s:String x:Key="new_toolbar">_Nove alatne trake...</s:String>
+    <s:String x:Key="set_time">Podesi _Datum/Vrijeme</s:String>
+    <s:String x:Key="cascade">_Kaskadno složi prozore.</s:String>
+    <s:String x:Key="horiz_tile">Poploči prozore _vodoravno</s:String>
+    <s:String x:Key="vert_tile">Poploči prozore _okomito</s:String>
+    <s:String x:Key="toggle_desktop">_Prikaži radnu površinu</s:String>
+    <s:String x:Key="hide_desktop">_Prikaži otvorene prozore</s:String>
+    <s:String x:Key="undo_cascade">_Poništi kaskadno redanje</s:String>
+    <s:String x:Key="undo_tile">_Poništi vodoravno/okomito redanje</s:String>
+    <s:String x:Key="undo_minimize_all">_Poništi umanjenje svega</s:String>
+    <s:String x:Key="show_taskman_2k">_Upravitelj zadataka...</s:String>
+    <s:String x:Key="show_taskman">_Upravitelj zadataka</s:String>
+    <s:String x:Key="tray_properties">S_vojstva</s:String>
+    <s:String x:Key="update_available">_Ažuriranje dostupno...</s:String>
+    <s:String x:Key="exit_retrobar">_Izađi iz RetroBara</s:String>
+    <s:String x:Key="restart_retrobar">Ponovno _pokreni RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">Prilagod_i obavijesti...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Zaključaj programsku traku</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Pojavi/vrati se na radnu površinu</s:String>
+    <s:String x:Key="show_desktop_tip">Pokaži radnu površinu</s:String>
+    <s:String x:Key="show_desktop_95">_Radna površina</s:String>
+    <s:String x:Key="show_desktop">_Pokaži radnu površinu</s:String>
+    <s:String x:Key="peek_at_desktop">P_ogled na radnu površinu</s:String>
+
+    <s:String x:Key="restore">_Vrati</s:String>
+    <s:String x:Key="move">_Premjesti</s:String>
+    <s:String x:Key="size">_Veličina</s:String>
+    <s:String x:Key="minimize">Mi_nimiziraj</s:String>
+    <s:String x:Key="maximize">_Maksimiziraj</s:String>
+    <s:String x:Key="close">_Zatvori</s:String>
+    <s:String x:Key="end_task">_Ugasi program</s:String>
+
+    <s:String x:Key="show_hidden">Prikaži sakrivene ikone</s:String>
+    <s:String x:Key="hide">Sakrij</s:String>
+
+    <s:String x:Key="open_folder">&amp;Otvori mapu</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">Pritisnite desni gumb miša za IME opcije</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME onemogućen</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">_Hiragana</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Puna _Katakana</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Puno _Alfanumeričko</s:String>
+    <s:String x:Key="ime_input_katakana">Polovna K_atakana</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Polovno A_lfanumeričko</s:String>
+    <s:String x:Key="ime_input_direct">Izravni unos</s:String>
+    <s:String x:Key="ime_open_pad">IME _ploča</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">Dodaj _riječ</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Korisnički r_ječnički alat</s:String>
+    <s:String x:Key="ime_open_properties">_Svojstva</s:String>
+    <s:String x:Key="ime_input_key">Način _unosa</s:String>
+    <s:String x:Key="ime_input_key_roma">_Romaji unos</s:String>
+    <s:String x:Key="ime_input_key_kana">_Kana unos</s:String>
+    <s:String x:Key="ime_conversion">Način pretvorbe</s:String>
+    <s:String x:Key="ime_conversion_general">_Generalno</s:String>
+    <s:String x:Key="ime_conversion_none">_Bez pretvorbe</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Izbornik Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Slika</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Prikaži dijaloški okvir za isključivanje</s:String>
+    <s:String x:Key="start_menu_layout_option">_Raspored:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Prema temi</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animiraj pozadinu</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">P_odizbornici:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Crna</s:String>
+        <s:String>Srebrna</s:String>
+        <s:String>Bijela</s:String>
+        <s:String>Siva</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Prikaži _korisničko ime umjesto teksta u logotipu teme</s:String>
+    <s:String x:Key="start_menu_theme_option">_Teme:</s:String>
+    <s:String x:Key="start_menu_theme_same">Isto kao programska traka</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Najviše prikvačenih programa:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Na_jviše nedavnih programa:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatski</s:String>
+    <s:String x:Key="start_menu_flyout_option">Otvori _Sve programe u zasebnom izborniku (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Or_ganiziraj Sve programe prema:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mape</s:String>
+        <s:String>Naziv</s:String>
+        <s:String>Najčešće korišteno</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Koristi _izbornik Start s temom</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Ot_vori ga tipkom Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Svi programi</s:String>
+    <s:String x:Key="start_menu_email">E-pošta</s:String>
+    <s:String x:Key="start_menu_my_documents">Moji dokumenti</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Moji nedavni dokumenti</s:String>
+    <s:String x:Key="start_menu_my_pictures">Moje slike</s:String>
+    <s:String x:Key="start_menu_my_music">Moja glazba</s:String>
+    <s:String x:Key="start_menu_my_computer">Moje računalo</s:String>
+    <s:String x:Key="start_menu_control_panel">Upravljačka ploča</s:String>
+    <s:String x:Key="start_menu_default_programs">Zadani programi</s:String>
+    <s:String x:Key="start_menu_printers">Pisači i faksovi</s:String>
+    <s:String x:Key="start_menu_help">Pomoć i podrška</s:String>
+    <s:String x:Key="start_menu_turn_off">Isključi računalo</s:String>
+    <s:String x:Key="start_menu_programs">Programi</s:String>
+    <s:String x:Key="start_menu_settings">Postavke</s:String>
+    <s:String x:Key="start_menu_search">Pretraži</s:String>
+    <s:String x:Key="start_menu_run">Pokreni...</s:String>
+    <s:String x:Key="start_menu_log_off">Odjava</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Jeste li sigurni da se želite odjaviti?</s:String>
+    <s:String x:Key="start_menu_shut_down">Isključi...</s:String>
+    <s:String x:Key="start_menu_empty">(Prazno)</s:String>
+    <s:String x:Key="start_menu_loading">Učitavanje...</s:String>
+    <s:String x:Key="start_menu_open">_Otvori</s:String>
+    <s:String x:Key="start_menu_start_search">Pretraži</s:String>
+    <s:String x:Key="start_menu_search_programs">Pretraži programe i datoteke</s:String>
+    <s:String x:Key="start_menu_see_more_results">Prikaži više rezultata</s:String>
+    <s:String x:Key="start_menu_devices_printers">Uređaji i pisači</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_see_all_results">Prikaži više rezultata</s:String>
+    <s:String x:Key="start_menu_back">Natrag</s:String>
+    <s:String x:Key="start_menu_recent_items">Nedavne stavke</s:String>
+    <s:String x:Key="start_menu_computer">Računalo</s:String>
+    <s:String x:Key="start_menu_connect_to">Poveži se s</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Zadani programi</s:String>
+    <s:String x:Key="start_menu_sleep">Stanje mirovanja</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernacija</s:String>
+    <s:String x:Key="start_menu_lock">Zaključaj</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Promijeni korisnika</s:String>
+    <s:String x:Key="start_menu_vista_restart">Ponovno pokreni</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Mogućnosti isključivanja</s:String>
+    <s:String x:Key="start_menu_show_recent">Prika_ži nedavne programe</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Otvori _Sve programe u zasebnom izborniku</s:String>
+    <s:String x:Key="start_menu_organize_by">Organiziraj prema</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mape</s:String>
+    <s:String x:Key="start_menu_organize_name">Naziv</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Najčešće korišteno</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Vrati uklonjene programe</s:String>
+    <s:String x:Key="start_menu_change_picture">Promijeni sliku...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Koristi moju sliku iz sustava Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Slike</s:String>
+    <s:String x:Key="start_menu_picture_error">Ovu sliku nije moguće koristiti.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nedavno dodano</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Najčešće korišteno</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Prikvačeno</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Ovdje dolaze vaše pločice. Desnom tipkom miša kliknite program na popisu i prikvačite ga na izbornik Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nema pronađenih programa</s:String>
+    <s:String x:Key="start_menu_ten_power">Napajanje</s:String>
+    <s:String x:Key="start_menu_ten_account">Promijeni postavke računa</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Odjava</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopiranje pločica iz izbornika Start sustava Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiraj pločice iz izbornika Start sustava Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Ovo zamjenjuje vaše trenutačne pločice. Nastaviti?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiraj pločice iz izbornika Start sustava Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows nije dao pločice za kopiranje.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mapa</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Imenuj grupu</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Otkvači s _izbornika Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Promijeni veličinu</s:String>
+    <s:String x:Key="start_menu_ten_small">_Malo</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Srednje</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Široko</s:String>
+    <s:String x:Key="start_menu_ten_large">_Veliko</s:String>
+    <s:String x:Key="start_menu_account_settings">Korisnički računi</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Pokreni kao _administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Otkloni poteškoće s kompatibilnošću</s:String>
+    <s:String x:Key="start_menu_run_as_user">Pokreni kao drugi korisnik</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Prikvači na programsku traku</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Otkvači s programske trake</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiraj kao put</s:String>
+    <s:String x:Key="start_menu_previous_versions">Vrati prethodne verzije</s:String>
+    <s:String x:Key="start_menu_send_to">Pošalji u</s:String>
+    <s:String x:Key="start_menu_copy">Kopiraj</s:String>
+    <s:String x:Key="start_menu_rename">Preimenuj</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">_Deinstaliraj</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Želite li deinstalirati {0}?</s:String>
+    <s:String x:Key="start_menu_delete">I_zbriši</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Želite li premjestiti prečac za {0} u koš za smeće? Time se program ne deinstalira.</s:String>
+    <s:String x:Key="start_menu_properties">Svo_jstva</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Isključi računalo</s:String>
+    <s:String x:Key="start_menu_log_off_title">Odjava</s:String>
+    <s:String x:Key="start_menu_stand_by">_Stanje mirovanja</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Isključi</s:String>
+    <s:String x:Key="start_menu_restart">_Ponovno pokreni</s:String>
+    <s:String x:Key="start_menu_switch_user">Promijeni _korisnika</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Odjava</s:String>
+    <s:String x:Key="start_menu_cancel">Odustani</s:String>
+    <s:String x:Key="start_menu_open_location">Otvori _mjesto datoteke</s:String>
+    <s:String x:Key="start_menu_pin">Prikvači _na izbornik Start</s:String>
+    <s:String x:Key="start_menu_unpin">O_tkvači s izbornika Start</s:String>
+    <s:String x:Key="start_menu_remove">_Ukloni s ovog popisa</s:String>
+</ResourceDictionary>

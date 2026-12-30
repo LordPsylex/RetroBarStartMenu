@@ -1,0 +1,225 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">تنظیمات رتروبار</s:String>
+    <s:String x:Key="taskbar_tab">نوار وظیفه</s:String>
+    <s:String x:Key="advanced_tab">پیشرفته</s:String>
+    <s:String x:Key="taskbar_appearance">ظاهر نوار وظیفه</s:String>
+    <s:String x:Key="notification_area">منطقه اعلان‌ها</s:String>
+    <s:String x:Key="autostart">در راه‌اندازی سیستم اجرا شود</s:String>
+    <s:String x:Key="language_text">زبان و ظاهر:</s:String>
+    <s:String x:Key="language_tip">لطفاً زبان را انتخاب کنید.</s:String>
+    <s:String x:Key="theme_text">_تم:</s:String>
+    <s:String x:Key="theme_tip">تم را در پوشه تم نوار وظیفه نصب کنید.</s:String>
+    <s:String x:Key="location_text">مکان:</s:String>
+    <s:String x:Key="location_tip">مکان نوار وظیفه</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>چپ</s:String>
+        <s:String>بالا</s:String>
+        <s:String>راست</s:String>
+        <s:String>پایین</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">_صاف‌سازی فونت</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">صاف‌سازی فونت در _منوها</s:String>
+    <s:String x:Key="collapse_tray_icons">آیکون‌ها در منطقه اعلان‌ها جمع شوند</s:String>
+    <s:String x:Key="customize">سفارشی‌سازی</s:String>
+    <s:String x:Key="show_clock">نمایش ساعت</s:String>
+    <s:String x:Key="show_multi_mon">نمایش در چند مانیتور</s:String>
+    <s:String x:Key="show_quick_launch">کوییک لانچ</s:String>
+    <s:String x:Key="select_location">_انتخاب مکان...</s:String>
+    <s:String x:Key="quick_launch_folder">پوشه کوییک لانچ</s:String>
+    <s:String x:Key="show_window_previews">نمایش _پیش‌نمایش پنجره‌ها (thumbnails)</s:String>
+    <s:String x:Key="use_software_rendering">_رندر نرم‌افزاری</s:String>
+    <s:String x:Key="multiple_displays">چندین مانیتور</s:String>
+    <s:String x:Key="show_tasks_on">نمایش وظایف در:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>همه نوارهای وظیفه</s:String>
+        <s:String>نوار وظیفه در مانیتور ۱</s:String>
+        <s:String>نوار وظیفه در مانیتورهای دیگر</s:String>
+    </x:Array>
+    <s:String x:Key="version">نسخه {0}</s:String>
+    <s:String x:Key="visit_on_github">مراجعه به گیت‌هاب</s:String>
+    <s:String x:Key="ok_dialog">تایید</s:String>
+
+    <s:String x:Key="customize_notifications">تنظیمات اعلان‌ها</s:String>
+    <s:String x:Key="customize_notifications_info">رتروبار همیشه اعلان‌های جمع‌آوری‌شده را نمایش می‌دهد، اما می‌توانید در آینده آن را تغییر دهید.</s:String>
+    <s:String x:Key="customize_notifications_instruction">گزینه را انتخاب کنید، سپس بگویید چگونه اعلان‌ها نمایش داده شوند:</s:String>
+    <s:String x:Key="hide_when_inactive">پنهان شود وقتی فعال نیست</s:String>
+    <s:String x:Key="always_show">همیشه نمایش داده شود</s:String>
+    <s:String x:Key="name_heading">نام</s:String>
+    <s:String x:Key="behavior_heading">رفتار</s:String>
+
+    <s:String x:Key="start_text">منو</s:String>
+    <s:String x:Key="start_text_xp">منو</s:String>
+    <s:String x:Key="start_button_tip_98">برای آزمایش منو را بزنید</s:String>
+    <s:String x:Key="start_button_tip">برای شروع کلیک کنید</s:String>
+    <s:String x:Key="start_button_tip_vista">منو</s:String>
+
+    <s:String x:Key="retrobar_title">نوار وظیفه رتروبار</s:String>
+    <s:String x:Key="toolbars">_نوارهای ابزار</s:String>
+    <s:String x:Key="quick_launch">_کوییک لانچ</s:String>
+    <s:String x:Key="new_toolbar">نوار ابزار _جدید...</s:String>
+    <s:String x:Key="set_time">تنظیمات _ساعت</s:String>
+    <s:String x:Key="show_taskman_2k">مدیر وظایف...</s:String>
+    <s:String x:Key="show_taskman">مدیر وظایف</s:String>
+    <s:String x:Key="tray_properties">تنظیمات</s:String>
+    <s:String x:Key="update_available">_بروزرسانی در دسترس است!...</s:String>
+    <s:String x:Key="exit_retrobar">_خروج</s:String>
+    <s:String x:Key="customize_notifications_menu">_تنظیمات اعلان‌ها...</s:String>
+
+    <s:String x:Key="restore">_بازگردانی</s:String>
+    <s:String x:Key="move">_جابجا کردن</s:String>
+    <s:String x:Key="size">_اندازه</s:String>
+    <s:String x:Key="minimize">_کوچک‌سازی</s:String>
+    <s:String x:Key="maximize">_بیشینه‌سازی</s:String>
+    <s:String x:Key="close">_بستن</s:String>
+
+    <s:String x:Key="show_hidden">نمایش آیکون‌های پنهان</s:String>
+    <s:String x:Key="hide">پنهان‌سازی</s:String>
+
+    <s:String x:Key="open_folder">&amp;فولدرش</s:String>
+
+    <FlowDirection x:Key="flow_direction">RightToLeft</FlowDirection>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">منوی شروع</s:String>
+    <s:String x:Key="start_menu_picture_heading">تصویر</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">نمایش کادر محاوره خاموش کردن</s:String>
+    <s:String x:Key="start_menu_layout_option">چیدمان:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>بر اساس طرح زمینه</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">متحرک کردن پس‌زمینه</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">زیرمنوها:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>سیاه</s:String>
+        <s:String>نقره‌ای</s:String>
+        <s:String>سفید</s:String>
+        <s:String>خاکستری</s:String>
+        <s:String>کربن</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">نمایش نام کاربر به‌جای متن نشان طرح زمینه</s:String>
+    <s:String x:Key="start_menu_theme_option">تم:</s:String>
+    <s:String x:Key="start_menu_theme_same">مانند نوار وظیفه</s:String>
+    <s:String x:Key="start_menu_pinned_limit">حداکثر برنامه‌های سنجاق‌شده:</s:String>
+    <s:String x:Key="start_menu_recent_limit">حداکثر برنامه‌های اخیر:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">خودکار</s:String>
+    <s:String x:Key="start_menu_flyout_option">باز کردن همه برنامه‌ها در منوی جداگانه (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">مرتب‌سازی همه برنامه‌ها بر اساس:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>پوشه‌ها</s:String>
+        <s:String>نام</s:String>
+        <s:String>پراستفاده‌ترین</s:String>
+        <s:String>تاریخ</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">استفاده از منوی شروع با طرح زمینه</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">باز کردن آن با کلید Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">همه برنامه‌ها</s:String>
+    <s:String x:Key="start_menu_internet">اینترنت</s:String>
+    <s:String x:Key="start_menu_email">پست الکترونیکی</s:String>
+    <s:String x:Key="start_menu_my_documents">اسناد من</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">اسناد اخیر من</s:String>
+    <s:String x:Key="start_menu_my_pictures">تصاویر من</s:String>
+    <s:String x:Key="start_menu_my_music">موسیقی من</s:String>
+    <s:String x:Key="start_menu_my_computer">رایانه من</s:String>
+    <s:String x:Key="start_menu_control_panel">صفحه کنترل</s:String>
+    <s:String x:Key="start_menu_default_programs">برنامه‌های پیش‌فرض</s:String>
+    <s:String x:Key="start_menu_printers">چاپگرها و نمابرها</s:String>
+    <s:String x:Key="start_menu_help">راهنما و پشتیبانی</s:String>
+    <s:String x:Key="start_menu_turn_off">خاموش کردن رایانه</s:String>
+    <s:String x:Key="start_menu_programs">برنامه‌ها</s:String>
+    <s:String x:Key="start_menu_settings">تنظیمات</s:String>
+    <s:String x:Key="start_menu_search">جستجو</s:String>
+    <s:String x:Key="start_menu_run">اجرا...</s:String>
+    <s:String x:Key="start_menu_log_off">خروج از سیستم</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">آیا مطمئنید که می‌خواهید از سیستم خارج شوید؟</s:String>
+    <s:String x:Key="start_menu_shut_down">خاموش کردن...</s:String>
+    <s:String x:Key="start_menu_empty">(خالی)</s:String>
+    <s:String x:Key="start_menu_loading">در حال بارگیری...</s:String>
+    <s:String x:Key="start_menu_open">باز کردن</s:String>
+    <s:String x:Key="start_menu_start_search">جستجو</s:String>
+    <s:String x:Key="start_menu_search_programs">جستجوی برنامه‌ها و فایل‌ها</s:String>
+    <s:String x:Key="start_menu_see_more_results">مشاهده نتایج بیشتر</s:String>
+    <s:String x:Key="start_menu_devices_printers">دستگاه‌ها و چاپگرها</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">خاموش کردن</s:String>
+    <s:String x:Key="start_menu_see_all_results">مشاهده نتایج بیشتر</s:String>
+    <s:String x:Key="start_menu_back">بازگشت</s:String>
+    <s:String x:Key="start_menu_recent_items">موارد اخیر</s:String>
+    <s:String x:Key="start_menu_computer">رایانه</s:String>
+    <s:String x:Key="start_menu_connect_to">اتصال به</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">برنامه‌های پیش‌فرض</s:String>
+    <s:String x:Key="start_menu_sleep">خواب</s:String>
+    <s:String x:Key="start_menu_hibernate">خواب زمستانی</s:String>
+    <s:String x:Key="start_menu_lock">قفل</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">تعویض کاربر</s:String>
+    <s:String x:Key="start_menu_vista_restart">راه‌اندازی مجدد</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">خاموش کردن</s:String>
+    <s:String x:Key="start_menu_shut_down_options">گزینه‌های خاموش کردن</s:String>
+    <s:String x:Key="start_menu_show_recent">نمایش برنامه‌های اخیر</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">باز کردن همه برنامه‌ها در منوی جداگانه</s:String>
+    <s:String x:Key="start_menu_organize_by">مرتب‌سازی بر اساس</s:String>
+    <s:String x:Key="start_menu_organize_folder">پوشه‌ها</s:String>
+    <s:String x:Key="start_menu_organize_name">نام</s:String>
+    <s:String x:Key="start_menu_organize_most_used">پراستفاده‌ترین</s:String>
+    <s:String x:Key="start_menu_organize_date">تاریخ</s:String>
+    <s:String x:Key="start_menu_restore_removed">بازگرداندن برنامه‌های حذف‌شده</s:String>
+    <s:String x:Key="start_menu_change_picture">تغییر تصویر...</s:String>
+    <s:String x:Key="start_menu_reset_picture">استفاده از تصویر Windows من</s:String>
+    <s:String x:Key="start_menu_pictures_filter">تصاویر</s:String>
+    <s:String x:Key="start_menu_picture_error">استفاده از این تصویر ممکن نبود.</s:String>
+    <s:String x:Key="start_menu_ten_start">شروع</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">به‌تازگی اضافه‌شده</s:String>
+    <s:String x:Key="start_menu_ten_most_used">پراستفاده‌ترین</s:String>
+    <s:String x:Key="start_menu_ten_pinned">سنجاق‌شده</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">کاشی‌های شما اینجا قرار می‌گیرند. روی برنامه‌ای در فهرست راست‌کلیک کنید و آن را به منوی شروع سنجاق کنید.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">برنامه‌ای پیدا نشد</s:String>
+    <s:String x:Key="start_menu_ten_power">نیرو</s:String>
+    <s:String x:Key="start_menu_ten_account">تغییر تنظیمات حساب</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">خروج از سیستم</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">خاموش کردن</s:String>
+    <s:String x:Key="start_menu_ten_copying">در حال کپی کاشی‌ها از منوی شروع Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">کپی کاشی‌ها از منوی شروع Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">این کار جایگزین کاشی‌های فعلی می‌شود. ادامه می‌دهید؟</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">کپی کاشی‌ها از منوی شروع Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows کاشی‌ای برای کپی ارائه نکرد.</s:String>
+    <s:String x:Key="start_menu_ten_folder">پوشه</s:String>
+    <s:String x:Key="start_menu_ten_name_group">نام‌گذاری گروه</s:String>
+    <s:String x:Key="start_menu_ten_unpin">برداشتن سنجاق از منوی شروع</s:String>
+    <s:String x:Key="start_menu_ten_resize">تغییر اندازه</s:String>
+    <s:String x:Key="start_menu_ten_small">کوچک</s:String>
+    <s:String x:Key="start_menu_ten_medium">متوسط</s:String>
+    <s:String x:Key="start_menu_ten_wide">عریض</s:String>
+    <s:String x:Key="start_menu_ten_large">بزرگ</s:String>
+    <s:String x:Key="start_menu_account_settings">حساب‌های کاربری</s:String>
+    <s:String x:Key="start_menu_run_as_admin">اجرا به‌عنوان مدیر</s:String>
+    <s:String x:Key="start_menu_troubleshoot">عیب‌یابی سازگاری</s:String>
+    <s:String x:Key="start_menu_run_as_user">اجرا به‌عنوان کاربر دیگر</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">سنجاق به نوار وظیفه</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">برداشتن سنجاق از نوار وظیفه</s:String>
+    <s:String x:Key="start_menu_copy_path">کپی به‌عنوان مسیر</s:String>
+    <s:String x:Key="start_menu_previous_versions">بازیابی نسخه‌های قبلی</s:String>
+    <s:String x:Key="start_menu_send_to">ارسال به</s:String>
+    <s:String x:Key="start_menu_copy">کپی</s:String>
+    <s:String x:Key="start_menu_rename">تغییر نام</s:String>
+    <s:String x:Key="start_menu_ok">تایید</s:String>
+    <s:String x:Key="start_menu_uninstall">حذف نصب</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">آیا می‌خواهید نصب {0} را حذف کنید؟</s:String>
+    <s:String x:Key="start_menu_delete">حذف</s:String>
+    <s:String x:Key="start_menu_delete_confirm">آیا می‌خواهید میان‌بر {0} را به سطل بازیافت منتقل کنید؟ این کار نصب برنامه را حذف نمی‌کند.</s:String>
+    <s:String x:Key="start_menu_properties">ویژگی‌ها</s:String>
+    <s:String x:Key="start_menu_turn_off_title">خاموش کردن رایانه</s:String>
+    <s:String x:Key="start_menu_log_off_title">خروج از سیستم</s:String>
+    <s:String x:Key="start_menu_stand_by">خواب</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">خاموش کردن</s:String>
+    <s:String x:Key="start_menu_restart">راه‌اندازی مجدد</s:String>
+    <s:String x:Key="start_menu_switch_user">تعویض کاربر</s:String>
+    <s:String x:Key="start_menu_log_off_choice">خروج از سیستم</s:String>
+    <s:String x:Key="start_menu_cancel">لغو</s:String>
+    <s:String x:Key="start_menu_open_location">باز کردن محل فایل</s:String>
+    <s:String x:Key="start_menu_pin">سنجاق به منوی شروع</s:String>
+    <s:String x:Key="start_menu_unpin">برداشتن سنجاق از منوی شروع</s:String>
+    <s:String x:Key="start_menu_remove">حذف از این فهرست</s:String>
+</ResourceDictionary>

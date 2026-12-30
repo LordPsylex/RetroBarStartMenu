@@ -1,0 +1,311 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">RetroBar-inställningar</s:String>
+    <s:String x:Key="taskbar_tab">Aktivitetsfältet</s:String>
+    <s:String x:Key="advanced_tab">Avancerad</s:String>
+    <s:String x:Key="taskbar_appearance">Aktivitetsfältet utseende</s:String>
+    <s:String x:Key="notification_area">Meddelandefältet</s:String>
+    <s:String x:Key="general_heading">Allmänt</s:String>
+    <s:String x:Key="clock_heading">Klocka</s:String>
+    <s:String x:Key="autostart">Starta automatiskt vid in_loggning</s:String>
+    <s:String x:Key="language_text">S_pråk:</s:String>
+    <s:String x:Key="language_tip">Välj det språk som ska användas.</s:String>
+    <s:String x:Key="theme_text">_Tema:</s:String>
+    <s:String x:Key="theme_tip">Installera teman i mappen Teman.</s:String>
+    <s:String x:Key="location_text">Pl_ats:</s:String>
+    <s:String x:Key="location_tip">Ändra platsen för aktivitetsfältet på skärmen.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Vänster</s:String>
+        <s:String>Ovan</s:String>
+        <s:String>Höger</s:String>
+        <s:String>Nedan</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Antal rader:</s:String>
+    <s:String x:Key="rowcount_tip">Antalet rader på aktivitetsfältet när det är överst eller nederst.</s:String>
+    <s:String x:Key="taskbar_width">Aktivitetsfältets bredd:</s:String>
+    <s:String x:Key="allow_font_smoothing">Tillåt t_ypsnittsutjämning</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Tillåt t_ypsnittsutjämning i menyer</s:String>
+    <s:String x:Key="collapse_tray_icons">Kollaps meddela_ndefältet ikoner</s:String>
+    <s:String x:Key="customize">Anpa_ssa...</s:String>
+    <s:String x:Key="show_input_language">Visa inmatningsspråket</s:String>
+    <s:String x:Key="show_clock">Visa _klockan</s:String>
+    <s:String x:Key="show_multi_mon">Visa på flera skärmar</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Visa Start-knappen på alla aktivitetsfält</s:String>
+    <s:String x:Key="show_quick_launch">V_isa snabbstartfältet</s:String>
+    <s:String x:Key="select_location">Väl_j plats...</s:String>
+    <s:String x:Key="quick_launch_folder">Snabbstart - Välj en mapp</s:String>
+    <s:String x:Key="show_badges">Visa märken</s:String>
+    <s:String x:Key="show_window_previews">Visa fönsterförhandsvisningar (miniatyrbilder)</s:String>
+    <s:String x:Key="use_software_rendering">Använd mj_ukvarurendering</s:String>
+    <s:String x:Key="add_show_desktop_button">Lägg till knappen Visa skrivbord</s:String>
+    <s:String x:Key="enable_auto_hide">Dölj aktivitetsfältet automatiskt</s:String>
+    <s:String x:Key="lock_taskbar">_Lås aktivitetsfältet</s:String>
+    <s:String x:Key="multiple_displays">Flera skärmar</s:String>
+    <s:String x:Key="show_tasks_on">Visa uppgifter på:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Alla aktivitetsfält</s:String>
+        <s:String>Samma aktivitetsfält som fönster</s:String>
+        <s:String>Samma aktivitetsfält som fönster och primärt aktivitetsfält</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>När det behövs efter tema</s:String>
+        <s:String>Alltid</s:String>
+        <s:String>Aldrig</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">_Mittklick-åtgärd:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Gör ingenting</s:String>
+        <s:String>Öppna en ny instans</s:String>
+        <s:String>Stäng uppgiften</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">_Klockklick-funktion:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Gör ingenting</s:String>
+        <s:String>Öppna Aero-kalendern</s:String>
+        <s:String>Öppna Modern-kalendern</s:String>
+        <s:String>Öppna meddelandecentret</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Dölj aktivitetsfältet linje när det är dolt med automatisk döljning</s:String>
+    <s:String x:Key="version">Version {0}</s:String>
+    <s:String x:Key="visit_on_github">Besök RetroBar på GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Aktivitetsfältets skala</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Aktuell inställning: {0}%</s:String>
+    <s:String x:Key="debug_logging">Aktivera felsökningsloggning</s:String>
+    <s:String x:Key="check_for_updates">Sök efter uppdateringar</s:String>
+    <s:String x:Key="show_exit_menu_item">Visa alternativet Stäng i högerklickmenyn</s:String>
+    <s:String x:Key="show_end_task_button">Visa alternativet Avsluta uppgift i högerklickmenyn</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Skjut upp tilläppsknapparna</s:String>
+    <s:String x:Key="show_clock_seconds">Visa sekunder på klockan</s:String>
+    <s:String x:Key="open_custom_themes_folder">Öppna mappen för anpassade teman</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Win+[0-9] snabbkommandon:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Windows standardinställning</s:String>
+        <s:String>Byt uppgift</s:String>
+        <s:String>Öppna snabbstartobjekt</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">RetroBar-snabbtangenter</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar åsidosätter Windows aktivitetsfältets snabbtangenter. Även om RetroBar stängs återställs de inte till Windows förrän du loggar ut och loggar in igen.</s:String>
+    <s:String x:Key="allow_blur_behind">Tillåt _oskärpa bakom transparent aktivitetsfält</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">Anpassa meddelanden</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar visar ikoner för aktiva och brådskande meddelanden, men inaktiva meddelanden döljs. Du kan ange hur meddelanden som rör objekten i listan nedan ska visas.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Markera ett objekt och ange hur meddelanden som rör objektet ska visas:</s:String>
+    <s:String x:Key="hide_when_inactive">Dölj vid inaktivitet</s:String>
+    <s:String x:Key="always_show">Visa alltid</s:String>
+    <s:String x:Key="always_hide">Dölj alltid</s:String>
+    <s:String x:Key="remove">Ta bort</s:String>
+    <s:String x:Key="name_heading">Namn</s:String>
+    <s:String x:Key="behavior_heading">Beteende</s:String>
+    <s:String x:Key="invert_heading">Invertera</s:String>
+
+    <s:String x:Key="start_text">Start</s:String>
+    <s:String x:Key="start_text_xp">Start</s:String>
+    <s:String x:Key="start_button_tip_98">Klicka här om du vill starta.</s:String>
+    <s:String x:Key="start_button_tip">Klicka här om du vill starta</s:String>
+    <s:String x:Key="start_button_tip_vista">Start</s:String>
+
+    <s:String x:Key="retrobar_title">RetroBar Aktivitetsfältet</s:String>
+    <s:String x:Key="toolbars">Verk_tygsfält</s:String>
+    <s:String x:Key="quick_launch">Sna_bbstart</s:String>
+    <s:String x:Key="new_toolbar">_Nytt verktygsfält...</s:String>
+    <s:String x:Key="set_time">Justera _datum/tid</s:String>
+    <s:String x:Key="cascade">Kaskadera fönstren</s:String>
+    <s:String x:Key="horiz_tile">Placera fönster horisontellt</s:String>
+    <s:String x:Key="vert_tile">Placera fönster vertikalt</s:String>
+    <s:String x:Key="toggle_desktop">_Visa skrivbordet</s:String>
+    <s:String x:Key="hide_desktop">_Visa öppna fönster</s:String>
+    <s:String x:Key="undo_cascade">_Ångra kaskad</s:String>
+    <s:String x:Key="undo_tile">_Ångra sida</s:String>
+    <s:String x:Key="undo_minimize_all">_Ångra Minimera alla</s:String>
+    <s:String x:Key="show_taskman_2k">A_ktivitetshanteraren...</s:String>
+    <s:String x:Key="show_taskman">A_ktivitetshanteraren</s:String>
+    <s:String x:Key="tray_properties">Egenskape_r</s:String>
+    <s:String x:Key="update_available">_Uppdatering tillgänglig...</s:String>
+    <s:String x:Key="exit_retrobar">A_vsluta RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">A_npassa meddelanden...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Lock the Taskbar</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Yta/Återställ skrivbord</s:String>
+    <s:String x:Key="show_desktop_tip">Visa skrivbordet</s:String>
+    <s:String x:Key="show_desktop_95">_Skrivbord</s:String>
+    <s:String x:Key="show_desktop">_Visa skrivbordet</s:String>
+    <s:String x:Key="peek_at_desktop">_Titta på skrivbordet</s:String>
+
+    <s:String x:Key="restore">_Återställ</s:String>
+    <s:String x:Key="move">_Flytta</s:String>
+    <s:String x:Key="size">Ändra _storlek</s:String>
+    <s:String x:Key="minimize">_Minimera</s:String>
+    <s:String x:Key="maximize">Ma_ximera</s:String>
+    <s:String x:Key="close">St_äng</s:String>
+    <s:String x:Key="end_task">_Avsluta uppgift</s:String>
+
+    <s:String x:Key="show_hidden">Visa dolda ikoner</s:String>
+    <s:String x:Key="hide">Dölj</s:String>
+
+    <s:String x:Key="open_folder">&amp;Öppna mappen</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">Högerklicka för IME-alternativ</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME inaktiverat</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">Hiragana</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Fullbredd Katakana</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Fullbredd alfanumerisk</s:String>
+    <s:String x:Key="ime_input_katakana">Halvbredd Katakana</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Halvbredd alfanumerisk</s:String>
+    <s:String x:Key="ime_input_direct">Direktinmatning</s:String>
+    <s:String x:Key="ime_open_pad">IME Pad</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">Lägg till ord</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Verktyg för användarordlista</s:String>
+    <s:String x:Key="ime_open_properties">Inställningar</s:String>
+    <s:String x:Key="ime_input_key">Inmatningsmetod</s:String>
+    <s:String x:Key="ime_input_key_roma">Romaji-inmatning</s:String>
+    <s:String x:Key="ime_input_key_kana">Kana-inmatning</s:String>
+    <s:String x:Key="ime_conversion">Konverteringsläge</s:String>
+    <s:String x:Key="ime_conversion_general">Allmänt</s:String>
+    <s:String x:Key="ime_conversion_none">Ingen konvertering</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Start-menyn</s:String>
+    <s:String x:Key="start_menu_picture_heading">Bild</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Visa dialogrutan för avstängning</s:String>
+    <s:String x:Key="start_menu_layout_option">_Layout:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Bestäms av temat</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animera bakgrunden</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Undermenyer:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Svart</s:String>
+        <s:String>Silver</s:String>
+        <s:String>Vit</s:String>
+        <s:String>Grå</s:String>
+        <s:String>Kolfiber</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Visa användarnamn _i stället för texten i temats logotyp</s:String>
+    <s:String x:Key="start_menu_theme_option">_Tema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Samma som aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Högsta antal fästa program:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Högsta antal _senaste program:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatiskt</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Öppna Alla program i en separat meny (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Ordna Alla program efter:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mappar</s:String>
+        <s:String>Namn</s:String>
+        <s:String>Mest använda</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Använd _en Start-meny med tema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Öppna _den med Windows-tangenten</s:String>
+    <s:String x:Key="start_menu_all_programs">Alla program</s:String>
+    <s:String x:Key="start_menu_email">E-post</s:String>
+    <s:String x:Key="start_menu_my_documents">Mina dokument</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Senaste dokument</s:String>
+    <s:String x:Key="start_menu_my_pictures">Mina bilder</s:String>
+    <s:String x:Key="start_menu_my_music">Min musik</s:String>
+    <s:String x:Key="start_menu_my_computer">Den här datorn</s:String>
+    <s:String x:Key="start_menu_control_panel">Kontrollpanelen</s:String>
+    <s:String x:Key="start_menu_default_programs">Standardprogram</s:String>
+    <s:String x:Key="start_menu_printers">Skrivare och fax</s:String>
+    <s:String x:Key="start_menu_help">Hjälp och support</s:String>
+    <s:String x:Key="start_menu_turn_off">Stäng av datorn</s:String>
+    <s:String x:Key="start_menu_programs">Program</s:String>
+    <s:String x:Key="start_menu_settings">Inställningar</s:String>
+    <s:String x:Key="start_menu_search">Sök</s:String>
+    <s:String x:Key="start_menu_run">Kör...</s:String>
+    <s:String x:Key="start_menu_log_off">Logga ut</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Vill du logga ut?</s:String>
+    <s:String x:Key="start_menu_shut_down">Stäng av...</s:String>
+    <s:String x:Key="start_menu_empty">(Tom)</s:String>
+    <s:String x:Key="start_menu_loading">Läser in...</s:String>
+    <s:String x:Key="start_menu_open">_Öppna</s:String>
+    <s:String x:Key="start_menu_start_search">Sök</s:String>
+    <s:String x:Key="start_menu_search_programs">Sök bland program och filer</s:String>
+    <s:String x:Key="start_menu_see_more_results">Visa fler resultat</s:String>
+    <s:String x:Key="start_menu_devices_printers">Enheter och skrivare</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_see_all_results">Visa fler resultat</s:String>
+    <s:String x:Key="start_menu_back">Bakåt</s:String>
+    <s:String x:Key="start_menu_recent_items">Senaste objekt</s:String>
+    <s:String x:Key="start_menu_computer">Dator</s:String>
+    <s:String x:Key="start_menu_connect_to">Anslut till</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Standardprogram</s:String>
+    <s:String x:Key="start_menu_sleep">Strömsparläge</s:String>
+    <s:String x:Key="start_menu_hibernate">Viloläge</s:String>
+    <s:String x:Key="start_menu_lock">Lås</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Växla användare</s:String>
+    <s:String x:Key="start_menu_vista_restart">Starta om</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Avstängningsalternativ</s:String>
+    <s:String x:Key="start_menu_show_recent">Visa senaste _program</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Öppna _Alla program i en separat meny</s:String>
+    <s:String x:Key="start_menu_organize_by">Ordna efter</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mappar</s:String>
+    <s:String x:Key="start_menu_organize_name">Namn</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Mest använda</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Ta tillbaka borttagna program</s:String>
+    <s:String x:Key="start_menu_change_picture">Ändra bild...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Använd min Windows-bild</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Bilder</s:String>
+    <s:String x:Key="start_menu_picture_error">Det gick inte att använda bilden.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nyligen tillagda</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Mest använda</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Fästa</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Här visas dina paneler. Högerklicka på ett program i listan och fäst det på Start-menyn.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Inga program hittades</s:String>
+    <s:String x:Key="start_menu_ten_power">Av/på</s:String>
+    <s:String x:Key="start_menu_ten_account">Ändra kontoinställningar</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Logga ut</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopierar paneler från Start-menyn i Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiera paneler från Start-menyn i Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Detta ersätter de paneler du har nu. Vill du fortsätta?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiera paneler från Start-menyn i Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows lämnade inga paneler att kopiera.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mapp</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Namnge grupp</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Ta _bort från Start-menyn</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Ändra storlek</s:String>
+    <s:String x:Key="start_menu_ten_small">_Liten</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Medel</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Bred</s:String>
+    <s:String x:Key="start_menu_ten_large">_Stor</s:String>
+    <s:String x:Key="start_menu_account_settings">Användarkonton</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Kör _som administratör</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Felsök kompatibilitet</s:String>
+    <s:String x:Key="start_menu_run_as_user">Kör som annan användare</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Fäst i Aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Ta bort från Aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiera som sökväg</s:String>
+    <s:String x:Key="start_menu_previous_versions">Återställ tidigare versioner</s:String>
+    <s:String x:Key="start_menu_send_to">Skicka till</s:String>
+    <s:String x:Key="start_menu_copy">Kopiera</s:String>
+    <s:String x:Key="start_menu_rename">Byt namn</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">A_vinstallera</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Vill du avinstallera {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Ta b_ort</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Vill du flytta genvägen till {0} till Papperskorgen? Programmet avinstalleras inte.</s:String>
+    <s:String x:Key="start_menu_properties">_Egenskaper</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Stäng av datorn</s:String>
+    <s:String x:Key="start_menu_log_off_title">Logga ut</s:String>
+    <s:String x:Key="start_menu_stand_by">_Strömsparläge</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">Stäng _av</s:String>
+    <s:String x:Key="start_menu_restart">Starta _om</s:String>
+    <s:String x:Key="start_menu_switch_user">_Växla användare</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Logga ut</s:String>
+    <s:String x:Key="start_menu_cancel">Avbryt</s:String>
+    <s:String x:Key="start_menu_open_location">Öppna _filplats</s:String>
+    <s:String x:Key="start_menu_pin">Fäst _på Start-menyn</s:String>
+    <s:String x:Key="start_menu_unpin">Ta bort från Start-_menyn</s:String>
+    <s:String x:Key="start_menu_remove">Ta bort från _den här listan</s:String>
+</ResourceDictionary>

@@ -1,0 +1,253 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">คุณสมบัติของ RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">แถบงาน</s:String>
+    <s:String x:Key="advanced_tab">ขั้นสูง</s:String>
+    <s:String x:Key="taskbar_appearance">ลักษณะของแถบงาน</s:String>
+    <s:String x:Key="notification_area">พื้นที่แจ้งเตือน</s:String>
+    <s:String x:Key="autostart">เริ่มทำงานอัตโนมัติเมื่อ_เข้าระบบ</s:String>
+    <s:String x:Key="language_text">_ภาษา:</s:String>
+    <s:String x:Key="language_tip">เลือกภาษาที่จะใช้</s:String>
+    <s:String x:Key="theme_text">ชุด_รูปแบบ:</s:String>
+    <s:String x:Key="theme_tip">ติดตั้งชุดรูปแบบในโฟลเดอร์ Themes</s:String>
+    <s:String x:Key="location_text">_ตำแหน่ง:</s:String>
+    <s:String x:Key="location_tip">เปลี่ยนตำแหน่งของแถบงานบนหน้าจอ</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>ซ้าย</s:String>
+        <s:String>บน</s:String>
+        <s:String>ขวา</s:String>
+        <s:String>ล่าง</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">_ใช้การปรับตัวอักษรให้คมชัด</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">_ใช้การปรับตัวอักษรให้คมชัดในเมนู</s:String>
+    <s:String x:Key="collapse_tray_icons">ยุบไอคอนใน_พื้นที่แจ้งเตือน</s:String>
+    <s:String x:Key="customize">_ปรับแต่ง...</s:String>
+    <s:String x:Key="show_clock">แสดง_นาฬิกา</s:String>
+    <s:String x:Key="show_multi_mon">แสดงบนจอภาพ_หลายจอ</s:String>
+    <s:String x:Key="show_quick_launch">แสดงการเปิดใช้งาน_ด่วน</s:String>
+    <s:String x:Key="select_location">เ_ลือกตำแหน่ง...</s:String>
+    <s:String x:Key="quick_launch_folder">การเปิดใช้งานด่วน - เลือกโฟลเดอร์</s:String>
+    <s:String x:Key="show_window_previews">แสดงภาพ_ตัวอย่าง (ภาพย่อ) ของหน้าต่าง</s:String>
+    <s:String x:Key="use_software_rendering">ใ_ช้การเรนเดอร์ด้วยซอฟต์แวร์</s:String>
+    <s:String x:Key="add_show_desktop_button">เพิ่มปุ่ม แ_สดงเดสก์ท็อป</s:String>
+    <s:String x:Key="enable_auto_hide">ซ่_อนแถบงานอัตโนมัติ</s:String>
+    <s:String x:Key="lock_taskbar">_ล็อกแถบงาน</s:String>
+    <s:String x:Key="multiple_displays">จอภาพหลายจอ</s:String>
+    <s:String x:Key="show_tasks_on">_แสดงงานบน:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>ทุกแถบงาน</s:String>
+        <s:String>แถบงานเดียวกับหน้าต่าง</s:String>
+        <s:String>แถบงานเดียวกับหน้าต่างและแถบงานหลัก</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>เมื่อชุดรูปแบบต้องการ</s:String>
+        <s:String>เสมอ</s:String>
+        <s:String>ไม่ต้อง</s:String>
+    </x:Array>
+    <s:String x:Key="version">เวอร์ชัน {0}</s:String>
+    <s:String x:Key="visit_on_github">เยี่ยมชม RetroBar บน GitHub</s:String>
+    <s:String x:Key="taskbar_scale">สัดส่วนของแถบงาน</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">ค่าปัจจุบัน: {0}%</s:String>
+    <s:String x:Key="debug_logging">เปิดใช้การบันทึกการแก้จุดบกพร่อง</s:String>
+    <s:String x:Key="ok_dialog">ตกลง</s:String>
+
+    <s:String x:Key="customize_notifications">ปรับแต่งการแจ้งเตือน</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar จะแสดงไอคอนสำหรับการแจ้งเตือนที่เรียกใช้อยู่และการแจ้งเตือนแบบเร่งด่วน และซ่อนไอคอนที่ไม่ได้เรียกใช้ คุณสามารถเปลี่ยนลักษณะการทำงานนี้สำหรับรายการด้านล่าง</s:String>
+    <s:String x:Key="customize_notifications_instruction">เลือกรายการ จากนั้นเลือกลักษณะการทำงานการแจ้งเตือนของรายการ:</s:String>
+    <s:String x:Key="hide_when_inactive">ซ่อนเมื่อไม่ใช้งาน</s:String>
+    <s:String x:Key="always_show">แสดงเสมอ</s:String>
+    <s:String x:Key="name_heading">ชื่อ</s:String>
+    <s:String x:Key="behavior_heading">ลักษณะการทำงาน</s:String>
+
+    <s:String x:Key="start_text">เริ่ม</s:String>
+    <s:String x:Key="start_text_xp">เริ่ม</s:String>
+    <s:String x:Key="start_button_tip_98">คลิกที่นี่เพื่อเริ่มต้น</s:String>
+    <s:String x:Key="start_button_tip">คลิกที่นี่เพื่อเริ่มต้น</s:String>
+    <s:String x:Key="start_button_tip_vista">เริ่ม</s:String>
+
+    <s:String x:Key="retrobar_title">แถบงาน RetroBar</s:String>
+    <s:String x:Key="toolbars">_แถบเครื่องมือ</s:String>
+    <s:String x:Key="quick_launch">_การเปิดใช้งานด่วน</s:String>
+    <s:String x:Key="new_toolbar">_สร้างแถบเครื่องมือ...</s:String>
+    <s:String x:Key="set_time">_ปรับเปลี่ยนวัน/เวลา</s:String>
+    <s:String x:Key="cascade">เ_รียงหน้าต่างซ้อน</s:String>
+    <s:String x:Key="horiz_tile">เรียงหน้าต่างต่อกันในแนว_นอน</s:String>
+    <s:String x:Key="vert_tile">เรียงหน้าต่างต่อกันในแนว_ตั้ง</s:String>
+    <s:String x:Key="toggle_desktop">แ_สดงเดสก์ท็อป</s:String>
+    <s:String x:Key="hide_desktop">แ_สดงหน้าต่างที่เปิดอยู่</s:String>
+    <s:String x:Key="undo_cascade">_ยกเลิกการเรียงซ้อน</s:String>
+    <s:String x:Key="undo_tile">_ยกเลิกการเรียงต่อกัน</s:String>
+    <s:String x:Key="undo_minimize_all">_ยกเลิกการย่อทั้งหมดให้เล็กสุด</s:String>
+    <s:String x:Key="show_taskman_2k">ตัวจัดการ_งาน...</s:String>
+    <s:String x:Key="show_taskman">ตัวจัดการ_งาน</s:String>
+    <s:String x:Key="tray_properties">คุณ_สมบัติ</s:String>
+    <s:String x:Key="update_available">_มีอัปเดต...</s:String>
+    <s:String x:Key="exit_retrobar">_ออกจาก RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">ป_รับแต่งการแจ้งเตือน...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_ล็อกแถบงาน</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">แสดง/เรียกเดสก์ท็อป</s:String>
+    <s:String x:Key="show_desktop_tip">แสดงเดสก์ท็อป</s:String>
+    <s:String x:Key="show_desktop_95">เ_ดสก์ท็อป</s:String>
+    <s:String x:Key="show_desktop">แ_สดงเดสก์ท็อป</s:String>
+    <s:String x:Key="peek_at_desktop">_มองที่เดสก์ท็อป</s:String>
+
+    <s:String x:Key="restore">_คืนค่า</s:String>
+    <s:String x:Key="move">_ย้าย</s:String>
+    <s:String x:Key="size">_ขนาด</s:String>
+    <s:String x:Key="minimize">ย่_อเล็กสุด</s:String>
+    <s:String x:Key="maximize">ขย_ายใหญ่สุด</s:String>
+    <s:String x:Key="close">_ปิด</s:String>
+
+    <s:String x:Key="show_hidden">แสดงไอคอนที่ซ่อน</s:String>
+    <s:String x:Key="hide">ซ่อน</s:String>
+
+    <s:String x:Key="open_folder">&amp;เปิดโฟลเดอร์</s:String>
+
+    <FontFamily x:Key="start_text_xp_font_family">Tahoma</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">เมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_picture_heading">รูปภาพ</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">แสดงกล่องโต้ตอบการปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_layout_option">เค้าโครง:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>กำหนดโดยธีม</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">ทำให้พื้นหลังเคลื่อนไหว</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">เมนูย่อย:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>ดำ</s:String>
+        <s:String>เงิน</s:String>
+        <s:String>ขาว</s:String>
+        <s:String>เทา</s:String>
+        <s:String>คาร์บอน</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">แสดงชื่อผู้ใช้แทนข้อความในโลโก้ของธีม</s:String>
+    <s:String x:Key="start_menu_theme_option">ชุดรูปแบบ:</s:String>
+    <s:String x:Key="start_menu_theme_same">เหมือนกับแถบงาน</s:String>
+    <s:String x:Key="start_menu_pinned_limit">จำนวนโปรแกรมที่ปักหมุดสูงสุด:</s:String>
+    <s:String x:Key="start_menu_recent_limit">จำนวนโปรแกรมล่าสุดสูงสุด:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">อัตโนมัติ</s:String>
+    <s:String x:Key="start_menu_flyout_option">เปิดโปรแกรมทั้งหมดในเมนูแยก (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">จัดระเบียบโปรแกรมทั้งหมดตาม:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>โฟลเดอร์</s:String>
+        <s:String>ชื่อ</s:String>
+        <s:String>ใช้มากที่สุด</s:String>
+        <s:String>วันที่</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">ใช้เมนูเริ่มตามธีม</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">เปิดด้วยปุ่ม Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">โปรแกรมทั้งหมด</s:String>
+    <s:String x:Key="start_menu_internet">อินเทอร์เน็ต</s:String>
+    <s:String x:Key="start_menu_email">อีเมล</s:String>
+    <s:String x:Key="start_menu_my_documents">เอกสารของฉัน</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">เอกสารล่าสุดของฉัน</s:String>
+    <s:String x:Key="start_menu_my_pictures">รูปภาพของฉัน</s:String>
+    <s:String x:Key="start_menu_my_music">เพลงของฉัน</s:String>
+    <s:String x:Key="start_menu_my_computer">คอมพิวเตอร์ของฉัน</s:String>
+    <s:String x:Key="start_menu_control_panel">แผงควบคุม</s:String>
+    <s:String x:Key="start_menu_default_programs">โปรแกรมเริ่มต้น</s:String>
+    <s:String x:Key="start_menu_printers">เครื่องพิมพ์และโทรสาร</s:String>
+    <s:String x:Key="start_menu_help">วิธีใช้และการสนับสนุน</s:String>
+    <s:String x:Key="start_menu_turn_off">ปิดคอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_programs">โปรแกรม</s:String>
+    <s:String x:Key="start_menu_settings">การตั้งค่า</s:String>
+    <s:String x:Key="start_menu_search">ค้นหา</s:String>
+    <s:String x:Key="start_menu_run">เรียกใช้...</s:String>
+    <s:String x:Key="start_menu_log_off">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_shut_down">ปิดเครื่อง...</s:String>
+    <s:String x:Key="start_menu_empty">(ว่าง)</s:String>
+    <s:String x:Key="start_menu_loading">กำลังโหลด...</s:String>
+    <s:String x:Key="start_menu_open">เปิด</s:String>
+    <s:String x:Key="start_menu_start_search">ค้นหา</s:String>
+    <s:String x:Key="start_menu_search_programs">ค้นหาโปรแกรมและแฟ้ม</s:String>
+    <s:String x:Key="start_menu_see_more_results">ดูผลลัพธ์เพิ่มเติม</s:String>
+    <s:String x:Key="start_menu_devices_printers">อุปกรณ์และเครื่องพิมพ์</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_see_all_results">ดูผลลัพธ์เพิ่มเติม</s:String>
+    <s:String x:Key="start_menu_back">ย้อนกลับ</s:String>
+    <s:String x:Key="start_menu_recent_items">รายการล่าสุด</s:String>
+    <s:String x:Key="start_menu_computer">คอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_connect_to">เชื่อมต่อกับ</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">โปรแกรมเริ่มต้น</s:String>
+    <s:String x:Key="start_menu_sleep">สลีป</s:String>
+    <s:String x:Key="start_menu_hibernate">ไฮเบอร์เนต</s:String>
+    <s:String x:Key="start_menu_lock">ล็อก</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">สลับผู้ใช้</s:String>
+    <s:String x:Key="start_menu_vista_restart">เริ่มระบบใหม่</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_shut_down_options">ตัวเลือกการปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_show_recent">แสดงโปรแกรมล่าสุด</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">เปิดโปรแกรมทั้งหมดในเมนูแยก</s:String>
+    <s:String x:Key="start_menu_organize_by">จัดระเบียบตาม</s:String>
+    <s:String x:Key="start_menu_organize_folder">โฟลเดอร์</s:String>
+    <s:String x:Key="start_menu_organize_name">ชื่อ</s:String>
+    <s:String x:Key="start_menu_organize_most_used">ใช้มากที่สุด</s:String>
+    <s:String x:Key="start_menu_organize_date">วันที่</s:String>
+    <s:String x:Key="start_menu_restore_removed">นำโปรแกรมที่เอาออกกลับมา</s:String>
+    <s:String x:Key="start_menu_change_picture">เปลี่ยนรูปภาพ...</s:String>
+    <s:String x:Key="start_menu_reset_picture">ใช้รูปภาพ Windows ของฉัน</s:String>
+    <s:String x:Key="start_menu_pictures_filter">รูปภาพ</s:String>
+    <s:String x:Key="start_menu_picture_error">ไม่สามารถใช้รูปภาพนี้ได้</s:String>
+    <s:String x:Key="start_menu_ten_start">เริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">เพิ่มล่าสุด</s:String>
+    <s:String x:Key="start_menu_ten_most_used">ใช้มากที่สุด</s:String>
+    <s:String x:Key="start_menu_ten_pinned">ปักหมุดแล้ว</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">ไทล์ของคุณจะอยู่ที่นี่ คลิกขวาที่โปรแกรมในรายการแล้วปักหมุดไปยังเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_no_results">ไม่พบโปรแกรม</s:String>
+    <s:String x:Key="start_menu_ten_power">พลังงาน</s:String>
+    <s:String x:Key="start_menu_ten_account">เปลี่ยนการตั้งค่าบัญชี</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_ten_copying">กำลังคัดลอกไทล์จากเมนูเริ่มของ Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">คัดลอกไทล์จากเมนูเริ่มของ Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">การดำเนินการนี้จะแทนที่ไทล์ปัจจุบันของคุณ ดำเนินการต่อหรือไม่</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">คัดลอกไทล์จากเมนูเริ่มของ Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows ไม่ได้ให้ไทล์สำหรับคัดลอก</s:String>
+    <s:String x:Key="start_menu_ten_folder">โฟลเดอร์</s:String>
+    <s:String x:Key="start_menu_ten_name_group">ตั้งชื่อกลุ่ม</s:String>
+    <s:String x:Key="start_menu_ten_unpin">ถอนหมุดจากเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_resize">ปรับขนาด</s:String>
+    <s:String x:Key="start_menu_ten_small">เล็ก</s:String>
+    <s:String x:Key="start_menu_ten_medium">กลาง</s:String>
+    <s:String x:Key="start_menu_ten_wide">กว้าง</s:String>
+    <s:String x:Key="start_menu_ten_large">ใหญ่</s:String>
+    <s:String x:Key="start_menu_account_settings">บัญชีผู้ใช้</s:String>
+    <s:String x:Key="start_menu_run_as_admin">เรียกใช้ในฐานะผู้ดูแล</s:String>
+    <s:String x:Key="start_menu_troubleshoot">แก้ไขปัญหาความเข้ากันได้</s:String>
+    <s:String x:Key="start_menu_run_as_user">เรียกใช้เป็นผู้ใช้อื่น</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">ปักหมุดไปยังแถบงาน</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">ถอนหมุดจากแถบงาน</s:String>
+    <s:String x:Key="start_menu_copy_path">คัดลอกเป็นเส้นทาง</s:String>
+    <s:String x:Key="start_menu_previous_versions">คืนค่าเวอร์ชันก่อนหน้า</s:String>
+    <s:String x:Key="start_menu_send_to">ส่งไปยัง</s:String>
+    <s:String x:Key="start_menu_copy">คัดลอก</s:String>
+    <s:String x:Key="start_menu_rename">เปลี่ยนชื่อ</s:String>
+    <s:String x:Key="start_menu_ok">ตกลง</s:String>
+    <s:String x:Key="start_menu_uninstall">ถอนการติดตั้ง</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">คุณต้องการถอนการติดตั้ง {0} หรือไม่</s:String>
+    <s:String x:Key="start_menu_delete">ลบ</s:String>
+    <s:String x:Key="start_menu_delete_confirm">คุณต้องการย้ายทางลัดของ {0} ไปยังถังรีไซเคิลหรือไม่ การดำเนินการนี้ไม่ได้ถอนการติดตั้งโปรแกรม</s:String>
+    <s:String x:Key="start_menu_properties">คุณสมบัติ</s:String>
+    <s:String x:Key="start_menu_turn_off_title">ปิดคอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_log_off_title">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_stand_by">สลีป</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_restart">เริ่มระบบใหม่</s:String>
+    <s:String x:Key="start_menu_switch_user">สลับผู้ใช้</s:String>
+    <s:String x:Key="start_menu_log_off_choice">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_cancel">ยกเลิก</s:String>
+    <s:String x:Key="start_menu_open_location">เปิดตำแหน่งแฟ้ม</s:String>
+    <s:String x:Key="start_menu_pin">ปักหมุดไปยังเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_unpin">ถอนหมุดจากเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_remove">เอาออกจากรายการนี้</s:String>
+</ResourceDictionary>

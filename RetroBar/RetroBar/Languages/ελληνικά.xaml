@@ -1,0 +1,311 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Ιδιότητες του RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Γραμμή εργασιών</s:String>
+    <s:String x:Key="advanced_tab">Για προχωρημένους</s:String>
+    <s:String x:Key="taskbar_appearance">Εμφάνιση γραμμής εργασιών</s:String>
+    <s:String x:Key="notification_area">Περιοχή ειδοποιήσεων</s:String>
+    <s:String x:Key="general_heading">Γενικά</s:String>
+    <s:String x:Key="clock_heading">Ρολόι</s:String>
+    <s:String x:Key="autostart">Αυτόματη αναπαραγωγή κατά την _εκκίνηση</s:String>
+    <s:String x:Key="language_text">Γλώ_σσα:</s:String>
+    <s:String x:Key="language_tip">Επιλέξτε την γλώσσα που θα χρησιμοποιήσετε.</s:String>
+    <s:String x:Key="theme_text">_Θέμα:</s:String>
+    <s:String x:Key="theme_tip">Εγκαταστήστε θέματα στο φάκελο "Themes".</s:String>
+    <s:String x:Key="location_text">Τοποθ_εσία:</s:String>
+    <s:String x:Key="location_tip">Αλλάξτε την τοποθεσία της γραμμής εργασιών στην οθόνη.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Αριστερά</s:String>
+        <s:String>Κορυφή</s:String>
+        <s:String>Δεξιά</s:String>
+        <s:String>Κάτω</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Αριθμός σειρών:</s:String>
+    <s:String x:Key="rowcount_tip">Ο αριθμός των σειρών στη γραμμή εργασιών όταν βρίσκεται στην κορυφή ή στο κάτω μέρος.</s:String>
+    <s:String x:Key="taskbar_width">Πλάτος γραμμής εργασιών:</s:String>
+    <s:String x:Key="allow_font_smoothing">_Επιτροπή εξομάλυσης της γραμματοσειράς</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Επιτιτρέψτε την εξομάλυνση της γραμματοσειράς στα μενού</s:String>
+    <s:String x:Key="collapse_tray_icons">Απόκρ_υψη εικονιδίων περιοχής ειδοποιήσεων</s:String>
+    <s:String x:Key="customize">Πρ_οσαρμογή...</s:String>
+    <s:String x:Key="show_input_language">Εμφάνιση της γλώσσας εισαγωγής</s:String>
+    <s:String x:Key="show_clock">Εμφάνιση του ρο_λογιού</s:String>
+    <s:String x:Key="show_multi_mon">Εμφάνιση σε _πολλαπλές οθόνες</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Εμφάνιση του κουμπιού «Έναρξη» σε όλες τις γραμμές εργασιών</s:String>
+    <s:String x:Key="show_quick_launch">Εμφάνιση _Γρήγορης Εκκίνησης</s:String>
+    <s:String x:Key="select_location">_Επιλογή τοποθεσίας...</s:String>
+    <s:String x:Key="quick_launch_folder">Γρήγορη Εκκίνηση - Επιλέξτε έναν φάκελο</s:String>
+    <s:String x:Key="show_badges">Εμφάνιση εμβλημάτων</s:String>
+    <s:String x:Key="show_window_previews">Εμφάνιση προεπισκοπήσεων παραθύρου (μικρογραφίες)</s:String>
+    <s:String x:Key="use_software_rendering">_Χρήση απόδοσης λογισμικού</s:String>
+    <s:String x:Key="add_show_desktop_button">Προσθέστε το κουμπί «Εμφάνιση επιφάνειας εργασίας»</s:String>
+    <s:String x:Key="enable_auto_hide">Αυτόματη απόκρυψη της γραμμής εργασιών</s:String>
+    <s:String x:Key="lock_taskbar">_Κλείδωμα της γραμμής εργασιών</s:String>
+    <s:String x:Key="multiple_displays">Πολλαπλές οθόνες</s:String>
+    <s:String x:Key="show_tasks_on">Εμφάνιση εργασιών σε:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Όλες οι γραμμές εργασιών</s:String>
+        <s:String>Ίδια γραμμή εργασιών με το παράθυρο</s:String>
+        <s:String>Ίδια γραμμή εργασιών με το παράθυρο και την κύρια γραμμή εργασιών</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Όταν απαιτείται ανά θέμα</s:String>
+        <s:String>Πάντα</s:String>
+        <s:String>Ποτέ</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">_Ενέργεια με το μεσαίο κλικ:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Μην κάνετε τίποτα</s:String>
+        <s:String>Άνοιγμα νέας παρουσίας</s:String>
+        <s:String>Κλείστε την εργασία</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">_Δράση κλικ ρολογιού:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Μην κάνετε τίποτα</s:String>
+        <s:String>Ανοίξτε το ημερολόγιο «Aero»</s:String>
+        <s:String>Ανοίξτε το ημερολόγιο «Modern»</s:String>
+        <s:String>Άνοιγμα Κέντρου ειδοποιήσεων</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Απόκρυψη γραμμής γραμμής εργασιών όταν είναι κρυμμένη με αυτόματη απόκρυψη</s:String>
+    <s:String x:Key="version">Έκδοση {0}</s:String>
+    <s:String x:Key="visit_on_github">Επισκεφθείτε το RetroBar στο GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Κλίμακα γραμμής εργασιών</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Τρέχουσα ρύθμιση: {0}%</s:String>
+    <s:String x:Key="debug_logging">Ενεργοποίηση καταγραφής σφαλμάτων</s:String>
+    <s:String x:Key="check_for_updates">Έλεγχος για ενημερώσεις</s:String>
+    <s:String x:Key="show_exit_menu_item">Εμφάνιση της επιλογής «Κλείσιμο» στο μενού του δεξιού κλικ</s:String>
+    <s:String x:Key="show_end_task_button">Εμφάνιση της επιλογής «Τερματισμός εργασίας» στο μενού του δεξιού κλικ</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Χρήση του εφέ ολίσθησης κατά τη μετακίνηση των κουμπιών</s:String>
+    <s:String x:Key="show_clock_seconds">Εμφάνιση δευτερολέπτων στο ρολόι</s:String>
+    <s:String x:Key="open_custom_themes_folder">Άνοιγμα φακέλου προσαρμοσμένων θεμάτων</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Λειτουργία πλήκτρων συντόμευσης Win+[0-9]:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Προεπιλογή των Windows</s:String>
+        <s:String>Αλλαγή εργασιών</s:String>
+        <s:String>Άνοιγμα στοιχείου γρήγορης εκκίνησης</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">Πλήκτρα πρόσβασης RetroBar</s:String>
+    <s:String x:Key="hotkey_warning_text">Το RetroBar θα αντικαταστήσει τα πλήκτρα συντόμευσης της γραμμής εργασιών των Windows. Ακόμα και αν το RetroBar είναι κλειστό, τα πλήκτρα συντόμευσης δεν θα επανέλθουν στα Windows μέχρι να αποσυνδεθείτε και να συνδεθείτε ξανά.</s:String>
+    <s:String x:Key="allow_blur_behind">Επιτρέψτε θόλωση πίσω από τη διαφανή γραμμή εργασιών</s:String>
+    <s:String x:Key="ok_dialog">Εντάξει</s:String>
+
+    <s:String x:Key="customize_notifications">Προσαρμογή ειδοποιήσεων</s:String>
+    <s:String x:Key="customize_notifications_info">Το RetroBar εμφανίζει εικονίδια για ενεργές και επείγουσες ειδοποιήσεις και αποκρύπτει τις ανενεργές. Μπορείτε να αλλάξετε αυτήν τη συμπεριφορά για τα στοιχεία στην παρακάτω λίστα.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Επιλέξτε ένα αντικείμενο, τότε επιλέξτε την συμπεριφορά των ειδοποιήσεων:</s:String>
+    <s:String x:Key="hide_when_inactive">Απόκρυψη όταν είναι ανενεργό</s:String>
+    <s:String x:Key="always_show">Εμφάνιση πάντα</s:String>
+    <s:String x:Key="always_hide">Πάντα απόκρυψη</s:String>
+    <s:String x:Key="remove">Κατάργηση</s:String>
+    <s:String x:Key="name_heading">Όνομα</s:String>
+    <s:String x:Key="behavior_heading">Συμπεριφορά</s:String>
+    <s:String x:Key="invert_heading">Αντιστροφή</s:String>
+
+    <s:String x:Key="start_text">Έναρξη</s:String>
+    <s:String x:Key="start_text_xp">έναρξη</s:String>
+    <s:String x:Key="start_button_tip_98">Κάντε κλικ εδώ, για να ξεκινήσετε.</s:String>
+    <s:String x:Key="start_button_tip">Κάντε κλικ εδώ, για να ξεκινήσετε</s:String>
+    <s:String x:Key="start_button_tip_vista">Έναρξη</s:String>
+
+    <s:String x:Key="retrobar_title">Γραμμή εργασιών RetroBar</s:String>
+    <s:String x:Key="toolbars">_Γραμμές εργαλείων</s:String>
+    <s:String x:Key="quick_launch">_Γρήγορη εκκίνηση</s:String>
+    <s:String x:Key="new_toolbar">_Νέα Γραμμή Εργαλείων...</s:String>
+    <s:String x:Key="set_time">_Προσαρμογή Ημέρας/Ώρας</s:String>
+    <s:String x:Key="cascade">Παράθυρα σε σειρά</s:String>
+    <s:String x:Key="horiz_tile">Οριζόντια διάταξη παραθύρων</s:String>
+    <s:String x:Key="vert_tile">Κατακόρυφη διάταξη παραθύρων</s:String>
+    <s:String x:Key="toggle_desktop">_Εμφάνιση της επιφάνειας εργασίας</s:String>
+    <s:String x:Key="hide_desktop">_Εμφάνιση ανοιχτών παραθύρων</s:String>
+    <s:String x:Key="undo_cascade">_Ακύρωση αλυσιδωτής ενέργειας</s:String>
+    <s:String x:Key="undo_tile">_Πλακίδιο «Αναίρεση»</s:String>
+    <s:String x:Key="undo_minimize_all">_Αναίρεση ελαχιστοποίηση όλων</s:String>
+    <s:String x:Key="show_taskman_2k">Δια_χείρηση Εργασιών...</s:String>
+    <s:String x:Key="show_taskman">Δια_χείρηση εργασιών</s:String>
+    <s:String x:Key="tray_properties">_Ιδιότητες</s:String>
+    <s:String x:Key="update_available">_διαθέσιμη ενημέρωση...</s:String>
+    <s:String x:Key="exit_retrobar">_Έξοδος από το RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">_Προσαρμογή ειδοποιήσεων...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Κλείδωμα της γραμμής εργασιών</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Επιφάνεια/Επαναφορά επιφάνειας εργασίας</s:String>
+    <s:String x:Key="show_desktop_tip">Εμφάνιση επιφάνειας εργασίας</s:String>
+    <s:String x:Key="show_desktop_95">_Επιτραπέζιος υπολογιστής</s:String>
+    <s:String x:Key="show_desktop">_Εμφάνιση επιφάνειας εργασίας</s:String>
+    <s:String x:Key="peek_at_desktop">_Μια ματιά στην επιφάνεια εργασίας</s:String>
+
+    <s:String x:Key="restore">Επανα_φορά</s:String>
+    <s:String x:Key="move">_Μετακίνηση</s:String>
+    <s:String x:Key="size">Μέγε_θος</s:String>
+    <s:String x:Key="minimize">Ε_λαχιστοποίηση</s:String>
+    <s:String x:Key="maximize">Με_γιστοποιήση</s:String>
+    <s:String x:Key="close">_Κλείσιμο</s:String>
+    <s:String x:Key="end_task">_Τερματισμός εργασίας</s:String>
+
+    <s:String x:Key="show_hidden">Εμφάνιση κρυφών εικονιδίων</s:String>
+    <s:String x:Key="hide">Απόκρυψη</s:String>
+
+    <s:String x:Key="open_folder">&amp;Άνοιγμα Φακέλου</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">Κάντε δεξί κλικ για τις επιλογές του IME</s:String>
+    <s:String x:Key="ime_input_tip_disabled">Το IME είναι απενεργοποιημένο</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">Χιραγκάνα</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Κατακάνα πλήρους πλάτους</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Αλφαριθμητικά πλήρους πλάτους</s:String>
+    <s:String x:Key="ime_input_katakana">Κατακάνα μισού πλάτους</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Αλφαριθμητικά μισού πλάτους</s:String>
+    <s:String x:Key="ime_input_direct">Άμεση εισαγωγή</s:String>
+    <s:String x:Key="ime_open_pad">IME Pad</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">Προσθήκη λέξης</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Εργαλείο λεξικού του Χρήστη</s:String>
+    <s:String x:Key="ime_open_properties">Ρυθμίσεις</s:String>
+    <s:String x:Key="ime_input_key">Μέθοδος εισαγωγής</s:String>
+    <s:String x:Key="ime_input_key_roma">Εισαγωγή Ρομάτζι</s:String>
+    <s:String x:Key="ime_input_key_kana">Εισαγωγή Κάνα</s:String>
+    <s:String x:Key="ime_conversion">Λειτουργία μετατροπής</s:String>
+    <s:String x:Key="ime_conversion_general">Γενικά</s:String>
+    <s:String x:Key="ime_conversion_none">Χωρίς μετατροπή</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_picture_heading">Εικόνα</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Εμφάνιση παραθύρου διαλόγου τερματισμού</s:String>
+    <s:String x:Key="start_menu_layout_option">_Διάταξη:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Ορίζεται από το θέμα</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Κίνηση φόντου</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Υπομενού:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Μαύρο</s:String>
+        <s:String>Ασημί</s:String>
+        <s:String>Λευκό</s:String>
+        <s:String>Γκρι</s:String>
+        <s:String>Άνθρακας</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Εμφάνιση _ονόματος χρήστη αντί για το κείμενο στο λογότυπο του θέματος</s:String>
+    <s:String x:Key="start_menu_theme_option">_Θέμα:</s:String>
+    <s:String x:Key="start_menu_theme_same">Ίδιο με τη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Μέγιστος αριθμός καρφιτσωμένων προγραμμάτων:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Μέγιστος _αριθμός πρόσφατων προγραμμάτων:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Αυτόματα</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Άνοιγμα του «Όλα τα προγράμματα» σε ξεχωριστό μενού (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Οργάνωση _του «Όλα τα προγράμματα» κατά:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Φάκελοι</s:String>
+        <s:String>Όνομα</s:String>
+        <s:String>Συχνότερα χρησιμοποιούμενα</s:String>
+        <s:String>Ημερομηνία</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Χρήση μενού Έναρξη με θέμα</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Άνοιγμα με το _πλήκτρο Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Όλα τα προγράμματα</s:String>
+    <s:String x:Key="start_menu_email">Ηλεκτρονικό ταχυδρομείο</s:String>
+    <s:String x:Key="start_menu_my_documents">Τα έγγραφά μου</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Πρόσφατα έγγραφα</s:String>
+    <s:String x:Key="start_menu_my_pictures">Οι εικόνες μου</s:String>
+    <s:String x:Key="start_menu_my_music">Η μουσική μου</s:String>
+    <s:String x:Key="start_menu_my_computer">Ο υπολογιστής μου</s:String>
+    <s:String x:Key="start_menu_control_panel">Πίνακας Ελέγχου</s:String>
+    <s:String x:Key="start_menu_default_programs">Προεπιλεγμένα προγράμματα</s:String>
+    <s:String x:Key="start_menu_printers">Εκτυπωτές και φαξ</s:String>
+    <s:String x:Key="start_menu_help">Βοήθεια και υποστήριξη</s:String>
+    <s:String x:Key="start_menu_turn_off">Τερματισμός λειτουργίας υπολογιστή</s:String>
+    <s:String x:Key="start_menu_programs">Προγράμματα</s:String>
+    <s:String x:Key="start_menu_settings">Ρυθμίσεις</s:String>
+    <s:String x:Key="start_menu_search">Αναζήτηση</s:String>
+    <s:String x:Key="start_menu_run">Εκτέλεση...</s:String>
+    <s:String x:Key="start_menu_log_off">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Θέλετε σίγουρα να αποσυνδεθείτε;</s:String>
+    <s:String x:Key="start_menu_shut_down">Τερματισμός λειτουργίας...</s:String>
+    <s:String x:Key="start_menu_empty">(Κενό)</s:String>
+    <s:String x:Key="start_menu_loading">Φόρτωση...</s:String>
+    <s:String x:Key="start_menu_open">_Άνοιγμα</s:String>
+    <s:String x:Key="start_menu_start_search">Αναζήτηση</s:String>
+    <s:String x:Key="start_menu_search_programs">Αναζήτηση προγραμμάτων και αρχείων</s:String>
+    <s:String x:Key="start_menu_see_more_results">Περισσότερα αποτελέσματα</s:String>
+    <s:String x:Key="start_menu_devices_printers">Συσκευές και εκτυπωτές</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_see_all_results">Περισσότερα αποτελέσματα</s:String>
+    <s:String x:Key="start_menu_back">Πίσω</s:String>
+    <s:String x:Key="start_menu_recent_items">Πρόσφατα στοιχεία</s:String>
+    <s:String x:Key="start_menu_computer">Υπολογιστής</s:String>
+    <s:String x:Key="start_menu_connect_to">Σύνδεση με</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Προεπιλεγμένα προγράμματα</s:String>
+    <s:String x:Key="start_menu_sleep">Αναστολή λειτουργίας</s:String>
+    <s:String x:Key="start_menu_hibernate">Αδρανοποίηση</s:String>
+    <s:String x:Key="start_menu_lock">Κλείδωμα</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Εναλλαγή χρήστη</s:String>
+    <s:String x:Key="start_menu_vista_restart">Επανεκκίνηση</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Επιλογές τερματισμού</s:String>
+    <s:String x:Key="start_menu_show_recent">Εμ_φάνιση πρόσφατων προγραμμάτων</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Άνοιγμα _του «Όλα τα προγράμματα» σε ξεχωριστό μενού</s:String>
+    <s:String x:Key="start_menu_organize_by">Οργάνωση κατά</s:String>
+    <s:String x:Key="start_menu_organize_folder">Φάκελοι</s:String>
+    <s:String x:Key="start_menu_organize_name">Όνομα</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Συχνότερα χρησιμοποιούμενα</s:String>
+    <s:String x:Key="start_menu_organize_date">Ημερομηνία</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Επαναφορά προγραμμάτων που καταργήθηκαν</s:String>
+    <s:String x:Key="start_menu_change_picture">Αλλαγή εικόνας...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Χρήση της εικόνας μου των Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Εικόνες</s:String>
+    <s:String x:Key="start_menu_picture_error">Δεν ήταν δυνατή η χρήση αυτής της εικόνας.</s:String>
+    <s:String x:Key="start_menu_ten_start">Έναρξη</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Προστέθηκαν πρόσφατα</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Συχνότερα χρησιμοποιούμενα</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Καρφιτσωμένα</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Εδώ εμφανίζονται τα πλακίδιά σας. Κάντε δεξί κλικ σε ένα πρόγραμμα της λίστας και καρφιτσώστε το στο μενού Έναρξη.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Δεν βρέθηκαν προγράμματα</s:String>
+    <s:String x:Key="start_menu_ten_power">Τροφοδοσία</s:String>
+    <s:String x:Key="start_menu_ten_account">Αλλαγή ρυθμίσεων λογαριασμού</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_ten_copying">Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Τα τρέχοντα πλακίδια θα αντικατασταθούν. Συνέχεια;</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Τα Windows δεν έδωσαν πλακίδια για αντιγραφή.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Φάκελος</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Ονομασία ομάδας</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Ξεκαρφίτσωμα από το μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_ten_resize">Αλλαγή _μεγέθους</s:String>
+    <s:String x:Key="start_menu_ten_small">_Μικρό</s:String>
+    <s:String x:Key="start_menu_ten_medium">Μ_εσαίο</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Πλατύ</s:String>
+    <s:String x:Key="start_menu_ten_large">Με_γάλο</s:String>
+    <s:String x:Key="start_menu_account_settings">Λογαριασμοί χρηστών</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Εκτέλεση _ως διαχειριστής</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Αντιμετώπιση προβλημάτων συμβατότητας</s:String>
+    <s:String x:Key="start_menu_run_as_user">Εκτέλεση ως διαφορετικός χρήστης</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Καρφίτσωμα στη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Ξεκαρφίτσωμα από τη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_copy_path">Αντιγραφή ως διαδρομή</s:String>
+    <s:String x:Key="start_menu_previous_versions">Επαναφορά προηγούμενων εκδόσεων</s:String>
+    <s:String x:Key="start_menu_send_to">Αποστολή προς</s:String>
+    <s:String x:Key="start_menu_copy">Αντιγραφή</s:String>
+    <s:String x:Key="start_menu_rename">Μετονομασία</s:String>
+    <s:String x:Key="start_menu_ok">Εντάξει</s:String>
+    <s:String x:Key="start_menu_uninstall">_Κατάργηση εγκατάστασης</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Θέλετε να καταργήσετε την εγκατάσταση του {0};</s:String>
+    <s:String x:Key="start_menu_delete">_Διαγραφή</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Θέλετε να μετακινήσετε τη συντόμευση για το {0} στον Κάδο Ανακύκλωσης; Το πρόγραμμα δεν θα απεγκατασταθεί.</s:String>
+    <s:String x:Key="start_menu_properties">_Ιδιότητες</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Τερματισμός λειτουργίας υπολογιστή</s:String>
+    <s:String x:Key="start_menu_log_off_title">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_stand_by">_Αναστολή λειτουργίας</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_restart">_Επανεκκίνηση</s:String>
+    <s:String x:Key="start_menu_switch_user">Εναλλαγή _χρήστη</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Α_ποσύνδεση</s:String>
+    <s:String x:Key="start_menu_cancel">Άκυρο</s:String>
+    <s:String x:Key="start_menu_open_location">Άνοιγμα _θέσης αρχείου</s:String>
+    <s:String x:Key="start_menu_pin">Καρφίτσωμα _στο μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_unpin">Ξεκαρφίτσωμα από το μενού _Έναρξη</s:String>
+    <s:String x:Key="start_menu_remove">Κατάργηση από αυτήν τη _λίστα</s:String>
+</ResourceDictionary>

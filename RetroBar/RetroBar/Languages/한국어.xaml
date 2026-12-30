@@ -1,0 +1,314 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">RetroBar 속성</s:String>
+    <s:String x:Key="taskbar_tab">작업 표시줄</s:String>
+    <s:String x:Key="advanced_tab">고급</s:String>
+    <s:String x:Key="taskbar_appearance">작업 표시줄 모양</s:String>
+    <s:String x:Key="notification_area">알림 영역</s:String>
+    <s:String x:Key="general_heading">일반</s:String>
+    <s:String x:Key="clock_heading">시계</s:String>
+    <s:String x:Key="autostart">시작시 자동으로 켜짐(_S)</s:String>
+    <s:String x:Key="language_text">언어(_L):</s:String>
+    <s:String x:Key="language_tip">사용할 언어를 선택해 주십시오.</s:String>
+    <s:String x:Key="theme_text">테마(_T):</s:String>
+    <s:String x:Key="theme_tip">Themes 폴더에 테마를 설치합니다.</s:String>
+    <s:String x:Key="location_text">위치(_L):</s:String>
+    <s:String x:Key="location_tip">화면의 작업 표시줄 위치를 변경합니다.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>왼쪽</s:String>
+        <s:String>상단</s:String>
+        <s:String>오른쪽</s:String>
+        <s:String>하단</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">줄 수</s:String>
+    <s:String x:Key="rowcount_tip">작업 표시줄이 위쪽 또는 아래쪽에 있을 때 표시할 줄 수입니다.</s:String>
+    <s:String x:Key="taskbar_width">작업 표시줄 너비</s:String>
+    <s:String x:Key="allow_font_smoothing">화면 글꼴의 가장자리 다듬기</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">화면 글꼴의 가장자기 다듬기 항목</s:String>
+    <s:String x:Key="collapse_tray_icons">사용하지 않는 아이콘 숨기기(_H)</s:String>
+    <s:String x:Key="customize">사용자 지정(_C)...</s:String>
+    <s:String x:Key="show_input_language">입력 도구 모음 표시</s:String>
+    <s:String x:Key="show_clock">시계 표시(_K)</s:String>
+    <s:String x:Key="show_multi_mon">여러 모니터에 표시(_M)</s:String>
+    <s:String x:Key="show_start_button_multi_mon">여러 모니터에 시작 단추 표시</s:String>
+    <s:String x:Key="show_quick_launch">빠른 실행 표시(_Q)</s:String>
+    <s:String x:Key="select_location">위치 선택(_F)...</s:String>
+    <s:String x:Key="quick_launch_folder">빠른 실행 폴더 선택</s:String>
+    <s:String x:Key="show_badges">배지 표시</s:String>
+    <s:String x:Key="show_window_previews">작업 표시줄 창 미리 보기 표시</s:String>
+    <s:String x:Key="use_software_rendering">소프트웨어 렌더링 사용(_R)</s:String>
+    <s:String x:Key="add_show_desktop_button">바탕화면 보기 단추</s:String>
+    <s:String x:Key="enable_auto_hide">작업 표시줄 자동 숨기기</s:String>
+    <s:String x:Key="lock_taskbar">작업 표시줄 잠금</s:String>
+    <s:String x:Key="multiple_displays">여러 모니터</s:String>
+    <s:String x:Key="show_tasks_on">작업 표시 위치</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>모든 작업 표시줄</s:String>
+        <s:String>창이 있는 작업 표시줄</s:String>
+        <s:String>창이 있는 작업 표시줄 및 기본 작업 표시줄</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>테마에서 필요할 때만</s:String>
+        <s:String>항상</s:String>
+        <s:String>사용 안 함</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">마우스 휠 동작</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>아무 것도 안 함</s:String>
+        <s:String>새 창 열기</s:String>
+        <s:String>작업 닫기</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">시계 클릭 동작</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>아무 것도 안 함</s:String>
+        <s:String>Aero 달력 열기</s:String>
+        <s:String>Modern 달력 열기</s:String>
+        <s:String>알림 센터 열기</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">자동 숨김 시 작업 표시줄 선 숨기기</s:String>
+    <s:String x:Key="version">버전 {0}</s:String>
+    <s:String x:Key="visit_on_github">GitHub에서 RetroBar 방문</s:String>
+    <s:String x:Key="taskbar_scale">작업 표시줄 크기</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">현재 설정: {0}%</s:String>
+    <s:String x:Key="debug_logging">디버그 로깅 사용</s:String>
+    <s:String x:Key="check_for_updates">업데이트 확인</s:String>
+    <s:String x:Key="show_exit_menu_item">우클릭 메뉴에 종료 옵션 표시</s:String>
+    <s:String x:Key="show_end_task_button">우클릭 메뉴에 작업 끝내기 옵션 표시</s:String>
+    <s:String x:Key="slide_taskbar_buttons">작업 표시줄 단추 밀기</s:String>
+    <s:String x:Key="show_clock_seconds">시계에 초 표시</s:String>
+    <s:String x:Key="open_custom_themes_folder">사용자 지정 테마 폴더 열기</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Win+[0-9] 바로 가기 키 동작</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Windows 기본값</s:String>
+        <s:String>작업 전환</s:String>
+        <s:String>빠른 실행 항목 열기</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">RetroBar 바로 가기 키</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar가 Windows 작업 표시줄 바로 가기 키를 덮어씁니다. RetroBar를 종료한 후에도 로그오프한 다음 다시 로그온하기 전까지 Windows의 바로 가기 키로 복원되지 않습니다.</s:String>
+    <s:String x:Key="ok_dialog">확인</s:String>
+    <s:String x:Key="allow_blur_behind">투명한 작업 표시줄 뒤에 흐림 효과 허용</s:String>
+
+    <s:String x:Key="customize_notifications">알림 사용자 지정</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar에서는 사용 중이거나 긴급한 알림 아이콘은 표시하고 사용하지 않은 아이콘은 감춥니다. 아래 목록에 있는 항목의 동작을 변경할 수 있습니다.</s:String>
+    <s:String x:Key="customize_notifications_instruction">항목을 선택한 후 알림 설정을 선택하십시오.</s:String>
+    <s:String x:Key="hide_when_inactive">사용하지 않을 때 숨기기</s:String>
+    <s:String x:Key="always_show">항상 표시</s:String>
+    <s:String x:Key="always_hide">항상 숨기기</s:String>
+    <s:String x:Key="remove">제거</s:String>
+    <s:String x:Key="name_heading">이름</s:String>
+    <s:String x:Key="behavior_heading">동작</s:String>
+    <s:String x:Key="invert_heading">반전</s:String>
+
+    <s:String x:Key="start_text">시작</s:String>
+    <s:String x:Key="start_text_xp">시작</s:String>
+    <s:String x:Key="start_button_tip_98">시작하려면 이곳을 누르십시오. </s:String>
+    <s:String x:Key="start_button_tip">시작하려면 여기를 클릭하십시오.</s:String>
+    <s:String x:Key="start_button_tip_vista">시작</s:String>
+
+    <s:String x:Key="retrobar_title">RetroBar 작업 표시줄</s:String>
+    <s:String x:Key="toolbars">도구 모음(_T)</s:String>
+    <s:String x:Key="quick_launch">빠른 실행(_Q)</s:String>
+    <s:String x:Key="new_toolbar">새 도구 모음(_N)...</s:String>
+    <s:String x:Key="set_time">날짜/시간 조정(_A)</s:String>
+    <s:String x:Key="cascade">창 계단식 배열</s:String>
+    <s:String x:Key="horiz_tile">창을 가로로 배열</s:String>
+    <s:String x:Key="vert_tile">창을 세로로 배열</s:String>
+    <s:String x:Key="toggle_desktop">바탕 화면 표시</s:String>
+    <s:String x:Key="hide_desktop">열린 창 표시</s:String>
+    <s:String x:Key="undo_cascade">계단식 배열 취소</s:String>
+    <s:String x:Key="undo_tile">타일 배열 취소</s:String>
+    <s:String x:Key="undo_minimize_all">모두 최소화 취소</s:String>
+    <s:String x:Key="show_taskman_2k">작업 관리자(_K)...</s:String>
+    <s:String x:Key="show_taskman">작업 관리자(_K)</s:String>
+    <s:String x:Key="tray_properties">속성(_R)</s:String>
+    <s:String x:Key="update_available">업데이트 가능(_U)...</s:String>
+    <s:String x:Key="exit_retrobar">RetroBar 종료(_E)</s:String>
+    <s:String x:Key="customize_notifications_menu">알림 사용자 지정(_C)...</s:String>
+    <s:String x:Key="lock_taskbar_menu">작업 표시줄 잠금</s:String>
+
+    <s:String x:Key="restore">이전 크기로(_R)</s:String>
+    <s:String x:Key="move">이동(_M)</s:String>
+    <s:String x:Key="size">크기 조정(_S)</s:String>
+    <s:String x:Key="minimize">최소화(_N)</s:String>
+    <s:String x:Key="maximize">최대화(_X)</s:String>
+    <s:String x:Key="close">닫기(_C)</s:String>
+    <s:String x:Key="end_task">작업 종료(_E)</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">바탕 화면 표시/복원</s:String>
+    <s:String x:Key="show_desktop_tip">바탕 화면 표시</s:String>
+    <s:String x:Key="show_desktop_95">바탕 화면</s:String>
+    <s:String x:Key="show_desktop">바탕 화면 표시</s:String>
+    <s:String x:Key="peek_at_desktop">바탕 화면 미리 보기</s:String>
+
+    <s:String x:Key="show_hidden">숨겨진 아이콘 표시</s:String>
+    <s:String x:Key="hide">숨기기</s:String>
+
+    <s:String x:Key="open_folder">폴더 열기(&amp;O)</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">IME 옵션을 보려면 마우스 오른쪽 단추를 클릭하십시오</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME 사용 안 함</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">히라가나</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">전각 가타카나</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">전각 영숫자</s:String>
+    <s:String x:Key="ime_input_katakana">반각 가타카나</s:String>
+    <s:String x:Key="ime_input_alphanumeric">반각 영숫자</s:String>
+    <s:String x:Key="ime_input_direct">직접 입력</s:String>
+    <s:String x:Key="ime_open_pad">IME 패드</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">단어 추가</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">사용자 사전 도구</s:String>
+    <s:String x:Key="ime_open_properties">설정</s:String>
+    <s:String x:Key="ime_input_key">입력 방식</s:String>
+    <s:String x:Key="ime_input_key_roma">로마자 입력</s:String>
+    <s:String x:Key="ime_input_key_kana">가나 입력</s:String>
+    <s:String x:Key="ime_conversion">변환 모드</s:String>
+    <s:String x:Key="ime_conversion_general">일반</s:String>
+    <s:String x:Key="ime_conversion_none">변환 없음</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <FontFamily x:Key="start_text_xp_font_family">굴림 Bold</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">시작 메뉴</s:String>
+    <s:String x:Key="start_menu_picture_heading">사진</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">시스템 종료 대화 상자 표시(_D)</s:String>
+    <s:String x:Key="start_menu_layout_option">레이아웃(_L):</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>테마에 따름</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">배경 애니메이션 사용(_B)</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">하위 메뉴(_U):</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>검정</s:String>
+        <s:String>은색</s:String>
+        <s:String>흰색</s:String>
+        <s:String>회색</s:String>
+        <s:String>카본</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">테마 로고의 텍스트 대신 사용자 이름 표시(_N)</s:String>
+    <s:String x:Key="start_menu_theme_option">테마(_H):</s:String>
+    <s:String x:Key="start_menu_theme_same">작업 표시줄과 동일</s:String>
+    <s:String x:Key="start_menu_pinned_limit">고정된 프로그램 최대 개수(_T):</s:String>
+    <s:String x:Key="start_menu_recent_limit">최근 프로그램 최대 개수(_W):</s:String>
+    <s:String x:Key="start_menu_recent_automatic">자동</s:String>
+    <s:String x:Key="start_menu_flyout_option">모든 프로그램을 별도의 메뉴에서 열기 (Vista, 7)(_A)</s:String>
+    <s:String x:Key="start_menu_organize_option">모든 프로그램 정렬 기준(_O):</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>폴더</s:String>
+        <s:String>이름</s:String>
+        <s:String>자주 사용됨</s:String>
+        <s:String>날짜</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">테마가 적용된 시작 메뉴 사용(_M)</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Windows 키로 열기(_K)</s:String>
+    <s:String x:Key="start_menu_all_programs">모든 프로그램</s:String>
+    <s:String x:Key="start_menu_internet">인터넷</s:String>
+    <s:String x:Key="start_menu_email">전자 메일</s:String>
+    <s:String x:Key="start_menu_my_documents">내 문서</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">내 최근 문서</s:String>
+    <s:String x:Key="start_menu_my_pictures">내 그림</s:String>
+    <s:String x:Key="start_menu_my_music">내 음악</s:String>
+    <s:String x:Key="start_menu_my_computer">내 컴퓨터</s:String>
+    <s:String x:Key="start_menu_control_panel">제어판</s:String>
+    <s:String x:Key="start_menu_default_programs">기본 프로그램</s:String>
+    <s:String x:Key="start_menu_printers">프린터 및 팩스</s:String>
+    <s:String x:Key="start_menu_help">도움말 및 지원</s:String>
+    <s:String x:Key="start_menu_turn_off">컴퓨터 끄기</s:String>
+    <s:String x:Key="start_menu_programs">프로그램</s:String>
+    <s:String x:Key="start_menu_settings">설정</s:String>
+    <s:String x:Key="start_menu_search">검색</s:String>
+    <s:String x:Key="start_menu_run">실행...</s:String>
+    <s:String x:Key="start_menu_log_off">로그오프</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">로그오프하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_shut_down">시스템 종료...</s:String>
+    <s:String x:Key="start_menu_empty">(비어 있음)</s:String>
+    <s:String x:Key="start_menu_loading">로드 중...</s:String>
+    <s:String x:Key="start_menu_open">열기(_O)</s:String>
+    <s:String x:Key="start_menu_start_search">검색</s:String>
+    <s:String x:Key="start_menu_search_programs">프로그램 및 파일 검색</s:String>
+    <s:String x:Key="start_menu_see_more_results">자세한 결과 보기</s:String>
+    <s:String x:Key="start_menu_devices_printers">장치 및 프린터</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_see_all_results">자세한 결과 보기</s:String>
+    <s:String x:Key="start_menu_back">뒤로</s:String>
+    <s:String x:Key="start_menu_recent_items">최근 항목</s:String>
+    <s:String x:Key="start_menu_computer">컴퓨터</s:String>
+    <s:String x:Key="start_menu_connect_to">연결 대상</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">기본 프로그램</s:String>
+    <s:String x:Key="start_menu_sleep">절전</s:String>
+    <s:String x:Key="start_menu_hibernate">최대 절전 모드</s:String>
+    <s:String x:Key="start_menu_lock">잠금</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">사용자 전환</s:String>
+    <s:String x:Key="start_menu_vista_restart">다시 시작</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_shut_down_options">종료 옵션</s:String>
+    <s:String x:Key="start_menu_show_recent">최근 프로그램 표시(_P)</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">모든 프로그램을 별도의 메뉴에서 열기(_A)</s:String>
+    <s:String x:Key="start_menu_organize_by">정렬 기준</s:String>
+    <s:String x:Key="start_menu_organize_folder">폴더</s:String>
+    <s:String x:Key="start_menu_organize_name">이름</s:String>
+    <s:String x:Key="start_menu_organize_most_used">자주 사용됨</s:String>
+    <s:String x:Key="start_menu_organize_date">날짜</s:String>
+    <s:String x:Key="start_menu_restore_removed">제거한 프로그램 되돌리기(_B)</s:String>
+    <s:String x:Key="start_menu_change_picture">사진 변경...</s:String>
+    <s:String x:Key="start_menu_reset_picture">내 Windows 사진 사용</s:String>
+    <s:String x:Key="start_menu_pictures_filter">사진</s:String>
+    <s:String x:Key="start_menu_picture_error">이 사진을 사용할 수 없습니다.</s:String>
+    <s:String x:Key="start_menu_ten_start">시작</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">최근에 추가한 앱</s:String>
+    <s:String x:Key="start_menu_ten_most_used">자주 사용됨</s:String>
+    <s:String x:Key="start_menu_ten_pinned">고정됨</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">타일이 여기에 표시됩니다. 목록에서 프로그램을 마우스 오른쪽 단추로 클릭하여 시작 메뉴에 고정하세요.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">프로그램을 찾을 수 없음</s:String>
+    <s:String x:Key="start_menu_ten_power">전원</s:String>
+    <s:String x:Key="start_menu_ten_account">계정 설정 변경</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">로그오프</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_ten_copying">Windows 시작 메뉴에서 타일을 복사하는 중...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 시작 메뉴에서 타일 복사(_C)</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">현재 타일이 바뀝니다. 계속하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 시작 메뉴에서 타일 복사</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows에서 복사할 타일을 제공하지 않았습니다.</s:String>
+    <s:String x:Key="start_menu_ten_folder">폴더</s:String>
+    <s:String x:Key="start_menu_ten_name_group">그룹 이름 지정</s:String>
+    <s:String x:Key="start_menu_ten_unpin">시작 메뉴에서 제거(_U)</s:String>
+    <s:String x:Key="start_menu_ten_resize">크기 조정(_Z)</s:String>
+    <s:String x:Key="start_menu_ten_small">작게(_S)</s:String>
+    <s:String x:Key="start_menu_ten_medium">보통(_M)</s:String>
+    <s:String x:Key="start_menu_ten_wide">넓게(_W)</s:String>
+    <s:String x:Key="start_menu_ten_large">크게(_L)</s:String>
+    <s:String x:Key="start_menu_account_settings">사용자 계정</s:String>
+    <s:String x:Key="start_menu_run_as_admin">관리자 권한으로 실행(_A)</s:String>
+    <s:String x:Key="start_menu_troubleshoot">호환성 문제 해결</s:String>
+    <s:String x:Key="start_menu_run_as_user">다른 사용자로 실행</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">작업 표시줄에 고정</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">작업 표시줄에서 제거</s:String>
+    <s:String x:Key="start_menu_copy_path">경로로 복사</s:String>
+    <s:String x:Key="start_menu_previous_versions">이전 버전 복원</s:String>
+    <s:String x:Key="start_menu_send_to">보내기</s:String>
+    <s:String x:Key="start_menu_copy">복사</s:String>
+    <s:String x:Key="start_menu_rename">이름 바꾸기</s:String>
+    <s:String x:Key="start_menu_ok">확인</s:String>
+    <s:String x:Key="start_menu_uninstall">제거(_T)</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0}을(를) 제거하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_delete">삭제(_D)</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} 바로 가기를 휴지통으로 이동하시겠습니까? 프로그램은 제거되지 않습니다.</s:String>
+    <s:String x:Key="start_menu_properties">속성(_R)</s:String>
+    <s:String x:Key="start_menu_turn_off_title">컴퓨터 끄기</s:String>
+    <s:String x:Key="start_menu_log_off_title">로그오프</s:String>
+    <s:String x:Key="start_menu_stand_by">절전(_S)</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">시스템 종료(_U)</s:String>
+    <s:String x:Key="start_menu_restart">다시 시작(_R)</s:String>
+    <s:String x:Key="start_menu_switch_user">사용자 전환(_S)</s:String>
+    <s:String x:Key="start_menu_log_off_choice">로그오프(_L)</s:String>
+    <s:String x:Key="start_menu_cancel">취소</s:String>
+    <s:String x:Key="start_menu_open_location">파일 위치 열기(_L)</s:String>
+    <s:String x:Key="start_menu_pin">시작 메뉴에 고정(_P)</s:String>
+    <s:String x:Key="start_menu_unpin">시작 메뉴에서 제거(_P)</s:String>
+    <s:String x:Key="start_menu_remove">이 목록에서 제거(_R)</s:String>
+</ResourceDictionary>

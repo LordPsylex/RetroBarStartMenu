@@ -1,0 +1,312 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">RetroBar Özellikleri</s:String>
+    <s:String x:Key="taskbar_tab">Görev Çubuğu</s:String>
+    <s:String x:Key="advanced_tab">Gelişmiş</s:String>
+    <s:String x:Key="taskbar_appearance">Görev çubuğu görünümü</s:String>
+    <s:String x:Key="notification_area">Bildirim alanı</s:String>
+    <s:String x:Key="general_heading">Genel</s:String>
+    <s:String x:Key="clock_heading">Saat</s:String>
+    <s:String x:Key="autostart">_Oturum açarken otomatik olarak başlat</s:String>
+    <s:String x:Key="language_text">_Dil:</s:String>
+    <s:String x:Key="language_tip">Kullanılacak dili seçin.</s:String>
+    <s:String x:Key="theme_text">_Tema:</s:String>
+    <s:String x:Key="theme_tip">Temaları Themes klasörüne yükleyin.</s:String>
+    <s:String x:Key="location_text">_Konum:</s:String>
+    <s:String x:Key="location_tip">Görev çubuğunun ekrandaki konumunu değiştir.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Sol</s:String>
+        <s:String>Üst</s:String>
+        <s:String>Sağ</s:String>
+        <s:String>Alt</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Satı_r sayısı:</s:String>
+    <s:String x:Key="rowcount_tip">Görev çubuğunun üstte veya altta olduğunda gösterilen satır sayısı.</s:String>
+    <s:String x:Key="taskbar_width">Görev çubuğu genişliği:</s:String>
+    <s:String x:Key="allow_font_smoothing">_Yazı tipi yumuşatmaya izin ver</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Menülerde yazı tipi yumuşatmaya _izin ver</s:String>
+    <s:String x:Key="collapse_tray_icons">Bildirim _alanı simgelerini daralt</s:String>
+    <s:String x:Key="customize">_Özelleştir...</s:String>
+    <s:String x:Key="show_input_language">Kla_vye düzenini göster</s:String>
+    <s:String x:Key="show_clock">_Saati göster</s:String>
+    <s:String x:Key="show_multi_mon">_Birden çok ekranda göster</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Başlat'ı birden çok _ekranda göster</s:String>
+    <s:String x:Key="show_quick_launch">_Hızlı Başlat'ı Göster</s:String>
+    <s:String x:Key="select_location">K_onum seç...</s:String>
+    <s:String x:Key="quick_launch_folder">Hızlı Başlat - Bir klasör seç</s:String>
+    <s:String x:Key="show_badges">Ro_zetleri göster</s:String>
+    <s:String x:Key="show_window_previews">_Pencere önizlemelerini (küçük resimleri) göster</s:String>
+    <s:String x:Key="use_software_rendering">_Yazılım tabanlı görüntüleme kullan</s:String>
+    <s:String x:Key="add_show_desktop_button">_Masaüstünü Göster düğmesi ekle</s:String>
+    <s:String x:Key="enable_auto_hide">_Görev çubuğunu otomatik olarak gizle</s:String>
+    <s:String x:Key="lock_taskbar">Görev _çubuğunu kilitle</s:String>
+    <s:String x:Key="multiple_displays">Birden çok ekran</s:String>
+    <s:String x:Key="show_tasks_on">Görev _düğmelerini şurada göster:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Tüm görev çubukları</s:String>
+        <s:String>Pencerenin açıldığı görev çubuğu</s:String>
+        <s:String>Ana görev çubuğu ve pencerenin açıldığı görev çubuğu</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Tema için gerekli olduğunda</s:String>
+        <s:String>Her zaman</s:String>
+        <s:String>Asla</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">Orta _tıklama eylemi:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Hiçbir şey yapma</s:String>
+        <s:String>Yeni bir pencere aç</s:String>
+        <s:String>Görevi sonlandır</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">Sa_at tıklama eylemi:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Hiçbir şey yapma</s:String>
+        <s:String>Aero takvimi aç</s:String>
+        <s:String>Modern takvimi aç</s:String>
+        <s:String>Bildirim Merkezini aç</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Otomatik gizle ile gizlendiğinde görev ç_ubuğu çizgisini gizle</s:String>
+    <s:String x:Key="version">Sürüm {0}</s:String>
+    <s:String x:Key="visit_on_github">RetroBar'ı GitHub'da ziyaret edin</s:String>
+    <s:String x:Key="taskbar_scale">Görev çubuğu ölçeği</s:String>
+    <s:String x:Key="taskbar_scale_1x">%100</s:String>
+    <s:String x:Key="taskbar_scale_2x">%200</s:String>
+    <s:String x:Key="taskbar_scale_current">Mevcut ayar: %{0}</s:String>
+    <s:String x:Key="debug_logging">_Hata ayıklama günlüğünü etkinleştir</s:String>
+    <s:String x:Key="check_for_updates">_Güncelleştirmeleri denetle</s:String>
+    <s:String x:Key="show_exit_menu_item">Sağ tıklama menüsünde _Çıkış seçeneğini göster</s:String>
+    <s:String x:Key="show_end_task_button">Sağ tıklama _menüsünde Görevi sonlandır seçeneğini göster</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Görev çubuğu d_üğmelerini kaydır</s:String>
+    <s:String x:Key="show_clock_seconds">Saatte saniy_eleri göster</s:String>
+    <s:String x:Key="open_custom_themes_folder">Özel temalar klasörünü aç</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Win+[0-9] _kısayol tuşları eylemi:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Windows varsılayanı</s:String>
+        <s:String>Görev değiştir</s:String>
+        <s:String>Hızlı Başlat öğesini aç</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">RetroBar Kısayol Tuşları</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar, Windows Görev Çubuğu kısayol tuşlarını geçersiz kılacaktır. RetroBar kapatılsa bile, oturumunuzu kapatıp tekrar açana kadar Windows'a geri yüklenmeyecektir.</s:String>
+    <s:String x:Key="allow_blur_behind">Şeffaf görev çubuğunun arkasındaki öğelerin bulanıklaştırılmasına izin ver</s:String>
+    <s:String x:Key="ok_dialog">Tamam</s:String>
+
+    <s:String x:Key="customize_notifications">Bildirimleri Özelleştir</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar, etkin ve acil uyarıların simgelerini gösterirken pasif olanları gizler. Bu durumu aşağıdaki listede bulunan öğeler için değiştirebilirsiniz.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Bir öğe seçip bildirim durumunu belirleyin:</s:String>
+    <s:String x:Key="hide_when_inactive">Etkin olmadığında gizle</s:String>
+    <s:String x:Key="always_show">Her zaman göster</s:String>
+    <s:String x:Key="always_hide">Her zaman gizle</s:String>
+    <s:String x:Key="remove">Kaldır</s:String>
+    <s:String x:Key="name_heading">Adı</s:String>
+    <s:String x:Key="behavior_heading">Davranış</s:String>
+    <s:String x:Key="invert_heading">Tersine çevir</s:String>
+
+    <s:String x:Key="start_text">Başlat</s:String>
+    <s:String x:Key="start_text_xp">Başlat</s:String>
+    <s:String x:Key="start_button_tip_98">Başlamak için buraya tıklayın.</s:String>
+    <s:String x:Key="start_button_tip">Başlamak için buraya tıklayın.</s:String>
+    <s:String x:Key="start_button_tip_vista">Başlat</s:String>
+
+    <s:String x:Key="retrobar_title">Retrobar Görev Çubuğu</s:String>
+    <s:String x:Key="toolbars">Araç Çubuk_ları</s:String>
+    <s:String x:Key="quick_launch">_Hızlı Başlat</s:String>
+    <s:String x:Key="new_toolbar">Ye_ni Araç Çubuğu...</s:String>
+    <s:String x:Key="set_time">Tarih/_Zaman Ayarla</s:String>
+    <s:String x:Key="cascade">Pencereleri Basamakla</s:String>
+    <s:String x:Key="horiz_tile">Pencereleri Yatay Döşe</s:String>
+    <s:String x:Key="vert_tile">Pencereleri Dikey Döşe</s:String>
+    <s:String x:Key="toggle_desktop">Masaüstünü Göster</s:String>
+    <s:String x:Key="hide_desktop">Açık Pencereleri Göster</s:String>
+    <s:String x:Key="undo_cascade">Geri Al Basamakla</s:String>
+    <s:String x:Key="undo_tile">Geri Al Döşe</s:String>
+    <s:String x:Key="undo_minimize_all">Geri Al Tümünü Simge Durumuna Küçült</s:String>
+    <s:String x:Key="show_taskman_2k">_Görev Yöneticisi...</s:String>
+    <s:String x:Key="show_taskman">_Görev Yöneticisi...</s:String>
+    <s:String x:Key="tray_properties">Özellikle_r</s:String>
+    <s:String x:Key="update_available">Güncelleme mevc_ut...</s:String>
+    <s:String x:Key="exit_retrobar">R_etroBar'dan Çık</s:String>
+    <s:String x:Key="customize_notifications_menu">B_ildirimleri Özelleştir...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Görev Çubuğunu Kilitle</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Masaüstünü Öne Çıkar/Geri Yükle</s:String>
+    <s:String x:Key="show_desktop_tip">Masaüstünü Göster</s:String>
+    <s:String x:Key="show_desktop_95">_Masaüstü</s:String>
+    <s:String x:Key="show_desktop">Masaüstünü _Göster</s:String>
+    <s:String x:Key="peek_at_desktop">Masaüstüne _Bak</s:String>
+
+    <s:String x:Key="restore">Ön_ceki Boyut</s:String>
+    <s:String x:Key="move">_Taşı</s:String>
+    <s:String x:Key="size">_Boyut</s:String>
+    <s:String x:Key="minimize">_Simge durumuna küçült</s:String>
+    <s:String x:Key="maximize">_Ekranı kapla</s:String>
+    <s:String x:Key="close">_Kapat</s:String>
+    <s:String x:Key="end_task">_Görevi sonlandır</s:String>
+
+    <s:String x:Key="show_hidden">Gizli simgeleri göster</s:String>
+    <s:String x:Key="hide">Gizle</s:String>
+
+    <s:String x:Key="open_folder">&amp;Klasörü Aç</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">IME seçeneklerini açmak için sağ tıklayın</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME devre dışı</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">_Hiragana</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Tam Genişlikli _Katakana</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Tam _Genişlikli Alfasayısal</s:String>
+    <s:String x:Key="ime_input_katakana">Yarı Genişlikli Kataka_na</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Yar_ı Genişlikli Alfasayısal</s:String>
+    <s:String x:Key="ime_input_direct">_Doğrudan Giriş</s:String>
+    <s:String x:Key="ime_open_pad">IME _Klavye Takımı</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">S_özcük ekle</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Kullanıcı Sözlüğü _Aracı</s:String>
+    <s:String x:Key="ime_open_properties">Ö_zellikler</s:String>
+    <s:String x:Key="ime_input_key">Giriş _Şekli</s:String>
+    <s:String x:Key="ime_input_key_roma">_Romaji Girişi</s:String>
+    <s:String x:Key="ime_input_key_kana">Kana G_irişi</s:String>
+    <s:String x:Key="ime_conversion">_Dönüştürme Modu</s:String>
+    <s:String x:Key="ime_conversion_general">_Genel</s:String>
+    <s:String x:Key="ime_conversion_none">D_önüştürme yok</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Başlat menüsü</s:String>
+    <s:String x:Key="start_menu_picture_heading">Resim</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Bilgisayarı kapatma iletişim kutusunu göster</s:String>
+    <s:String x:Key="start_menu_layout_option">_Düzen:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Temaya göre</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Arka planı canlandır</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">Alt _menüler:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Siyah</s:String>
+        <s:String>Gümüş</s:String>
+        <s:String>Beyaz</s:String>
+        <s:String>Gri</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Temanın logosundaki metin yerine kullanıcı adını göster</s:String>
+    <s:String x:Key="start_menu_theme_option">T_ema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Görev çubuğuyla aynı</s:String>
+    <s:String x:Key="start_menu_pinned_limit">En _fazla sabitlenmiş program:</s:String>
+    <s:String x:Key="start_menu_recent_limit">En fazla _son kullanılan program:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Otomatik</s:String>
+    <s:String x:Key="start_menu_flyout_option">Tüm _Programlar'ı ayrı bir menüde aç (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Tüm Programlar'ı düzenleme _ölçütü:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Klasörler</s:String>
+        <s:String>Ad</s:String>
+        <s:String>En çok kullanılan</s:String>
+        <s:String>Tarih</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Temalı Başlat menüsü _kullan</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">W_indows tuşuyla aç</s:String>
+    <s:String x:Key="start_menu_all_programs">Tüm Programlar</s:String>
+    <s:String x:Key="start_menu_internet">İnternet</s:String>
+    <s:String x:Key="start_menu_email">E-posta</s:String>
+    <s:String x:Key="start_menu_my_documents">Belgelerim</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Son Kullandığım Belgeler</s:String>
+    <s:String x:Key="start_menu_my_pictures">Resimlerim</s:String>
+    <s:String x:Key="start_menu_my_music">Müziğim</s:String>
+    <s:String x:Key="start_menu_my_computer">Bilgisayarım</s:String>
+    <s:String x:Key="start_menu_control_panel">Denetim Masası</s:String>
+    <s:String x:Key="start_menu_default_programs">Varsayılan Programlar</s:String>
+    <s:String x:Key="start_menu_printers">Yazıcı ve Fakslar</s:String>
+    <s:String x:Key="start_menu_help">Yardım ve Destek</s:String>
+    <s:String x:Key="start_menu_turn_off">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_programs">Programlar</s:String>
+    <s:String x:Key="start_menu_settings">Ayarlar</s:String>
+    <s:String x:Key="start_menu_search">Ara</s:String>
+    <s:String x:Key="start_menu_run">Çalıştır...</s:String>
+    <s:String x:Key="start_menu_log_off">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Oturumu kapatmak istediğinizden emin misiniz?</s:String>
+    <s:String x:Key="start_menu_shut_down">Bilgisayarı Kapat...</s:String>
+    <s:String x:Key="start_menu_empty">(Boş)</s:String>
+    <s:String x:Key="start_menu_loading">Yükleniyor...</s:String>
+    <s:String x:Key="start_menu_open">_Aç</s:String>
+    <s:String x:Key="start_menu_start_search">Ara</s:String>
+    <s:String x:Key="start_menu_search_programs">Program ve dosyaları ara</s:String>
+    <s:String x:Key="start_menu_see_more_results">Diğer sonuçları göster</s:String>
+    <s:String x:Key="start_menu_devices_printers">Aygıtlar ve Yazıcılar</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_see_all_results">Diğer sonuçları göster</s:String>
+    <s:String x:Key="start_menu_back">Geri</s:String>
+    <s:String x:Key="start_menu_recent_items">Son Öğeler</s:String>
+    <s:String x:Key="start_menu_computer">Bilgisayar</s:String>
+    <s:String x:Key="start_menu_connect_to">Bağlan</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Varsayılan Programlar</s:String>
+    <s:String x:Key="start_menu_sleep">Uyku</s:String>
+    <s:String x:Key="start_menu_hibernate">Hazırda Beklet</s:String>
+    <s:String x:Key="start_menu_lock">Kilitle</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Kullanıcı Değiştir</s:String>
+    <s:String x:Key="start_menu_vista_restart">Yeniden Başlat</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Kapatma seçenekleri</s:String>
+    <s:String x:Key="start_menu_show_recent">Son kullanılan programları _göster</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_Tüm Programlar'ı ayrı bir menüde aç</s:String>
+    <s:String x:Key="start_menu_organize_by">Düzenleme ölçütü</s:String>
+    <s:String x:Key="start_menu_organize_folder">Klasörler</s:String>
+    <s:String x:Key="start_menu_organize_name">Ad</s:String>
+    <s:String x:Key="start_menu_organize_most_used">En çok kullanılan</s:String>
+    <s:String x:Key="start_menu_organize_date">Tarih</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Kaldırılan programları geri getir</s:String>
+    <s:String x:Key="start_menu_change_picture">Resmi değiştir...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Windows resmimi kullan</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Resimler</s:String>
+    <s:String x:Key="start_menu_picture_error">Bu resim kullanılamadı.</s:String>
+    <s:String x:Key="start_menu_ten_start">Başlat</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Son eklenenler</s:String>
+    <s:String x:Key="start_menu_ten_most_used">En çok kullanılan</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Sabitlenmiş</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Kutucuklarınız burada görünür. Listedeki bir programa sağ tıklayıp Başlat menüsüne sabitleyin.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Program bulunamadı</s:String>
+    <s:String x:Key="start_menu_ten_power">Güç</s:String>
+    <s:String x:Key="start_menu_ten_account">Hesap ayarlarını değiştir</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kutucuklar Windows Başlat menüsünden kopyalanıyor...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 _Başlat menüsündeki kutucukları kopyala</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Bu işlem geçerli kutucuklarınızın yerini alır. Devam edilsin mi?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 Başlat menüsündeki kutucukları kopyala</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows kopyalanacak kutucuk vermedi.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Klasör</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Grubu adlandır</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Başlat _menüsünden kaldır</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Yeniden boyutlandır</s:String>
+    <s:String x:Key="start_menu_ten_small">_Küçük</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Orta</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Geniş</s:String>
+    <s:String x:Key="start_menu_ten_large">_Büyük</s:String>
+    <s:String x:Key="start_menu_account_settings">Kullanıcı Hesapları</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Yönetici _olarak çalıştır</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Uyumluluk sorunlarını gider</s:String>
+    <s:String x:Key="start_menu_run_as_user">Farklı kullanıcı olarak çalıştır</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Görev çubuğuna sabitle</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Görev çubuğundan kaldır</s:String>
+    <s:String x:Key="start_menu_copy_path">Yol olarak kopyala</s:String>
+    <s:String x:Key="start_menu_previous_versions">Önceki sürümleri geri yükle</s:String>
+    <s:String x:Key="start_menu_send_to">Gönder</s:String>
+    <s:String x:Key="start_menu_copy">Kopyala</s:String>
+    <s:String x:Key="start_menu_rename">Yeniden adlandır</s:String>
+    <s:String x:Key="start_menu_ok">Tamam</s:String>
+    <s:String x:Key="start_menu_uninstall">Ka_ldır</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0} programını kaldırmak istiyor musunuz?</s:String>
+    <s:String x:Key="start_menu_delete">_Sil</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} kısayolunu Geri Dönüşüm Kutusu'na taşımak istiyor musunuz? Bu işlem programı kaldırmaz.</s:String>
+    <s:String x:Key="start_menu_properties">_Özellikler</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_log_off_title">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_stand_by">_Uyku</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_restart">_Yeniden Başlat</s:String>
+    <s:String x:Key="start_menu_switch_user">_Kullanıcı Değiştir</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_cancel">İptal</s:String>
+    <s:String x:Key="start_menu_open_location">_Dosya konumunu aç</s:String>
+    <s:String x:Key="start_menu_pin">Ba_şlat menüsüne sabitle</s:String>
+    <s:String x:Key="start_menu_unpin">Başlat m_enüsünden kaldır</s:String>
+    <s:String x:Key="start_menu_remove">B_u listeden kaldır</s:String>
+</ResourceDictionary>

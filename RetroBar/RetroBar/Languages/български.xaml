@@ -1,0 +1,213 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Свойства на RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Лента на задачите</s:String>
+    <s:String x:Key="advanced_tab">Разширени</s:String>
+    <s:String x:Key="taskbar_appearance">Облик на лентата на задачите</s:String>
+    <s:String x:Key="notification_area">Район на известията</s:String>
+    <s:String x:Key="autostart">Пуска_й автоматично при влизане</s:String>
+    <s:String x:Key="language_text">_Език:</s:String>
+    <s:String x:Key="language_tip">Избери езика, който искаш да използваш.</s:String>
+    <s:String x:Key="theme_text">_Тема:</s:String>
+    <s:String x:Key="theme_tip">Инсталирай теми в папката Themes.</s:String>
+    <s:String x:Key="location_text">Местополо_жение:</s:String>
+    <s:String x:Key="location_tip">Промени местоположението на лентата на задачите върху екрана.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Отляво</s:String>
+        <s:String>Отгоре</s:String>
+        <s:String>Отдясно</s:String>
+        <s:String>Отдолу</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">_Позволи изглаждането на шрифтовете</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Позволи изглаждането на шрифтовете в _менютата</s:String>
+    <s:String x:Key="collapse_tray_icons">Събери и_коните в района на известията</s:String>
+    <s:String x:Key="customize">Персонали_зирай...</s:String>
+    <s:String x:Key="show_clock">Показвай _часовника</s:String>
+    <s:String x:Key="show_multi_mon">Показвай върху множество _екрани</s:String>
+    <s:String x:Key="show_quick_launch">Показвай _Бърз достъп</s:String>
+    <s:String x:Key="select_location">_Избери местоположение...</s:String>
+    <s:String x:Key="quick_launch_folder">Бърз достъп - избери папка</s:String>
+    <s:String x:Key="use_software_rendering">Използвай _софтуерен рендъринг</s:String>
+    <s:String x:Key="ok_dialog">ОК</s:String>
+
+    <s:String x:Key="customize_notifications">Персонализирай известията</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar показва иконите на активните и спешните известия, а крие неактивните. Можеш да промениш това поведение за долупосочените елементи.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Избери елемент, а после му избери поведението на известията:</s:String>
+    <s:String x:Key="hide_when_inactive">Крий го при неактивност</s:String>
+    <s:String x:Key="always_show">Винаги го показвай</s:String>
+    <s:String x:Key="name_heading">Име</s:String>
+    <s:String x:Key="behavior_heading">Поведение</s:String>
+
+    <s:String x:Key="start_text">Старт</s:String>
+    <s:String x:Key="start_text_xp">старт</s:String>
+    <s:String x:Key="start_button_tip_98">Натисни тук, за да започнеш.</s:String>
+    <s:String x:Key="start_button_tip">Натисни тук, за да започнеш</s:String>
+    <s:String x:Key="start_button_tip_vista">Старт</s:String>
+
+    <s:String x:Key="retrobar_title">Лента на задачите RetroBar</s:String>
+    <s:String x:Key="toolbars">_Ленти с инструменти</s:String>
+    <s:String x:Key="quick_launch">_Бърз достъп</s:String>
+    <s:String x:Key="new_toolbar">_Нова лента с инструменти...</s:String>
+    <s:String x:Key="set_time">На_гласи датата и часа</s:String>
+    <s:String x:Key="show_taskman_2k">_Диспечер на задачите...</s:String>
+    <s:String x:Key="show_taskman">_Диспечер на задачите</s:String>
+    <s:String x:Key="tray_properties">Св_ойства</s:String>
+    <s:String x:Key="update_available">Н_алична е актуализация...</s:String>
+    <s:String x:Key="exit_retrobar">_Излез от RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">П_ерсонализирай известията...</s:String>
+
+    <s:String x:Key="restore">_Възстанови</s:String>
+    <s:String x:Key="move">_Премести</s:String>
+    <s:String x:Key="size">П_реоразмери</s:String>
+    <s:String x:Key="minimize">_Намали</s:String>
+    <s:String x:Key="maximize">_Увеличи</s:String>
+    <s:String x:Key="close">_Затвори</s:String>
+
+    <s:String x:Key="show_hidden">Покажи скритите икони</s:String>
+    <s:String x:Key="hide">Скрий</s:String>
+
+    <s:String x:Key="open_folder">&amp;Отвори папка</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Меню „Старт“</s:String>
+    <s:String x:Key="start_menu_picture_heading">Картина</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Показване на прозореца за изключване</s:String>
+    <s:String x:Key="start_menu_layout_option">_Оформление:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Определя се от темата</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Анимиране на фона</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">По_дменюта:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Черно</s:String>
+        <s:String>Сребристо</s:String>
+        <s:String>Бяло</s:String>
+        <s:String>Сиво</s:String>
+        <s:String>Карбон</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Показване _на потребителското име вместо текста в логото на темата</s:String>
+    <s:String x:Key="start_menu_theme_option">_Тема:</s:String>
+    <s:String x:Key="start_menu_theme_same">Като лентата на задачите</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Най-_много закачени програми:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Най-много _скорошни програми:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Автоматично</s:String>
+    <s:String x:Key="start_menu_flyout_option">Отваряне на „_Всички програми“ в отделно меню (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Под_реждане на „Всички програми“ по:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Папки</s:String>
+        <s:String>Име</s:String>
+        <s:String>Най-използвани</s:String>
+        <s:String>Дата</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Използване на меню „Старт“ с тема</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Отваряне с _клавиша Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Всички програми</s:String>
+    <s:String x:Key="start_menu_internet">Интернет</s:String>
+    <s:String x:Key="start_menu_email">Имейл</s:String>
+    <s:String x:Key="start_menu_my_documents">Моите документи</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Моите скорошни документи</s:String>
+    <s:String x:Key="start_menu_my_pictures">Моите картини</s:String>
+    <s:String x:Key="start_menu_my_music">Моята музика</s:String>
+    <s:String x:Key="start_menu_my_computer">Моят компютър</s:String>
+    <s:String x:Key="start_menu_control_panel">Контролен панел</s:String>
+    <s:String x:Key="start_menu_default_programs">Програми по подразбиране</s:String>
+    <s:String x:Key="start_menu_printers">Принтери и факсове</s:String>
+    <s:String x:Key="start_menu_help">Помощ и поддръжка</s:String>
+    <s:String x:Key="start_menu_turn_off">Изключване на компютъра</s:String>
+    <s:String x:Key="start_menu_programs">Програми</s:String>
+    <s:String x:Key="start_menu_settings">Настройки</s:String>
+    <s:String x:Key="start_menu_search">Търсене</s:String>
+    <s:String x:Key="start_menu_run">Изпълнение...</s:String>
+    <s:String x:Key="start_menu_log_off">Излизане</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Наистина ли искате да излезете?</s:String>
+    <s:String x:Key="start_menu_shut_down">Изключване...</s:String>
+    <s:String x:Key="start_menu_empty">(Празно)</s:String>
+    <s:String x:Key="start_menu_loading">Зареждане...</s:String>
+    <s:String x:Key="start_menu_open">_Отваряне</s:String>
+    <s:String x:Key="start_menu_start_search">Търсене</s:String>
+    <s:String x:Key="start_menu_search_programs">Търсене на програми и файлове</s:String>
+    <s:String x:Key="start_menu_see_more_results">Вижте още резултати</s:String>
+    <s:String x:Key="start_menu_devices_printers">Устройства и принтери</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Изключване</s:String>
+    <s:String x:Key="start_menu_see_all_results">Вижте още резултати</s:String>
+    <s:String x:Key="start_menu_back">Назад</s:String>
+    <s:String x:Key="start_menu_recent_items">Скорошни елементи</s:String>
+    <s:String x:Key="start_menu_computer">Компютър</s:String>
+    <s:String x:Key="start_menu_connect_to">Свързване с</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Програми по подразбиране</s:String>
+    <s:String x:Key="start_menu_sleep">Заспиване</s:String>
+    <s:String x:Key="start_menu_hibernate">Хибернация</s:String>
+    <s:String x:Key="start_menu_lock">Заключване</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Смяна на потребителя</s:String>
+    <s:String x:Key="start_menu_vista_restart">Рестартиране</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Изключване</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Опции за изключване</s:String>
+    <s:String x:Key="start_menu_show_recent">Пока_зване на скорошни програми</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Отваряне _на „Всички програми“ в отделно меню</s:String>
+    <s:String x:Key="start_menu_organize_by">Подреждане по</s:String>
+    <s:String x:Key="start_menu_organize_folder">Папки</s:String>
+    <s:String x:Key="start_menu_organize_name">Име</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Най-използвани</s:String>
+    <s:String x:Key="start_menu_organize_date">Дата</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Връщане на премахнатите програми</s:String>
+    <s:String x:Key="start_menu_change_picture">Промяна на картината...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Използване на моята картина от Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Картини</s:String>
+    <s:String x:Key="start_menu_picture_error">Тази картина не може да се използва.</s:String>
+    <s:String x:Key="start_menu_ten_start">Старт</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Наскоро добавени</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Най-използвани</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Закачени</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Тук ще бъдат вашите плочки. Щракнете с десния бутон върху програма в списъка и я закачете към менюто „Старт“.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Няма намерени програми</s:String>
+    <s:String x:Key="start_menu_ten_power">Захранване</s:String>
+    <s:String x:Key="start_menu_ten_account">Промяна на настройките на акаунта</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Излизане</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Изключване</s:String>
+    <s:String x:Key="start_menu_ten_copying">Копиране на плочките от менюто „Старт“ на Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Копиране на плочките от менюто „Старт“ на Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Това ще замени текущите ви плочки. Да се продължи ли?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Копиране на плочките от менюто „Старт“ на Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows не предостави плочки за копиране.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Папка</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Именуване на групата</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Откачане от _менюто „Старт“</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Преоразмеряване</s:String>
+    <s:String x:Key="start_menu_ten_small">_Малко</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Средно</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Широко</s:String>
+    <s:String x:Key="start_menu_ten_large">_Голямо</s:String>
+    <s:String x:Key="start_menu_account_settings">Потребителски акаунти</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Изпълнение като администратор</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Отстраняване на проблеми със съвместимостта</s:String>
+    <s:String x:Key="start_menu_run_as_user">Изпълнение като друг потребител</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Закачане към лентата на задачите</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Откачане от лентата на задачите</s:String>
+    <s:String x:Key="start_menu_copy_path">Копиране като път</s:String>
+    <s:String x:Key="start_menu_previous_versions">Възстановяване на предишни версии</s:String>
+    <s:String x:Key="start_menu_send_to">Изпращане до</s:String>
+    <s:String x:Key="start_menu_copy">Копиране</s:String>
+    <s:String x:Key="start_menu_rename">Преименуване</s:String>
+    <s:String x:Key="start_menu_ok">ОК</s:String>
+    <s:String x:Key="start_menu_uninstall">_Деинсталиране</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Искате ли да деинсталирате {0}?</s:String>
+    <s:String x:Key="start_menu_delete">И_зтриване</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Искате ли да преместите прекия път за {0} в кошчето? Това не деинсталира програмата.</s:String>
+    <s:String x:Key="start_menu_properties">_Свойства</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Изключване на компютъра</s:String>
+    <s:String x:Key="start_menu_log_off_title">Излизане</s:String>
+    <s:String x:Key="start_menu_stand_by">_Заспиване</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Изключване</s:String>
+    <s:String x:Key="start_menu_restart">_Рестартиране</s:String>
+    <s:String x:Key="start_menu_switch_user">_Смяна на потребителя</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Из_лизане</s:String>
+    <s:String x:Key="start_menu_cancel">Отказ</s:String>
+    <s:String x:Key="start_menu_open_location">Отваряне на местоположението на _файла</s:String>
+    <s:String x:Key="start_menu_pin">З_акачане към менюто „Старт“</s:String>
+    <s:String x:Key="start_menu_unpin">О_ткачане от менюто „Старт“</s:String>
+    <s:String x:Key="start_menu_remove">П_ремахване от този списък</s:String>
+</ResourceDictionary>

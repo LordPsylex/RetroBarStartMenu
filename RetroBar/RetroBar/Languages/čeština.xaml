@@ -1,0 +1,212 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Vlastnosti RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Hlavní panel</s:String>
+    <s:String x:Key="advanced_tab">Upřesnit</s:String>
+    <s:String x:Key="taskbar_appearance">Vzhled lišty</s:String>
+    <s:String x:Key="notification_area">Prostor pro upozornění</s:String>
+    <s:String x:Key="autostart">Automaticky spustit po _přihlášení</s:String>
+    <s:String x:Key="language_text">Ja_zyk:</s:String>
+    <s:String x:Key="language_tip">Vyberte jazyk.</s:String>
+    <s:String x:Key="theme_text">_Motiv:</s:String>
+    <s:String x:Key="theme_tip">Vložte vlastní motivy do složky "Themes".</s:String>
+    <s:String x:Key="location_text">_Umístění:</s:String>
+    <s:String x:Key="location_tip">Změnit umístění lišty na obrazovce.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Vlevo</s:String>
+        <s:String>Nahoře</s:String>
+        <s:String>Vpravo</s:String>
+        <s:String>Dole</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">Povolit vyhlazovaní _textu</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Povolit vyhlazování textu v _nabídkách</s:String>
+    <s:String x:Key="collapse_tray_icons">Skrýt upozornění</s:String>
+    <s:String x:Key="customize">_Přizspůsobit...</s:String>
+    <s:String x:Key="show_clock">Zobrazit _hodiny</s:String>
+    <s:String x:Key="show_multi_mon">Zobrazit na více _obrazovkách</s:String>
+    <s:String x:Key="show_quick_launch">Zobrazit _Rychlý Přístup</s:String>
+    <s:String x:Key="select_location">Vybrat _umístění...</s:String>
+    <s:String x:Key="quick_launch_folder">Rychlý Přístup - Zvolte složku</s:String>
+    <s:String x:Key="use_software_rendering">_Použít programové vykreslování</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">Přizspůsobit upozornění</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar zobrazuje ikony pro aktivní či důležitá upozornění, a skryvá ty neaktivní. Dole v seznamu můžete zobrazení těchto upozornění změnit.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Vyberte položku a poté zvolte její zobrazení:</s:String>
+    <s:String x:Key="hide_when_inactive">Skrýt při neaktivitě</s:String>
+    <s:String x:Key="always_show">Neskrývat</s:String>
+    <s:String x:Key="name_heading">Název</s:String>
+    <s:String x:Key="behavior_heading">Zobrazení</s:String>
+
+    <s:String x:Key="start_text">Start</s:String>
+    <s:String x:Key="start_text_xp">Start</s:String>
+    <s:String x:Key="start_button_tip_98">Začněte klepnutím sem.</s:String>
+    <s:String x:Key="start_button_tip">Začněte klepnutím sem</s:String>
+    <s:String x:Key="start_button_tip_vista">Start</s:String>
+
+    <s:String x:Key="retrobar_title">Lišta RetroBar</s:String>
+    <s:String x:Key="toolbars">_Lišty</s:String>
+    <s:String x:Key="quick_launch">_Rychlý Přístup</s:String>
+    <s:String x:Key="new_toolbar">_Nová lišta...</s:String>
+    <s:String x:Key="set_time">_Změnit Datum a Čas</s:String>
+    <s:String x:Key="show_taskman_2k">_Správce Úloh...</s:String>
+    <s:String x:Key="show_taskman">_Správce Úloh</s:String>
+    <s:String x:Key="tray_properties">_Vlastnosti</s:String>
+    <s:String x:Key="update_available">Dostupná _aktualizace...</s:String>
+    <s:String x:Key="exit_retrobar">_Zavřít RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">_Přizspůsobit Upozornění...</s:String>
+
+    <s:String x:Key="restore">_Obnovit</s:String>
+    <s:String x:Key="move">_Posunout</s:String>
+    <s:String x:Key="size">_Velikost</s:String>
+    <s:String x:Key="minimize">Mi_nimalizovat</s:String>
+    <s:String x:Key="maximize">Ma_ximalizovat</s:String>
+    <s:String x:Key="close">_Zavřít</s:String>
+
+    <s:String x:Key="show_hidden">Zobrazit skryté upozornění</s:String>
+    <s:String x:Key="hide">Skrýt</s:String>
+
+    <s:String x:Key="open_folder">&amp;Otevřít Složku</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Nabídka Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Obrázek</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Zobrazit dialog pro vypnutí</s:String>
+    <s:String x:Key="start_menu_layout_option">_Rozložení:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Podle motivu</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animovat pozadí</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Podnabídky:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Černá</s:String>
+        <s:String>Stříbrná</s:String>
+        <s:String>Bílá</s:String>
+        <s:String>Šedá</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Zobrazit _jméno uživatele místo textu v logu motivu</s:String>
+    <s:String x:Key="start_menu_theme_option">_Motiv:</s:String>
+    <s:String x:Key="start_menu_theme_same">Stejný jako hlavní panel</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Nejvíce připnutých programů:</s:String>
+    <s:String x:Key="start_menu_recent_limit">N_ejvíce naposledy použitých programů:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automaticky</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Otevírat Všechny programy v samostatné nabídce (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Uspořádat Všechny programy podle:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Složky</s:String>
+        <s:String>Název</s:String>
+        <s:String>Nejčastěji používané</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Použít nabídku _Start s motivem</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Otevírat ji _klávesou Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Všechny programy</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Dokumenty</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Poslední dokumenty</s:String>
+    <s:String x:Key="start_menu_my_pictures">Obrázky</s:String>
+    <s:String x:Key="start_menu_my_music">Hudba</s:String>
+    <s:String x:Key="start_menu_my_computer">Tento počítač</s:String>
+    <s:String x:Key="start_menu_control_panel">Ovládací panely</s:String>
+    <s:String x:Key="start_menu_default_programs">Výchozí programy</s:String>
+    <s:String x:Key="start_menu_printers">Tiskárny a faxy</s:String>
+    <s:String x:Key="start_menu_help">Nápověda a odborná pomoc</s:String>
+    <s:String x:Key="start_menu_turn_off">Vypnout počítač</s:String>
+    <s:String x:Key="start_menu_programs">Programy</s:String>
+    <s:String x:Key="start_menu_settings">Nastavení</s:String>
+    <s:String x:Key="start_menu_search">Hledat</s:String>
+    <s:String x:Key="start_menu_run">Spustit...</s:String>
+    <s:String x:Key="start_menu_log_off">Odhlásit</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Opravdu se chcete odhlásit?</s:String>
+    <s:String x:Key="start_menu_shut_down">Vypnout...</s:String>
+    <s:String x:Key="start_menu_empty">(Prázdné)</s:String>
+    <s:String x:Key="start_menu_loading">Načítání...</s:String>
+    <s:String x:Key="start_menu_open">_Otevřít</s:String>
+    <s:String x:Key="start_menu_start_search">Hledat</s:String>
+    <s:String x:Key="start_menu_search_programs">Prohledat programy a soubory</s:String>
+    <s:String x:Key="start_menu_see_more_results">Zobrazit další výsledky</s:String>
+    <s:String x:Key="start_menu_devices_printers">Zařízení a tiskárny</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Vypnout</s:String>
+    <s:String x:Key="start_menu_see_all_results">Zobrazit další výsledky</s:String>
+    <s:String x:Key="start_menu_back">Zpět</s:String>
+    <s:String x:Key="start_menu_recent_items">Naposledy otevřené</s:String>
+    <s:String x:Key="start_menu_computer">Počítač</s:String>
+    <s:String x:Key="start_menu_connect_to">Připojit k</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Výchozí programy</s:String>
+    <s:String x:Key="start_menu_sleep">Režim spánku</s:String>
+    <s:String x:Key="start_menu_hibernate">Režim hibernace</s:String>
+    <s:String x:Key="start_menu_lock">Uzamknout</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Přepnout uživatele</s:String>
+    <s:String x:Key="start_menu_vista_restart">Restartovat</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Vypnout</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Možnosti vypnutí</s:String>
+    <s:String x:Key="start_menu_show_recent">Zo_brazit naposledy použité programy</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Otevírat _Všechny programy v samostatné nabídce</s:String>
+    <s:String x:Key="start_menu_organize_by">Uspořádat podle</s:String>
+    <s:String x:Key="start_menu_organize_folder">Složky</s:String>
+    <s:String x:Key="start_menu_organize_name">Název</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Nejčastěji používané</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">Vrátit odebrané _programy</s:String>
+    <s:String x:Key="start_menu_change_picture">Změnit obrázek...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Použít můj obrázek ze systému Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Obrázky</s:String>
+    <s:String x:Key="start_menu_picture_error">Tento obrázek nelze použít.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nedávno přidané</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Nejčastěji používané</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Připnuté</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Sem přijdou vaše dlaždice. Klikněte pravým tlačítkem na program v seznamu a připněte ho na nabídku Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nebyly nalezeny žádné programy</s:String>
+    <s:String x:Key="start_menu_ten_power">Napájení</s:String>
+    <s:String x:Key="start_menu_ten_account">Změnit nastavení účtu</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Odhlásit</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Vypnout</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopírují se dlaždice z nabídky Start systému Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopírovat dlaždice z nabídky Start systému Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Tím se nahradí vaše současné dlaždice. Pokračovat?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopírovat dlaždice z nabídky Start systému Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Systém Windows neposkytl žádné dlaždice ke kopírování.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Složka</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Pojmenovat skupinu</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Odepnout _z nabídky Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">Z_měnit velikost</s:String>
+    <s:String x:Key="start_menu_ten_small">_Malá</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Střední</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Široká</s:String>
+    <s:String x:Key="start_menu_ten_large">_Velká</s:String>
+    <s:String x:Key="start_menu_account_settings">Uživatelské účty</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Spustit jako správce</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Řešit potíže s kompatibilitou</s:String>
+    <s:String x:Key="start_menu_run_as_user">Spustit jako jiný uživatel</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Připnout na hlavní panel</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Odepnout z hlavního panelu</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopírovat jako cestu</s:String>
+    <s:String x:Key="start_menu_previous_versions">Obnovit předchozí verze</s:String>
+    <s:String x:Key="start_menu_send_to">Odeslat</s:String>
+    <s:String x:Key="start_menu_copy">Kopírovat</s:String>
+    <s:String x:Key="start_menu_rename">Přejmenovat</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">O_dinstalovat</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Chcete odinstalovat program {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Ods_tranit</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Chcete přesunout zástupce programu {0} do Koše? Program se tím neodinstaluje.</s:String>
+    <s:String x:Key="start_menu_properties">V_lastnosti</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Vypnout počítač</s:String>
+    <s:String x:Key="start_menu_log_off_title">Odhlásit</s:String>
+    <s:String x:Key="start_menu_stand_by">_Režim spánku</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Vypnout</s:String>
+    <s:String x:Key="start_menu_restart">R_estartovat</s:String>
+    <s:String x:Key="start_menu_switch_user">_Přepnout uživatele</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Odhlásit</s:String>
+    <s:String x:Key="start_menu_cancel">Zrušit</s:String>
+    <s:String x:Key="start_menu_open_location">Otevřít _umístění souboru</s:String>
+    <s:String x:Key="start_menu_pin">Připnout _na nabídku Start</s:String>
+    <s:String x:Key="start_menu_unpin">Od_epnout z nabídky Start</s:String>
+    <s:String x:Key="start_menu_remove">Ode_brat z tohoto seznamu</s:String>
+</ResourceDictionary>

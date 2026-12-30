@@ -1,0 +1,312 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Свойства RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Панель задач</s:String>
+    <s:String x:Key="advanced_tab">Дополнительно</s:String>
+    <s:String x:Key="taskbar_appearance">Оформление панели задач</s:String>
+    <s:String x:Key="notification_area">Область уведомлений</s:String>
+    <s:String x:Key="general_heading">Общее</s:String>
+    <s:String x:Key="clock_heading">Час</s:String>
+    <s:String x:Key="autostart">Запускать при в_ходе в систему</s:String>
+    <s:String x:Key="language_text">_Язык:</s:String>
+    <s:String x:Key="language_tip">Выберите язык, который хотите использовать.</s:String>
+    <s:String x:Key="theme_text">_Тема оформления:</s:String>
+    <s:String x:Key="theme_tip">Устанавливайте темы оформления в папку Themes.</s:String>
+    <s:String x:Key="location_text">Рас_положение:</s:String>
+    <s:String x:Key="location_tip">Изменение положения панели задач на экране.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Слева</s:String>
+        <s:String>Вверху</s:String>
+        <s:String>Справа</s:String>
+        <s:String>Внизу</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Чис_ло строк:</s:String>
+    <s:String x:Key="rowcount_tip">Число строк панели задач при расположении вверху или внизу.</s:String>
+    <s:String x:Key="taskbar_width">_Ширина панели задач:</s:String>
+    <s:String x:Key="allow_font_smoothing">Пр_именять сглаживание шрифтов</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Применять сглаживание шрифтов в _меню</s:String>
+    <s:String x:Key="collapse_tray_icons">Скр_ывать неиспользуемые значки</s:String>
+    <s:String x:Key="customize">_Настроить...</s:String>
+    <s:String x:Key="show_input_language">Отображать раскладку _клавиатуры</s:String>
+    <s:String x:Key="show_clock">Отображать _часы</s:String>
+    <s:String x:Key="show_multi_mon">Показывать на н_ескольких дисплеях</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Отображать кнопку "_Пуск" на всех панелях задач</s:String>
+    <s:String x:Key="show_quick_launch">Отображать панель _быстого запуска</s:String>
+    <s:String x:Key="select_location">_Выбрать папку...</s:String>
+    <s:String x:Key="quick_launch_folder">Панель быстого запуска - выберите папку</s:String>
+    <s:String x:Key="show_badges">Показывать _эмблемы на значках</s:String>
+    <s:String x:Key="show_window_previews">Отобра_жать образцы окон (эскизы)</s:String>
+    <s:String x:Key="use_software_rendering">Использовать п_рограммную отрисовку</s:String>
+    <s:String x:Key="add_show_desktop_button">Отображать кнопку "Показать _рабочий стол"</s:String>
+    <s:String x:Key="enable_auto_hide">_Автоматически скрывать панель задач</s:String>
+    <s:String x:Key="lock_taskbar">_Закрепить панель задач</s:String>
+    <s:String x:Key="multiple_displays">Несколько дисплеев</s:String>
+    <s:String x:Key="show_tasks_on">Отображать _кнопки окон:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>На всех панелях задач</s:String>
+        <s:String>На панели задач, в которой открыто окно</s:String>
+        <s:String>На главной панели задач и панели задач, в которой открыто окно</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Когда требуется теме</s:String>
+        <s:String>Всегда</s:String>
+        <s:String>Никогда</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">Действие по _средней кнопке мыши:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>Ничего не делать</s:String>
+        <s:String>Открыть новое окно задачи</s:String>
+        <s:String>Закрыть задачу</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">Действие по нажатию на _часы:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>Ничего не делать</s:String>
+        <s:String>Открыть Aero-календарь</s:String>
+        <s:String>Открыть Modern-календарь</s:String>
+        <s:String>Открыть центр уведомлений</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Не показывать _линию панели задач, когда она скрыта автоматически</s:String>
+    <s:String x:Key="version">Версия {0}</s:String>
+    <s:String x:Key="visit_on_github">Посетить на GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Масштаб панели задач</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Текущее значение: {0}%</s:String>
+    <s:String x:Key="debug_logging">Включить отла_дочное логирование</s:String>
+    <s:String x:Key="check_for_updates">Проверять наличие _обновлений</s:String>
+    <s:String x:Key="show_exit_menu_item">Отображать опцию в_ыхода в контекстном меню</s:String>
+    <s:String x:Key="show_end_task_button">Отображать опцию "З_авершить задачу" в контекстном меню</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Э_ффект скольжения при перемещении кнопок панели задач</s:String>
+    <s:String x:Key="show_clock_seconds">Отображать _секунды на часах</s:String>
+    <s:String x:Key="open_custom_themes_folder">Открыть папку для собственных тем оформления</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Действие соче_таний клавиш Win+[0-9]:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Стандартное действие Windows</s:String>
+        <s:String>Переключение между задачами</s:String>
+        <s:String>Открыть ярлык быстрого запуска</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">Горячие клавиши RetroBar</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar перезапишет сочетания клавиш панели задач Windows. Они не будут восстановлены даже после закрытия RetroBar, пока вы не перезайдёте в систему.</s:String>
+    <s:String x:Key="allow_blur_behind">Размывать фон за прозрачной панелью задач</s:String>
+    <s:String x:Key="ok_dialog">ОК</s:String>
+
+    <s:String x:Key="customize_notifications">Настройка уведомлений</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar отображает значки для активных и срочных уведомлений, скрывая неактивные. Можно изменить такое поведение для элементов следующего списка.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Выберите элемент, а затем задайте нужное поведение:</s:String>
+    <s:String x:Key="hide_when_inactive">Скрывать, если неактивно</s:String>
+    <s:String x:Key="always_show">Всегда отображать</s:String>
+    <s:String x:Key="always_hide">Всегда скрывать</s:String>
+    <s:String x:Key="remove">Убрать</s:String>
+    <s:String x:Key="name_heading">Имя</s:String>
+    <s:String x:Key="behavior_heading">Поведение</s:String>
+    <s:String x:Key="invert_heading">Инвертировать</s:String>
+
+    <s:String x:Key="start_text">Пуск</s:String>
+    <s:String x:Key="start_text_xp">пуск</s:String>
+    <s:String x:Key="start_button_tip_98">Начните работу с нажатия этой кнопки.</s:String>
+    <s:String x:Key="start_button_tip">Начните работу с нажатия этой кнопки</s:String>
+    <s:String x:Key="start_button_tip_vista">Пуск</s:String>
+
+    <s:String x:Key="retrobar_title">Панель задач RetroBar</s:String>
+    <s:String x:Key="toolbars">_Панели инструментов</s:String>
+    <s:String x:Key="quick_launch">_Быстрый запуск</s:String>
+    <s:String x:Key="new_toolbar">Созд_ать панель инструментов...</s:String>
+    <s:String x:Key="set_time">Настройка _даты/времени</s:String>
+    <s:String x:Key="cascade">Окна _каскадом</s:String>
+    <s:String x:Key="horiz_tile">Окна свер_ху вниз</s:String>
+    <s:String x:Key="vert_tile">Окна с_лева направо</s:String>
+    <s:String x:Key="toggle_desktop">Показать _рабочий стол</s:String>
+    <s:String x:Key="hide_desktop">Показать _все окна</s:String>
+    <s:String x:Key="undo_cascade">_Отменить Окна каскадом</s:String>
+    <s:String x:Key="undo_tile">_Отменить Окна рядом</s:String>
+    <s:String x:Key="undo_minimize_all">_Отменить Свернуть всё</s:String>
+    <s:String x:Key="show_taskman_2k">Д_испетчер задач...</s:String>
+    <s:String x:Key="show_taskman">Д_испетчер задач</s:String>
+    <s:String x:Key="tray_properties">_Свойства</s:String>
+    <s:String x:Key="update_available">Доступно об_новление...</s:String>
+    <s:String x:Key="exit_retrobar">Вы_йти из RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">Настройка _уведомлений...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Закрепить панель задач</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Показать рабочий стол</s:String>
+    <s:String x:Key="show_desktop_tip">Показать рабочий стол</s:String>
+    <s:String x:Key="show_desktop_95">_Рабочий стол</s:String>
+    <s:String x:Key="show_desktop">_Показать рабочий стол</s:String>
+    <s:String x:Key="peek_at_desktop">_Показывать рабочий стол при наведении</s:String>
+
+    <s:String x:Key="restore">_Восстановить</s:String>
+    <s:String x:Key="move">_Переместить</s:String>
+    <s:String x:Key="size">Разм_ер</s:String>
+    <s:String x:Key="minimize">_Свернуть</s:String>
+    <s:String x:Key="maximize">_Развернуть</s:String>
+    <s:String x:Key="close">_Закрыть</s:String>
+    <s:String x:Key="end_task">З_авершить задачу</s:String>
+
+    <s:String x:Key="show_hidden">Отображать скрытые значки</s:String>
+    <s:String x:Key="hide">Скрыть</s:String>
+
+    <s:String x:Key="open_folder">&amp;Открыть папку</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">Нажмите правой кнопкой мыши для настройки IME</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME отключён</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">Хирагана</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">Полноширинная катакана</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">Полноширинные буквы и цифры</s:String>
+    <s:String x:Key="ime_input_katakana">Полуширинная катакана</s:String>
+    <s:String x:Key="ime_input_alphanumeric">Полуширинные буквы и цифры</s:String>
+    <s:String x:Key="ime_input_direct">Прямой ввод</s:String>
+    <s:String x:Key="ime_open_pad">IME Pad</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">Добавить слово</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">Пользовательский словарь</s:String>
+    <s:String x:Key="ime_open_properties">Настройки</s:String>
+    <s:String x:Key="ime_input_key">Метод ввода</s:String>
+    <s:String x:Key="ime_input_key_roma">Ввод ромадзи</s:String>
+    <s:String x:Key="ime_input_key_kana">Ввод кана</s:String>
+    <s:String x:Key="ime_conversion">Режим преобразования</s:String>
+    <s:String x:Key="ime_conversion_general">Стандартный</s:String>
+    <s:String x:Key="ime_conversion_none">Без преобразования</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_picture_heading">Рисунок</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Показывать окно завершения работы</s:String>
+    <s:String x:Key="start_menu_layout_option">_Макет:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Определяется темой</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Анимировать фон</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">П_одменю:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Чёрный</s:String>
+        <s:String>Серебристый</s:String>
+        <s:String>Белый</s:String>
+        <s:String>Серый</s:String>
+        <s:String>Карбон</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Показывать _имя пользователя вместо текста в логотипе темы</s:String>
+    <s:String x:Key="start_menu_theme_option">_Тема оформления:</s:String>
+    <s:String x:Key="start_menu_theme_same">Как у панели задач</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Максимум _закреплённых программ:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Максимум _недавних программ:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Автоматически</s:String>
+    <s:String x:Key="start_menu_flyout_option">Открывать «_Все программы» в отдельном меню (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Упорядочить «Все программы» по:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Папки</s:String>
+        <s:String>Имя</s:String>
+        <s:String>Часто используемые</s:String>
+        <s:String>Дата</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Использовать меню «Пуск» _с темой</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Открывать _его клавишей Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Все программы</s:String>
+    <s:String x:Key="start_menu_internet">Интернет</s:String>
+    <s:String x:Key="start_menu_email">Электронная почта</s:String>
+    <s:String x:Key="start_menu_my_documents">Мои документы</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Недавние документы</s:String>
+    <s:String x:Key="start_menu_my_pictures">Мои рисунки</s:String>
+    <s:String x:Key="start_menu_my_music">Моя музыка</s:String>
+    <s:String x:Key="start_menu_my_computer">Мой компьютер</s:String>
+    <s:String x:Key="start_menu_control_panel">Панель управления</s:String>
+    <s:String x:Key="start_menu_default_programs">Программы по умолчанию</s:String>
+    <s:String x:Key="start_menu_printers">Принтеры и факсы</s:String>
+    <s:String x:Key="start_menu_help">Справка и поддержка</s:String>
+    <s:String x:Key="start_menu_turn_off">Выключение компьютера</s:String>
+    <s:String x:Key="start_menu_programs">Программы</s:String>
+    <s:String x:Key="start_menu_settings">Параметры</s:String>
+    <s:String x:Key="start_menu_search">Поиск</s:String>
+    <s:String x:Key="start_menu_run">Выполнить...</s:String>
+    <s:String x:Key="start_menu_log_off">Выход из системы</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Вы действительно хотите выйти из системы?</s:String>
+    <s:String x:Key="start_menu_shut_down">Завершение работы...</s:String>
+    <s:String x:Key="start_menu_empty">(Пусто)</s:String>
+    <s:String x:Key="start_menu_loading">Загрузка...</s:String>
+    <s:String x:Key="start_menu_open">_Открыть</s:String>
+    <s:String x:Key="start_menu_start_search">Поиск</s:String>
+    <s:String x:Key="start_menu_search_programs">Найти программы и файлы</s:String>
+    <s:String x:Key="start_menu_see_more_results">Ознакомиться с другими результатами</s:String>
+    <s:String x:Key="start_menu_devices_printers">Устройства и принтеры</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_see_all_results">Ознакомиться с другими результатами</s:String>
+    <s:String x:Key="start_menu_back">Назад</s:String>
+    <s:String x:Key="start_menu_recent_items">Недавние документы</s:String>
+    <s:String x:Key="start_menu_computer">Компьютер</s:String>
+    <s:String x:Key="start_menu_connect_to">Подключение</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Программы по умолчанию</s:String>
+    <s:String x:Key="start_menu_sleep">Спящий режим</s:String>
+    <s:String x:Key="start_menu_hibernate">Гибернация</s:String>
+    <s:String x:Key="start_menu_lock">Блокировать</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Сменить пользователя</s:String>
+    <s:String x:Key="start_menu_vista_restart">Перезагрузка</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Параметры завершения работы</s:String>
+    <s:String x:Key="start_menu_show_recent">По_казывать недавние программы</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Открывать «_Все программы» в отдельном меню</s:String>
+    <s:String x:Key="start_menu_organize_by">Упорядочить по</s:String>
+    <s:String x:Key="start_menu_organize_folder">Папки</s:String>
+    <s:String x:Key="start_menu_organize_name">Имя</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Часто используемые</s:String>
+    <s:String x:Key="start_menu_organize_date">Дата</s:String>
+    <s:String x:Key="start_menu_restore_removed">Вернуть _удалённые программы</s:String>
+    <s:String x:Key="start_menu_change_picture">Изменить рисунок...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Использовать мой рисунок Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Изображения</s:String>
+    <s:String x:Key="start_menu_picture_error">Не удалось использовать этот рисунок.</s:String>
+    <s:String x:Key="start_menu_ten_start">Пуск</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Недавно добавленные</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Часто используемые</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Закреплено</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Здесь будут ваши плитки. Щёлкните программу в списке правой кнопкой мыши и закрепите её в меню «Пуск».</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Программы не найдены</s:String>
+    <s:String x:Key="start_menu_ten_power">Выключение</s:String>
+    <s:String x:Key="start_menu_ten_account">Изменить параметры учётной записи</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Выход из системы</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_ten_copying">Копирование плиток из меню «Пуск» Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Скопировать плитки из меню «Пуск» Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Текущие плитки будут заменены. Продолжить?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Скопировать плитки из меню «Пуск» Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows не предоставила плиток для копирования.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Папка</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Назвать группу</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Открепить от _меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Изменить размер</s:String>
+    <s:String x:Key="start_menu_ten_small">_Мелкий</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Средний</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Широкий</s:String>
+    <s:String x:Key="start_menu_ten_large">_Крупный</s:String>
+    <s:String x:Key="start_menu_account_settings">Учётные записи пользователей</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Запуск от имени администратора</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Исправление проблем с совместимостью</s:String>
+    <s:String x:Key="start_menu_run_as_user">Запуск от имени другого пользователя</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Закрепить на панели задач</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Открепить от панели задач</s:String>
+    <s:String x:Key="start_menu_copy_path">Копировать как путь</s:String>
+    <s:String x:Key="start_menu_previous_versions">Восстановить прежнюю версию</s:String>
+    <s:String x:Key="start_menu_send_to">Отправить</s:String>
+    <s:String x:Key="start_menu_copy">Копировать</s:String>
+    <s:String x:Key="start_menu_rename">Переименовать</s:String>
+    <s:String x:Key="start_menu_ok">ОК</s:String>
+    <s:String x:Key="start_menu_uninstall">Удалить _программу</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Удалить программу {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Удалить _ярлык</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Переместить ярлык {0} в корзину? Сама программа удалена не будет.</s:String>
+    <s:String x:Key="start_menu_properties">Сво_йства</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Выключение компьютера</s:String>
+    <s:String x:Key="start_menu_log_off_title">Выход из системы</s:String>
+    <s:String x:Key="start_menu_stand_by">_Спящий режим</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Завершение работы</s:String>
+    <s:String x:Key="start_menu_restart">_Перезагрузка</s:String>
+    <s:String x:Key="start_menu_switch_user">С_менить пользователя</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Выход из системы</s:String>
+    <s:String x:Key="start_menu_cancel">Отмена</s:String>
+    <s:String x:Key="start_menu_open_location">_Расположение файла</s:String>
+    <s:String x:Key="start_menu_pin">З_акрепить в меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_unpin">О_ткрепить от меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_remove">Удалить из _этого списка</s:String>
+</ResourceDictionary>

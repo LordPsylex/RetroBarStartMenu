@@ -1,0 +1,314 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">RetroBarのプロパティ</s:String>
+    <s:String x:Key="taskbar_tab">タスクバー</s:String>
+    <s:String x:Key="advanced_tab">詳細設定</s:String>
+    <s:String x:Key="taskbar_appearance">タスクバーのデザイン</s:String>
+    <s:String x:Key="notification_area">通知領域</s:String>
+    <s:String x:Key="general_heading">全般</s:String>
+    <s:String x:Key="clock_heading">時計</s:String>
+    <s:String x:Key="autostart">ログオン時に自動的に起動する(_L)</s:String>
+    <s:String x:Key="language_text">言語(_G):</s:String>
+    <s:String x:Key="language_tip">使用する言語を選択します。</s:String>
+    <s:String x:Key="theme_text">テーマ(_T)：</s:String>
+    <s:String x:Key="theme_tip">Themes フォルダーにテーマをインストールします。</s:String>
+    <s:String x:Key="location_text">位置(_I)：</s:String>
+    <s:String x:Key="location_tip">画面上のタスクバーの位置を変更します。</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>左</s:String>
+        <s:String>上</s:String>
+        <s:String>右</s:String>
+        <s:String>下</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">行数(_R)：</s:String>
+    <s:String x:Key="rowcount_tip">タスクバーが上または下に配置されている場合のタスクバーの行数。</s:String>
+    <s:String x:Key="taskbar_width">タスクバーの幅(_W)：</s:String>
+    <s:String x:Key="allow_font_smoothing">フォントをなめらかにする(_A)</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">メニューのフォントをなめらかにする(_A)</s:String>
+    <s:String x:Key="collapse_tray_icons">通知領域のアイコンを折りたたむ(_N)</s:String>
+    <s:String x:Key="customize">カスタマイズ(_C)...</s:String>
+    <s:String x:Key="show_input_language">表示入力言語(_L)</s:String>
+    <s:String x:Key="show_clock">時計を表示する(_K)</s:String>
+    <s:String x:Key="show_multi_mon">タスクバーを複数のディスプレイに表示する(_M)</s:String>
+    <s:String x:Key="show_start_button_multi_mon">すべてのタスクバーにスタートボタンを表示(_S)</s:String>
+    <s:String x:Key="show_quick_launch">クイック起動を表示する(_Q)</s:String>
+    <s:String x:Key="select_location">フォルダーを選択(_S)...</s:String>
+    <s:String x:Key="quick_launch_folder">クイック起動 - フォルダーを選択</s:String>
+    <s:String x:Key="show_badges">バッジを表示する(_B)</s:String>
+    <s:String x:Key="show_window_previews">ウィンドウのプレビュー（サムネイル）を表示する(_W)</s:String>
+    <s:String x:Key="use_software_rendering">ソフトウェアレンダリングを使用(_U)</s:String>
+    <s:String x:Key="add_show_desktop_button">デスクトップの表示ボタンを追加する(_D)</s:String>
+    <s:String x:Key="enable_auto_hide">タスクバーを自動的に隠す(_U)</s:String>
+    <s:String x:Key="lock_taskbar">タスクバーを固定する(_L)</s:String>
+    <s:String x:Key="multiple_displays">複数のディスプレイ</s:String>
+    <s:String x:Key="show_tasks_on">タスクを表示する(_H)：</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>すべてのタスクバー</s:String>
+        <s:String>ウィンドウと同じ画面のタスクバー</s:String>
+        <s:String>ウィンドウと同じ画面とプライマリタスクバー</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>テーマによって必要な場合</s:String>
+        <s:String>常に反転</s:String>
+        <s:String>反転しない</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">マウス中央ボタン(_M):</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>何もしない</s:String>
+        <s:String>新しいインスタンスを開く</s:String>
+        <s:String>タスクを閉じる</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">時計のクリック(_C)：</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>何もしない</s:String>
+        <s:String>Aeroカレンダーを開く</s:String>
+        <s:String>Modernカレンダーを開く</s:String>
+        <s:String>通知センターを開く</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">自動的に隠す時にタスクバーの線を隠す(_T)</s:String>
+    <s:String x:Key="version">バージョン {0}</s:String>
+    <s:String x:Key="visit_on_github">GitHubのRetroBarを見る</s:String>
+    <s:String x:Key="taskbar_scale">タスクバー表示倍率</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">現在の設定： {0}%</s:String>
+    <s:String x:Key="debug_logging">デバッグログを有効にする(デバッグ)(_D)</s:String>
+    <s:String x:Key="check_for_updates">アップデートを確認する(_U)</s:String>
+    <s:String x:Key="show_exit_menu_item">右クリックのメニューに終了オプションを表示する(_X)</s:String>
+    <s:String x:Key="show_end_task_button">右クリック メニューに「タスクの終了」オプションを表示する(_E)</s:String>
+    <s:String x:Key="slide_taskbar_buttons">タスクバーボタンをスライド表示する(_E)</s:String>
+    <s:String x:Key="show_clock_seconds">時計に秒を表示する(_H)</s:String>
+    <s:String x:Key="open_custom_themes_folder">カスタムテーマフォルダーを開く</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Win+[0-9] ショートカットキーの動作(_H):</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Windows のデフォルト</s:String>
+        <s:String>タスクを切り替える</s:String>
+        <s:String>クイック起動アイテムを開く</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">RetroBar ショートカットキー</s:String>
+    <s:String x:Key="hotkey_warning_text">RetroBar は Windows タスクバーのショートカットキーを上書きします。RetroBar を閉じても、サインアウトして再サインインするまで Windows に復元されません。</s:String>
+    <s:String x:Key="allow_blur_behind">透明なタスクバーの背景のぼかしを許可する(_B)</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">通知領域のカスタマイズ</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar は、アクティブな通知と緊急の通知のアイコンを表示し、非アクティブな通知は非表示にします。この動作は以下のリストで変更できます。</s:String>
+    <s:String x:Key="customize_notifications_instruction">アイテムを選択し、通知の動作を選択します：</s:String>
+    <s:String x:Key="hide_when_inactive">非アクティブ時に隠す</s:String>
+    <s:String x:Key="always_show">常に表示</s:String>
+    <s:String x:Key="always_hide">常に隠す</s:String>
+    <s:String x:Key="remove">削除</s:String>
+    <s:String x:Key="name_heading">名前</s:String>
+    <s:String x:Key="behavior_heading">動作</s:String>
+    <s:String x:Key="invert_heading">反転表示</s:String>
+
+    <s:String x:Key="start_text">スタート</s:String>
+    <s:String x:Key="start_text_xp">スタート</s:String>
+    <s:String x:Key="start_button_tip_98">ここをクリックしてスタート.</s:String>
+    <s:String x:Key="start_button_tip">ここをクリックしてスタート</s:String>
+    <s:String x:Key="start_button_tip_vista">スタート</s:String>
+
+    <s:String x:Key="retrobar_title">RetroBar タスクバー</s:String>
+    <s:String x:Key="toolbars">ツールバー(_T)</s:String>
+    <s:String x:Key="quick_launch">クイック起動(_Q)</s:String>
+    <s:String x:Key="new_toolbar">新しいツールバー(_N)...</s:String>
+    <s:String x:Key="set_time">日付と時刻の調整(_A)</s:String>
+    <s:String x:Key="cascade">ウインドウを重ねて表示(_S)</s:String>
+    <s:String x:Key="horiz_tile">ウィンドウを横方向へ整列(_H)</s:String>
+    <s:String x:Key="vert_tile">ウインドウを縦方向へ整列(_V)</s:String>
+    <s:String x:Key="toggle_desktop">デスクトップを表示(_S)</s:String>
+    <s:String x:Key="hide_desktop">ウィンドウを表示(_S)</s:String>
+    <s:String x:Key="undo_cascade">重ねたウインドウを戻す(_U)</s:String>
+    <s:String x:Key="undo_tile">整列したウインドウを戻す(_U)</s:String>
+    <s:String x:Key="undo_minimize_all">最小化表示を戻す(_U)</s:String>
+    <s:String x:Key="show_taskman_2k">タスク マネージャ(_K)...</s:String>
+    <s:String x:Key="show_taskman">タスク マネージャ(_K)</s:String>
+    <s:String x:Key="tray_properties">プロパティ(_R)</s:String>
+    <s:String x:Key="update_available">更新が可能です(_U)...</s:String>
+    <s:String x:Key="exit_retrobar">RetroBarを終了(_E)</s:String>
+    <s:String x:Key="customize_notifications_menu">通知領域のカスタマイズ(_C)...</s:String>
+    <s:String x:Key="lock_taskbar_menu">タスクバーを固定する(_L)</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">デスクトップの表示/復元</s:String>
+    <s:String x:Key="show_desktop_tip">デスクトップの表示</s:String>
+    <s:String x:Key="show_desktop_95">デスクトップ(_D)</s:String>
+    <s:String x:Key="show_desktop">デスクトップの表示(_S)</s:String>
+    <s:String x:Key="peek_at_desktop">デスクトップのプレビュー(_P)</s:String>
+
+    <s:String x:Key="restore">復元(_R)</s:String>
+    <s:String x:Key="move">移動(_M)</s:String>
+    <s:String x:Key="size">サイズ(_S)</s:String>
+    <s:String x:Key="minimize">最小化(_N)</s:String>
+    <s:String x:Key="maximize">最大化(_X)</s:String>
+    <s:String x:Key="close">閉じる(_C)</s:String>
+    <s:String x:Key="end_task">タスクの終了(_E)</s:String>
+
+    <s:String x:Key="show_hidden">隠れたアイコンを表示</s:String>
+    <s:String x:Key="hide">隠す</s:String>
+
+    <s:String x:Key="open_folder">&amp;フォルダーを開く</s:String>
+
+    <s:String x:Key="ime_input_tip_enabled">右クリックで IME のオプションを表示します。</s:String>
+    <s:String x:Key="ime_input_tip_disabled">IME は無効です</s:String>
+    <s:String x:Key="ime_input_full_shape_hiragana">ひらがな(_H)</s:String>
+    <s:String x:Key="ime_input_full_shape_katakana">全角カタカナ(_K)</s:String>
+    <s:String x:Key="ime_input_full_shape_alphanumeric">全角英数(_W)</s:String>
+    <s:String x:Key="ime_input_katakana">半角カタカナ(_N)</s:String>
+    <s:String x:Key="ime_input_alphanumeric">半角英数(_F)</s:String>
+    <s:String x:Key="ime_input_direct">直接入力(_D)</s:String>
+    <s:String x:Key="ime_open_pad">IME パッド(_P)</s:String>
+    <s:String x:Key="ime_open_add_word_dictionary">単語の登録(_O)</s:String>
+    <s:String x:Key="ime_open_dictionary_tool">ユーザー辞書ツール(_T)</s:String>
+    <s:String x:Key="ime_open_properties">プロパティ(_R)</s:String>
+    <s:String x:Key="ime_input_key">ローマ字入力 / かな入力(_M)</s:String>
+    <s:String x:Key="ime_input_key_roma">ローマ字入力(_R)</s:String>
+    <s:String x:Key="ime_input_key_kana">かな入力(_T)</s:String>
+    <s:String x:Key="ime_conversion">変換モード(_C)</s:String>
+    <s:String x:Key="ime_conversion_general">一般(_G)</s:String>
+    <s:String x:Key="ime_conversion_none">無変換(_O)</s:String>
+    <s:String x:Key="input_switcher_item_format">{0} - {1}</s:String>
+
+    <FontFamily x:Key="start_text_xp_font_family">MS UI Gothic</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">スタート メニュー</s:String>
+    <s:String x:Key="start_menu_picture_heading">画像</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">シャットダウンのダイアログを表示する(_D)</s:String>
+    <s:String x:Key="start_menu_layout_option">レイアウト(_L):</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>テーマに従う</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">背景をアニメーション表示する(_B)</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">サブメニュー(_U):</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>黒</s:String>
+        <s:String>シルバー</s:String>
+        <s:String>白</s:String>
+        <s:String>グレー</s:String>
+        <s:String>カーボン</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">テーマのロゴの文字の代わりにユーザー名を表示する(_N)</s:String>
+    <s:String x:Key="start_menu_theme_option">テーマ(_H)：</s:String>
+    <s:String x:Key="start_menu_theme_same">タスク バーと同じ</s:String>
+    <s:String x:Key="start_menu_pinned_limit">ピン留めするプログラムの最大数(_T):</s:String>
+    <s:String x:Key="start_menu_recent_limit">最近使ったプログラムの最大数(_W):</s:String>
+    <s:String x:Key="start_menu_recent_automatic">自動</s:String>
+    <s:String x:Key="start_menu_flyout_option">[すべてのプログラム] を別のメニューで開く (Vista, 7)(_A)</s:String>
+    <s:String x:Key="start_menu_organize_option">[すべてのプログラム] の並べ替え(_O):</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>フォルダー</s:String>
+        <s:String>名前</s:String>
+        <s:String>よく使うもの</s:String>
+        <s:String>日付</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">テーマに合わせたスタート メニューを使う(_M)</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Windows キーで開く(_K)</s:String>
+    <s:String x:Key="start_menu_all_programs">すべてのプログラム</s:String>
+    <s:String x:Key="start_menu_internet">インターネット</s:String>
+    <s:String x:Key="start_menu_email">電子メール</s:String>
+    <s:String x:Key="start_menu_my_documents">マイ ドキュメント</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">最近使ったドキュメント</s:String>
+    <s:String x:Key="start_menu_my_pictures">マイ ピクチャ</s:String>
+    <s:String x:Key="start_menu_my_music">マイ ミュージック</s:String>
+    <s:String x:Key="start_menu_my_computer">マイ コンピュータ</s:String>
+    <s:String x:Key="start_menu_control_panel">コントロール パネル</s:String>
+    <s:String x:Key="start_menu_default_programs">既定のプログラム</s:String>
+    <s:String x:Key="start_menu_printers">プリンタと FAX</s:String>
+    <s:String x:Key="start_menu_help">ヘルプとサポート</s:String>
+    <s:String x:Key="start_menu_turn_off">コンピュータの電源を切る</s:String>
+    <s:String x:Key="start_menu_programs">プログラム</s:String>
+    <s:String x:Key="start_menu_settings">設定</s:String>
+    <s:String x:Key="start_menu_search">検索</s:String>
+    <s:String x:Key="start_menu_run">ファイル名を指定して実行...</s:String>
+    <s:String x:Key="start_menu_log_off">ログオフ</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">ログオフしますか?</s:String>
+    <s:String x:Key="start_menu_shut_down">シャットダウン...</s:String>
+    <s:String x:Key="start_menu_empty">(なし)</s:String>
+    <s:String x:Key="start_menu_loading">読み込み中...</s:String>
+    <s:String x:Key="start_menu_open">開く(_O)</s:String>
+    <s:String x:Key="start_menu_start_search">検索</s:String>
+    <s:String x:Key="start_menu_search_programs">プログラムとファイルの検索</s:String>
+    <s:String x:Key="start_menu_see_more_results">検索結果の続きを表示</s:String>
+    <s:String x:Key="start_menu_devices_printers">デバイスとプリンター</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_see_all_results">検索結果の続きを表示</s:String>
+    <s:String x:Key="start_menu_back">戻る</s:String>
+    <s:String x:Key="start_menu_recent_items">最近使った項目</s:String>
+    <s:String x:Key="start_menu_computer">コンピューター</s:String>
+    <s:String x:Key="start_menu_connect_to">接続先</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">既定のプログラム</s:String>
+    <s:String x:Key="start_menu_sleep">スリープ</s:String>
+    <s:String x:Key="start_menu_hibernate">休止状態</s:String>
+    <s:String x:Key="start_menu_lock">ロック</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">ユーザーの切り替え</s:String>
+    <s:String x:Key="start_menu_vista_restart">再起動</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_shut_down_options">シャットダウン オプション</s:String>
+    <s:String x:Key="start_menu_show_recent">最近使ったプログラムを表示する(_P)</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">[すべてのプログラム] を別のメニューで開く(_A)</s:String>
+    <s:String x:Key="start_menu_organize_by">並べ替え</s:String>
+    <s:String x:Key="start_menu_organize_folder">フォルダー</s:String>
+    <s:String x:Key="start_menu_organize_name">名前</s:String>
+    <s:String x:Key="start_menu_organize_most_used">よく使うもの</s:String>
+    <s:String x:Key="start_menu_organize_date">日付</s:String>
+    <s:String x:Key="start_menu_restore_removed">削除したプログラムを元に戻す(_B)</s:String>
+    <s:String x:Key="start_menu_change_picture">画像の変更...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Windows の画像を使う</s:String>
+    <s:String x:Key="start_menu_pictures_filter">画像</s:String>
+    <s:String x:Key="start_menu_picture_error">この画像は使用できませんでした。</s:String>
+    <s:String x:Key="start_menu_ten_start">スタート</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">最近追加されたもの</s:String>
+    <s:String x:Key="start_menu_ten_most_used">よく使うもの</s:String>
+    <s:String x:Key="start_menu_ten_pinned">ピン留め済み</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">タイルはここに表示されます。一覧のプログラムを右クリックして、スタート メニューにピン留めしてください。</s:String>
+    <s:String x:Key="start_menu_ten_no_results">プログラムが見つかりません</s:String>
+    <s:String x:Key="start_menu_ten_power">電源</s:String>
+    <s:String x:Key="start_menu_ten_account">アカウント設定の変更</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">ログオフ</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_ten_copying">Windows のスタート メニューからタイルをコピーしています...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 のスタート メニューからタイルをコピー(_C)</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">現在のタイルが置き換えられます。続行しますか?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 のスタート メニューからタイルをコピー</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">コピーできるタイルが Windows にありませんでした。</s:String>
+    <s:String x:Key="start_menu_ten_folder">フォルダー</s:String>
+    <s:String x:Key="start_menu_ten_name_group">グループに名前を付ける</s:String>
+    <s:String x:Key="start_menu_ten_unpin">スタート メニューからピン留めを外す(_U)</s:String>
+    <s:String x:Key="start_menu_ten_resize">サイズ変更(_Z)</s:String>
+    <s:String x:Key="start_menu_ten_small">小(_S)</s:String>
+    <s:String x:Key="start_menu_ten_medium">中(_M)</s:String>
+    <s:String x:Key="start_menu_ten_wide">横長(_W)</s:String>
+    <s:String x:Key="start_menu_ten_large">大(_L)</s:String>
+    <s:String x:Key="start_menu_account_settings">ユーザー アカウント</s:String>
+    <s:String x:Key="start_menu_run_as_admin">管理者として実行(_A)</s:String>
+    <s:String x:Key="start_menu_troubleshoot">互換性のトラブルシューティング</s:String>
+    <s:String x:Key="start_menu_run_as_user">別のユーザーとして実行</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">タスク バーにピン留めする</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">タスク バーからピン留めを外す</s:String>
+    <s:String x:Key="start_menu_copy_path">パスのコピー</s:String>
+    <s:String x:Key="start_menu_previous_versions">以前のバージョンの復元</s:String>
+    <s:String x:Key="start_menu_send_to">送る</s:String>
+    <s:String x:Key="start_menu_copy">コピー</s:String>
+    <s:String x:Key="start_menu_rename">名前の変更</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">アンインストール(_T)</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0} をアンインストールしますか?</s:String>
+    <s:String x:Key="start_menu_delete">削除(_D)</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} のショートカットをごみ箱に移動しますか? プログラムはアンインストールされません。</s:String>
+    <s:String x:Key="start_menu_properties">プロパティ(_R)</s:String>
+    <s:String x:Key="start_menu_turn_off_title">コンピュータの電源を切る</s:String>
+    <s:String x:Key="start_menu_log_off_title">ログオフ</s:String>
+    <s:String x:Key="start_menu_stand_by">スリープ(_S)</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">シャットダウン(_U)</s:String>
+    <s:String x:Key="start_menu_restart">再起動(_R)</s:String>
+    <s:String x:Key="start_menu_switch_user">ユーザーの切り替え(_S)</s:String>
+    <s:String x:Key="start_menu_log_off_choice">ログオフ(_L)</s:String>
+    <s:String x:Key="start_menu_cancel">キャンセル</s:String>
+    <s:String x:Key="start_menu_open_location">ファイルの場所を開く(_L)</s:String>
+    <s:String x:Key="start_menu_pin">スタート メニューにピン留めする(_P)</s:String>
+    <s:String x:Key="start_menu_unpin">スタート メニューからピン留めを外す(_P)</s:String>
+    <s:String x:Key="start_menu_remove">この一覧から削除(_R)</s:String>
+</ResourceDictionary>

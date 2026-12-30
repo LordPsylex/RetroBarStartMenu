@@ -1,0 +1,251 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">RetroBar Properties</s:String>
+    <s:String x:Key="taskbar_tab">Taskbar</s:String>
+    <s:String x:Key="advanced_tab">Fortgeschratt</s:String>
+    <s:String x:Key="taskbar_appearance">Taskbar Erscheinung</s:String>
+    <s:String x:Key="notification_area">Notifikatioun Beräich</s:String>
+    <s:String x:Key="autostart">_Start automatesch beim Login</s:String>
+    <s:String x:Key="language_text">Sprooch:</s:String>
+    <s:String x:Key="language_tip">Wielt d'Sprooch fir ze benotzen.</s:String>
+    <s:String x:Key="theme_text">_ Thema:</s:String>
+    <s:String x:Key="theme_tip">Installéiert Themen am Dossier Themen.</s:String>
+    <s:String x:Key="location_text">Positioun:</s:String>
+    <s:String x:Key="location_tip">Ännert de Standuert vun der Taskbar um Bildschierm.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Lénks</s:String>
+        <s:String>Uewen</s:String>
+        <s:String>Riets</s:String>
+        <s:String>Ënnen</s:String>
+    </x:Array>
+    <s:String x:Key="allow_font_smoothing">_Erlaabt Schrëftglättung</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Schrëftglättung _an de Menüen erlaben</s:String>
+    <s:String x:Key="collapse_tray_icons">_Minimiséieren Notifikatiounsberäich Ikonen</s:String>
+    <s:String x:Key="customize">_Personnaliséieren...</s:String>
+    <s:String x:Key="show_input_language">Weist d'Input _Sprooch</s:String>
+    <s:String x:Key="show_clock">Show Auer</s:String>
+    <s:String x:Key="show_multi_mon">Display op verschidde Schiirme</s:String>
+    <s:String x:Key="show_quick_launch">Show Quick Launch Beräich</s:String>
+    <s:String x:Key="select_location">_Dossier änneren ...</s:String>
+    <s:String x:Key="quick_launch_folder">Quick Launch - Wielt Dossier</s:String>
+    <s:String x:Key="show_window_previews">Show _fënster virschau (Miniaturbiller)</s:String>
+    <s:String x:Key="use_software_rendering">_Benotzt Software Rendering</s:String>
+    <s:String x:Key="add_show_desktop_button">Füügt de Vue Büro Knäppchen derbäi</s:String>
+    <s:String x:Key="enable_auto_hide">Automatesch verstoppen d'Taskbar</s:String>
+    <s:String x:Key="lock_taskbar">_Spär d'Taskbar</s:String>
+    <s:String x:Key="multiple_displays">Multiple Affichage</s:String>
+    <s:String x:Key="show_tasks_on">Show Programm op:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>All taskbars</s:String>
+        <s:String>Selwecht Taskbar wéi Fënster</s:String>
+        <s:String>Selwecht Taskbar wéi Fënster a primär Taskbar</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Wann néideg vum Thema</s:String>
+        <s:String>Ëmmer</s:String>
+        <s:String>Ni</s:String>
+    </x:Array>
+    <s:String x:Key="version">Versioun {0}</s:String>
+    <s:String x:Key="visit_on_github">Besicht RetroBar op GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Taskbar Skala</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Aktuell Astellung: {0}%</s:String>
+    <s:String x:Key="debug_logging">Aktivéiert Debug Logging</s:String>
+    <s:String x:Key="ok_dialog">OK</s:String>
+
+    <s:String x:Key="customize_notifications">Personaliséiere Notifikatiounen</s:String>
+    <s:String x:Key="customize_notifications_info">RetroBar weist Symboler fir aktiv an dréngend Notifikatiounen, a verstoppt inaktiv. Dir kënnt dëst Verhalen fir Elementer an der Lëscht hei ënnen änneren.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Wielt en Element, wielt dann säin Notifikatiounsverhalen:</s:String>
+    <s:String x:Key="hide_when_inactive">Verstoppen wann inaktiv</s:String>
+    <s:String x:Key="always_show">Ëmmer weisen</s:String>
+    <s:String x:Key="name_heading">Numm</s:String>
+    <s:String x:Key="behavior_heading">Verhalen</s:String>
+
+    <s:String x:Key="start_text">Unzefänken</s:String>
+    <s:String x:Key="start_text_xp">unzefänken</s:String>
+    <s:String x:Key="start_button_tip_98">Klickt hei fir unzefänken.</s:String>
+    <s:String x:Key="start_button_tip">Klickt hei fir unzefänken</s:String>
+    <s:String x:Key="start_button_tip_vista">Unzefänken</s:String>
+
+    <s:String x:Key="retrobar_title">RetroBar Taskbar</s:String>
+    <s:String x:Key="toolbars">Toolbar</s:String>
+    <s:String x:Key="quick_launch">Schnellstart</s:String>
+    <s:String x:Key="new_toolbar">_Nei Toolbar ...</s:String>
+    <s:String x:Key="set_time">Ajustéieren Datum / Zäit</s:String>
+    <s:String x:Key="cascade">Kaskade Windows</s:String>
+    <s:String x:Key="horiz_tile">Fliesen Windows horizontal</s:String>
+    <s:String x:Key="vert_tile">Fliesen Windows Vertikal</s:String>
+    <s:String x:Key="toggle_desktop">_Weist den Büro</s:String>
+    <s:String x:Key="hide_desktop">_Show oppe Fënsteren</s:String>
+    <s:String x:Key="undo_cascade">_Kaskade undoen</s:String>
+    <s:String x:Key="undo_tile">_Fliesen undoen</s:String>
+    <s:String x:Key="undo_minimize_all">_Undoen All Minimaliséieren</s:String>
+    <s:String x:Key="show_taskman_2k">_Aufgab Manager...</s:String>
+    <s:String x:Key="show_taskman">_Aufgab Manager</s:String>
+    <s:String x:Key="tray_properties">Eegeschaften</s:String>
+    <s:String x:Key="update_available">_Update verfügbar ...</s:String>
+    <s:String x:Key="exit_retrobar">_Sortie RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">_Benotzerdefinéiert Notifikatiounen...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Spär d'Taskbar</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Vue / Restauréieren Büro</s:String>
+    <s:String x:Key="show_desktop_tip">Vue Büro</s:String>
+    <s:String x:Key="show_desktop_95">_Büro</s:String>
+    <s:String x:Key="show_desktop">_Vue Büro</s:String>
+    <s:String x:Key="peek_at_desktop">_Kuckt op Büro</s:String>
+
+    <s:String x:Key="restore">_Restauréieren</s:String>
+    <s:String x:Key="move">Beweegen</s:String>
+    <s:String x:Key="size">_Gréisst</s:String>
+    <s:String x:Key="minimize">Reduzéieren</s:String>
+    <s:String x:Key="maximize">Vergréisseren</s:String>
+    <s:String x:Key="close">_Zoumaachen</s:String>
+
+    <s:String x:Key="show_hidden">Weist verstoppte Symboler</s:String>
+    <s:String x:Key="hide">Verstoppen</s:String>
+
+    <s:String x:Key="open_folder">&amp;Öffnen den Dossier</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Startmenü</s:String>
+    <s:String x:Key="start_menu_picture_heading">Bild</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Dialogfënster fir auszeschalten uweisen</s:String>
+    <s:String x:Key="start_menu_layout_option">_Layout:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Vum Design virginn</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Hannergrond animéieren</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Ënnermenüen:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Schwaarz</s:String>
+        <s:String>Sëlwer</s:String>
+        <s:String>Wäiss</s:String>
+        <s:String>Gro</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Benotzernumm amplaz vum Text am Logo vum Design uweisen</s:String>
+    <s:String x:Key="start_menu_theme_option">_Thema:</s:String>
+    <s:String x:Key="start_menu_theme_same">D'selwecht wéi d'Taskbar</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Maximal Zuel vun ugehefte Programmer:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Maximal _Zuel vu rezente Programmer:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatesch</s:String>
+    <s:String x:Key="start_menu_flyout_option">_All Programmer an engem separate Menü opmaachen (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">All _Programmer sortéieren no:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Dossieren</s:String>
+        <s:String>Numm</s:String>
+        <s:String>Am meeschte benotzt</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_E Startmenü mat Design benotzen</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Mat der Windows-Tast _opmaachen</s:String>
+    <s:String x:Key="start_menu_all_programs">All Programmer</s:String>
+    <s:String x:Key="start_menu_email">E-Mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Meng Dokumenter</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Meng rezent Dokumenter</s:String>
+    <s:String x:Key="start_menu_my_pictures">Meng Biller</s:String>
+    <s:String x:Key="start_menu_my_music">Meng Musek</s:String>
+    <s:String x:Key="start_menu_my_computer">Mäi Computer</s:String>
+    <s:String x:Key="start_menu_control_panel">Systemsteierung</s:String>
+    <s:String x:Key="start_menu_default_programs">Standardprogrammer</s:String>
+    <s:String x:Key="start_menu_printers">Drécker a Faxen</s:String>
+    <s:String x:Key="start_menu_help">Hëllef an Ënnerstëtzung</s:String>
+    <s:String x:Key="start_menu_turn_off">Computer ausschalten</s:String>
+    <s:String x:Key="start_menu_programs">Programmer</s:String>
+    <s:String x:Key="start_menu_settings">Astellungen</s:String>
+    <s:String x:Key="start_menu_search">Sichen</s:String>
+    <s:String x:Key="start_menu_run">Ausféieren...</s:String>
+    <s:String x:Key="start_menu_log_off">Ofmellen</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Wëllt Dir Iech wierklech ofmellen?</s:String>
+    <s:String x:Key="start_menu_shut_down">Erofueren...</s:String>
+    <s:String x:Key="start_menu_empty">(Eidel)</s:String>
+    <s:String x:Key="start_menu_loading">Gëtt gelueden...</s:String>
+    <s:String x:Key="start_menu_open">_Opmaachen</s:String>
+    <s:String x:Key="start_menu_start_search">Sichen</s:String>
+    <s:String x:Key="start_menu_search_programs">Programmer a Fichiere sichen</s:String>
+    <s:String x:Key="start_menu_see_more_results">Méi Resultater weisen</s:String>
+    <s:String x:Key="start_menu_devices_printers">Apparater an Drécker</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Erofueren</s:String>
+    <s:String x:Key="start_menu_see_all_results">Méi Resultater weisen</s:String>
+    <s:String x:Key="start_menu_back">Zréck</s:String>
+    <s:String x:Key="start_menu_recent_items">Rezent Elementer</s:String>
+    <s:String x:Key="start_menu_computer">Computer</s:String>
+    <s:String x:Key="start_menu_connect_to">Verbannen mat</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Standardprogrammer</s:String>
+    <s:String x:Key="start_menu_sleep">Energie spueren</s:String>
+    <s:String x:Key="start_menu_hibernate">Rouzoustand</s:String>
+    <s:String x:Key="start_menu_lock">Spären</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Benotzer wiesselen</s:String>
+    <s:String x:Key="start_menu_vista_restart">Nei starten</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Erofueren</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Optioune fir erofzefueren</s:String>
+    <s:String x:Key="start_menu_show_recent">_Rezent Programmer uweisen</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_All Programmer an engem separate Menü opmaachen</s:String>
+    <s:String x:Key="start_menu_organize_by">Sortéieren no</s:String>
+    <s:String x:Key="start_menu_organize_folder">Dossieren</s:String>
+    <s:String x:Key="start_menu_organize_name">Numm</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Am meeschte benotzt</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Ewechgeholl Programmer erëmhuelen</s:String>
+    <s:String x:Key="start_menu_change_picture">Bild änneren...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Mäi Windows-Bild benotzen</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Biller</s:String>
+    <s:String x:Key="start_menu_picture_error">Dëst Bild konnt net benotzt ginn.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Viru kuerzem derbäigesat</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Am meeschte benotzt</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Ugehaft</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hei kommen Är Kachelen hin. Klickt mat der rietser Maustast op e Programm an der Lëscht an haft en un de Startmenü un.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Keng Programmer fonnt</s:String>
+    <s:String x:Key="start_menu_ten_power">Un/Aus</s:String>
+    <s:String x:Key="start_menu_ten_account">Kont-Astellungen änneren</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Ofmellen</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Erofueren</s:String>
+    <s:String x:Key="start_menu_ten_copying">D'Kachele ginn aus dem Windows-Startmenü kopéiert...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kachelen aus dem Windows 10-Startmenü kopéieren</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Dëst ersetzt Är aktuell Kachelen. Weiderfueren?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kachelen aus dem Windows 10-Startmenü kopéieren</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows huet keng Kachele fir ze kopéiere ginn.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Dossier</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Grupp benennen</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Vum Startmenü lassmaachen</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Gréisst änneren</s:String>
+    <s:String x:Key="start_menu_ten_small">_Kleng</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Mëttel</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Breet</s:String>
+    <s:String x:Key="start_menu_ten_large">_Grouss</s:String>
+    <s:String x:Key="start_menu_account_settings">Benotzerkonten</s:String>
+    <s:String x:Key="start_menu_run_as_admin">A_ls Administrator ausféieren</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Kompatibilitéitsproblemer behiewen</s:String>
+    <s:String x:Key="start_menu_run_as_user">Als anere Benotzer ausféieren</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Un d'Taskbar uheften</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Vun der Taskbar lassmaachen</s:String>
+    <s:String x:Key="start_menu_copy_path">Als Pad kopéieren</s:String>
+    <s:String x:Key="start_menu_previous_versions">Virdrun Versiounen erëmhierstellen</s:String>
+    <s:String x:Key="start_menu_send_to">Schécken un</s:String>
+    <s:String x:Key="start_menu_copy">Kopéieren</s:String>
+    <s:String x:Key="start_menu_rename">Ëmbenennen</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">_Desinstalléieren</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Wëllt Dir {0} desinstalléieren?</s:String>
+    <s:String x:Key="start_menu_delete">L_äschen</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Wëllt Dir d'Ofkierzung fir {0} an de Pabeierkuerf réckelen? De Programm gëtt domat net desinstalléiert.</s:String>
+    <s:String x:Key="start_menu_properties">Eege_nschaften</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Computer ausschalten</s:String>
+    <s:String x:Key="start_menu_log_off_title">Ofmellen</s:String>
+    <s:String x:Key="start_menu_stand_by">_Energie spueren</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">E_rofueren</s:String>
+    <s:String x:Key="start_menu_restart">_Nei starten</s:String>
+    <s:String x:Key="start_menu_switch_user">_Benotzer wiesselen</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Ofmellen</s:String>
+    <s:String x:Key="start_menu_cancel">Ofbriechen</s:String>
+    <s:String x:Key="start_menu_open_location">_Plaz vum Fichier opmaachen</s:String>
+    <s:String x:Key="start_menu_pin">_Un de Startmenü uheften</s:String>
+    <s:String x:Key="start_menu_unpin">Vum _Startmenü lassmaachen</s:String>
+    <s:String x:Key="start_menu_remove">Vun d_ëser Lëscht ewechhuelen</s:String>
+</ResourceDictionary>

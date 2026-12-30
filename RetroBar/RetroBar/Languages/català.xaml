@@ -1,0 +1,286 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+
+    <s:String x:Key="retrobar_properties">Propietats del RetroBar</s:String>
+    <s:String x:Key="taskbar_tab">Barra de tasques</s:String>
+    <s:String x:Key="advanced_tab">Avançats</s:String>
+    <s:String x:Key="taskbar_appearance">Aspecte de la barra de tasques</s:String>
+    <s:String x:Key="notification_area">Àrea de notificacions</s:String>
+    <s:String x:Key="autostart">Inicia _automàticament en iniciar sessió</s:String>
+    <s:String x:Key="language_text">_Llengua:</s:String>
+    <s:String x:Key="language_tip">Trieu la llengua a utilitzar.</s:String>
+    <s:String x:Key="theme_text">_Tema:</s:String>
+    <s:String x:Key="theme_tip">Instal·leu temes a la carpeta Themes.</s:String>
+    <s:String x:Key="location_text">_Ubicació:</s:String>
+    <s:String x:Key="location_tip">Canvieu la ubicació de la barra de tasques a la pantalla.</s:String>
+    <x:Array x:Key="location_values" Type="s:String">
+        <s:String>Esquerra</s:String>
+        <s:String>Superior</s:String>
+        <s:String>Dreta</s:String>
+        <s:String>Inferior</s:String>
+    </x:Array>
+    <s:String x:Key="rowcount_text">Nombre de _files:</s:String>
+    <s:String x:Key="rowcount_tip">El nombre de files a la barra de tasques quan es trobi a la part superior o inferior.</s:String>
+    <s:String x:Key="taskbar_width">_Amplada de la barra de tasques:</s:String>
+    <s:String x:Key="allow_font_smoothing">Permet el _suavitzat dels tipus de lletra</s:String>
+    <s:String x:Key="allow_font_smoothing_menu">Permet _el suavitzat dels tipus de lletra als menús</s:String>
+    <s:String x:Key="collapse_tray_icons">Oculta les icones de _notificació</s:String>
+    <s:String x:Key="customize">_Personalització...</s:String>
+    <s:String x:Key="show_input_language">Mostra la _llengua d'entrada</s:String>
+    <s:String x:Key="show_clock">Mostra el _rellotge</s:String>
+    <s:String x:Key="show_multi_mon">Mostra en _múltiples pantalles</s:String>
+    <s:String x:Key="show_start_button_multi_mon">Mostra el botó Inicia en t_otes les barres de tasques</s:String>
+    <s:String x:Key="show_quick_launch">Mostra l'_inici ràpid</s:String>
+    <s:String x:Key="select_location">_Tria ubicació...</s:String>
+    <s:String x:Key="quick_launch_folder">Inici ràpid: trieu una carpeta</s:String>
+    <s:String x:Key="show_badges">Mostra els _distintius dels icones</s:String>
+    <s:String x:Key="show_window_previews">Mostra les mi_niatures de les finestres</s:String>
+    <s:String x:Key="use_software_rendering">Utilitza _processament per programari</s:String>
+    <s:String x:Key="add_show_desktop_button">Afegeix el botó de Mostra l'_escriptori</s:String>
+    <s:String x:Key="enable_auto_hide">A_maga automàticament la barra de tasques</s:String>
+    <s:String x:Key="lock_taskbar">_Bloca la barra de tasques</s:String>
+    <s:String x:Key="multiple_displays">Diverses pantalles</s:String>
+    <s:String x:Key="show_tasks_on">Mostra les _tasques en:</s:String>
+    <x:Array x:Key="show_tasks_on_values" Type="s:String">
+        <s:String>Totes les barres de tasques</s:String>
+        <s:String>La mateixa barra de tasques que la finestra</s:String>
+        <s:String>La mateixa barra de tasques que la finestra i la barra de tasques principal</s:String>
+    </x:Array>
+    <x:Array x:Key="invert_grayscale_colors_values" Type="s:String">
+        <s:String>Quan el tema ho requereixi</s:String>
+        <s:String>Sempre</s:String>
+        <s:String>Mai</s:String>
+    </x:Array>
+    <s:String x:Key="middle_mouse_task_action">Acció del botó _central:</s:String>
+    <x:Array x:Key="middle_mouse_task_action_values" Type="s:String">
+        <s:String>No facis res</s:String>
+        <s:String>Obre una nova instància</s:String>
+        <s:String>Tanca la tasca</s:String>
+    </x:Array>
+    <s:String x:Key="clock_click_action">Acció de _fer clic al rellotge:</s:String>
+    <x:Array x:Key="clock_click_action_values" Type="s:String">
+        <s:String>No facis res</s:String>
+        <s:String>Obre el calendari Aero</s:String>
+        <s:String>Obre el calendari Modern</s:String>
+        <s:String>Obre el centre de notificacions</s:String>
+    </x:Array>
+    <s:String x:Key="auto_hide_transparent">Amaga _la barra del tot quan s'amagui automàticament</s:String>
+    <s:String x:Key="version">Versió {0}</s:String>
+    <s:String x:Key="visit_on_github">Visiteu RetroBar a GitHub</s:String>
+    <s:String x:Key="taskbar_scale">Escala de la barra de tasques</s:String>
+    <s:String x:Key="taskbar_scale_1x">100%</s:String>
+    <s:String x:Key="taskbar_scale_2x">200%</s:String>
+    <s:String x:Key="taskbar_scale_current">Configuració actual: {0}%</s:String>
+    <s:String x:Key="debug_logging">Activa el registre de _depuració</s:String>
+    <s:String x:Key="check_for_updates">Compro_va si hi ha actualitzacions</s:String>
+    <s:String x:Key="show_exit_menu_item">Mostra l'opció de sortida en el menú conte_xtual</s:String>
+    <s:String x:Key="slide_taskbar_buttons">Des_lissa els botons de la barra de tasques</s:String>
+    <s:String x:Key="show_clock_seconds">M_ostra els segons al rellotge</s:String>
+    <s:String x:Key="open_custom_themes_folder">Obre la carpeta dels temes personalitzats</s:String>
+    <s:String x:Key="win_num_hotkeys_action">Tecles d'accé_s ràpid Win+[0-9]:</s:String>
+    <x:Array x:Key="win_num_hotkeys_action_values" Type="s:String">
+        <s:String>Per defecte del Windows</s:String>
+        <s:String>Alterna tasques</s:String>
+        <s:String>Obre un ítem de l'inici ràpid</s:String>
+    </x:Array>
+    <s:String x:Key="hotkey_warning_title">Tecles d'accés ràpid de RetroBar</s:String>
+    <s:String x:Key="hotkey_warning_text">El RetroBar substituirà les tecles d'accés ràpid de la barra de tasques del Windows. Encara que tanqueu el RetroBar, no tornaran a ser utilitzades pel Windows fins que tanqueu i torneu a iniciar sessió.</s:String>
+    <s:String x:Key="ok_dialog">D'acord</s:String>
+
+    <s:String x:Key="customize_notifications">Personalització de notificacions</s:String>
+    <s:String x:Key="customize_notifications_info">El RetroBar mostra les icones de les notificacions actives i urgents i amaga les que estan inactives. Aquest comportament es pot canviar per als elements de la llista següent.</s:String>
+    <s:String x:Key="customize_notifications_instruction">Seleccioneu un element i trieu el comportament de notificació adient:</s:String>
+    <s:String x:Key="hide_when_inactive">Amaga'l quan estigui inactiu</s:String>
+    <s:String x:Key="always_show">Sempre visible</s:String>
+    <s:String x:Key="always_hide">Sempre ocult</s:String>
+    <s:String x:Key="remove">Desactivat</s:String>
+    <s:String x:Key="name_heading">Nom</s:String>
+    <s:String x:Key="behavior_heading">Comportament</s:String>
+    <s:String x:Key="invert_heading">Inverteix</s:String>
+
+    <s:String x:Key="start_text">Inicia</s:String>
+    <s:String x:Key="start_text_xp">Inicia</s:String>
+    <s:String x:Key="start_button_tip_98">Feu clic aquí per començar.</s:String>
+    <s:String x:Key="start_button_tip">Feu clic aquí per començar</s:String>
+    <s:String x:Key="start_button_tip_vista">Inicia</s:String>
+
+    <s:String x:Key="retrobar_title">Barra de tasques del RetroBar</s:String>
+    <s:String x:Key="toolbars">_Barres d'eines</s:String>
+    <s:String x:Key="quick_launch">_Inici ràpid</s:String>
+    <s:String x:Key="new_toolbar">Barra d'eines _nova...</s:String>
+    <s:String x:Key="set_time">_Ajusta la data i l'hora</s:String>
+    <s:String x:Key="cascade">Finestres en ca_scada</s:String>
+    <s:String x:Key="horiz_tile">Finestres en mosaic _horitzontal</s:String>
+    <s:String x:Key="vert_tile">Finestres en mosaic v_ertical</s:String>
+    <s:String x:Key="toggle_desktop">_Mostra l'escriptori</s:String>
+    <s:String x:Key="hide_desktop">_Mostra les finestres obertes</s:String>
+    <s:String x:Key="undo_cascade">_Desfés En cascada</s:String>
+    <s:String x:Key="undo_tile">_Desfés En mosaic</s:String>
+    <s:String x:Key="undo_minimize_all">_Desfés Minimitza-ho tot</s:String>
+    <s:String x:Key="show_taskman_2k">Administrador de _tasques...</s:String>
+    <s:String x:Key="show_taskman">Administrador de _tasques</s:String>
+    <s:String x:Key="tray_properties">_Propietats</s:String>
+    <s:String x:Key="update_available">_Actualització disponible...</s:String>
+    <s:String x:Key="exit_retrobar">_Surt del RetroBar</s:String>
+    <s:String x:Key="customize_notifications_menu">Personalit_zació de notificacions...</s:String>
+    <s:String x:Key="lock_taskbar_menu">_Bloca la barra de tasques</s:String>
+
+    <s:String x:Key="show_desktop_tip_95">Surface/Restore Desktop</s:String>
+    <s:String x:Key="show_desktop_tip">Mostra l'escriptori</s:String>
+    <s:String x:Key="show_desktop_95">_Escriptori</s:String>
+    <s:String x:Key="show_desktop">_Mostra l'escriptori</s:String>
+    <s:String x:Key="peek_at_desktop">_Fes una ullada a l'escriptori</s:String>
+
+    <s:String x:Key="restore">_Restaura</s:String>
+    <s:String x:Key="move">D_esplaçament</s:String>
+    <s:String x:Key="size">_Mida</s:String>
+    <s:String x:Key="minimize">Min_imitza</s:String>
+    <s:String x:Key="maximize">M_aximitza</s:String>
+    <s:String x:Key="close">_Tanca</s:String>
+
+    <s:String x:Key="show_hidden">Mostra les icones ocultes</s:String>
+    <s:String x:Key="hide">Amaga</s:String>
+
+    <s:String x:Key="open_folder">&amp;Obre la carpeta</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menú Inici</s:String>
+    <s:String x:Key="start_menu_picture_heading">Imatge</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Mostra el quadre de diàleg d'aturada</s:String>
+    <s:String x:Key="start_menu_layout_option">_Disposició:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Segons el tema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Anima el fons</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Submenús:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Negre</s:String>
+        <s:String>Platejat</s:String>
+        <s:String>Blanc</s:String>
+        <s:String>Gris</s:String>
+        <s:String>Carboni</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Mostra _el nom d'usuari en lloc del text del logotip del tema</s:String>
+    <s:String x:Key="start_menu_theme_option">_Tema:</s:String>
+    <s:String x:Key="start_menu_theme_same">El mateix que la barra de tasques</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Màxim de _programes ancorats:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Màxim de programes _recents:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automàtic</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Obre Tots els programes en un menú a part (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Or_ganitza Tots els programes per:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Carpetes</s:String>
+        <s:String>Nom</s:String>
+        <s:String>Més utilitzats</s:String>
+        <s:String>Data</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Utilitza un menú Inici amb tema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Obre'l amb _la tecla Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Tots els programes</s:String>
+    <s:String x:Key="start_menu_email">Correu electrònic</s:String>
+    <s:String x:Key="start_menu_my_documents">Els meus documents</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Documents recents</s:String>
+    <s:String x:Key="start_menu_my_pictures">Les meves imatges</s:String>
+    <s:String x:Key="start_menu_my_music">La meva música</s:String>
+    <s:String x:Key="start_menu_my_computer">El meu ordinador</s:String>
+    <s:String x:Key="start_menu_control_panel">Tauler de control</s:String>
+    <s:String x:Key="start_menu_default_programs">Programes per defecte</s:String>
+    <s:String x:Key="start_menu_printers">Impressores i faxos</s:String>
+    <s:String x:Key="start_menu_help">Ajuda i suport tècnic</s:String>
+    <s:String x:Key="start_menu_turn_off">Apaga l'ordinador</s:String>
+    <s:String x:Key="start_menu_programs">Programes</s:String>
+    <s:String x:Key="start_menu_settings">Configuració</s:String>
+    <s:String x:Key="start_menu_search">Cerca</s:String>
+    <s:String x:Key="start_menu_run">Executa...</s:String>
+    <s:String x:Key="start_menu_log_off">Tanca la sessió</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Segur que voleu tancar la sessió?</s:String>
+    <s:String x:Key="start_menu_shut_down">Atura...</s:String>
+    <s:String x:Key="start_menu_empty">(Buit)</s:String>
+    <s:String x:Key="start_menu_loading">S'està carregant...</s:String>
+    <s:String x:Key="start_menu_open">_Obre</s:String>
+    <s:String x:Key="start_menu_start_search">Cerca</s:String>
+    <s:String x:Key="start_menu_search_programs">Cerca programes i fitxers</s:String>
+    <s:String x:Key="start_menu_see_more_results">Mostra més resultats</s:String>
+    <s:String x:Key="start_menu_devices_printers">Dispositius i impressores</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Atura</s:String>
+    <s:String x:Key="start_menu_see_all_results">Mostra més resultats</s:String>
+    <s:String x:Key="start_menu_back">Enrere</s:String>
+    <s:String x:Key="start_menu_recent_items">Elements recents</s:String>
+    <s:String x:Key="start_menu_computer">Ordinador</s:String>
+    <s:String x:Key="start_menu_connect_to">Connecta a</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programes per defecte</s:String>
+    <s:String x:Key="start_menu_sleep">Suspèn</s:String>
+    <s:String x:Key="start_menu_hibernate">Hiberna</s:String>
+    <s:String x:Key="start_menu_lock">Bloqueja</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Canvia d'usuari</s:String>
+    <s:String x:Key="start_menu_vista_restart">Reinicia</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Atura</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Opcions d'aturada</s:String>
+    <s:String x:Key="start_menu_show_recent">Mostra els programes re_cents</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Obre _Tots els programes en un menú a part</s:String>
+    <s:String x:Key="start_menu_organize_by">Organitza per</s:String>
+    <s:String x:Key="start_menu_organize_folder">Carpetes</s:String>
+    <s:String x:Key="start_menu_organize_name">Nom</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Més utilitzats</s:String>
+    <s:String x:Key="start_menu_organize_date">Data</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Recupera els programes trets</s:String>
+    <s:String x:Key="start_menu_change_picture">Canvia la imatge...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Utilitza la meva imatge del Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Imatges</s:String>
+    <s:String x:Key="start_menu_picture_error">No s'ha pogut utilitzar aquesta imatge.</s:String>
+    <s:String x:Key="start_menu_ten_start">Inici</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Afegit recentment</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Més utilitzats</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Ancorats</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Aquí hi van les peces. Feu clic amb el botó dret en un programa de la llista i ancoreu-lo al menú Inici.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">No s'ha trobat cap programa</s:String>
+    <s:String x:Key="start_menu_ten_power">Engega/Atura</s:String>
+    <s:String x:Key="start_menu_ten_account">Canvia la configuració del compte</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Tanca la sessió</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Atura</s:String>
+    <s:String x:Key="start_menu_ten_copying">S'estan copiant les peces del menú Inici del Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Copia les peces del menú Inici del Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Això substitueix les peces actuals. Voleu continuar?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Copia les peces del menú Inici del Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">El Windows no ha proporcionat cap peça per copiar.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Carpeta</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Posa nom al grup</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Desancora del menú Inici</s:String>
+    <s:String x:Key="start_menu_ten_resize">Canvia _la mida</s:String>
+    <s:String x:Key="start_menu_ten_small">_Petita</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Mitjana</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Ampla</s:String>
+    <s:String x:Key="start_menu_ten_large">_Gran</s:String>
+    <s:String x:Key="start_menu_account_settings">Comptes d'usuari</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Executa com a administrador</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Soluciona problemes de compatibilitat</s:String>
+    <s:String x:Key="start_menu_run_as_user">Executa com un altre usuari</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Ancora a la barra de tasques</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Desancora de la barra de tasques</s:String>
+    <s:String x:Key="start_menu_copy_path">Copia com a camí</s:String>
+    <s:String x:Key="start_menu_previous_versions">Restaura les versions anteriors</s:String>
+    <s:String x:Key="start_menu_send_to">Envia a</s:String>
+    <s:String x:Key="start_menu_copy">Copia</s:String>
+    <s:String x:Key="start_menu_rename">Canvia el nom</s:String>
+    <s:String x:Key="start_menu_ok">D'acord</s:String>
+    <s:String x:Key="start_menu_uninstall">De_sinstal·la</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Voleu desinstal·lar {0}?</s:String>
+    <s:String x:Key="start_menu_delete">S_uprimeix</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Voleu moure la drecera de {0} a la Paperera de reciclatge? Això no desinstal·la el programa.</s:String>
+    <s:String x:Key="start_menu_properties">_Propietats</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Apaga l'ordinador</s:String>
+    <s:String x:Key="start_menu_log_off_title">Tanca la sessió</s:String>
+    <s:String x:Key="start_menu_stand_by">_Suspèn</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Atura</s:String>
+    <s:String x:Key="start_menu_restart">_Reinicia</s:String>
+    <s:String x:Key="start_menu_switch_user">_Canvia d'usuari</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Tanca la sessió</s:String>
+    <s:String x:Key="start_menu_cancel">Cancel·la</s:String>
+    <s:String x:Key="start_menu_open_location">Obre la ubicació del _fitxer</s:String>
+    <s:String x:Key="start_menu_pin">_Ancora al menú Inici</s:String>
+    <s:String x:Key="start_menu_unpin">Desancora del _menú Inici</s:String>
+    <s:String x:Key="start_menu_remove">Treu d'a_questa llista</s:String>
+</ResourceDictionary>
