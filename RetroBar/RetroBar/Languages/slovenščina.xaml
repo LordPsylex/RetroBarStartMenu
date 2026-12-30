@@ -246,6 +246,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Zaustavitev</s:String>
     <s:String x:Key="start_menu_shut_down_options">Možnosti zaustavitve</s:String>
     <s:String x:Key="start_menu_show_recent">Po_kaži nedavne programe</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Pokaži nedavno dodane programe</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Odpri _Vse programe v ločenem meniju</s:String>
     <s:String x:Key="start_menu_organize_by">Razporedi po</s:String>
     <s:String x:Key="start_menu_organize_folder">Mape</s:String>

@@ -187,6 +187,7 @@
     <s:String x:Key="start_menu_vista_shut_down">ปิดเครื่อง</s:String>
     <s:String x:Key="start_menu_shut_down_options">ตัวเลือกการปิดเครื่อง</s:String>
     <s:String x:Key="start_menu_show_recent">แสดงโปรแกรมล่าสุด</s:String>
+    <s:String x:Key="start_menu_show_recently_added">แสดงโปรแกรมที่เพิ่มล่าสุด</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">เปิดโปรแกรมทั้งหมดในเมนูแยก</s:String>
     <s:String x:Key="start_menu_organize_by">จัดระเบียบตาม</s:String>
     <s:String x:Key="start_menu_organize_folder">โฟลเดอร์</s:String>

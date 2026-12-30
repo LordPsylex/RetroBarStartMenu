@@ -146,6 +146,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Išjungti</s:String>
     <s:String x:Key="start_menu_shut_down_options">Išjungimo parinktys</s:String>
     <s:String x:Key="start_menu_show_recent">R_odyti paskutines programas</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Rodyti neseniai įtrauktas programas</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Atidaryti _Visas programas atskirame meniu</s:String>
     <s:String x:Key="start_menu_organize_by">Tvarkyti pagal</s:String>
     <s:String x:Key="start_menu_organize_folder">Aplankai</s:String>

@@ -274,6 +274,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Sammuta</s:String>
     <s:String x:Key="start_menu_shut_down_options">Sammutusvaihtoehdot</s:String>
     <s:String x:Key="start_menu_show_recent">Nä_ytä viimeksi käytetyt ohjelmat</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Näytä viimeksi lisätyt ohjelmat</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Avaa _Kaikki ohjelmat erilliseen valikkoon</s:String>
     <s:String x:Key="start_menu_organize_by">Järjestä</s:String>
     <s:String x:Key="start_menu_organize_folder">Kansiot</s:String>

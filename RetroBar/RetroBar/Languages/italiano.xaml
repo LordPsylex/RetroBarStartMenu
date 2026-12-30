@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Arresta il sistema</s:String>
     <s:String x:Key="start_menu_shut_down_options">Opzioni di arresto</s:String>
     <s:String x:Key="start_menu_show_recent">Mostra i programmi _recenti</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Mostra i programmi aggiunti di recente</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Apri _Tutti i programmi in un menu separato</s:String>
     <s:String x:Key="start_menu_organize_by">Organizza per</s:String>
     <s:String x:Key="start_menu_organize_folder">Cartelle</s:String>

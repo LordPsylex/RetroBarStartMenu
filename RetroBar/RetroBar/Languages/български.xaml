@@ -147,6 +147,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Изключване</s:String>
     <s:String x:Key="start_menu_shut_down_options">Опции за изключване</s:String>
     <s:String x:Key="start_menu_show_recent">Пока_зване на скорошни програми</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Показване на наскоро добавени програми</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Отваряне _на „Всички програми“ в отделно меню</s:String>
     <s:String x:Key="start_menu_organize_by">Подреждане по</s:String>
     <s:String x:Key="start_menu_organize_folder">Папки</s:String>

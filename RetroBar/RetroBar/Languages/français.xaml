@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Arrêter</s:String>
     <s:String x:Key="start_menu_shut_down_options">Options d'arrêt</s:String>
     <s:String x:Key="start_menu_show_recent">A_fficher les programmes récents</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Afficher les programmes récemment ajoutés</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Ouvrir _Tous les programmes dans un menu séparé</s:String>
     <s:String x:Key="start_menu_organize_by">Organiser par</s:String>
     <s:String x:Key="start_menu_organize_folder">Dossiers</s:String>

@@ -259,6 +259,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Herunterfahren</s:String>
     <s:String x:Key="start_menu_shut_down_options">Optionen zum Herunterfahren</s:String>
     <s:String x:Key="start_menu_show_recent">Zuletzt _verwendete Programme anzeigen</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Zuletzt hinzugefügte Programme anzeigen</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">_Alle Programme in einem eigenen Menü öffnen</s:String>
     <s:String x:Key="start_menu_organize_by">Sortieren nach</s:String>
     <s:String x:Key="start_menu_organize_folder">Ordner</s:String>

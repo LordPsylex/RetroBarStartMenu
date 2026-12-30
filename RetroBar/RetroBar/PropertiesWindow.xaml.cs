@@ -112,7 +112,7 @@ namespace RetroBar
             {
                 UpdateWindowBordersPreview();
             }
-            else if (e.PropertyName == nameof(Settings.StartMenuTheme))
+            else if (e.PropertyName is nameof(Settings.StartMenuTheme) or nameof(Settings.StartMenuLayout))
             {
                 LoadStartMenuThemeOptions();
             }
@@ -397,6 +397,7 @@ namespace RetroBar
         private void LoadStartMenuThemeOptions()
         {
             StartMenuTheme.Update();
+            cbShowStartMenuRecentlyAdded.Visibility = StartMenuTheme.UsesTenLayout() ? Visibility.Visible : Visibility.Collapsed;
             cbShowStartMenuUserName.Visibility = StartMenuTheme.GetFlag("StartMenuHasLogo") ? Visibility.Visible : Visibility.Collapsed;
             cbAnimateStartMenuBackground.Visibility = StartMenuTheme.GetScene() != null ? Visibility.Visible : Visibility.Collapsed;
             pnlStartMenuLayout.Visibility = StartMenuTheme.GetFlag("StartMenuHasLayouts") ? Visibility.Visible : Visibility.Collapsed;

@@ -203,6 +203,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Shut Down</s:String>
     <s:String x:Key="start_menu_shut_down_options">Shut down options</s:String>
     <s:String x:Key="start_menu_show_recent">Show recent _programs</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Show recently _added programs</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Open _All Programs in a separate menu</s:String>
     <s:String x:Key="start_menu_organize_by">Organize by</s:String>
     <s:String x:Key="start_menu_organize_folder">Folders</s:String>

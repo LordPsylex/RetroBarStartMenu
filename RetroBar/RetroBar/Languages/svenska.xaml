@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Stäng av</s:String>
     <s:String x:Key="start_menu_shut_down_options">Avstängningsalternativ</s:String>
     <s:String x:Key="start_menu_show_recent">Visa senaste _program</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Visa nyligen tillagda program</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Öppna _Alla program i en separat meny</s:String>
     <s:String x:Key="start_menu_organize_by">Ordna efter</s:String>
     <s:String x:Key="start_menu_organize_folder">Mappar</s:String>

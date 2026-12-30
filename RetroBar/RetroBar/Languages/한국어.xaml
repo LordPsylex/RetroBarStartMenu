@@ -248,6 +248,7 @@
     <s:String x:Key="start_menu_vista_shut_down">시스템 종료</s:String>
     <s:String x:Key="start_menu_shut_down_options">종료 옵션</s:String>
     <s:String x:Key="start_menu_show_recent">최근 프로그램 표시(_P)</s:String>
+    <s:String x:Key="start_menu_show_recently_added">최근에 추가한 프로그램 표시</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">모든 프로그램을 별도의 메뉴에서 열기(_A)</s:String>
     <s:String x:Key="start_menu_organize_by">정렬 기준</s:String>
     <s:String x:Key="start_menu_organize_folder">폴더</s:String>

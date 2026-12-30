@@ -173,6 +173,7 @@
     <s:String x:Key="start_menu_vista_shut_down">關機</s:String>
     <s:String x:Key="start_menu_shut_down_options">關機選項</s:String>
     <s:String x:Key="start_menu_show_recent">顯示最近的程式(_P)</s:String>
+    <s:String x:Key="start_menu_show_recently_added">顯示最近新增的程式</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">在獨立的功能表中開啟 [所有程式](_A)</s:String>
     <s:String x:Key="start_menu_organize_by">排列方式</s:String>
     <s:String x:Key="start_menu_organize_folder">資料夾</s:String>

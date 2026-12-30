@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Leállítás</s:String>
     <s:String x:Key="start_menu_shut_down_options">Leállítási lehetőségek</s:String>
     <s:String x:Key="start_menu_show_recent">Le_gutóbbi programok megjelenítése</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Legutóbb hozzáadott programok megjelenítése</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">_A Minden program megnyitása külön menüben</s:String>
     <s:String x:Key="start_menu_organize_by">Rendezés</s:String>
     <s:String x:Key="start_menu_organize_folder">Mappák</s:String>

@@ -178,6 +178,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Izslēgt</s:String>
     <s:String x:Key="start_menu_shut_down_options">Izslēgšanas opcijas</s:String>
     <s:String x:Key="start_menu_show_recent">R_ādīt nesenās programmas</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Rādīt nesen pievienotās programmas</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Atvērt _Visas programmas atsevišķā izvēlnē</s:String>
     <s:String x:Key="start_menu_organize_by">Kārtot pēc</s:String>
     <s:String x:Key="start_menu_organize_folder">Mapes</s:String>

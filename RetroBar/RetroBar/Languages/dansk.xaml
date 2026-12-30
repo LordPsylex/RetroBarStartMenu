@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Luk computeren</s:String>
     <s:String x:Key="start_menu_shut_down_options">Indstillinger for nedlukning</s:String>
     <s:String x:Key="start_menu_show_recent">V_is seneste programmer</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Vis nyligt tilføjede programmer</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Åbn _Alle programmer i en separat menu</s:String>
     <s:String x:Key="start_menu_organize_by">Arranger efter</s:String>
     <s:String x:Key="start_menu_organize_folder">Mapper</s:String>

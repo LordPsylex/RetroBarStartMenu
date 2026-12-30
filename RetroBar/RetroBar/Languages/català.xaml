@@ -220,6 +220,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Atura</s:String>
     <s:String x:Key="start_menu_shut_down_options">Opcions d'aturada</s:String>
     <s:String x:Key="start_menu_show_recent">Mostra els programes re_cents</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Mostra els programes afegits recentment</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Obre _Tots els programes en un menú a part</s:String>
     <s:String x:Key="start_menu_organize_by">Organitza per</s:String>
     <s:String x:Key="start_menu_organize_folder">Carpetes</s:String>

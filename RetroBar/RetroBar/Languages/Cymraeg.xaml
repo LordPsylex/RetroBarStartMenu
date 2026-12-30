@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Cau i Lawr</s:String>
     <s:String x:Key="start_menu_shut_down_options">Dewisiadau cau i lawr</s:String>
     <s:String x:Key="start_menu_show_recent">Da_ngos rhaglenni diweddar</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Dangos rhaglenni a ychwanegwyd yn ddiweddar</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Agor _Pob Rhaglen mewn dewislen ar wahân</s:String>
     <s:String x:Key="start_menu_organize_by">Trefnu yn ôl</s:String>
     <s:String x:Key="start_menu_organize_folder">Ffolderi</s:String>

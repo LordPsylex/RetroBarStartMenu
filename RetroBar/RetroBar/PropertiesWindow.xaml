@@ -418,6 +418,11 @@
                                 <ComboBox x:Name="cboStartMenuRecentLimit"
                                           SelectionChanged="CboStartMenuRecentLimit_SelectionChanged" />
                             </DockPanel>
+                            <!-- Only there for the Windows 10 layout -->
+                            <CheckBox x:Name="cbShowStartMenuRecentlyAdded"
+                                      IsChecked="{Binding Source={x:Static Settings:Settings.Instance}, Path=ShowStartMenuRecentlyAdded, UpdateSourceTrigger=PropertyChanged}">
+                                <Label Content="{DynamicResource start_menu_show_recently_added}" />
+                            </CheckBox>
                             <DockPanel>
                                 <Label VerticalAlignment="Center"
                                        Target="{Binding ElementName=cboStartMenuPinnedLimit}">

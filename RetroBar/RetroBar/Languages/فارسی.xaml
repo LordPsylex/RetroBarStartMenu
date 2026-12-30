@@ -159,6 +159,7 @@
     <s:String x:Key="start_menu_vista_shut_down">خاموش کردن</s:String>
     <s:String x:Key="start_menu_shut_down_options">گزینه‌های خاموش کردن</s:String>
     <s:String x:Key="start_menu_show_recent">نمایش برنامه‌های اخیر</s:String>
+    <s:String x:Key="start_menu_show_recently_added">نمایش برنامه‌های تازه اضافه‌شده</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">باز کردن همه برنامه‌ها در منوی جداگانه</s:String>
     <s:String x:Key="start_menu_organize_by">مرتب‌سازی بر اساس</s:String>
     <s:String x:Key="start_menu_organize_folder">پوشه‌ها</s:String>

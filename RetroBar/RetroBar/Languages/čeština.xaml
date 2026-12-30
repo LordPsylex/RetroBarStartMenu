@@ -146,6 +146,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Vypnout</s:String>
     <s:String x:Key="start_menu_shut_down_options">Možnosti vypnutí</s:String>
     <s:String x:Key="start_menu_show_recent">Zo_brazit naposledy použité programy</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Zobrazit nedávno přidané programy</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Otevírat _Všechny programy v samostatné nabídce</s:String>
     <s:String x:Key="start_menu_organize_by">Uspořádat podle</s:String>
     <s:String x:Key="start_menu_organize_folder">Složky</s:String>

@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Închidere</s:String>
     <s:String x:Key="start_menu_shut_down_options">Opțiuni de închidere</s:String>
     <s:String x:Key="start_menu_show_recent">Afișează programele _recente</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Afișează programele adăugate recent</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Deschide _Toate programele într-un meniu separat</s:String>
     <s:String x:Key="start_menu_organize_by">Organizare după</s:String>
     <s:String x:Key="start_menu_organize_folder">Foldere</s:String>

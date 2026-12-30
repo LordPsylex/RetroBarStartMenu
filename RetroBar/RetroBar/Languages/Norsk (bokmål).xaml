@@ -245,6 +245,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Avslutt</s:String>
     <s:String x:Key="start_menu_shut_down_options">Alternativer for avslutning</s:String>
     <s:String x:Key="start_menu_show_recent">V_is nylig brukte programmer</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Vis nylig tillagte programmer</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Åpne _Alle programmer i en egen meny</s:String>
     <s:String x:Key="start_menu_organize_by">Ordne etter</s:String>
     <s:String x:Key="start_menu_organize_folder">Mapper</s:String>

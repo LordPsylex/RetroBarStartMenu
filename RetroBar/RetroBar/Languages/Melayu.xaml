@@ -146,6 +146,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Matikan</s:String>
     <s:String x:Key="start_menu_shut_down_options">Pilihan matikan</s:String>
     <s:String x:Key="start_menu_show_recent">Tun_jukkan program terkini</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Tunjukkan program yang baru ditambah</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Buka _Semua Program dalam menu berasingan</s:String>
     <s:String x:Key="start_menu_organize_by">Susun mengikut</s:String>
     <s:String x:Key="start_menu_organize_folder">Folder</s:String>

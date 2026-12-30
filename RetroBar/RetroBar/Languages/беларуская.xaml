@@ -246,6 +246,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Завяршыць працу</s:String>
     <s:String x:Key="start_menu_shut_down_options">Параметры завяршэння працы</s:String>
     <s:String x:Key="start_menu_show_recent">Па_казваць нядаўнія праграмы</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Паказваць нядаўна дададзеныя праграмы</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Адкрываць «_Усе праграмы» ў асобным меню</s:String>
     <s:String x:Key="start_menu_organize_by">Упарадкаваць паводле</s:String>
     <s:String x:Key="start_menu_organize_folder">Папкі</s:String>

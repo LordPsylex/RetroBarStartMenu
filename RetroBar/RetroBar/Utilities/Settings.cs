@@ -428,6 +428,14 @@ namespace RetroBar.Utilities
             set => Set(ref _showStartMenuRecentPrograms, value);
         }
 
+        // Only for the Windows 10 layout
+        private bool _showStartMenuRecentlyAdded = true;
+        public bool ShowStartMenuRecentlyAdded
+        {
+            get => _showStartMenuRecentlyAdded;
+            set => Set(ref _showStartMenuRecentlyAdded, value);
+        }
+
         // Only for themes that have these styles
         private StartMenuSubmenuStyle _startMenuSubmenuStyle = StartMenuSubmenuStyle.Black;
         public StartMenuSubmenuStyle StartMenuSubmenuStyle

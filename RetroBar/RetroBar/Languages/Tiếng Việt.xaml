@@ -247,6 +247,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Tắt máy</s:String>
     <s:String x:Key="start_menu_shut_down_options">Tùy chọn tắt máy</s:String>
     <s:String x:Key="start_menu_show_recent">Hiện các chương trình gần _đây</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Hiện các chương trình mới thêm gần đây</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">Mở _Tất cả chương trình trong menu riêng</s:String>
     <s:String x:Key="start_menu_organize_by">Sắp xếp theo</s:String>
     <s:String x:Key="start_menu_organize_folder">Thư mục</s:String>

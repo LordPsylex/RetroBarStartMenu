@@ -246,6 +246,7 @@
     <s:String x:Key="start_menu_vista_shut_down">Bilgisayarı Kapat</s:String>
     <s:String x:Key="start_menu_shut_down_options">Kapatma seçenekleri</s:String>
     <s:String x:Key="start_menu_show_recent">Son kullanılan programları _göster</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Son eklenen programları göster</s:String>
     <s:String x:Key="start_menu_all_programs_flyout">_Tüm Programlar'ı ayrı bir menüde aç</s:String>
     <s:String x:Key="start_menu_organize_by">Düzenleme ölçütü</s:String>
     <s:String x:Key="start_menu_organize_folder">Klasörler</s:String>
