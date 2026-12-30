@@ -1282,6 +1282,8 @@ namespace RetroBar.StartMenu
 
             if (_ten)
             {
+                menu.Items.Add(CreateOptionMenuItem("start_menu_show_recently_added", Settings.Instance.ShowStartMenuRecentlyAdded, isChecked => Settings.Instance.ShowStartMenuRecentlyAdded = isChecked));
+
                 MenuItem copy = new MenuItem { Header = GetText("start_menu_ten_copy"), IsEnabled = !_isCopyingTiles };
                 copy.Click += (sender, args) => Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(AskToCopyWindowsTiles));
                 menu.Items.Add(copy);

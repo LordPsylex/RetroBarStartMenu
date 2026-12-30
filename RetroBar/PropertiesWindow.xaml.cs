@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
 using ManagedShell.Common.Helpers;
+using RetroBar.Borders;
 using RetroBar.StartMenu;
 using RetroBar.Utilities;
 using System.Windows;
@@ -105,8 +106,13 @@ namespace RetroBar
                 LoadPreviewHeight();
                 // The new theme may not be loaded yet
                 Dispatcher.BeginInvoke(LoadStartMenuThemeOptions);
+                Dispatcher.BeginInvoke(UpdateWindowBordersPreview);
             }
-            else if (e.PropertyName == nameof(Settings.StartMenuTheme))
+            else if (e.PropertyName == nameof(Settings.WindowBordersTheme))
+            {
+                UpdateWindowBordersPreview();
+            }
+            else if (e.PropertyName is nameof(Settings.StartMenuTheme) or nameof(Settings.StartMenuLayout))
             {
                 LoadStartMenuThemeOptions();
             }
@@ -115,6 +121,7 @@ namespace RetroBar
                 LoadAppInfo();
                 LoadClockActions();
                 LoadStartMenuOptionNames();
+                LoadWindowBordersOptionNames();
             }
         }
 
@@ -212,6 +219,7 @@ namespace RetroBar
             }
 
             LoadStartMenuOptions();
+            LoadWindowBordersOptions();
 
             try
             {
@@ -256,7 +264,7 @@ namespace RetroBar
 
         private void AddTheme(string theme)
         {
-            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme })
+            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme, cboWindowBordersTheme })
             {
                 if (!comboBox.Items.Contains(theme))
                 {
@@ -267,7 +275,7 @@ namespace RetroBar
 
         private void RemoveTheme(string theme)
         {
-            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme })
+            foreach (System.Windows.Controls.ComboBox comboBox in new[] { cboThemeSelect, cboStartMenuTheme, cboWindowBordersTheme })
             {
                 if (comboBox.Items.Contains(theme))
                 {
@@ -389,6 +397,7 @@ namespace RetroBar
         private void LoadStartMenuThemeOptions()
         {
             StartMenuTheme.Update();
+            cbShowStartMenuRecentlyAdded.Visibility = StartMenuTheme.UsesTenLayout() ? Visibility.Visible : Visibility.Collapsed;
             cbShowStartMenuUserName.Visibility = StartMenuTheme.GetFlag("StartMenuHasLogo") ? Visibility.Visible : Visibility.Collapsed;
             cbAnimateStartMenuBackground.Visibility = StartMenuTheme.GetScene() != null ? Visibility.Visible : Visibility.Collapsed;
             pnlStartMenuLayout.Visibility = StartMenuTheme.GetFlag("StartMenuHasLayouts") ? Visibility.Visible : Visibility.Collapsed;
@@ -430,6 +439,60 @@ namespace RetroBar
             if (cboStartMenuPinnedLimit.SelectedIndex >= 0)
             {
                 Settings.Instance.StartMenuPinnedLimit = cboStartMenuPinnedLimit.SelectedIndex + 1;
+            }
+        }
+
+        private void LoadWindowBordersOptions()
+        {
+            // The first item gets its name below
+            cboWindowBordersTheme.Items.Add("");
+            foreach (var theme in _dictionaryManager.GetThemes())
+            {
+                cboWindowBordersTheme.Items.Add(theme);
+            }
+
+            // Not found, and so the first item, if the theme has been removed
+            cboWindowBordersTheme.SelectedIndex = Settings.Instance.WindowBordersTheme == "" ? 0 : Math.Max(0, cboWindowBordersTheme.Items.IndexOf(Settings.Instance.WindowBordersTheme));
+            LoadWindowBordersOptionNames();
+        }
+
+        private void LoadWindowBordersOptionNames()
+        {
+            SetFirstItem(cboWindowBordersTheme, (string)FindResource("start_menu_theme_same"));
+        }
+
+        private void CboWindowBordersTheme_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            if (cboWindowBordersTheme.SelectedIndex >= 0)
+            {
+                Settings.Instance.WindowBordersTheme = cboWindowBordersTheme.SelectedIndex == 0 ? "" : (string)cboWindowBordersTheme.SelectedItem;
+            }
+        }
+
+        // Each time that the tab is opened
+        private void WindowBordersPreview_OnLoaded(object sender, RoutedEventArgs e)
+        {
+            UpdateWindowBordersPreview();
+        }
+
+        private void UpdateWindowBordersPreview()
+        {
+            if (!imgWindowBordersPreview.IsLoaded)
+            {
+                // Another tab is open
+                return;
+            }
+
+            try
+            {
+                string theme = Settings.Instance.WindowBordersTheme == "" ? Settings.Instance.Theme : Settings.Instance.WindowBordersTheme;
+                double scale = System.Windows.Media.VisualTreeHelper.GetDpi(this).DpiScaleX;
+                imgWindowBordersPreview.Source = BorderPreview.Create(WindowBorderService.LoadTheme(), imgWindowBordersPreview.Width, imgWindowBordersPreview.Height, scale, Icon, theme, "RetroBar");
+            }
+            catch (Exception e)
+            {
+                imgWindowBordersPreview.Source = null;
+                ShellLogger.Warning($"PropertiesWindow: Unable to draw the preview of the title bars: {e.Message}");
             }
         }
 

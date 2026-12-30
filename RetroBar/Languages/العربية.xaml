@@ -172,4 +172,175 @@
     <!-- العناصر التالية هي إعدادات ويجب أن تبقى بالإنجليزية دائمًا -->
     <FlowDirection x:Key="flow_direction">RightToLeft</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Microsoft Sans Serif</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">قائمة ابدأ</s:String>
+    <s:String x:Key="start_menu_picture_heading">صورة</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">إظهار مربع حوار إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_layout_option">التخطيط:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>حسب النسق</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">تحريك الخلفية</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">القوائم الفرعية:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>أسود</s:String>
+        <s:String>فضي</s:String>
+        <s:String>أبيض</s:String>
+        <s:String>رمادي</s:String>
+        <s:String>كربون</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">إظهار اسم المستخدم بدلاً من النص في شعار النسق</s:String>
+    <s:String x:Key="start_menu_theme_option">السمة:</s:String>
+    <s:String x:Key="start_menu_theme_same">مثل شريط المهام</s:String>
+    <s:String x:Key="start_menu_pinned_limit">الحد الأقصى للبرامج المثبتة:</s:String>
+    <s:String x:Key="start_menu_recent_limit">الحد الأقصى للبرامج الأخيرة:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">تلقائي</s:String>
+    <s:String x:Key="start_menu_flyout_option">فتح كافة البرامج في قائمة منفصلة (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">تنظيم كافة البرامج حسب:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>المجلدات</s:String>
+        <s:String>الاسم</s:String>
+        <s:String>الأكثر استخداماً</s:String>
+        <s:String>التاريخ</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">استخدام قائمة ابدأ ذات نسق</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">فتحها بمفتاح Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">كافة البرامج</s:String>
+    <s:String x:Key="start_menu_internet">الإنترنت</s:String>
+    <s:String x:Key="start_menu_email">البريد الإلكتروني</s:String>
+    <s:String x:Key="start_menu_my_documents">المستندات</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">المستندات الأخيرة</s:String>
+    <s:String x:Key="start_menu_my_pictures">الصور الخاصة بي</s:String>
+    <s:String x:Key="start_menu_my_music">الموسيقى الخاصة بي</s:String>
+    <s:String x:Key="start_menu_my_computer">جهاز الكمبيوتر</s:String>
+    <s:String x:Key="start_menu_control_panel">لوحة التحكم</s:String>
+    <s:String x:Key="start_menu_default_programs">البرامج الافتراضية</s:String>
+    <s:String x:Key="start_menu_printers">الطابعات والفاكسات</s:String>
+    <s:String x:Key="start_menu_help">التعليمات والدعم</s:String>
+    <s:String x:Key="start_menu_turn_off">إيقاف تشغيل الكمبيوتر</s:String>
+    <s:String x:Key="start_menu_programs">البرامج</s:String>
+    <s:String x:Key="start_menu_settings">الإعدادات</s:String>
+    <s:String x:Key="start_menu_search">بحث</s:String>
+    <s:String x:Key="start_menu_run">تشغيل...</s:String>
+    <s:String x:Key="start_menu_log_off">تسجيل الخروج</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">هل تريد بالتأكيد تسجيل الخروج؟</s:String>
+    <s:String x:Key="start_menu_shut_down">إيقاف التشغيل...</s:String>
+    <s:String x:Key="start_menu_empty">(فارغ)</s:String>
+    <s:String x:Key="start_menu_loading">جارٍ التحميل...</s:String>
+    <s:String x:Key="start_menu_open">فتح</s:String>
+    <s:String x:Key="start_menu_start_search">بحث</s:String>
+    <s:String x:Key="start_menu_search_programs">البحث في البرامج والملفات</s:String>
+    <s:String x:Key="start_menu_see_more_results">عرض المزيد من النتائج</s:String>
+    <s:String x:Key="start_menu_devices_printers">الأجهزة والطابعات</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_see_all_results">عرض المزيد من النتائج</s:String>
+    <s:String x:Key="start_menu_back">رجوع</s:String>
+    <s:String x:Key="start_menu_recent_items">العناصر الأخيرة</s:String>
+    <s:String x:Key="start_menu_computer">الكمبيوتر</s:String>
+    <s:String x:Key="start_menu_connect_to">الاتصال بـ</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">البرامج الافتراضية</s:String>
+    <s:String x:Key="start_menu_sleep">سكون</s:String>
+    <s:String x:Key="start_menu_hibernate">إسبات</s:String>
+    <s:String x:Key="start_menu_lock">تأمين</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">تبديل المستخدم</s:String>
+    <s:String x:Key="start_menu_vista_restart">إعادة التشغيل</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_shut_down_options">خيارات إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_show_recent">إظهار البرامج الأخيرة</s:String>
+    <s:String x:Key="start_menu_show_recently_added">إظهار البرامج المضافة مؤخرًا</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">فتح كافة البرامج في قائمة منفصلة</s:String>
+    <s:String x:Key="start_menu_organize_by">تنظيم حسب</s:String>
+    <s:String x:Key="start_menu_organize_folder">المجلدات</s:String>
+    <s:String x:Key="start_menu_organize_name">الاسم</s:String>
+    <s:String x:Key="start_menu_organize_most_used">الأكثر استخداماً</s:String>
+    <s:String x:Key="start_menu_organize_date">التاريخ</s:String>
+    <s:String x:Key="start_menu_restore_removed">استعادة البرامج التي تمت إزالتها</s:String>
+    <s:String x:Key="start_menu_change_picture">تغيير الصورة...</s:String>
+    <s:String x:Key="start_menu_reset_picture">استخدام صورتي في Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">الصور</s:String>
+    <s:String x:Key="start_menu_picture_error">تعذر استخدام هذه الصورة.</s:String>
+    <s:String x:Key="start_menu_ten_start">ابدأ</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">المضافة مؤخراً</s:String>
+    <s:String x:Key="start_menu_ten_most_used">الأكثر استخداماً</s:String>
+    <s:String x:Key="start_menu_ten_pinned">مثبتة</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">ستظهر الإطارات المتجانبة هنا. انقر بزر الماوس الأيمن فوق برنامج في القائمة وثبّته في قائمة ابدأ.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">لم يتم العثور على برامج</s:String>
+    <s:String x:Key="start_menu_ten_power">الطاقة</s:String>
+    <s:String x:Key="start_menu_ten_account">تغيير إعدادات الحساب</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">تسجيل الخروج</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_ten_copying">جارٍ نسخ الإطارات المتجانبة من قائمة ابدأ في Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">نسخ الإطارات المتجانبة من قائمة ابدأ في Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">سيؤدي ذلك إلى استبدال الإطارات المتجانبة الحالية. هل تريد المتابعة؟</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">نسخ الإطارات المتجانبة من قائمة ابدأ في Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">لم يوفر Windows أي إطارات متجانبة لنسخها.</s:String>
+    <s:String x:Key="start_menu_ten_folder">مجلد</s:String>
+    <s:String x:Key="start_menu_ten_name_group">تسمية المجموعة</s:String>
+    <s:String x:Key="start_menu_ten_unpin">إزالة التثبيت من قائمة ابدأ</s:String>
+    <s:String x:Key="start_menu_ten_resize">تغيير الحجم</s:String>
+    <s:String x:Key="start_menu_ten_small">صغير</s:String>
+    <s:String x:Key="start_menu_ten_medium">متوسط</s:String>
+    <s:String x:Key="start_menu_ten_wide">عريض</s:String>
+    <s:String x:Key="start_menu_ten_large">كبير</s:String>
+    <s:String x:Key="start_menu_account_settings">حسابات المستخدمين</s:String>
+    <s:String x:Key="start_menu_run_as_admin">تشغيل كمسؤول</s:String>
+    <s:String x:Key="start_menu_troubleshoot">استكشاف مشكلات التوافق وإصلاحها</s:String>
+    <s:String x:Key="start_menu_run_as_user">تشغيل كمستخدم مختلف</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">تثبيت في شريط المهام</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">إزالة التثبيت من شريط المهام</s:String>
+    <s:String x:Key="start_menu_copy_path">نسخ كمسار</s:String>
+    <s:String x:Key="start_menu_previous_versions">استعادة الإصدارات السابقة</s:String>
+    <s:String x:Key="start_menu_send_to">إرسال إلى</s:String>
+    <s:String x:Key="start_menu_copy">نسخ</s:String>
+    <s:String x:Key="start_menu_rename">إعادة تسمية</s:String>
+    <s:String x:Key="start_menu_ok">موافق</s:String>
+    <s:String x:Key="start_menu_uninstall">إلغاء التثبيت</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">هل تريد إلغاء تثبيت {0}؟</s:String>
+    <s:String x:Key="start_menu_delete">حذف</s:String>
+    <s:String x:Key="start_menu_delete_confirm">هل تريد نقل اختصار {0} إلى سلة المحذوفات؟ لن يؤدي ذلك إلى إلغاء تثبيت البرنامج.</s:String>
+    <s:String x:Key="start_menu_properties">خصائص</s:String>
+    <s:String x:Key="start_menu_turn_off_title">إيقاف تشغيل الكمبيوتر</s:String>
+    <s:String x:Key="start_menu_log_off_title">تسجيل الخروج</s:String>
+    <s:String x:Key="start_menu_stand_by">سكون</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">إيقاف التشغيل</s:String>
+    <s:String x:Key="start_menu_restart">إعادة التشغيل</s:String>
+    <s:String x:Key="start_menu_switch_user">تبديل المستخدم</s:String>
+    <s:String x:Key="start_menu_log_off_choice">تسجيل الخروج</s:String>
+    <s:String x:Key="start_menu_cancel">إلغاء الأمر</s:String>
+    <s:String x:Key="start_menu_open_location">فتح موقع الملف</s:String>
+    <s:String x:Key="start_menu_pin">تثبيت في قائمة ابدأ</s:String>
+    <s:String x:Key="start_menu_unpin">إزالة التثبيت من قائمة ابدأ</s:String>
+    <s:String x:Key="start_menu_remove">إزالة من هذه القائمة</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">النوافذ</s:String>
+    <s:String x:Key="use_themed_volume">استخدام نافذة مستوى صوت ذات نسق</s:String>
+    <s:String x:Key="volume_title">مستوى الصوت</s:String>
+    <s:String x:Key="volume_mute">كتم</s:String>
+    <s:String x:Key="show_window_borders">تطبيق السمة على أشرطة العناوين لجميع النوافذ</s:String>
+    <s:String x:Key="window_borders_note">البرامج التي ترسم شريط العنوان بنفسها تبقى كما هي.</s:String>
+    <s:String x:Key="firefox_theme_heading">السمة</s:String>
+    <s:String x:Key="firefox_profile_option">ملف تعريف Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">سمة Firefox:</s:String>
+    <s:String x:Key="firefox_apply">تطبيق</s:String>
+    <s:String x:Key="firefox_now_theme">المستخدم الآن: {0}</s:String>
+    <s:String x:Key="firefox_now_own">المستخدم الآن: ملف userChrome.css الخاص بك</s:String>
+    <s:String x:Key="firefox_now_none">المستخدم الآن: لا توجد سمة RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">لم يتم العثور على ملف تعريف Firefox. شغّل Firefox مرة واحدة، ثم افتح علامة التبويب هذه مجددًا.</s:String>
+    <s:String x:Key="firefox_backups_heading">النسخ الاحتياطية</s:String>
+    <s:String x:Key="firefox_open_folder">فتح المجلد</s:String>
+    <s:String x:Key="firefox_restore">استعادة</s:String>
+    <s:String x:Key="firefox_backup_note">كل تغيير ينشئ نسخة احتياطية أولاً، حتى عند الاستعادة.</s:String>
+    <s:String x:Key="firefox_replace_own">يحتوي ملف التعريف هذا على ملف userChrome.css ليس من RetroBar. سيُحفظ في نسخة احتياطية وستحل السمة محله. ستبقى ملفاتك الأخرى. هل تريد المتابعة؟</s:String>
+    <s:String x:Key="firefox_applied">{0} جاهز.</s:String>
+    <s:String x:Key="firefox_restored">تمت استعادة النسخة الاحتياطية.</s:String>
+    <s:String x:Key="firefox_restart">Firefox مفتوح. أغلق جميع نوافذه وشغّله مجددًا لرؤية التغيير.</s:String>
+    <s:String x:Key="firefox_start">شغّل Firefox لرؤية التغيير.</s:String>
+    <s:String x:Key="firefox_restore_question">هل تريد استعادة هذه النسخة الاحتياطية؟ ستحل محل السمة الموجودة الآن في Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">تعذر تطبيق السمة. إذا كان مجلد ملف التعريف مفتوحًا في برنامج آخر، فأغلقه وحاول مجددًا.</s:String>
+    <s:String x:Key="firefox_restore_failed">تعذرت استعادة النسخة الاحتياطية. إذا كان مجلد ملف التعريف مفتوحًا في برنامج آخر، فأغلقه وحاول مجددًا.</s:String>
+
 </ResourceDictionary>

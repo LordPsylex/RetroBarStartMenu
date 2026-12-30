@@ -172,4 +172,173 @@
     <!-- Items below are settings, and should always be in English -->
     <FlowDirection x:Key="flow_direction">LeftToRight</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Franklin Gothic</FontFamily>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ikkunat</s:String>
+    <s:String x:Key="use_themed_volume">Käytä teemallista äänenvoimakkuusikkunaa</s:String>
+    <s:String x:Key="volume_title">Voimakkuus</s:String>
+    <s:String x:Key="volume_mute">_Mykistä</s:String>
+    <s:String x:Key="show_window_borders">Käytä teemaa kaikkien ikkunoiden _otsikkoriveillä</s:String>
+    <s:String x:Key="window_borders_note">Ohjelmat, jotka piirtävät oman otsikkorivinsä, pysyvät ennallaan.</s:String>
+    <s:String x:Key="firefox_theme_heading">Teema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profiili:</s:String>
+    <s:String x:Key="firefox_theme_option">_Teema Firefoxille:</s:String>
+    <s:String x:Key="firefox_apply">_Käytä</s:String>
+    <s:String x:Key="firefox_now_theme">Nyt käytössä: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Nyt käytössä: oma userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Nyt käytössä: ei RetroBar-teemaa</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox-profiilia ei löytynyt. Käynnistä Firefox kerran ja avaa sitten tämä välilehti uudelleen.</s:String>
+    <s:String x:Key="firefox_backups_heading">Varmuuskopiot</s:String>
+    <s:String x:Key="firefox_open_folder">Avaa k_ansio</s:String>
+    <s:String x:Key="firefox_restore">Pa_lauta</s:String>
+    <s:String x:Key="firefox_backup_note">Jokainen muutos tekee ensin varmuuskopion, myös palautettaessa.</s:String>
+    <s:String x:Key="firefox_replace_own">Tässä profiilissa on userChrome.css, joka ei ole peräisin RetroBarista. Se varmuuskopioidaan, ja teema tulee sen tilalle. Muut tiedostosi säilyvät. Haluatko jatkaa?</s:String>
+    <s:String x:Key="firefox_applied">{0} on valmis.</s:String>
+    <s:String x:Key="firefox_restored">Varmuuskopio on palautettu.</s:String>
+    <s:String x:Key="firefox_restart">Firefox on auki. Sulje kaikki sen ikkunat ja käynnistä se uudelleen, niin näet muutoksen.</s:String>
+    <s:String x:Key="firefox_start">Käynnistä Firefox, niin näet muutoksen.</s:String>
+    <s:String x:Key="firefox_restore_question">Haluatko palauttaa tämän varmuuskopion? Se korvaa teeman, joka Firefoxissa on nyt.</s:String>
+    <s:String x:Key="firefox_apply_failed">Teemaa ei voitu ottaa käyttöön. Jos profiilikansio on auki toisessa ohjelmassa, sulje se ja yritä uudelleen.</s:String>
+    <s:String x:Key="firefox_restore_failed">Varmuuskopiota ei voitu palauttaa. Jos profiilikansio on auki toisessa ohjelmassa, sulje se ja yritä uudelleen.</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Käynnistä-valikko</s:String>
+    <s:String x:Key="start_menu_picture_heading">Kuva</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Näytä sammutusvalintaikkuna</s:String>
+    <s:String x:Key="start_menu_layout_option">_Asettelu:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Teeman mukaan</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">Animoi _tausta</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">A_livalikot:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Musta</s:String>
+        <s:String>Hopea</s:String>
+        <s:String>Valkoinen</s:String>
+        <s:String>Harmaa</s:String>
+        <s:String>Hiilikuitu</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Näytä _käyttäjänimi teeman logon tekstin sijaan</s:String>
+    <s:String x:Key="start_menu_theme_option">T_eema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Sama kuin tehtäväpalkissa</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Kiinnitettyjä _ohjelmia enintään:</s:String>
+    <s:String x:Key="start_menu_recent_limit">_Viimeksi käytettyjä ohjelmia enintään:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automaattinen</s:String>
+    <s:String x:Key="start_menu_flyout_option">Avaa Ka_ikki ohjelmat erilliseen valikkoon (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Järjestä Kaikki ohjelmat:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Kansiot</s:String>
+        <s:String>Nimi</s:String>
+        <s:String>Eniten käytetyt</s:String>
+        <s:String>Päivämäärä</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">K_äytä teemallista Käynnistä-valikkoa</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Avaa _se Windows-näppäimellä</s:String>
+    <s:String x:Key="start_menu_all_programs">Kaikki ohjelmat</s:String>
+    <s:String x:Key="start_menu_email">Sähköposti</s:String>
+    <s:String x:Key="start_menu_my_documents">Omat tiedostot</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Viimeksi käytetyt tiedostot</s:String>
+    <s:String x:Key="start_menu_my_pictures">Omat kuvatiedostot</s:String>
+    <s:String x:Key="start_menu_my_music">Omat musiikkitiedostot</s:String>
+    <s:String x:Key="start_menu_my_computer">Oma tietokone</s:String>
+    <s:String x:Key="start_menu_control_panel">Ohjauspaneeli</s:String>
+    <s:String x:Key="start_menu_default_programs">Oletusohjelmat</s:String>
+    <s:String x:Key="start_menu_printers">Tulostimet ja faksit</s:String>
+    <s:String x:Key="start_menu_help">Ohje ja tuki</s:String>
+    <s:String x:Key="start_menu_turn_off">Sammuta tietokone</s:String>
+    <s:String x:Key="start_menu_programs">Ohjelmat</s:String>
+    <s:String x:Key="start_menu_settings">Asetukset</s:String>
+    <s:String x:Key="start_menu_search">Etsi</s:String>
+    <s:String x:Key="start_menu_run">Suorita...</s:String>
+    <s:String x:Key="start_menu_log_off">Kirjaudu ulos</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Haluatko varmasti kirjautua ulos?</s:String>
+    <s:String x:Key="start_menu_shut_down">Sammuta...</s:String>
+    <s:String x:Key="start_menu_empty">(Tyhjä)</s:String>
+    <s:String x:Key="start_menu_loading">Ladataan...</s:String>
+    <s:String x:Key="start_menu_open">_Avaa</s:String>
+    <s:String x:Key="start_menu_start_search">Etsi</s:String>
+    <s:String x:Key="start_menu_search_programs">Etsi ohjelmista ja tiedostoista</s:String>
+    <s:String x:Key="start_menu_see_more_results">Näytä lisää tuloksia</s:String>
+    <s:String x:Key="start_menu_devices_printers">Laitteet ja tulostimet</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Sammuta</s:String>
+    <s:String x:Key="start_menu_see_all_results">Näytä lisää tuloksia</s:String>
+    <s:String x:Key="start_menu_back">Takaisin</s:String>
+    <s:String x:Key="start_menu_recent_items">Viimeisimmät</s:String>
+    <s:String x:Key="start_menu_computer">Tietokone</s:String>
+    <s:String x:Key="start_menu_connect_to">Muodosta yhteys</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Oletusohjelmat</s:String>
+    <s:String x:Key="start_menu_sleep">Lepotila</s:String>
+    <s:String x:Key="start_menu_hibernate">Horrostila</s:String>
+    <s:String x:Key="start_menu_lock">Lukitse</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Vaihda käyttäjää</s:String>
+    <s:String x:Key="start_menu_vista_restart">Käynnistä uudelleen</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Sammuta</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Sammutusvaihtoehdot</s:String>
+    <s:String x:Key="start_menu_show_recent">Nä_ytä viimeksi käytetyt ohjelmat</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Näytä viimeksi lisätyt ohjelmat</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Avaa _Kaikki ohjelmat erilliseen valikkoon</s:String>
+    <s:String x:Key="start_menu_organize_by">Järjestä</s:String>
+    <s:String x:Key="start_menu_organize_folder">Kansiot</s:String>
+    <s:String x:Key="start_menu_organize_name">Nimi</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Eniten käytetyt</s:String>
+    <s:String x:Key="start_menu_organize_date">Päivämäärä</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Palauta poistetut ohjelmat</s:String>
+    <s:String x:Key="start_menu_change_picture">Vaihda kuva...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Käytä Windows-kuvaani</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Kuvat</s:String>
+    <s:String x:Key="start_menu_picture_error">Tätä kuvaa ei voitu käyttää.</s:String>
+    <s:String x:Key="start_menu_ten_start">Käynnistä</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Viimeksi lisätty</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Eniten käytetyt</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Kiinnitetyt</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Ruutusi tulevat tähän. Napsauta luettelon ohjelmaa hiiren kakkospainikkeella ja kiinnitä se Käynnistä-valikkoon.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Ohjelmia ei löytynyt</s:String>
+    <s:String x:Key="start_menu_ten_power">Virta</s:String>
+    <s:String x:Key="start_menu_ten_account">Muuta tilin asetuksia</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Kirjaudu ulos</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Sammuta</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopioidaan ruutuja Windowsin Käynnistä-valikosta...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Kopioi _ruudut Windows 10:n Käynnistä-valikosta</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Tämä korvaa nykyiset ruutusi. Jatketaanko?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopioi ruudut Windows 10:n Käynnistä-valikosta</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows ei antanut kopioitavia ruutuja.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Kansio</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Nimeä ryhmä</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Poista kiinnitys Käynnistä-_valikosta</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Muuta kokoa</s:String>
+    <s:String x:Key="start_menu_ten_small">_Pieni</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Keskikokoinen</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Leveä</s:String>
+    <s:String x:Key="start_menu_ten_large">_Suuri</s:String>
+    <s:String x:Key="start_menu_account_settings">Käyttäjätilit</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Suorita järjestelmänvalvojana</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Yhteensopivuuden vianmääritys</s:String>
+    <s:String x:Key="start_menu_run_as_user">Suorita eri käyttäjänä</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Kiinnitä tehtäväpalkkiin</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Poista kiinnitys tehtäväpalkista</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopioi polkuna</s:String>
+    <s:String x:Key="start_menu_previous_versions">Palauta aiemmat versiot</s:String>
+    <s:String x:Key="start_menu_send_to">Lähetä</s:String>
+    <s:String x:Key="start_menu_copy">Kopioi</s:String>
+    <s:String x:Key="start_menu_rename">Nimeä uudelleen</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">P_oista asennus</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Haluatko poistaa ohjelman {0} asennuksen?</s:String>
+    <s:String x:Key="start_menu_delete">Po_ista</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Haluatko siirtää ohjelman {0} pikakuvakkeen roskakoriin? Ohjelman asennusta ei poisteta.</s:String>
+    <s:String x:Key="start_menu_properties">Omi_naisuudet</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Sammuta tietokone</s:String>
+    <s:String x:Key="start_menu_log_off_title">Kirjaudu ulos</s:String>
+    <s:String x:Key="start_menu_stand_by">_Lepotila</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Sammuta</s:String>
+    <s:String x:Key="start_menu_restart">_Käynnistä uudelleen</s:String>
+    <s:String x:Key="start_menu_switch_user">_Vaihda käyttäjää</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Kirjaudu _ulos</s:String>
+    <s:String x:Key="start_menu_cancel">Peruuta</s:String>
+    <s:String x:Key="start_menu_open_location">Avaa _tiedoston sijainti</s:String>
+    <s:String x:Key="start_menu_pin">Kiinnit_ä Käynnistä-valikkoon</s:String>
+    <s:String x:Key="start_menu_unpin">Poista kiinnit_ys Käynnistä-valikosta</s:String>
+    <s:String x:Key="start_menu_remove">Poista tästä _luettelosta</s:String>
 </ResourceDictionary>

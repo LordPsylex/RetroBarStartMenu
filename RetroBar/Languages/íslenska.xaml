@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">Almennt</s:String>
     <s:String x:Key="ime_conversion_none">Engin umbreyting</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Upphafsvalmynd</s:String>
+    <s:String x:Key="start_menu_picture_heading">Mynd</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Sýna glugga fyrir lokun</s:String>
+    <s:String x:Key="start_menu_layout_option">_Uppsetning:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Ákveðið af þemanu</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Hreyfa bakgrunninn</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">U_ndirvalmyndir:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Svart</s:String>
+        <s:String>Silfur</s:String>
+        <s:String>Hvítt</s:String>
+        <s:String>Grátt</s:String>
+        <s:String>Koltrefjar</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Sýna notandanafn _í stað textans í merki þemans</s:String>
+    <s:String x:Key="start_menu_theme_option">_Þema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Sama og verkstikan</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Hámarksfjöldi _festra forrita:</s:String>
+    <s:String x:Key="start_menu_recent_limit">H_ámarksfjöldi nýlegra forrita:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Sjálfvirkt</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Opna Öll forrit í sérstakri valmynd (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Raða Öllum forritum eftir:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Möppur</s:String>
+        <s:String>Heiti</s:String>
+        <s:String>Mest notað</s:String>
+        <s:String>Dagsetning</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Nota upphafsvalmynd _með þema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Opna hana með Windows-_lyklinum</s:String>
+    <s:String x:Key="start_menu_all_programs">Öll forrit</s:String>
+    <s:String x:Key="start_menu_email">Tölvupóstur</s:String>
+    <s:String x:Key="start_menu_my_documents">Skjölin mín</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Nýleg skjöl</s:String>
+    <s:String x:Key="start_menu_my_pictures">Myndirnar mínar</s:String>
+    <s:String x:Key="start_menu_my_music">Tónlistin mín</s:String>
+    <s:String x:Key="start_menu_my_computer">Tölvan mín</s:String>
+    <s:String x:Key="start_menu_control_panel">Stjórnborð</s:String>
+    <s:String x:Key="start_menu_default_programs">Sjálfgefin forrit</s:String>
+    <s:String x:Key="start_menu_printers">Prentarar og faxtæki</s:String>
+    <s:String x:Key="start_menu_help">Hjálp og stuðningur</s:String>
+    <s:String x:Key="start_menu_turn_off">Slökkva á tölvunni</s:String>
+    <s:String x:Key="start_menu_programs">Forrit</s:String>
+    <s:String x:Key="start_menu_settings">Stillingar</s:String>
+    <s:String x:Key="start_menu_search">Leita</s:String>
+    <s:String x:Key="start_menu_run">Keyra...</s:String>
+    <s:String x:Key="start_menu_log_off">Skrá út</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Viltu örugglega skrá þig út?</s:String>
+    <s:String x:Key="start_menu_shut_down">Slökkva...</s:String>
+    <s:String x:Key="start_menu_empty">(Tómt)</s:String>
+    <s:String x:Key="start_menu_loading">Hleður...</s:String>
+    <s:String x:Key="start_menu_open">_Opna</s:String>
+    <s:String x:Key="start_menu_start_search">Leita</s:String>
+    <s:String x:Key="start_menu_search_programs">Leita að forritum og skrám</s:String>
+    <s:String x:Key="start_menu_see_more_results">Sjá fleiri niðurstöður</s:String>
+    <s:String x:Key="start_menu_devices_printers">Tæki og prentarar</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Slökkva</s:String>
+    <s:String x:Key="start_menu_see_all_results">Sjá fleiri niðurstöður</s:String>
+    <s:String x:Key="start_menu_back">Til baka</s:String>
+    <s:String x:Key="start_menu_recent_items">Nýleg atriði</s:String>
+    <s:String x:Key="start_menu_computer">Tölva</s:String>
+    <s:String x:Key="start_menu_connect_to">Tengjast við</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Sjálfgefin forrit</s:String>
+    <s:String x:Key="start_menu_sleep">Svefn</s:String>
+    <s:String x:Key="start_menu_hibernate">Leggja í dvala</s:String>
+    <s:String x:Key="start_menu_lock">Læsa</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Skipta um notanda</s:String>
+    <s:String x:Key="start_menu_vista_restart">Endurræsa</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Slökkva</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Valkostir við lokun</s:String>
+    <s:String x:Key="start_menu_show_recent">S_ýna nýleg forrit</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Sýna forrit sem nýlega var bætt við</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Opna _Öll forrit í sérstakri valmynd</s:String>
+    <s:String x:Key="start_menu_organize_by">Raða eftir</s:String>
+    <s:String x:Key="start_menu_organize_folder">Möppur</s:String>
+    <s:String x:Key="start_menu_organize_name">Heiti</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Mest notað</s:String>
+    <s:String x:Key="start_menu_organize_date">Dagsetning</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Endurheimta fjarlægð forrit</s:String>
+    <s:String x:Key="start_menu_change_picture">Breyta mynd...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Nota Windows-myndina mína</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Myndir</s:String>
+    <s:String x:Key="start_menu_picture_error">Ekki var hægt að nota þessa mynd.</s:String>
+    <s:String x:Key="start_menu_ten_start">Byrja</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nýlega bætt við</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Mest notað</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Fest</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hér birtast reitirnir þínir. Hægrismelltu á forrit á listanum og festu það við upphafsvalmyndina.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Engin forrit fundust</s:String>
+    <s:String x:Key="start_menu_ten_power">Afl</s:String>
+    <s:String x:Key="start_menu_ten_account">Breyta stillingum reiknings</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Skrá út</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Slökkva</s:String>
+    <s:String x:Key="start_menu_ten_copying">Afritar reiti úr upphafsvalmynd Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Afrita reiti úr upphafsvalmynd Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Þetta kemur í stað núverandi reita. Halda áfram?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Afrita reiti úr upphafsvalmynd Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows gaf enga reiti til að afrita.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mappa</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Nefna hóp</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Losa af upphafsvalmynd</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Breyta stærð</s:String>
+    <s:String x:Key="start_menu_ten_small">_Lítill</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Miðlungs</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Breiður</s:String>
+    <s:String x:Key="start_menu_ten_large">_Stór</s:String>
+    <s:String x:Key="start_menu_account_settings">Notandareikningar</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Keyra sem stjórnandi</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Leysa úr samhæfisvandamálum</s:String>
+    <s:String x:Key="start_menu_run_as_user">Keyra sem annar notandi</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Festa við verkstiku</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Losa af verkstiku</s:String>
+    <s:String x:Key="start_menu_copy_path">Afrita sem slóð</s:String>
+    <s:String x:Key="start_menu_previous_versions">Endurheimta fyrri útgáfur</s:String>
+    <s:String x:Key="start_menu_send_to">Senda til</s:String>
+    <s:String x:Key="start_menu_copy">Afrita</s:String>
+    <s:String x:Key="start_menu_rename">Endurnefna</s:String>
+    <s:String x:Key="start_menu_ok">Í lagi</s:String>
+    <s:String x:Key="start_menu_uninstall">_Fjarlægja forrit</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Viltu fjarlægja forritið {0}?</s:String>
+    <s:String x:Key="start_menu_delete">E_yða</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Viltu færa flýtileiðina fyrir {0} í ruslafötuna? Forritið sjálft verður ekki fjarlægt.</s:String>
+    <s:String x:Key="start_menu_properties">E_iginleikar</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Slökkva á tölvunni</s:String>
+    <s:String x:Key="start_menu_log_off_title">Skrá út</s:String>
+    <s:String x:Key="start_menu_stand_by">_Svefn</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">S_lökkva</s:String>
+    <s:String x:Key="start_menu_restart">_Endurræsa</s:String>
+    <s:String x:Key="start_menu_switch_user">Skipta _um notanda</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Skrá _út</s:String>
+    <s:String x:Key="start_menu_cancel">Hætta við</s:String>
+    <s:String x:Key="start_menu_open_location">Opna _staðsetningu skrár</s:String>
+    <s:String x:Key="start_menu_pin">Festa _við upphafsvalmynd</s:String>
+    <s:String x:Key="start_menu_unpin">Losa af _upphafsvalmynd</s:String>
+    <s:String x:Key="start_menu_remove">Fjarlægja af _þessum lista</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Gluggar</s:String>
+    <s:String x:Key="use_themed_volume">Nota hljóðstyrksglugga með þema</s:String>
+    <s:String x:Key="volume_title">Hljóðstyrkur</s:String>
+    <s:String x:Key="volume_mute">_Þagga</s:String>
+    <s:String x:Key="show_window_borders">Sýna titil_stikur allra glugga í þemanu</s:String>
+    <s:String x:Key="window_borders_note">Forrit sem teikna sína eigin titilstiku haldast óbreytt.</s:String>
+    <s:String x:Key="firefox_theme_heading">Þema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_notandasnið:</s:String>
+    <s:String x:Key="firefox_theme_option">_Þema fyrir Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Virkja</s:String>
+    <s:String x:Key="firefox_now_theme">Í notkun núna: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Í notkun núna: þín eigin userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Í notkun núna: ekkert RetroBar-þema</s:String>
+    <s:String x:Key="firefox_no_profile">Ekkert Firefox-notandasnið fannst. Ræstu Firefox einu sinni og opnaðu svo þennan flipa aftur.</s:String>
+    <s:String x:Key="firefox_backups_heading">Öryggisafrit</s:String>
+    <s:String x:Key="firefox_open_folder">Opna _möppu</s:String>
+    <s:String x:Key="firefox_restore">_Endurheimta</s:String>
+    <s:String x:Key="firefox_backup_note">Hver breyting tekur fyrst öryggisafrit, líka þegar þú endurheimtir.</s:String>
+    <s:String x:Key="firefox_replace_own">Þetta notandasnið er með userChrome.css sem kom ekki frá RetroBar. Hún fer í öryggisafrit og þemað kemur í hennar stað. Aðrar skrár haldast. Viltu halda áfram?</s:String>
+    <s:String x:Key="firefox_applied">{0} er tilbúið.</s:String>
+    <s:String x:Key="firefox_restored">Öryggisafritið hefur verið endurheimt.</s:String>
+    <s:String x:Key="firefox_restart">Firefox er opinn. Lokaðu öllum gluggum hans og ræstu hann aftur til að sjá breytinguna.</s:String>
+    <s:String x:Key="firefox_start">Ræstu Firefox til að sjá breytinguna.</s:String>
+    <s:String x:Key="firefox_restore_question">Viltu endurheimta þetta öryggisafrit? Það kemur í stað þemans sem Firefox notar núna.</s:String>
+    <s:String x:Key="firefox_apply_failed">Ekki var hægt að virkja þemað. Ef mappa notandasniðsins er opin í öðru forriti skaltu loka því og reyna aftur.</s:String>
+    <s:String x:Key="firefox_restore_failed">Ekki var hægt að endurheimta öryggisafritið. Ef mappa notandasniðsins er opin í öðru forriti skaltu loka því og reyna aftur.</s:String>
+
 </ResourceDictionary>

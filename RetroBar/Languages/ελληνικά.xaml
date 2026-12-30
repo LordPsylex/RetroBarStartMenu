@@ -169,4 +169,173 @@
     <s:String x:Key="ime_conversion_none">Χωρίς μετατροπή</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
 
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_picture_heading">Εικόνα</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Εμφάνιση παραθύρου διαλόγου τερματισμού</s:String>
+    <s:String x:Key="start_menu_layout_option">_Διάταξη:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Ορίζεται από το θέμα</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Κίνηση φόντου</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Υπομενού:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Μαύρο</s:String>
+        <s:String>Ασημί</s:String>
+        <s:String>Λευκό</s:String>
+        <s:String>Γκρι</s:String>
+        <s:String>Άνθρακας</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Εμφάνιση _ονόματος χρήστη αντί για το κείμενο στο λογότυπο του θέματος</s:String>
+    <s:String x:Key="start_menu_theme_option">_Θέμα:</s:String>
+    <s:String x:Key="start_menu_theme_same">Ίδιο με τη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Μέγιστος αριθμός καρφιτσωμένων προγραμμάτων:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Μέγιστος _αριθμός πρόσφατων προγραμμάτων:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Αυτόματα</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Άνοιγμα του «Όλα τα προγράμματα» σε ξεχωριστό μενού (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Οργάνωση _του «Όλα τα προγράμματα» κατά:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Φάκελοι</s:String>
+        <s:String>Όνομα</s:String>
+        <s:String>Συχνότερα χρησιμοποιούμενα</s:String>
+        <s:String>Ημερομηνία</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Χρήση μενού Έναρξη με θέμα</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Άνοιγμα με το _πλήκτρο Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Όλα τα προγράμματα</s:String>
+    <s:String x:Key="start_menu_email">Ηλεκτρονικό ταχυδρομείο</s:String>
+    <s:String x:Key="start_menu_my_documents">Τα έγγραφά μου</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Πρόσφατα έγγραφα</s:String>
+    <s:String x:Key="start_menu_my_pictures">Οι εικόνες μου</s:String>
+    <s:String x:Key="start_menu_my_music">Η μουσική μου</s:String>
+    <s:String x:Key="start_menu_my_computer">Ο υπολογιστής μου</s:String>
+    <s:String x:Key="start_menu_control_panel">Πίνακας Ελέγχου</s:String>
+    <s:String x:Key="start_menu_default_programs">Προεπιλεγμένα προγράμματα</s:String>
+    <s:String x:Key="start_menu_printers">Εκτυπωτές και φαξ</s:String>
+    <s:String x:Key="start_menu_help">Βοήθεια και υποστήριξη</s:String>
+    <s:String x:Key="start_menu_turn_off">Τερματισμός λειτουργίας υπολογιστή</s:String>
+    <s:String x:Key="start_menu_programs">Προγράμματα</s:String>
+    <s:String x:Key="start_menu_settings">Ρυθμίσεις</s:String>
+    <s:String x:Key="start_menu_search">Αναζήτηση</s:String>
+    <s:String x:Key="start_menu_run">Εκτέλεση...</s:String>
+    <s:String x:Key="start_menu_log_off">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Θέλετε σίγουρα να αποσυνδεθείτε;</s:String>
+    <s:String x:Key="start_menu_shut_down">Τερματισμός λειτουργίας...</s:String>
+    <s:String x:Key="start_menu_empty">(Κενό)</s:String>
+    <s:String x:Key="start_menu_loading">Φόρτωση...</s:String>
+    <s:String x:Key="start_menu_open">_Άνοιγμα</s:String>
+    <s:String x:Key="start_menu_start_search">Αναζήτηση</s:String>
+    <s:String x:Key="start_menu_search_programs">Αναζήτηση προγραμμάτων και αρχείων</s:String>
+    <s:String x:Key="start_menu_see_more_results">Περισσότερα αποτελέσματα</s:String>
+    <s:String x:Key="start_menu_devices_printers">Συσκευές και εκτυπωτές</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_see_all_results">Περισσότερα αποτελέσματα</s:String>
+    <s:String x:Key="start_menu_back">Πίσω</s:String>
+    <s:String x:Key="start_menu_recent_items">Πρόσφατα στοιχεία</s:String>
+    <s:String x:Key="start_menu_computer">Υπολογιστής</s:String>
+    <s:String x:Key="start_menu_connect_to">Σύνδεση με</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Προεπιλεγμένα προγράμματα</s:String>
+    <s:String x:Key="start_menu_sleep">Αναστολή λειτουργίας</s:String>
+    <s:String x:Key="start_menu_hibernate">Αδρανοποίηση</s:String>
+    <s:String x:Key="start_menu_lock">Κλείδωμα</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Εναλλαγή χρήστη</s:String>
+    <s:String x:Key="start_menu_vista_restart">Επανεκκίνηση</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Επιλογές τερματισμού</s:String>
+    <s:String x:Key="start_menu_show_recent">Εμ_φάνιση πρόσφατων προγραμμάτων</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Εμφάνιση προγραμμάτων που προστέθηκαν πρόσφατα</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Άνοιγμα _του «Όλα τα προγράμματα» σε ξεχωριστό μενού</s:String>
+    <s:String x:Key="start_menu_organize_by">Οργάνωση κατά</s:String>
+    <s:String x:Key="start_menu_organize_folder">Φάκελοι</s:String>
+    <s:String x:Key="start_menu_organize_name">Όνομα</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Συχνότερα χρησιμοποιούμενα</s:String>
+    <s:String x:Key="start_menu_organize_date">Ημερομηνία</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Επαναφορά προγραμμάτων που καταργήθηκαν</s:String>
+    <s:String x:Key="start_menu_change_picture">Αλλαγή εικόνας...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Χρήση της εικόνας μου των Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Εικόνες</s:String>
+    <s:String x:Key="start_menu_picture_error">Δεν ήταν δυνατή η χρήση αυτής της εικόνας.</s:String>
+    <s:String x:Key="start_menu_ten_start">Έναρξη</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Προστέθηκαν πρόσφατα</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Συχνότερα χρησιμοποιούμενα</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Καρφιτσωμένα</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Εδώ εμφανίζονται τα πλακίδιά σας. Κάντε δεξί κλικ σε ένα πρόγραμμα της λίστας και καρφιτσώστε το στο μενού Έναρξη.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Δεν βρέθηκαν προγράμματα</s:String>
+    <s:String x:Key="start_menu_ten_power">Τροφοδοσία</s:String>
+    <s:String x:Key="start_menu_ten_account">Αλλαγή ρυθμίσεων λογαριασμού</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_ten_copying">Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Τα τρέχοντα πλακίδια θα αντικατασταθούν. Συνέχεια;</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Αντιγραφή πλακιδίων από το μενού Έναρξη των Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Τα Windows δεν έδωσαν πλακίδια για αντιγραφή.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Φάκελος</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Ονομασία ομάδας</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Ξεκαρφίτσωμα από το μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_ten_resize">Αλλαγή _μεγέθους</s:String>
+    <s:String x:Key="start_menu_ten_small">_Μικρό</s:String>
+    <s:String x:Key="start_menu_ten_medium">Μ_εσαίο</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Πλατύ</s:String>
+    <s:String x:Key="start_menu_ten_large">Με_γάλο</s:String>
+    <s:String x:Key="start_menu_account_settings">Λογαριασμοί χρηστών</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Εκτέλεση _ως διαχειριστής</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Αντιμετώπιση προβλημάτων συμβατότητας</s:String>
+    <s:String x:Key="start_menu_run_as_user">Εκτέλεση ως διαφορετικός χρήστης</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Καρφίτσωμα στη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Ξεκαρφίτσωμα από τη γραμμή εργασιών</s:String>
+    <s:String x:Key="start_menu_copy_path">Αντιγραφή ως διαδρομή</s:String>
+    <s:String x:Key="start_menu_previous_versions">Επαναφορά προηγούμενων εκδόσεων</s:String>
+    <s:String x:Key="start_menu_send_to">Αποστολή προς</s:String>
+    <s:String x:Key="start_menu_copy">Αντιγραφή</s:String>
+    <s:String x:Key="start_menu_rename">Μετονομασία</s:String>
+    <s:String x:Key="start_menu_ok">Εντάξει</s:String>
+    <s:String x:Key="start_menu_uninstall">_Κατάργηση εγκατάστασης</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Θέλετε να καταργήσετε την εγκατάσταση του {0};</s:String>
+    <s:String x:Key="start_menu_delete">_Διαγραφή</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Θέλετε να μετακινήσετε τη συντόμευση για το {0} στον Κάδο Ανακύκλωσης; Το πρόγραμμα δεν θα απεγκατασταθεί.</s:String>
+    <s:String x:Key="start_menu_properties">_Ιδιότητες</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Τερματισμός λειτουργίας υπολογιστή</s:String>
+    <s:String x:Key="start_menu_log_off_title">Αποσύνδεση</s:String>
+    <s:String x:Key="start_menu_stand_by">_Αναστολή λειτουργίας</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Τερματισμός λειτουργίας</s:String>
+    <s:String x:Key="start_menu_restart">_Επανεκκίνηση</s:String>
+    <s:String x:Key="start_menu_switch_user">Εναλλαγή _χρήστη</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Α_ποσύνδεση</s:String>
+    <s:String x:Key="start_menu_cancel">Άκυρο</s:String>
+    <s:String x:Key="start_menu_open_location">Άνοιγμα _θέσης αρχείου</s:String>
+    <s:String x:Key="start_menu_pin">Καρφίτσωμα _στο μενού Έναρξη</s:String>
+    <s:String x:Key="start_menu_unpin">Ξεκαρφίτσωμα από το μενού _Έναρξη</s:String>
+    <s:String x:Key="start_menu_remove">Κατάργηση από αυτήν τη _λίστα</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Παράθυρα</s:String>
+    <s:String x:Key="use_themed_volume">Χρήση παραθύρου έντασης ήχου με θέμα</s:String>
+    <s:String x:Key="volume_title">Ένταση</s:String>
+    <s:String x:Key="volume_mute">_Σίγαση</s:String>
+    <s:String x:Key="show_window_borders">Εφαρμογή θέματος στις _γραμμές τίτλου όλων των παραθύρων</s:String>
+    <s:String x:Key="window_borders_note">Τα προγράμματα που σχεδιάζουν μόνα τους τη γραμμή τίτλου μένουν ως έχουν.</s:String>
+    <s:String x:Key="firefox_theme_heading">Θέμα</s:String>
+    <s:String x:Key="firefox_profile_option">_Προφίλ Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Θέμα για το Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Εφαρμογή</s:String>
+    <s:String x:Key="firefox_now_theme">Σε χρήση τώρα: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Σε χρήση τώρα: το δικό σας userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Σε χρήση τώρα: κανένα θέμα του RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Δεν βρέθηκε προφίλ του Firefox. Ξεκινήστε μία φορά το Firefox και μετά ανοίξτε ξανά αυτή την καρτέλα.</s:String>
+    <s:String x:Key="firefox_backups_heading">Αντίγραφα ασφαλείας</s:String>
+    <s:String x:Key="firefox_open_folder">Άνοιγμα _φακέλου</s:String>
+    <s:String x:Key="firefox_restore">Επ_αναφορά</s:String>
+    <s:String x:Key="firefox_backup_note">Κάθε αλλαγή δημιουργεί πρώτα αντίγραφο ασφαλείας, ακόμη και κατά την επαναφορά.</s:String>
+    <s:String x:Key="firefox_replace_own">Αυτό το προφίλ έχει ένα userChrome.css που δεν προέρχεται από το RetroBar. Θα αποθηκευτεί σε αντίγραφο ασφαλείας και το θέμα θα πάρει τη θέση του. Τα άλλα αρχεία σας παραμένουν. Θέλετε να συνεχίσετε;</s:String>
+    <s:String x:Key="firefox_applied">{0}: έτοιμο.</s:String>
+    <s:String x:Key="firefox_restored">Έγινε επαναφορά του αντιγράφου ασφαλείας.</s:String>
+    <s:String x:Key="firefox_restart">Το Firefox είναι ανοιχτό. Κλείστε όλα τα παράθυρά του και ξεκινήστε το ξανά για να δείτε την αλλαγή.</s:String>
+    <s:String x:Key="firefox_start">Ξεκινήστε το Firefox για να δείτε την αλλαγή.</s:String>
+    <s:String x:Key="firefox_restore_question">Θέλετε να επαναφέρετε αυτό το αντίγραφο ασφαλείας; Αντικαθιστά το θέμα που έχει τώρα το Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Δεν ήταν δυνατή η εφαρμογή του θέματος. Αν ο φάκελος του προφίλ είναι ανοιχτός σε άλλο πρόγραμμα, κλείστε το και δοκιμάστε ξανά.</s:String>
+    <s:String x:Key="firefox_restore_failed">Δεν ήταν δυνατή η επαναφορά του αντιγράφου ασφαλείας. Αν ο φάκελος του προφίλ είναι ανοιχτός σε άλλο πρόγραμμα, κλείστε το και δοκιμάστε ξανά.</s:String>
+
 </ResourceDictionary>

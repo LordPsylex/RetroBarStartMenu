@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">Ogólna</s:String>
     <s:String x:Key="ime_conversion_none">Bez konwersji</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Obraz</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Pokaż okno dialogowe zamykania systemu</s:String>
+    <s:String x:Key="start_menu_layout_option">_Układ:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Według motywu</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animuj tło</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">P_odmenu:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Czarny</s:String>
+        <s:String>Srebrny</s:String>
+        <s:String>Biały</s:String>
+        <s:String>Szary</s:String>
+        <s:String>Karbonowy</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Pokaż _nazwę użytkownika zamiast tekstu w logo motywu</s:String>
+    <s:String x:Key="start_menu_theme_option">_Motyw:</s:String>
+    <s:String x:Key="start_menu_theme_same">Taki sam jak pasek zadań</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Na_jwięcej przypiętych programów:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Naj_więcej ostatnich programów:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatycznie</s:String>
+    <s:String x:Key="start_menu_flyout_option">O_twieraj Wszystkie programy w osobnym menu (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Po_rządkuj Wszystkie programy według:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Foldery</s:String>
+        <s:String>Nazwa</s:String>
+        <s:String>Najczęściej używane</s:String>
+        <s:String>Data</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Użyj menu _Start z motywem</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Otwieraj je _klawiszem Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Wszystkie programy</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Moje dokumenty</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Moje bieżące dokumenty</s:String>
+    <s:String x:Key="start_menu_my_pictures">Moje obrazy</s:String>
+    <s:String x:Key="start_menu_my_music">Moja muzyka</s:String>
+    <s:String x:Key="start_menu_my_computer">Mój komputer</s:String>
+    <s:String x:Key="start_menu_control_panel">Panel sterowania</s:String>
+    <s:String x:Key="start_menu_default_programs">Programy domyślne</s:String>
+    <s:String x:Key="start_menu_printers">Drukarki i faksy</s:String>
+    <s:String x:Key="start_menu_help">Pomoc i obsługa techniczna</s:String>
+    <s:String x:Key="start_menu_turn_off">Wyłącz komputer</s:String>
+    <s:String x:Key="start_menu_programs">Programy</s:String>
+    <s:String x:Key="start_menu_settings">Ustawienia</s:String>
+    <s:String x:Key="start_menu_search">Wyszukaj</s:String>
+    <s:String x:Key="start_menu_run">Uruchom...</s:String>
+    <s:String x:Key="start_menu_log_off">Wyloguj</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Czy na pewno chcesz się wylogować?</s:String>
+    <s:String x:Key="start_menu_shut_down">Zamknij...</s:String>
+    <s:String x:Key="start_menu_empty">(Puste)</s:String>
+    <s:String x:Key="start_menu_loading">Ładowanie...</s:String>
+    <s:String x:Key="start_menu_open">_Otwórz</s:String>
+    <s:String x:Key="start_menu_start_search">Wyszukaj</s:String>
+    <s:String x:Key="start_menu_search_programs">Wyszukaj programy i pliki</s:String>
+    <s:String x:Key="start_menu_see_more_results">Zobacz więcej wyników</s:String>
+    <s:String x:Key="start_menu_devices_printers">Urządzenia i drukarki</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Zamknij</s:String>
+    <s:String x:Key="start_menu_see_all_results">Zobacz więcej wyników</s:String>
+    <s:String x:Key="start_menu_back">Wstecz</s:String>
+    <s:String x:Key="start_menu_recent_items">Niedawno używane elementy</s:String>
+    <s:String x:Key="start_menu_computer">Komputer</s:String>
+    <s:String x:Key="start_menu_connect_to">Połącz z</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programy domyślne</s:String>
+    <s:String x:Key="start_menu_sleep">Uśpij</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernuj</s:String>
+    <s:String x:Key="start_menu_lock">Zablokuj</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Przełącz użytkownika</s:String>
+    <s:String x:Key="start_menu_vista_restart">Uruchom ponownie</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Zamknij</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Opcje zamykania</s:String>
+    <s:String x:Key="start_menu_show_recent">Poka_ż ostatnie programy</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Pokaż ostatnio dodane programy</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Otwieraj _Wszystkie programy w osobnym menu</s:String>
+    <s:String x:Key="start_menu_organize_by">Porządkuj według</s:String>
+    <s:String x:Key="start_menu_organize_folder">Foldery</s:String>
+    <s:String x:Key="start_menu_organize_name">Nazwa</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Najczęściej używane</s:String>
+    <s:String x:Key="start_menu_organize_date">Data</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Przywróć usunięte programy</s:String>
+    <s:String x:Key="start_menu_change_picture">Zmień obraz...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Użyj mojego obrazu z systemu Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Obrazy</s:String>
+    <s:String x:Key="start_menu_picture_error">Nie można użyć tego obrazu.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Ostatnio dodane</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Najczęściej używane</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Przypięte</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Tutaj pojawią się kafelki. Kliknij program na liście prawym przyciskiem myszy i przypnij go do menu Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nie znaleziono programów</s:String>
+    <s:String x:Key="start_menu_ten_power">Zasilanie</s:String>
+    <s:String x:Key="start_menu_ten_account">Zmień ustawienia konta</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Wyloguj</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Zamknij</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopiowanie kafelków z menu Start systemu Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiuj kafelki z menu Start systemu Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Spowoduje to zastąpienie obecnych kafelków. Kontynuować?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiuj kafelki z menu Start systemu Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">System Windows nie udostępnił kafelków do skopiowania.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Nazwij grupę</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Odepnij od _menu Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Zmień rozmiar</s:String>
+    <s:String x:Key="start_menu_ten_small">_Mały</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Średni</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Szeroki</s:String>
+    <s:String x:Key="start_menu_ten_large">_Duży</s:String>
+    <s:String x:Key="start_menu_account_settings">Konta użytkowników</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Uruchom jako administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Rozwiąż problemy ze zgodnością</s:String>
+    <s:String x:Key="start_menu_run_as_user">Uruchom jako inny użytkownik</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Przypnij do paska zadań</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Odepnij od paska zadań</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiuj jako ścieżkę</s:String>
+    <s:String x:Key="start_menu_previous_versions">Przywróć poprzednie wersje</s:String>
+    <s:String x:Key="start_menu_send_to">Wyślij do</s:String>
+    <s:String x:Key="start_menu_copy">Kopiuj</s:String>
+    <s:String x:Key="start_menu_rename">Zmień nazwę</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">O_dinstaluj</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Czy chcesz odinstalować program {0}?</s:String>
+    <s:String x:Key="start_menu_delete">U_suń</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Czy chcesz przenieść skrót do programu {0} do Kosza? Program nie zostanie odinstalowany.</s:String>
+    <s:String x:Key="start_menu_properties">W_łaściwości</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Wyłącz komputer</s:String>
+    <s:String x:Key="start_menu_log_off_title">Wyloguj</s:String>
+    <s:String x:Key="start_menu_stand_by">_Uśpij</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Zamknij</s:String>
+    <s:String x:Key="start_menu_restart">Uruchom _ponownie</s:String>
+    <s:String x:Key="start_menu_switch_user">P_rzełącz użytkownika</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Wyloguj</s:String>
+    <s:String x:Key="start_menu_cancel">Anuluj</s:String>
+    <s:String x:Key="start_menu_open_location">Otwórz _lokalizację pliku</s:String>
+    <s:String x:Key="start_menu_pin">P_rzypnij do menu Start</s:String>
+    <s:String x:Key="start_menu_unpin">Od_epnij od menu Start</s:String>
+    <s:String x:Key="start_menu_remove">Usuń z _tej listy</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Okna</s:String>
+    <s:String x:Key="use_themed_volume">Użyj okna głośności z motywem</s:String>
+    <s:String x:Key="volume_title">Głośność</s:String>
+    <s:String x:Key="volume_mute">_Wycisz</s:String>
+    <s:String x:Key="show_window_borders">Zastosuj motyw do _pasków tytułu wszystkich okien</s:String>
+    <s:String x:Key="window_borders_note">Programy, które same rysują swój pasek tytułu, pozostają bez zmian.</s:String>
+    <s:String x:Key="firefox_theme_heading">Motyw</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil programu Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Motyw dla programu Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Zastosuj</s:String>
+    <s:String x:Key="firefox_now_theme">Obecnie używane: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Obecnie używane: własny plik userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Obecnie używane: brak motywu RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nie znaleziono profilu programu Firefox. Uruchom Firefox jeden raz, a następnie otwórz tę kartę ponownie.</s:String>
+    <s:String x:Key="firefox_backups_heading">Kopie zapasowe</s:String>
+    <s:String x:Key="firefox_open_folder">Otwórz _folder</s:String>
+    <s:String x:Key="firefox_restore">P_rzywróć</s:String>
+    <s:String x:Key="firefox_backup_note">Każda zmiana najpierw tworzy kopię zapasową, także podczas przywracania.</s:String>
+    <s:String x:Key="firefox_replace_own">Ten profil ma plik userChrome.css, który nie pochodzi z RetroBar. Trafi on do kopii zapasowej, a jego miejsce zajmie motyw. Pozostałe pliki zostaną zachowane. Czy chcesz kontynuować?</s:String>
+    <s:String x:Key="firefox_applied">{0}: gotowe.</s:String>
+    <s:String x:Key="firefox_restored">Kopia zapasowa została przywrócona.</s:String>
+    <s:String x:Key="firefox_restart">Firefox jest otwarty. Zamknij wszystkie jego okna i uruchom go ponownie, aby zobaczyć zmianę.</s:String>
+    <s:String x:Key="firefox_start">Uruchom Firefox, aby zobaczyć zmianę.</s:String>
+    <s:String x:Key="firefox_restore_question">Czy chcesz przywrócić tę kopię zapasową? Zastąpi ona motyw, który Firefox ma teraz.</s:String>
+    <s:String x:Key="firefox_apply_failed">Nie można zastosować motywu. Jeśli folder profilu jest otwarty w innym programie, zamknij go i spróbuj ponownie.</s:String>
+    <s:String x:Key="firefox_restore_failed">Nie można przywrócić kopii zapasowej. Jeśli folder profilu jest otwarty w innym programie, zamknij go i spróbuj ponownie.</s:String>
+
 </ResourceDictionary>

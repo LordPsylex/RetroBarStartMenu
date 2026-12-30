@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">Ġenerali</s:String>
     <s:String x:Key="ime_conversion_none">L-ebda konverżjoni</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Stampa</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Uri l-kaxxa tad-djalogu tat-tifi</s:String>
+    <s:String x:Key="start_menu_layout_option">_Tqassim:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Issettjat mit-tema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Anima l-isfond</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Sottomenus:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Iswed</s:String>
+        <s:String>Fidda</s:String>
+        <s:String>Abjad</s:String>
+        <s:String>Griż</s:String>
+        <s:String>Karbonju</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Uri _l-isem tal-utent minflok it-test fil-logo tat-tema</s:String>
+    <s:String x:Key="start_menu_theme_option">T_ema:</s:String>
+    <s:String x:Key="start_menu_theme_same">L-istess bħat-taskbar</s:String>
+    <s:String x:Key="start_menu_pinned_limit">L-akbar _numru ta' programmi ppinjati:</s:String>
+    <s:String x:Key="start_menu_recent_limit">L-akbar numru ta' _programmi riċenti:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Awtomatiku</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Iftaħ il-Programmi Kollha f'menu separat (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Organizza l-Programmi Kollha skont:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Folders</s:String>
+        <s:String>Isem</s:String>
+        <s:String>L-iktar użati</s:String>
+        <s:String>Data</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Uża _menu Start bit-tema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Iftħu _bit-tasta Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Il-Programmi Kollha</s:String>
+    <s:String x:Key="start_menu_email">Email</s:String>
+    <s:String x:Key="start_menu_my_documents">Id-Dokumenti Tiegħi</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Id-Dokumenti Riċenti Tiegħi</s:String>
+    <s:String x:Key="start_menu_my_pictures">L-Istampi Tiegħi</s:String>
+    <s:String x:Key="start_menu_my_music">Il-Mużika Tiegħi</s:String>
+    <s:String x:Key="start_menu_my_computer">Il-Kompjuter Tiegħi</s:String>
+    <s:String x:Key="start_menu_control_panel">Pannell tal-Kontroll</s:String>
+    <s:String x:Key="start_menu_default_programs">Programmi Awtomatiċi</s:String>
+    <s:String x:Key="start_menu_printers">Printers u Faxes</s:String>
+    <s:String x:Key="start_menu_help">Għajnuna u Sostenn</s:String>
+    <s:String x:Key="start_menu_turn_off">Itfi l-Kompjuter</s:String>
+    <s:String x:Key="start_menu_programs">Programmi</s:String>
+    <s:String x:Key="start_menu_settings">Settings</s:String>
+    <s:String x:Key="start_menu_search">Fittex</s:String>
+    <s:String x:Key="start_menu_run">Ħaddem...</s:String>
+    <s:String x:Key="start_menu_log_off">Oħroġ</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Żgur li trid toħroġ?</s:String>
+    <s:String x:Key="start_menu_shut_down">Itfi...</s:String>
+    <s:String x:Key="start_menu_empty">(Vojt)</s:String>
+    <s:String x:Key="start_menu_loading">Qed jillowdja...</s:String>
+    <s:String x:Key="start_menu_open">_Iftaħ</s:String>
+    <s:String x:Key="start_menu_start_search">Fittex</s:String>
+    <s:String x:Key="start_menu_search_programs">Fittex programmi u fajls</s:String>
+    <s:String x:Key="start_menu_see_more_results">Ara aktar riżultati</s:String>
+    <s:String x:Key="start_menu_devices_printers">Apparati u Printers</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Itfi</s:String>
+    <s:String x:Key="start_menu_see_all_results">Ara aktar riżultati</s:String>
+    <s:String x:Key="start_menu_back">Lura</s:String>
+    <s:String x:Key="start_menu_recent_items">Oġġetti Riċenti</s:String>
+    <s:String x:Key="start_menu_computer">Kompjuter</s:String>
+    <s:String x:Key="start_menu_connect_to">Qabbad ma'</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programmi Awtomatiċi</s:String>
+    <s:String x:Key="start_menu_sleep">Raqqad</s:String>
+    <s:String x:Key="start_menu_hibernate">Iberna</s:String>
+    <s:String x:Key="start_menu_lock">Illokkja</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Ibdel l-Utent</s:String>
+    <s:String x:Key="start_menu_vista_restart">Erġa' Ibda</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Itfi</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Għażliet tat-tifi</s:String>
+    <s:String x:Key="start_menu_show_recent">Uri l-programmi _riċenti</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Uri l-programmi miżjuda riċentement</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Iftaħ il-_Programmi Kollha f'menu separat</s:String>
+    <s:String x:Key="start_menu_organize_by">Organizza skont</s:String>
+    <s:String x:Key="start_menu_organize_folder">Folders</s:String>
+    <s:String x:Key="start_menu_organize_name">Isem</s:String>
+    <s:String x:Key="start_menu_organize_most_used">L-iktar użati</s:String>
+    <s:String x:Key="start_menu_organize_date">Data</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Ġib lura l-programmi li tneħħew</s:String>
+    <s:String x:Key="start_menu_change_picture">Ibdel l-istampa...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Uża l-istampa tiegħi tal-Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Stampi</s:String>
+    <s:String x:Key="start_menu_picture_error">Din l-istampa ma setgħetx tintuża.</s:String>
+    <s:String x:Key="start_menu_ten_start">Ibda</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Miżjuda riċentement</s:String>
+    <s:String x:Key="start_menu_ten_most_used">L-iktar użati</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Ippinjati</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hawn jidhru l-madum tiegħek. Ikklikkja bil-lemin fuq programm fil-lista u ppinjah mal-menu Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Ma nstabux programmi</s:String>
+    <s:String x:Key="start_menu_ten_power">Enerġija</s:String>
+    <s:String x:Key="start_menu_ten_account">Ibdel is-settings tal-kont</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Oħroġ</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Itfi</s:String>
+    <s:String x:Key="start_menu_ten_copying">Qed jiġi kkupjat il-madum mill-menu Start tal-Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Ikkopja _l-madum mill-menu Start tal-Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Dan jissostitwixxi l-madum li għandek bħalissa. Tkompli?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Ikkopja l-madum mill-menu Start tal-Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Il-Windows ma ta l-ebda madum x'jiġi kkupjat.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Semmi l-grupp</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Neħħi mill-menu Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">Ibdel id-_daqs</s:String>
+    <s:String x:Key="start_menu_ten_small">_Żgħir</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Medju</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Wiesa'</s:String>
+    <s:String x:Key="start_menu_ten_large">_Kbir</s:String>
+    <s:String x:Key="start_menu_account_settings">Kontijiet tal-Utenti</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Ħaddem bħala amministratur</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Solvi problemi ta' kompatibbiltà</s:String>
+    <s:String x:Key="start_menu_run_as_user">Ħaddem bħala utent differenti</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Ippinja mat-taskbar</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Neħħi mit-taskbar</s:String>
+    <s:String x:Key="start_menu_copy_path">Ikkopja bħala mogħdija</s:String>
+    <s:String x:Key="start_menu_previous_versions">Irrestawra verżjonijiet preċedenti</s:String>
+    <s:String x:Key="start_menu_send_to">Ibgħat lil</s:String>
+    <s:String x:Key="start_menu_copy">Ikkopja</s:String>
+    <s:String x:Key="start_menu_rename">Ibdel l-isem</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">Iddi_żinstalla</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Trid tiddiżinstalla {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Ħ_assar</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Trid tmexxi x-shortcut ta' {0} fir-Recycle Bin? Dan ma jiddiżinstallax il-programm.</s:String>
+    <s:String x:Key="start_menu_properties">P_roprjetajiet</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Itfi l-Kompjuter</s:String>
+    <s:String x:Key="start_menu_log_off_title">Oħroġ</s:String>
+    <s:String x:Key="start_menu_stand_by">_Raqqad</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Itfi</s:String>
+    <s:String x:Key="start_menu_restart">_Erġa' Ibda</s:String>
+    <s:String x:Key="start_menu_switch_user">Ibdel _l-Utent</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Oħroġ</s:String>
+    <s:String x:Key="start_menu_cancel">Ikkanċella</s:String>
+    <s:String x:Key="start_menu_open_location">Iftaħ il-post _tal-fajl</s:String>
+    <s:String x:Key="start_menu_pin">Ippinja _mal-menu Start</s:String>
+    <s:String x:Key="start_menu_unpin">Neħħi mill-menu _Start</s:String>
+    <s:String x:Key="start_menu_remove">N_eħħi minn din il-lista</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Twieqi</s:String>
+    <s:String x:Key="use_themed_volume">Uża tieqa tal-volum bit-tema</s:String>
+    <s:String x:Key="volume_title">Volum</s:String>
+    <s:String x:Key="volume_mute">_Siekta</s:String>
+    <s:String x:Key="show_window_borders">Uża t-tema fuq il-_vireg tat-titlu tat-twieqi kollha</s:String>
+    <s:String x:Key="window_borders_note">Programmi li jpinġu l-virga tat-titlu tagħhom stess jibqgħu kif inhuma.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil ta' Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema għal Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Applika</s:String>
+    <s:String x:Key="firefox_now_theme">Qed jintuża issa: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Qed jintuża issa: il-userChrome.css tiegħek</s:String>
+    <s:String x:Key="firefox_now_none">Qed jintuża issa: l-ebda tema ta' RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Ma nstab l-ebda profil ta' Firefox. Iftaħ Firefox darba, u mbagħad erġa' iftaħ din it-tab.</s:String>
+    <s:String x:Key="firefox_backups_heading">Kopji ta' riżerva</s:String>
+    <s:String x:Key="firefox_open_folder">Iftaħ il-_folder</s:String>
+    <s:String x:Key="firefox_restore">_Irrestawra</s:String>
+    <s:String x:Key="firefox_backup_note">Kull bidla l-ewwel tagħmel kopja ta' riżerva, anke meta tirrestawra waħda.</s:String>
+    <s:String x:Key="firefox_replace_own">Dan il-profil għandu userChrome.css li ma ġiex minn RetroBar. Se jitqiegħed f'kopja ta' riżerva, u t-tema tieħu postu. Il-fajls l-oħra tiegħek jibqgħu. Trid tkompli?</s:String>
+    <s:String x:Key="firefox_applied">{0} lest.</s:String>
+    <s:String x:Key="firefox_restored">Il-kopja ta' riżerva ġiet irrestawrata.</s:String>
+    <s:String x:Key="firefox_restart">Firefox huwa miftuħ. Agħlaq it-twieqi kollha tiegħu u erġa' iftħu biex tara l-bidla.</s:String>
+    <s:String x:Key="firefox_start">Iftaħ Firefox biex tara l-bidla.</s:String>
+    <s:String x:Key="firefox_restore_question">Trid tirrestawra din il-kopja ta' riżerva? Tieħu post it-tema li hemm f'Firefox issa.</s:String>
+    <s:String x:Key="firefox_apply_failed">It-tema ma setgħetx tiġi applikata. Jekk il-folder tal-profil huwa miftuħ fi programm ieħor, agħlqu u erġa' pprova.</s:String>
+    <s:String x:Key="firefox_restore_failed">Il-kopja ta' riżerva ma setgħetx tiġi rrestawrata. Jekk il-folder tal-profil huwa miftuħ fi programm ieħor, agħlqu u erġa' pprova.</s:String>
+
 </ResourceDictionary>

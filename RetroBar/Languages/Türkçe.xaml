@@ -168,4 +168,175 @@
     <s:String x:Key="ime_conversion_general">_Genel</s:String>
     <s:String x:Key="ime_conversion_none">D_önüştürme yok</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Başlat menüsü</s:String>
+    <s:String x:Key="start_menu_picture_heading">Resim</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Bilgisayarı kapatma iletişim kutusunu göster</s:String>
+    <s:String x:Key="start_menu_layout_option">_Düzen:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Temaya göre</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Arka planı canlandır</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">Alt _menüler:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Siyah</s:String>
+        <s:String>Gümüş</s:String>
+        <s:String>Beyaz</s:String>
+        <s:String>Gri</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Temanın logosundaki metin yerine kullanıcı adını göster</s:String>
+    <s:String x:Key="start_menu_theme_option">T_ema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Görev çubuğuyla aynı</s:String>
+    <s:String x:Key="start_menu_pinned_limit">En _fazla sabitlenmiş program:</s:String>
+    <s:String x:Key="start_menu_recent_limit">En fazla _son kullanılan program:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Otomatik</s:String>
+    <s:String x:Key="start_menu_flyout_option">Tüm _Programlar'ı ayrı bir menüde aç (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Tüm Programlar'ı düzenleme _ölçütü:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Klasörler</s:String>
+        <s:String>Ad</s:String>
+        <s:String>En çok kullanılan</s:String>
+        <s:String>Tarih</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Temalı Başlat menüsü _kullan</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">W_indows tuşuyla aç</s:String>
+    <s:String x:Key="start_menu_all_programs">Tüm Programlar</s:String>
+    <s:String x:Key="start_menu_internet">İnternet</s:String>
+    <s:String x:Key="start_menu_email">E-posta</s:String>
+    <s:String x:Key="start_menu_my_documents">Belgelerim</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Son Kullandığım Belgeler</s:String>
+    <s:String x:Key="start_menu_my_pictures">Resimlerim</s:String>
+    <s:String x:Key="start_menu_my_music">Müziğim</s:String>
+    <s:String x:Key="start_menu_my_computer">Bilgisayarım</s:String>
+    <s:String x:Key="start_menu_control_panel">Denetim Masası</s:String>
+    <s:String x:Key="start_menu_default_programs">Varsayılan Programlar</s:String>
+    <s:String x:Key="start_menu_printers">Yazıcı ve Fakslar</s:String>
+    <s:String x:Key="start_menu_help">Yardım ve Destek</s:String>
+    <s:String x:Key="start_menu_turn_off">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_programs">Programlar</s:String>
+    <s:String x:Key="start_menu_settings">Ayarlar</s:String>
+    <s:String x:Key="start_menu_search">Ara</s:String>
+    <s:String x:Key="start_menu_run">Çalıştır...</s:String>
+    <s:String x:Key="start_menu_log_off">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Oturumu kapatmak istediğinizden emin misiniz?</s:String>
+    <s:String x:Key="start_menu_shut_down">Bilgisayarı Kapat...</s:String>
+    <s:String x:Key="start_menu_empty">(Boş)</s:String>
+    <s:String x:Key="start_menu_loading">Yükleniyor...</s:String>
+    <s:String x:Key="start_menu_open">_Aç</s:String>
+    <s:String x:Key="start_menu_start_search">Ara</s:String>
+    <s:String x:Key="start_menu_search_programs">Program ve dosyaları ara</s:String>
+    <s:String x:Key="start_menu_see_more_results">Diğer sonuçları göster</s:String>
+    <s:String x:Key="start_menu_devices_printers">Aygıtlar ve Yazıcılar</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_see_all_results">Diğer sonuçları göster</s:String>
+    <s:String x:Key="start_menu_back">Geri</s:String>
+    <s:String x:Key="start_menu_recent_items">Son Öğeler</s:String>
+    <s:String x:Key="start_menu_computer">Bilgisayar</s:String>
+    <s:String x:Key="start_menu_connect_to">Bağlan</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Varsayılan Programlar</s:String>
+    <s:String x:Key="start_menu_sleep">Uyku</s:String>
+    <s:String x:Key="start_menu_hibernate">Hazırda Beklet</s:String>
+    <s:String x:Key="start_menu_lock">Kilitle</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Kullanıcı Değiştir</s:String>
+    <s:String x:Key="start_menu_vista_restart">Yeniden Başlat</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Kapatma seçenekleri</s:String>
+    <s:String x:Key="start_menu_show_recent">Son kullanılan programları _göster</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Son eklenen programları göster</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_Tüm Programlar'ı ayrı bir menüde aç</s:String>
+    <s:String x:Key="start_menu_organize_by">Düzenleme ölçütü</s:String>
+    <s:String x:Key="start_menu_organize_folder">Klasörler</s:String>
+    <s:String x:Key="start_menu_organize_name">Ad</s:String>
+    <s:String x:Key="start_menu_organize_most_used">En çok kullanılan</s:String>
+    <s:String x:Key="start_menu_organize_date">Tarih</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Kaldırılan programları geri getir</s:String>
+    <s:String x:Key="start_menu_change_picture">Resmi değiştir...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Windows resmimi kullan</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Resimler</s:String>
+    <s:String x:Key="start_menu_picture_error">Bu resim kullanılamadı.</s:String>
+    <s:String x:Key="start_menu_ten_start">Başlat</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Son eklenenler</s:String>
+    <s:String x:Key="start_menu_ten_most_used">En çok kullanılan</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Sabitlenmiş</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Kutucuklarınız burada görünür. Listedeki bir programa sağ tıklayıp Başlat menüsüne sabitleyin.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Program bulunamadı</s:String>
+    <s:String x:Key="start_menu_ten_power">Güç</s:String>
+    <s:String x:Key="start_menu_ten_account">Hesap ayarlarını değiştir</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kutucuklar Windows Başlat menüsünden kopyalanıyor...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 _Başlat menüsündeki kutucukları kopyala</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Bu işlem geçerli kutucuklarınızın yerini alır. Devam edilsin mi?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 Başlat menüsündeki kutucukları kopyala</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows kopyalanacak kutucuk vermedi.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Klasör</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Grubu adlandır</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Başlat _menüsünden kaldır</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Yeniden boyutlandır</s:String>
+    <s:String x:Key="start_menu_ten_small">_Küçük</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Orta</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Geniş</s:String>
+    <s:String x:Key="start_menu_ten_large">_Büyük</s:String>
+    <s:String x:Key="start_menu_account_settings">Kullanıcı Hesapları</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Yönetici _olarak çalıştır</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Uyumluluk sorunlarını gider</s:String>
+    <s:String x:Key="start_menu_run_as_user">Farklı kullanıcı olarak çalıştır</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Görev çubuğuna sabitle</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Görev çubuğundan kaldır</s:String>
+    <s:String x:Key="start_menu_copy_path">Yol olarak kopyala</s:String>
+    <s:String x:Key="start_menu_previous_versions">Önceki sürümleri geri yükle</s:String>
+    <s:String x:Key="start_menu_send_to">Gönder</s:String>
+    <s:String x:Key="start_menu_copy">Kopyala</s:String>
+    <s:String x:Key="start_menu_rename">Yeniden adlandır</s:String>
+    <s:String x:Key="start_menu_ok">Tamam</s:String>
+    <s:String x:Key="start_menu_uninstall">Ka_ldır</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0} programını kaldırmak istiyor musunuz?</s:String>
+    <s:String x:Key="start_menu_delete">_Sil</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} kısayolunu Geri Dönüşüm Kutusu'na taşımak istiyor musunuz? Bu işlem programı kaldırmaz.</s:String>
+    <s:String x:Key="start_menu_properties">_Özellikler</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_log_off_title">Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_stand_by">_Uyku</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Bilgisayarı Kapat</s:String>
+    <s:String x:Key="start_menu_restart">_Yeniden Başlat</s:String>
+    <s:String x:Key="start_menu_switch_user">_Kullanıcı Değiştir</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Oturumu Kapat</s:String>
+    <s:String x:Key="start_menu_cancel">İptal</s:String>
+    <s:String x:Key="start_menu_open_location">_Dosya konumunu aç</s:String>
+    <s:String x:Key="start_menu_pin">Ba_şlat menüsüne sabitle</s:String>
+    <s:String x:Key="start_menu_unpin">Başlat m_enüsünden kaldır</s:String>
+    <s:String x:Key="start_menu_remove">B_u listeden kaldır</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Pencereler</s:String>
+    <s:String x:Key="use_themed_volume">Temalı ses penceresi kullan</s:String>
+    <s:String x:Key="volume_title">Ses</s:String>
+    <s:String x:Key="volume_mute">Se_ssiz</s:String>
+    <s:String x:Key="show_window_borders">Temayı tüm pencerelerin _başlık çubuklarına uygula</s:String>
+    <s:String x:Key="window_borders_note">Kendi başlık çubuğunu çizen programlar olduğu gibi kalır.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox _profili:</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox _teması:</s:String>
+    <s:String x:Key="firefox_apply">_Uygula</s:String>
+    <s:String x:Key="firefox_now_theme">Şu anda kullanılan: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Şu anda kullanılan: kendi userChrome.css dosyanız</s:String>
+    <s:String x:Key="firefox_now_none">Şu anda kullanılan: RetroBar teması yok</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox profili bulunamadı. Firefox'u bir kez başlatın, sonra bu sekmeyi yeniden açın.</s:String>
+    <s:String x:Key="firefox_backups_heading">Yedekler</s:String>
+    <s:String x:Key="firefox_open_folder">_Klasörü aç</s:String>
+    <s:String x:Key="firefox_restore">_Geri yükle</s:String>
+    <s:String x:Key="firefox_backup_note">Her değişiklikten önce yedek alınır, geri yüklerken de.</s:String>
+    <s:String x:Key="firefox_replace_own">Bu profilde RetroBar'dan gelmeyen bir userChrome.css var. Yedeklenecek ve yerini tema alacak. Diğer dosyalarınız kalır. Devam etmek istiyor musunuz?</s:String>
+    <s:String x:Key="firefox_applied">{0} hazır.</s:String>
+    <s:String x:Key="firefox_restored">Yedek geri yüklendi.</s:String>
+    <s:String x:Key="firefox_restart">Firefox açık. Değişikliği görmek için tüm pencerelerini kapatıp yeniden başlatın.</s:String>
+    <s:String x:Key="firefox_start">Değişikliği görmek için Firefox'u başlatın.</s:String>
+    <s:String x:Key="firefox_restore_question">Bu yedeği geri yüklemek istiyor musunuz? Firefox'taki şimdiki temanın yerini alır.</s:String>
+    <s:String x:Key="firefox_apply_failed">Tema uygulanamadı. Profil klasörü başka bir programda açıksa onu kapatıp yeniden deneyin.</s:String>
+    <s:String x:Key="firefox_restore_failed">Yedek geri yüklenemedi. Profil klasörü başka bir programda açıksa onu kapatıp yeniden deneyin.</s:String>
+
 </ResourceDictionary>

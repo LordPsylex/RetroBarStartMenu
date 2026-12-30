@@ -100,4 +100,175 @@
     <s:String x:Key="hide">Slēpt</s:String>
 
     <s:String x:Key="open_folder">&amp;Atvērt mapi</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Izvēlne Sākt</s:String>
+    <s:String x:Key="start_menu_picture_heading">Attēls</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Rādīt izslēgšanas dialoglodziņu</s:String>
+    <s:String x:Key="start_menu_layout_option">_Izkārtojums:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Nosaka motīvs</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animēt fonu</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">A_pakšizvēlnes:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Melna</s:String>
+        <s:String>Sudraba</s:String>
+        <s:String>Balta</s:String>
+        <s:String>Pelēka</s:String>
+        <s:String>Karbona</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Rādīt _lietotājvārdu motīva logotipa teksta vietā</s:String>
+    <s:String x:Key="start_menu_theme_option">_Tēma:</s:String>
+    <s:String x:Key="start_menu_theme_same">Tāds pats kā uzdevumjoslai</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Piesprausto programmu _maksimālais skaits:</s:String>
+    <s:String x:Key="start_menu_recent_limit">_Neseno programmu maksimālais skaits:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automātiski</s:String>
+    <s:String x:Key="start_menu_flyout_option">Atvērt _Visas programmas atsevišķā izvēlnē (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Kārtot Visas programmas pēc:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mapes</s:String>
+        <s:String>Nosaukums</s:String>
+        <s:String>Visbiežāk lietotās</s:String>
+        <s:String>Datums</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Lietot izvēlni _Sākt ar motīvu</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Atv_ērt to ar Windows taustiņu</s:String>
+    <s:String x:Key="start_menu_all_programs">Visas programmas</s:String>
+    <s:String x:Key="start_menu_internet">Internets</s:String>
+    <s:String x:Key="start_menu_email">E-pasts</s:String>
+    <s:String x:Key="start_menu_my_documents">Mani dokumenti</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Mani nesenie dokumenti</s:String>
+    <s:String x:Key="start_menu_my_pictures">Mani attēli</s:String>
+    <s:String x:Key="start_menu_my_music">Mana mūzika</s:String>
+    <s:String x:Key="start_menu_my_computer">Mans dators</s:String>
+    <s:String x:Key="start_menu_control_panel">Vadības panelis</s:String>
+    <s:String x:Key="start_menu_default_programs">Noklusējuma programmas</s:String>
+    <s:String x:Key="start_menu_printers">Printeri un faksi</s:String>
+    <s:String x:Key="start_menu_help">Palīdzība un atbalsts</s:String>
+    <s:String x:Key="start_menu_turn_off">Izslēgt datoru</s:String>
+    <s:String x:Key="start_menu_programs">Programmas</s:String>
+    <s:String x:Key="start_menu_settings">Iestatījumi</s:String>
+    <s:String x:Key="start_menu_search">Meklēt</s:String>
+    <s:String x:Key="start_menu_run">Palaist...</s:String>
+    <s:String x:Key="start_menu_log_off">Atteikties</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Vai tiešām vēlaties atteikties?</s:String>
+    <s:String x:Key="start_menu_shut_down">Izslēgt...</s:String>
+    <s:String x:Key="start_menu_empty">(Tukšs)</s:String>
+    <s:String x:Key="start_menu_loading">Notiek ielāde...</s:String>
+    <s:String x:Key="start_menu_open">_Atvērt</s:String>
+    <s:String x:Key="start_menu_start_search">Meklēt</s:String>
+    <s:String x:Key="start_menu_search_programs">Meklēt programmas un failus</s:String>
+    <s:String x:Key="start_menu_see_more_results">Skatīt vairāk rezultātu</s:String>
+    <s:String x:Key="start_menu_devices_printers">Ierīces un printeri</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Izslēgt</s:String>
+    <s:String x:Key="start_menu_see_all_results">Skatīt vairāk rezultātu</s:String>
+    <s:String x:Key="start_menu_back">Atpakaļ</s:String>
+    <s:String x:Key="start_menu_recent_items">Nesenie vienumi</s:String>
+    <s:String x:Key="start_menu_computer">Dators</s:String>
+    <s:String x:Key="start_menu_connect_to">Izveidot savienojumu</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Noklusējuma programmas</s:String>
+    <s:String x:Key="start_menu_sleep">Miega režīms</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernēt</s:String>
+    <s:String x:Key="start_menu_lock">Bloķēt</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Mainīt lietotāju</s:String>
+    <s:String x:Key="start_menu_vista_restart">Restartēt</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Izslēgt</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Izslēgšanas opcijas</s:String>
+    <s:String x:Key="start_menu_show_recent">R_ādīt nesenās programmas</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Rādīt nesen pievienotās programmas</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Atvērt _Visas programmas atsevišķā izvēlnē</s:String>
+    <s:String x:Key="start_menu_organize_by">Kārtot pēc</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mapes</s:String>
+    <s:String x:Key="start_menu_organize_name">Nosaukums</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Visbiežāk lietotās</s:String>
+    <s:String x:Key="start_menu_organize_date">Datums</s:String>
+    <s:String x:Key="start_menu_restore_removed">Atjaunot _noņemtās programmas</s:String>
+    <s:String x:Key="start_menu_change_picture">Mainīt attēlu...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Lietot manu Windows attēlu</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Attēli</s:String>
+    <s:String x:Key="start_menu_picture_error">Šo attēlu nevarēja izmantot.</s:String>
+    <s:String x:Key="start_menu_ten_start">Sākt</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nesen pievienotās</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Visbiežāk lietotās</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Piespraustie</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Šeit būs jūsu elementi. Ar peles labo pogu noklikšķiniet uz programmas sarakstā un piespraudiet to izvēlnei Sākt.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nav atrasta neviena programma</s:String>
+    <s:String x:Key="start_menu_ten_power">Barošana</s:String>
+    <s:String x:Key="start_menu_ten_account">Mainīt konta iestatījumus</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Atteikties</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Izslēgt</s:String>
+    <s:String x:Key="start_menu_ten_copying">Notiek elementu kopēšana no Windows izvēlnes Sākt...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopēt elementus no Windows 10 izvēlnes Sākt</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Tas aizstās pašreizējos elementus. Vai turpināt?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopēt elementus no Windows 10 izvēlnes Sākt</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows nesniedza kopējamus elementus.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mape</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Nosaukt grupu</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Atspraust no _izvēlnes Sākt</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Mainīt lielumu</s:String>
+    <s:String x:Key="start_menu_ten_small">_Mazs</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Vidējs</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Plats</s:String>
+    <s:String x:Key="start_menu_ten_large">_Liels</s:String>
+    <s:String x:Key="start_menu_account_settings">Lietotāju konti</s:String>
+    <s:String x:Key="start_menu_run_as_admin">I_zpildīt kā administratoram</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Novērst saderības problēmas</s:String>
+    <s:String x:Key="start_menu_run_as_user">Izpildīt kā citam lietotājam</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Piespraust uzdevumjoslai</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Atspraust no uzdevumjoslas</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopēt kā ceļu</s:String>
+    <s:String x:Key="start_menu_previous_versions">Atjaunot iepriekšējās versijas</s:String>
+    <s:String x:Key="start_menu_send_to">Sūtīt uz</s:String>
+    <s:String x:Key="start_menu_copy">Kopēt</s:String>
+    <s:String x:Key="start_menu_rename">Pārdēvēt</s:String>
+    <s:String x:Key="start_menu_ok">labi</s:String>
+    <s:String x:Key="start_menu_uninstall">A_tinstalēt</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Vai vēlaties atinstalēt {0}?</s:String>
+    <s:String x:Key="start_menu_delete">_Dzēst</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Vai vēlaties pārvietot {0} saīsni uz atkritni? Programma netiks atinstalēta.</s:String>
+    <s:String x:Key="start_menu_properties">_Rekvizīti</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Izslēgt datoru</s:String>
+    <s:String x:Key="start_menu_log_off_title">Atteikties</s:String>
+    <s:String x:Key="start_menu_stand_by">_Miega režīms</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Izslēgt</s:String>
+    <s:String x:Key="start_menu_restart">_Restartēt</s:String>
+    <s:String x:Key="start_menu_switch_user">Mainīt _lietotāju</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Atteikties</s:String>
+    <s:String x:Key="start_menu_cancel">Atcelt</s:String>
+    <s:String x:Key="start_menu_open_location">Atvērt _faila atrašanās vietu</s:String>
+    <s:String x:Key="start_menu_pin">_Piespraust izvēlnei Sākt</s:String>
+    <s:String x:Key="start_menu_unpin">Atspraust no izvēlnes _Sākt</s:String>
+    <s:String x:Key="start_menu_remove">Noņemt no _šī saraksta</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Logi</s:String>
+    <s:String x:Key="use_themed_volume">Lietot skaļuma logu ar motīvu</s:String>
+    <s:String x:Key="volume_title">Skaļums</s:String>
+    <s:String x:Key="volume_mute">_Izslēgt skaņu</s:String>
+    <s:String x:Key="show_window_borders">Lietot motīvu visu logu _virsrakstjoslām</s:String>
+    <s:String x:Key="window_borders_note">Programmas, kas pašas zīmē savu virsrakstjoslu, paliek nemainītas.</s:String>
+    <s:String x:Key="firefox_theme_heading">Motīvs</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox _profils:</s:String>
+    <s:String x:Key="firefox_theme_option">_Motīvs pārlūkam Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Lietot</s:String>
+    <s:String x:Key="firefox_now_theme">Pašlaik tiek lietots: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Pašlaik tiek lietots: jūsu paša userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Pašlaik tiek lietots: nav RetroBar motīva</s:String>
+    <s:String x:Key="firefox_no_profile">Netika atrasts neviens Firefox profils. Vienreiz palaidiet Firefox un pēc tam vēlreiz atveriet šo cilni.</s:String>
+    <s:String x:Key="firefox_backups_heading">Dublējumi</s:String>
+    <s:String x:Key="firefox_open_folder">Atvērt map_i</s:String>
+    <s:String x:Key="firefox_restore">_Atjaunot</s:String>
+    <s:String x:Key="firefox_backup_note">Pirms katras izmaiņas tiek izveidots dublējums, arī atjaunojot.</s:String>
+    <s:String x:Key="firefox_replace_own">Šajā profilā ir userChrome.css, kas nav no RetroBar. Tas tiks dublēts, un tā vietā stāsies motīvs. Pārējie jūsu faili paliks. Vai vēlaties turpināt?</s:String>
+    <s:String x:Key="firefox_applied">{0}: gatavs.</s:String>
+    <s:String x:Key="firefox_restored">Dublējums ir atjaunots.</s:String>
+    <s:String x:Key="firefox_restart">Firefox ir atvērts. Aizveriet visus tā logus un palaidiet to vēlreiz, lai redzētu izmaiņas.</s:String>
+    <s:String x:Key="firefox_start">Palaidiet Firefox, lai redzētu izmaiņas.</s:String>
+    <s:String x:Key="firefox_restore_question">Vai vēlaties atjaunot šo dublējumu? Tas aizstās motīvu, kas pašlaik ir pārlūkā Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Motīvu nevarēja lietot. Ja profila mape ir atvērta citā programmā, aizveriet to un mēģiniet vēlreiz.</s:String>
+    <s:String x:Key="firefox_restore_failed">Dublējumu nevarēja atjaunot. Ja profila mape ir atvērta citā programmā, aizveriet to un mēģiniet vēlreiz.</s:String>
+
 </ResourceDictionary>

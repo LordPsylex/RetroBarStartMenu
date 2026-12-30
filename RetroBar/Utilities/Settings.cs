@@ -30,6 +30,9 @@ namespace RetroBar.Utilities
         private static bool _isInitializing = true;
         private static SettingsManager<Settings> _settingsManager = new(_settingsPath, new Settings());
 
+        public const int MaxStartMenuPinnedLimit = 50;
+        public const int MaxStartMenuRecentLimit = 30;
+
         private bool _migrationPerformed = false;
         public bool MigrationPerformed { get => _migrationPerformed; }
         public event PropertyChangedEventHandler PropertyChanged;
@@ -57,7 +60,7 @@ namespace RetroBar.Utilities
 
         protected void Set<T>(ref T field, T value, [CallerMemberName] string propertyName = "")
         {
-            if (!field.Equals(value))
+            if (!EqualityComparer<T>.Default.Equals(field, value))
             {
                 field = value;
                 OnPropertyChanged(propertyName);
@@ -66,7 +69,7 @@ namespace RetroBar.Utilities
 
         protected void SetEnum<T>(ref T field, T value, [CallerMemberName] string propertyName = "") where T : Enum
         {
-            if (!field.Equals(value))
+            if (!EqualityComparer<T>.Default.Equals(field, value))
             {
                 if (!Enum.IsDefined(typeof(T), value))
                 {
@@ -110,86 +113,36 @@ namespace RetroBar.Utilities
         private bool _overrideClockFormat = false;
         public bool OverrideClockFormat
         {
-            get
-            {
-                return _overrideClockFormat;
-            }
-            set
-            {
-                if (_overrideClockFormat != value)
-                {
-                    _overrideClockFormat = value;
-                    OnPropertyChanged();
-                }
-            }
+            get => _overrideClockFormat;
+            set => Set(ref _overrideClockFormat, value);
         }
 
         private string _clockFormat = "ddd MMM d  h:mm:ss tt";
         public string ClockFormat
         {
-            get
-            {
-                return _clockFormat;
-            }
-            set
-            {
-                if (_clockFormat != value)
-                {
-                    _clockFormat = value;
-                    OnPropertyChanged();
-                }
-            }
+            get => _clockFormat;
+            set => Set(ref _clockFormat, value);
         }
 
         private bool _overrideAMPMDesignators = false;
         public bool OverrideAMPMDesignators
         {
-            get
-            {
-                return _overrideAMPMDesignators;
-            }
-            set
-            {
-                if (_overrideAMPMDesignators != value)
-                {
-                    _overrideAMPMDesignators = value;
-                    OnPropertyChanged();
-                }
-            }
+            get => _overrideAMPMDesignators;
+            set => Set(ref _overrideAMPMDesignators, value);
         }
 
         private string _amDesignator = "a.m.";
         public string AMDesignator
         {
-            get
-            {
-                return _amDesignator;
-            }
-            set
-            {
-                if (_amDesignator != value)
-                {
-                    _amDesignator = value;
-                    OnPropertyChanged();
-                }
-            }
+            get => _amDesignator;
+            set => Set(ref _amDesignator, value);
         }
 
         private string _pmDesignator = "p.m.";
         public string PMDesignator
         {
-            get
-            {
-                return _pmDesignator;
-            }
-            set
-            {
-                if (_pmDesignator != value)
-                {
-                    _pmDesignator = value;
-                    OnPropertyChanged();
-                }
-            }
+            get => _pmDesignator;
+            set => Set(ref _pmDesignator, value);
         }
 
         private bool _showDesktopButton = false;
@@ -454,6 +407,134 @@ namespace RetroBar.Utilities
             set => Set(ref _showStartButtonMultiMon, value);
         }
 
+        private bool _useThemedStartMenu = true;
+        public bool UseThemedStartMenu
+        {
+            get => _useThemedStartMenu;
+            set => Set(ref _useThemedStartMenu, value);
+        }
+
+        private bool _themedStartMenuWindowsKey = true;
+        public bool ThemedStartMenuWindowsKey
+        {
+            get => _themedStartMenuWindowsKey;
+            set => Set(ref _themedStartMenuWindowsKey, value);
+        }
+
+        private bool _showStartMenuRecentPrograms = true;
+        public bool ShowStartMenuRecentPrograms
+        {
+            get => _showStartMenuRecentPrograms;
+            set => Set(ref _showStartMenuRecentPrograms, value);
+        }
+
+        // Only for the Windows 10 layout
+        private bool _showStartMenuRecentlyAdded = true;
+        public bool ShowStartMenuRecentlyAdded
+        {
+            get => _showStartMenuRecentlyAdded;
+            set => Set(ref _showStartMenuRecentlyAdded, value);
+        }
+
+        // Only for themes that have these styles
+        private StartMenuSubmenuStyle _startMenuSubmenuStyle = StartMenuSubmenuStyle.Black;
+        public StartMenuSubmenuStyle StartMenuSubmenuStyle
+        {
+            get => _startMenuSubmenuStyle;
+            set => Set(ref _startMenuSubmenuStyle, value);
+        }
+
+        // Only for themes that can have more than one
+        private StartMenuLayout _startMenuLayout = StartMenuLayout.Theme;
+        public StartMenuLayout StartMenuLayout
+        {
+            get => _startMenuLayout;
+            set => Set(ref _startMenuLayout, value);
+        }
+
+        private bool _showWindowBorders = false;
+        public bool ShowWindowBorders
+        {
+            get => _showWindowBorders;
+            set => Set(ref _showWindowBorders, value);
+        }
+
+        private bool _useThemedVolume = true;
+        public bool UseThemedVolume
+        {
+            get => _useThemedVolume;
+            set => Set(ref _useThemedVolume, value);
+        }
+
+        // Empty to use the theme of the taskbar
+        private string _windowBordersTheme = "";
+        public string WindowBordersTheme
+        {
+            get => _windowBordersTheme;
+            set => Set(ref _windowBordersTheme, value ?? "");
+        }
+
+        // Only for themes that have a moving background
+        private bool _animateStartMenuBackground = true;
+        public bool AnimateStartMenuBackground
+        {
+            get => _animateStartMenuBackground;
+            set => Set(ref _animateStartMenuBackground, value);
+        }
+
+        // Instead of the logo that some themes have
+        private bool _showStartMenuUserName = false;
+        public bool ShowStartMenuUserName
+        {
+            get => _showStartMenuUserName;
+            set => Set(ref _showStartMenuUserName, value);
+        }
+
+        // Without it, shutting down happens right away
+        private bool _showStartMenuShutDownDialog = true;
+        public bool ShowStartMenuShutDownDialog
+        {
+            get => _showStartMenuShutDownDialog;
+            set => Set(ref _showStartMenuShutDownDialog, value);
+        }
+
+        private int _startMenuPinnedLimit = 20;
+        public int StartMenuPinnedLimit
+        {
+            get => _startMenuPinnedLimit;
+            set => Set(ref _startMenuPinnedLimit, Math.Clamp(value, 1, MaxStartMenuPinnedLimit));
+        }
+
+        // 0 to have as many as the menu of the theme had in Windows
+        private int _startMenuRecentLimit = 0;
+        public int StartMenuRecentLimit
+        {
+            get => _startMenuRecentLimit;
+            set => Set(ref _startMenuRecentLimit, Math.Clamp(value, 0, MaxStartMenuRecentLimit));
+        }
+
+        // Empty to use the theme of the taskbar
+        private string _startMenuTheme = "";
+        public string StartMenuTheme
+        {
+            get => _startMenuTheme;
+            set => Set(ref _startMenuTheme, value ?? "");
+        }
+
+        private bool _openAllProgramsInFlyout = false;
+        public bool OpenAllProgramsInFlyout
+        {
+            get => _openAllProgramsInFlyout;
+            set => Set(ref _openAllProgramsInFlyout, value);
+        }
+
+        private StartMenuProgramOrder _startMenuProgramOrder = StartMenuProgramOrder.Folder;
+        public StartMenuProgramOrder StartMenuProgramOrder
+        {
+            get => _startMenuProgramOrder;
+            set => Set(ref _startMenuProgramOrder, value);
+        }
+
         private bool _autoHideTransparent = false;
         public bool AutoHideTransparent
         {
@@ -518,7 +599,7 @@ namespace RetroBar.Utilities
             set
             {
                 // Migrate to NotifyIconBehaviors
-                if (value.Length > 0)
+                if (value?.Length > 0)
                 {
                     var newSettings = new List<NotifyIconBehaviorSetting>();
 
@@ -545,6 +626,31 @@ namespace RetroBar.Utilities
         WhenNeededByTheme,
         Always,
         Never
+    }
+
+    // Themes have the colors of each style, except for the first one, which is how they normally look
+    public enum StartMenuSubmenuStyle
+    {
+        Black,
+        Metallic,
+        White,
+        Grey,
+        Carbon
+    }
+
+    public enum StartMenuLayout
+    {
+        Theme,
+        WindowsXP,
+        Windows10
+    }
+
+    public enum StartMenuProgramOrder
+    {
+        Folder,
+        Name,
+        MostUsed,
+        DateInstalled
     }
 
     public enum MultiMonOption

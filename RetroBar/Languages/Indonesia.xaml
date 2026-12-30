@@ -69,4 +69,174 @@
     <s:String x:Key="hide">Sembunyikan</s:String>
 
     <s:String x:Key="open_folder">&amp;Buka Folder</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Mulai</s:String>
+    <s:String x:Key="start_menu_picture_heading">Gambar</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Tampilkan kotak dialog matikan komputer</s:String>
+    <s:String x:Key="start_menu_layout_option">Tata _letak:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Ditentukan oleh tema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animasikan latar belakang</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Submenu:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Hitam</s:String>
+        <s:String>Perak</s:String>
+        <s:String>Putih</s:String>
+        <s:String>Abu-abu</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Tampilkan _nama pengguna sebagai ganti teks di logo tema</s:String>
+    <s:String x:Key="start_menu_theme_option">T_ema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Sama dengan bilah tugas</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Jumlah maksimum program yang disematkan:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Jumlah _maksimum program terbaru:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Otomatis</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Buka Semua Program di menu terpisah (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Atur Semua _Program menurut:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Folder</s:String>
+        <s:String>Nama</s:String>
+        <s:String>Paling sering digunakan</s:String>
+        <s:String>Tanggal</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Gunakan menu Mulai bertema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Buka _dengan tombol Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Semua Program</s:String>
+    <s:String x:Key="start_menu_email">Email</s:String>
+    <s:String x:Key="start_menu_my_documents">Dokumen Saya</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Dokumen Terbaru Saya</s:String>
+    <s:String x:Key="start_menu_my_pictures">Gambar Saya</s:String>
+    <s:String x:Key="start_menu_my_music">Musik Saya</s:String>
+    <s:String x:Key="start_menu_my_computer">Komputer Saya</s:String>
+    <s:String x:Key="start_menu_control_panel">Panel Kontrol</s:String>
+    <s:String x:Key="start_menu_default_programs">Program Default</s:String>
+    <s:String x:Key="start_menu_printers">Printer dan Faks</s:String>
+    <s:String x:Key="start_menu_help">Bantuan dan Dukungan</s:String>
+    <s:String x:Key="start_menu_turn_off">Matikan Komputer</s:String>
+    <s:String x:Key="start_menu_programs">Program</s:String>
+    <s:String x:Key="start_menu_settings">Pengaturan</s:String>
+    <s:String x:Key="start_menu_search">Cari</s:String>
+    <s:String x:Key="start_menu_run">Jalankan...</s:String>
+    <s:String x:Key="start_menu_log_off">Keluar</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Anda yakin ingin keluar?</s:String>
+    <s:String x:Key="start_menu_shut_down">Matikan...</s:String>
+    <s:String x:Key="start_menu_empty">(Kosong)</s:String>
+    <s:String x:Key="start_menu_loading">Memuat...</s:String>
+    <s:String x:Key="start_menu_open">_Buka</s:String>
+    <s:String x:Key="start_menu_start_search">Cari</s:String>
+    <s:String x:Key="start_menu_search_programs">Cari program dan file</s:String>
+    <s:String x:Key="start_menu_see_more_results">Lihat hasil lainnya</s:String>
+    <s:String x:Key="start_menu_devices_printers">Perangkat dan Printer</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_see_all_results">Lihat hasil lainnya</s:String>
+    <s:String x:Key="start_menu_back">Kembali</s:String>
+    <s:String x:Key="start_menu_recent_items">Item Terbaru</s:String>
+    <s:String x:Key="start_menu_computer">Komputer</s:String>
+    <s:String x:Key="start_menu_connect_to">Sambungkan Ke</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Program Default</s:String>
+    <s:String x:Key="start_menu_sleep">Tidur</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernasi</s:String>
+    <s:String x:Key="start_menu_lock">Kunci</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Ganti Pengguna</s:String>
+    <s:String x:Key="start_menu_vista_restart">Mulai Ulang</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Opsi mematikan</s:String>
+    <s:String x:Key="start_menu_show_recent">Tamp_ilkan program terbaru</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Tampilkan program yang baru ditambahkan</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Buka _Semua Program di menu terpisah</s:String>
+    <s:String x:Key="start_menu_organize_by">Atur menurut</s:String>
+    <s:String x:Key="start_menu_organize_folder">Folder</s:String>
+    <s:String x:Key="start_menu_organize_name">Nama</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Paling sering digunakan</s:String>
+    <s:String x:Key="start_menu_organize_date">Tanggal</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Kembalikan program yang dihapus</s:String>
+    <s:String x:Key="start_menu_change_picture">Ubah gambar...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Gunakan gambar Windows saya</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Gambar</s:String>
+    <s:String x:Key="start_menu_picture_error">Gambar ini tidak dapat digunakan.</s:String>
+    <s:String x:Key="start_menu_ten_start">Mulai</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Baru ditambahkan</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Paling sering digunakan</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Disematkan</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Petak Anda akan muncul di sini. Klik kanan program dalam daftar, lalu sematkan ke menu Mulai.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Program tidak ditemukan</s:String>
+    <s:String x:Key="start_menu_ten_power">Daya</s:String>
+    <s:String x:Key="start_menu_ten_account">Ubah pengaturan akun</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Keluar</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Matikan</s:String>
+    <s:String x:Key="start_menu_ten_copying">Menyalin petak dari menu Mulai Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Salin _petak dari menu Mulai Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Ini akan menggantikan petak Anda saat ini. Lanjutkan?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Salin petak dari menu Mulai Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows tidak memberikan petak untuk disalin.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Beri nama grup</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Lepaskan sematan dari menu Mulai</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Ubah ukuran</s:String>
+    <s:String x:Key="start_menu_ten_small">_Kecil</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Sedang</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Lebar</s:String>
+    <s:String x:Key="start_menu_ten_large">_Besar</s:String>
+    <s:String x:Key="start_menu_account_settings">Akun Pengguna</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Jalankan sebagai administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Pecahkan masalah kompatibilitas</s:String>
+    <s:String x:Key="start_menu_run_as_user">Jalankan sebagai pengguna lain</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Sematkan ke bilah tugas</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Lepaskan sematan dari bilah tugas</s:String>
+    <s:String x:Key="start_menu_copy_path">Salin sebagai jalur</s:String>
+    <s:String x:Key="start_menu_previous_versions">Pulihkan versi sebelumnya</s:String>
+    <s:String x:Key="start_menu_send_to">Kirim ke</s:String>
+    <s:String x:Key="start_menu_copy">Salin</s:String>
+    <s:String x:Key="start_menu_rename">Ganti nama</s:String>
+    <s:String x:Key="start_menu_ok">Oke</s:String>
+    <s:String x:Key="start_menu_uninstall">_Copot pemasangan</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Anda ingin mencopot pemasangan {0}?</s:String>
+    <s:String x:Key="start_menu_delete">_Hapus</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Anda ingin memindahkan pintasan {0} ke Keranjang Sampah? Program tidak akan dicopot.</s:String>
+    <s:String x:Key="start_menu_properties">P_roperti</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Matikan Komputer</s:String>
+    <s:String x:Key="start_menu_log_off_title">Keluar</s:String>
+    <s:String x:Key="start_menu_stand_by">_Tidur</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Matikan</s:String>
+    <s:String x:Key="start_menu_restart">Mulai _Ulang</s:String>
+    <s:String x:Key="start_menu_switch_user">_Ganti Pengguna</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Keluar</s:String>
+    <s:String x:Key="start_menu_cancel">Batal</s:String>
+    <s:String x:Key="start_menu_open_location">Buka lokasi _file</s:String>
+    <s:String x:Key="start_menu_pin">Sematkan ke _menu Mulai</s:String>
+    <s:String x:Key="start_menu_unpin">Lepaskan sematan _dari menu Mulai</s:String>
+    <s:String x:Key="start_menu_remove">Hapus dari daftar _ini</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Jendela</s:String>
+    <s:String x:Key="use_themed_volume">Gunakan jendela volume bertema</s:String>
+    <s:String x:Key="volume_title">Volume</s:String>
+    <s:String x:Key="volume_mute">_Bisukan</s:String>
+    <s:String x:Key="show_window_borders">Terapkan tema pada _bilah judul semua jendela</s:String>
+    <s:String x:Key="window_borders_note">Program yang menggambar bilah judulnya sendiri tetap seperti semula.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema untuk Firefox:</s:String>
+    <s:String x:Key="firefox_apply">Ter_apkan</s:String>
+    <s:String x:Key="firefox_now_theme">Sedang digunakan: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Sedang digunakan: userChrome.css Anda sendiri</s:String>
+    <s:String x:Key="firefox_now_none">Sedang digunakan: tidak ada tema RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Profil Firefox tidak ditemukan. Jalankan Firefox sekali, lalu buka lagi tab ini.</s:String>
+    <s:String x:Key="firefox_backups_heading">Cadangan</s:String>
+    <s:String x:Key="firefox_open_folder">Buka _folder</s:String>
+    <s:String x:Key="firefox_restore">Pu_lihkan</s:String>
+    <s:String x:Key="firefox_backup_note">Setiap perubahan membuat cadangan terlebih dahulu, juga saat memulihkan.</s:String>
+    <s:String x:Key="firefox_replace_own">Profil ini memiliki userChrome.css yang bukan dari RetroBar. File itu akan dicadangkan dan digantikan oleh tema. File Anda yang lain tetap ada. Ingin melanjutkan?</s:String>
+    <s:String x:Key="firefox_applied">{0} sudah siap.</s:String>
+    <s:String x:Key="firefox_restored">Cadangan telah dipulihkan.</s:String>
+    <s:String x:Key="firefox_restart">Firefox sedang terbuka. Tutup semua jendelanya lalu jalankan lagi untuk melihat perubahan.</s:String>
+    <s:String x:Key="firefox_start">Jalankan Firefox untuk melihat perubahan.</s:String>
+    <s:String x:Key="firefox_restore_question">Ingin memulihkan cadangan ini? Cadangan ini menggantikan tema yang ada di Firefox sekarang.</s:String>
+    <s:String x:Key="firefox_apply_failed">Tema tidak dapat diterapkan. Jika folder profil terbuka di program lain, tutup program itu dan coba lagi.</s:String>
+    <s:String x:Key="firefox_restore_failed">Cadangan tidak dapat dipulihkan. Jika folder profil terbuka di program lain, tutup program itu dan coba lagi.</s:String>
+
 </ResourceDictionary>

@@ -7,11 +7,13 @@ using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
+using System.Windows.Threading;
 using ManagedShell.Common.Helpers;
 using ManagedShell.Interop;
 using ManagedShell.WindowsTray;
 using RetroBar.Extensions;
 using RetroBar.Utilities;
+using RetroBar.Volume;
 
 namespace RetroBar.Controls
 {
@@ -24,6 +26,7 @@ namespace RetroBar.Controls
         private bool isUsingThemeIcon;
         private bool wasOnLight;
         private bool isWatchingNetwork;
+        private DispatcherTimer muteTimer;
         private Taskbar subscribedHost;
         private ManagedShell.WindowsTray.NotifyIcon TrayIcon;
 
@@ -117,6 +120,14 @@ namespace RetroBar.Controls
             Dispatcher.BeginInvoke(new Action(UpdateThemeIcon));
         }
 
+        private void MuteTimer_Tick(object sender, EventArgs e)
+        {
+            if (ThemeNotifyIcons.UsesMuteState(TrayIcon))
+            {
+                UpdateThemeIcon();
+            }
+        }
+
         private void WatchNetwork(bool watch)
         {
             if (watch == isWatchingNetwork)
@@ -159,6 +170,14 @@ namespace RetroBar.Controls
                 subscribedHost.PropertyChanged += Host_PropertyChanged;
             }
 
+            if (ThemeNotifyIcons.IsVolume(TrayIcon))
+            {
+                // Windows can update its icon before the new state can be read, and doesn't always do it again after
+                muteTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(0.5) };
+                muteTimer.Tick += MuteTimer_Tick;
+                muteTimer.Start();
+            }
+
             WatchNetwork(ThemeNotifyIcons.UsesNetworkActivity(TrayIcon));
             UpdateThemeIcon();
         }
@@ -166,6 +185,8 @@ namespace RetroBar.Controls
         private void UnsubscribeThemeIcon()
         {
             WatchNetwork(false);
+            muteTimer?.Stop();
+            muteTimer = null;
 
             if (TrayIcon != null)
             {
@@ -348,6 +369,12 @@ namespace RetroBar.Controls
         private void NotifyIcon_OnMouseUp(object sender, MouseButtonEventArgs e)
         {
             e.Handled = true;
+
+            if (e.ChangedButton == MouseButton.Left && Settings.Instance.UseThemedVolume && ThemeNotifyIcons.IsVolume(TrayIcon) && Host != null && VolumeWindow.Toggle(Host, NotifyIconBorder))
+            {
+                return;
+            }
+
             if (e.ChangedButton == MouseButton.Left)
             {
                 TrayIcon?.IconMouseDown(e.ChangedButton, MouseHelper.GetCursorPositionParam(), System.Windows.Forms.SystemInformation.DoubleClickTime);

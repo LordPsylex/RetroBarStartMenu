@@ -168,4 +168,175 @@
     <s:String x:Key="ime_conversion_general">Стандартный</s:String>
     <s:String x:Key="ime_conversion_none">Без преобразования</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_picture_heading">Рисунок</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Показывать окно завершения работы</s:String>
+    <s:String x:Key="start_menu_layout_option">_Макет:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Определяется темой</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Анимировать фон</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">П_одменю:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Чёрный</s:String>
+        <s:String>Серебристый</s:String>
+        <s:String>Белый</s:String>
+        <s:String>Серый</s:String>
+        <s:String>Карбон</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Показывать _имя пользователя вместо текста в логотипе темы</s:String>
+    <s:String x:Key="start_menu_theme_option">_Тема оформления:</s:String>
+    <s:String x:Key="start_menu_theme_same">Как у панели задач</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Максимум _закреплённых программ:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Максимум _недавних программ:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Автоматически</s:String>
+    <s:String x:Key="start_menu_flyout_option">Открывать «_Все программы» в отдельном меню (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Упорядочить «Все программы» по:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Папки</s:String>
+        <s:String>Имя</s:String>
+        <s:String>Часто используемые</s:String>
+        <s:String>Дата</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Использовать меню «Пуск» _с темой</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Открывать _его клавишей Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Все программы</s:String>
+    <s:String x:Key="start_menu_internet">Интернет</s:String>
+    <s:String x:Key="start_menu_email">Электронная почта</s:String>
+    <s:String x:Key="start_menu_my_documents">Мои документы</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Недавние документы</s:String>
+    <s:String x:Key="start_menu_my_pictures">Мои рисунки</s:String>
+    <s:String x:Key="start_menu_my_music">Моя музыка</s:String>
+    <s:String x:Key="start_menu_my_computer">Мой компьютер</s:String>
+    <s:String x:Key="start_menu_control_panel">Панель управления</s:String>
+    <s:String x:Key="start_menu_default_programs">Программы по умолчанию</s:String>
+    <s:String x:Key="start_menu_printers">Принтеры и факсы</s:String>
+    <s:String x:Key="start_menu_help">Справка и поддержка</s:String>
+    <s:String x:Key="start_menu_turn_off">Выключение компьютера</s:String>
+    <s:String x:Key="start_menu_programs">Программы</s:String>
+    <s:String x:Key="start_menu_settings">Параметры</s:String>
+    <s:String x:Key="start_menu_search">Поиск</s:String>
+    <s:String x:Key="start_menu_run">Выполнить...</s:String>
+    <s:String x:Key="start_menu_log_off">Выход из системы</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Вы действительно хотите выйти из системы?</s:String>
+    <s:String x:Key="start_menu_shut_down">Завершение работы...</s:String>
+    <s:String x:Key="start_menu_empty">(Пусто)</s:String>
+    <s:String x:Key="start_menu_loading">Загрузка...</s:String>
+    <s:String x:Key="start_menu_open">_Открыть</s:String>
+    <s:String x:Key="start_menu_start_search">Поиск</s:String>
+    <s:String x:Key="start_menu_search_programs">Найти программы и файлы</s:String>
+    <s:String x:Key="start_menu_see_more_results">Ознакомиться с другими результатами</s:String>
+    <s:String x:Key="start_menu_devices_printers">Устройства и принтеры</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_see_all_results">Ознакомиться с другими результатами</s:String>
+    <s:String x:Key="start_menu_back">Назад</s:String>
+    <s:String x:Key="start_menu_recent_items">Недавние документы</s:String>
+    <s:String x:Key="start_menu_computer">Компьютер</s:String>
+    <s:String x:Key="start_menu_connect_to">Подключение</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Программы по умолчанию</s:String>
+    <s:String x:Key="start_menu_sleep">Спящий режим</s:String>
+    <s:String x:Key="start_menu_hibernate">Гибернация</s:String>
+    <s:String x:Key="start_menu_lock">Блокировать</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Сменить пользователя</s:String>
+    <s:String x:Key="start_menu_vista_restart">Перезагрузка</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Параметры завершения работы</s:String>
+    <s:String x:Key="start_menu_show_recent">По_казывать недавние программы</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Показывать недавно добавленные программы</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Открывать «_Все программы» в отдельном меню</s:String>
+    <s:String x:Key="start_menu_organize_by">Упорядочить по</s:String>
+    <s:String x:Key="start_menu_organize_folder">Папки</s:String>
+    <s:String x:Key="start_menu_organize_name">Имя</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Часто используемые</s:String>
+    <s:String x:Key="start_menu_organize_date">Дата</s:String>
+    <s:String x:Key="start_menu_restore_removed">Вернуть _удалённые программы</s:String>
+    <s:String x:Key="start_menu_change_picture">Изменить рисунок...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Использовать мой рисунок Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Изображения</s:String>
+    <s:String x:Key="start_menu_picture_error">Не удалось использовать этот рисунок.</s:String>
+    <s:String x:Key="start_menu_ten_start">Пуск</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Недавно добавленные</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Часто используемые</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Закреплено</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Здесь будут ваши плитки. Щёлкните программу в списке правой кнопкой мыши и закрепите её в меню «Пуск».</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Программы не найдены</s:String>
+    <s:String x:Key="start_menu_ten_power">Выключение</s:String>
+    <s:String x:Key="start_menu_ten_account">Изменить параметры учётной записи</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Выход из системы</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Завершение работы</s:String>
+    <s:String x:Key="start_menu_ten_copying">Копирование плиток из меню «Пуск» Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Скопировать плитки из меню «Пуск» Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Текущие плитки будут заменены. Продолжить?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Скопировать плитки из меню «Пуск» Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows не предоставила плиток для копирования.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Папка</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Назвать группу</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Открепить от _меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Изменить размер</s:String>
+    <s:String x:Key="start_menu_ten_small">_Мелкий</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Средний</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Широкий</s:String>
+    <s:String x:Key="start_menu_ten_large">_Крупный</s:String>
+    <s:String x:Key="start_menu_account_settings">Учётные записи пользователей</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Запуск от имени администратора</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Исправление проблем с совместимостью</s:String>
+    <s:String x:Key="start_menu_run_as_user">Запуск от имени другого пользователя</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Закрепить на панели задач</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Открепить от панели задач</s:String>
+    <s:String x:Key="start_menu_copy_path">Копировать как путь</s:String>
+    <s:String x:Key="start_menu_previous_versions">Восстановить прежнюю версию</s:String>
+    <s:String x:Key="start_menu_send_to">Отправить</s:String>
+    <s:String x:Key="start_menu_copy">Копировать</s:String>
+    <s:String x:Key="start_menu_rename">Переименовать</s:String>
+    <s:String x:Key="start_menu_ok">ОК</s:String>
+    <s:String x:Key="start_menu_uninstall">Удалить _программу</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Удалить программу {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Удалить _ярлык</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Переместить ярлык {0} в корзину? Сама программа удалена не будет.</s:String>
+    <s:String x:Key="start_menu_properties">Сво_йства</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Выключение компьютера</s:String>
+    <s:String x:Key="start_menu_log_off_title">Выход из системы</s:String>
+    <s:String x:Key="start_menu_stand_by">_Спящий режим</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Завершение работы</s:String>
+    <s:String x:Key="start_menu_restart">_Перезагрузка</s:String>
+    <s:String x:Key="start_menu_switch_user">С_менить пользователя</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Выход из системы</s:String>
+    <s:String x:Key="start_menu_cancel">Отмена</s:String>
+    <s:String x:Key="start_menu_open_location">_Расположение файла</s:String>
+    <s:String x:Key="start_menu_pin">З_акрепить в меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_unpin">О_ткрепить от меню «Пуск»</s:String>
+    <s:String x:Key="start_menu_remove">Удалить из _этого списка</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Окна</s:String>
+    <s:String x:Key="use_themed_volume">Использовать окно громкости с темой</s:String>
+    <s:String x:Key="volume_title">Громкость</s:String>
+    <s:String x:Key="volume_mute">_Выкл.</s:String>
+    <s:String x:Key="show_window_borders">Применить тему к _заголовкам всех окон</s:String>
+    <s:String x:Key="window_borders_note">Программы, которые сами рисуют свой заголовок, остаются без изменений.</s:String>
+    <s:String x:Key="firefox_theme_heading">Тема оформления</s:String>
+    <s:String x:Key="firefox_profile_option">_Профиль Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Тема для Firefox:</s:String>
+    <s:String x:Key="firefox_apply">При_менить</s:String>
+    <s:String x:Key="firefox_now_theme">Сейчас используется: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Сейчас используется: ваш собственный userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Сейчас используется: нет темы RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Профиль Firefox не найден. Запустите Firefox один раз, а затем снова откройте эту вкладку.</s:String>
+    <s:String x:Key="firefox_backups_heading">Резервные копии</s:String>
+    <s:String x:Key="firefox_open_folder">_Открыть папку</s:String>
+    <s:String x:Key="firefox_restore">_Восстановить</s:String>
+    <s:String x:Key="firefox_backup_note">Перед каждым изменением создаётся резервная копия, в том числе при восстановлении.</s:String>
+    <s:String x:Key="firefox_replace_own">В этом профиле есть файл userChrome.css не от RetroBar. Он попадёт в резервную копию, а его место займёт тема. Остальные ваши файлы сохранятся. Продолжить?</s:String>
+    <s:String x:Key="firefox_applied">{0}: готово.</s:String>
+    <s:String x:Key="firefox_restored">Резервная копия восстановлена.</s:String>
+    <s:String x:Key="firefox_restart">Firefox открыт. Закройте все его окна и запустите снова, чтобы увидеть изменение.</s:String>
+    <s:String x:Key="firefox_start">Запустите Firefox, чтобы увидеть изменение.</s:String>
+    <s:String x:Key="firefox_restore_question">Восстановить эту резервную копию? Она заменит тему, которая сейчас используется в Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">Не удалось применить тему. Если папка профиля открыта в другой программе, закройте её и повторите попытку.</s:String>
+    <s:String x:Key="firefox_restore_failed">Не удалось восстановить резервную копию. Если папка профиля открыта в другой программе, закройте её и повторите попытку.</s:String>
+
 </ResourceDictionary>

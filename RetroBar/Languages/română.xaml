@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">General</s:String>
     <s:String x:Key="ime_conversion_none">Fără conversie</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Meniul Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Imagine</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Afișează caseta de dialog pentru închidere</s:String>
+    <s:String x:Key="start_menu_layout_option">A_spect:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Stabilit de temă</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">Animează _fundalul</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">S_ubmeniuri:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Negru</s:String>
+        <s:String>Argintiu</s:String>
+        <s:String>Alb</s:String>
+        <s:String>Gri</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Afișează _numele de utilizator în locul textului din sigla temei</s:String>
+    <s:String x:Key="start_menu_theme_option">_Temă:</s:String>
+    <s:String x:Key="start_menu_theme_same">La fel ca bara de activități</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Numărul _maxim de programe fixate:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Numărul maxim _de programe recente:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automat</s:String>
+    <s:String x:Key="start_menu_flyout_option">Deschide Toate _programele într-un meniu separat (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Organizează Toate programele după:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Foldere</s:String>
+        <s:String>Nume</s:String>
+        <s:String>Cele mai utilizate</s:String>
+        <s:String>Dată</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Utilizează un meniu Start _cu temă</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Deschide-_l cu tasta Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Toate programele</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Documentele mele</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Documente recente</s:String>
+    <s:String x:Key="start_menu_my_pictures">Imaginile mele</s:String>
+    <s:String x:Key="start_menu_my_music">Muzica mea</s:String>
+    <s:String x:Key="start_menu_my_computer">Computerul meu</s:String>
+    <s:String x:Key="start_menu_control_panel">Panou de control</s:String>
+    <s:String x:Key="start_menu_default_programs">Programe implicite</s:String>
+    <s:String x:Key="start_menu_printers">Imprimante și faxuri</s:String>
+    <s:String x:Key="start_menu_help">Ajutor și asistență</s:String>
+    <s:String x:Key="start_menu_turn_off">Oprire computer</s:String>
+    <s:String x:Key="start_menu_programs">Programe</s:String>
+    <s:String x:Key="start_menu_settings">Setări</s:String>
+    <s:String x:Key="start_menu_search">Căutare</s:String>
+    <s:String x:Key="start_menu_run">Executare...</s:String>
+    <s:String x:Key="start_menu_log_off">Deconectare</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Sigur doriți să vă deconectați?</s:String>
+    <s:String x:Key="start_menu_shut_down">Închidere...</s:String>
+    <s:String x:Key="start_menu_empty">(Gol)</s:String>
+    <s:String x:Key="start_menu_loading">Se încarcă...</s:String>
+    <s:String x:Key="start_menu_open">_Deschidere</s:String>
+    <s:String x:Key="start_menu_start_search">Căutare</s:String>
+    <s:String x:Key="start_menu_search_programs">Căutare programe și fișiere</s:String>
+    <s:String x:Key="start_menu_see_more_results">Vedeți mai multe rezultate</s:String>
+    <s:String x:Key="start_menu_devices_printers">Dispozitive și imprimante</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Închidere</s:String>
+    <s:String x:Key="start_menu_see_all_results">Vedeți mai multe rezultate</s:String>
+    <s:String x:Key="start_menu_back">Înapoi</s:String>
+    <s:String x:Key="start_menu_recent_items">Elemente recente</s:String>
+    <s:String x:Key="start_menu_computer">Computer</s:String>
+    <s:String x:Key="start_menu_connect_to">Conectare la</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programe implicite</s:String>
+    <s:String x:Key="start_menu_sleep">Repaus</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernare</s:String>
+    <s:String x:Key="start_menu_lock">Blocare</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Comutare utilizator</s:String>
+    <s:String x:Key="start_menu_vista_restart">Repornire</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Închidere</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Opțiuni de închidere</s:String>
+    <s:String x:Key="start_menu_show_recent">Afișează programele _recente</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Afișează programele adăugate recent</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Deschide _Toate programele într-un meniu separat</s:String>
+    <s:String x:Key="start_menu_organize_by">Organizare după</s:String>
+    <s:String x:Key="start_menu_organize_folder">Foldere</s:String>
+    <s:String x:Key="start_menu_organize_name">Nume</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Cele mai utilizate</s:String>
+    <s:String x:Key="start_menu_organize_date">Dată</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Readuce programele eliminate</s:String>
+    <s:String x:Key="start_menu_change_picture">Modificare imagine...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Utilizează imaginea mea Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Imagini</s:String>
+    <s:String x:Key="start_menu_picture_error">Această imagine nu a putut fi utilizată.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Adăugate recent</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Cele mai utilizate</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Fixate</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Aici vor apărea dalele. Faceți clic dreapta pe un program din listă și fixați-l la meniul Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nu s-au găsit programe</s:String>
+    <s:String x:Key="start_menu_ten_power">Alimentare</s:String>
+    <s:String x:Key="start_menu_ten_account">Modificare setări cont</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Deconectare</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Închidere</s:String>
+    <s:String x:Key="start_menu_ten_copying">Se copiază dalele din meniul Start Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Copiază dalele din meniul Start Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Dalele actuale vor fi înlocuite. Continuați?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Copiază dalele din meniul Start Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows nu a furnizat dale pentru copiere.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Folder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Denumire grup</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Anulare fixare la meniul Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">R_edimensionare</s:String>
+    <s:String x:Key="start_menu_ten_small">_Mică</s:String>
+    <s:String x:Key="start_menu_ten_medium">M_edie</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Lată</s:String>
+    <s:String x:Key="start_menu_ten_large">M_are</s:String>
+    <s:String x:Key="start_menu_account_settings">Conturi de utilizator</s:String>
+    <s:String x:Key="start_menu_run_as_admin">E_xecutare ca administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Depanare compatibilitate</s:String>
+    <s:String x:Key="start_menu_run_as_user">Executare ca alt utilizator</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Fixare la bara de activități</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Anulare fixare la bara de activități</s:String>
+    <s:String x:Key="start_menu_copy_path">Copiere ca o cale</s:String>
+    <s:String x:Key="start_menu_previous_versions">Restaurare versiuni anterioare</s:String>
+    <s:String x:Key="start_menu_send_to">Trimitere către</s:String>
+    <s:String x:Key="start_menu_copy">Copiere</s:String>
+    <s:String x:Key="start_menu_rename">Redenumire</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">De_zinstalare</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Doriți să dezinstalați {0}?</s:String>
+    <s:String x:Key="start_menu_delete">_Ștergere</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Doriți să mutați comanda rapidă pentru {0} în Coșul de reciclare? Programul nu va fi dezinstalat.</s:String>
+    <s:String x:Key="start_menu_properties">_Proprietăți</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Oprire computer</s:String>
+    <s:String x:Key="start_menu_log_off_title">Deconectare</s:String>
+    <s:String x:Key="start_menu_stand_by">_Repaus</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Închidere</s:String>
+    <s:String x:Key="start_menu_restart">R_epornire</s:String>
+    <s:String x:Key="start_menu_switch_user">_Comutare utilizator</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Deconectare</s:String>
+    <s:String x:Key="start_menu_cancel">Anulare</s:String>
+    <s:String x:Key="start_menu_open_location">Deschidere _locație fișier</s:String>
+    <s:String x:Key="start_menu_pin">_Fixare la meniul Start</s:String>
+    <s:String x:Key="start_menu_unpin">Anulare fixare la _meniul Start</s:String>
+    <s:String x:Key="start_menu_remove">El_iminare din această listă</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ferestre</s:String>
+    <s:String x:Key="use_themed_volume">Utilizează o fereastră de volum cu temă</s:String>
+    <s:String x:Key="volume_title">Volum</s:String>
+    <s:String x:Key="volume_mute">_Fără sunet</s:String>
+    <s:String x:Key="show_window_borders">Aplică tema pe _barele de titlu ale tuturor ferestrelor</s:String>
+    <s:String x:Key="window_borders_note">Programele care îşi desenează singure bara de titlu rămân neschimbate.</s:String>
+    <s:String x:Key="firefox_theme_heading">Temă</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Temă pentru Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Aplică</s:String>
+    <s:String x:Key="firefox_now_theme">În uz acum: {0}</s:String>
+    <s:String x:Key="firefox_now_own">În uz acum: propriul userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">În uz acum: nicio temă RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nu a fost găsit niciun profil Firefox. Porniţi Firefox o dată, apoi deschideţi din nou această filă.</s:String>
+    <s:String x:Key="firefox_backups_heading">Copii de rezervă</s:String>
+    <s:String x:Key="firefox_open_folder">Deschide _sertarul</s:String>
+    <s:String x:Key="firefox_restore">_Restaurează</s:String>
+    <s:String x:Key="firefox_backup_note">Fiecare modificare face mai întâi o copie de rezervă, inclusiv la restaurare.</s:String>
+    <s:String x:Key="firefox_replace_own">Acest profil are un userChrome.css care nu provine de la RetroBar. Va fi salvat într-o copie de rezervă, iar tema îi va lua locul. Celelalte fişiere rămân. Doriţi să continuaţi?</s:String>
+    <s:String x:Key="firefox_applied">{0} este gata.</s:String>
+    <s:String x:Key="firefox_restored">Copia de rezervă a fost restaurată.</s:String>
+    <s:String x:Key="firefox_restart">Firefox este deschis. Închideţi toate ferestrele lui şi porniţi-l din nou pentru a vedea modificarea.</s:String>
+    <s:String x:Key="firefox_start">Porniţi Firefox pentru a vedea modificarea.</s:String>
+    <s:String x:Key="firefox_restore_question">Doriţi să restauraţi această copie de rezervă? Înlocuieşte tema pe care o are Firefox acum.</s:String>
+    <s:String x:Key="firefox_apply_failed">Tema nu a putut fi aplicată. Dacă sertarul profilului este deschis în alt program, închideţi-l şi încercaţi din nou.</s:String>
+    <s:String x:Key="firefox_restore_failed">Copia de rezervă nu a putut fi restaurată. Dacă sertarul profilului este deschis în alt program, închideţi-l şi încercaţi din nou.</s:String>
+
 </ResourceDictionary>

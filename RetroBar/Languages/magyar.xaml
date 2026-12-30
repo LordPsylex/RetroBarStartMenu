@@ -169,4 +169,173 @@
     <s:String x:Key="ime_conversion_none">Nincs konverzió</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
 
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Start menü</s:String>
+    <s:String x:Key="start_menu_picture_heading">Kép</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Leállítási párbeszédpanel megjelenítése</s:String>
+    <s:String x:Key="start_menu_layout_option">_Elrendezés:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>A téma szerint</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Háttér animálása</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Almenük:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Fekete</s:String>
+        <s:String>Ezüst</s:String>
+        <s:String>Fehér</s:String>
+        <s:String>Szürke</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Felhasználónév megjelenítése a téma emblémájának szövege helyett</s:String>
+    <s:String x:Key="start_menu_theme_option">_Téma:</s:String>
+    <s:String x:Key="start_menu_theme_same">Ugyanaz, mint a tálcáé</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Kitűzött programok legfeljebb:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Legutóbbi _programok legfeljebb:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatikus</s:String>
+    <s:String x:Key="start_menu_flyout_option">A _Minden program megnyitása külön menüben (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">A Minden program _rendezése:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mappák</s:String>
+        <s:String>Név</s:String>
+        <s:String>Leggyakrabban használt</s:String>
+        <s:String>Dátum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Témával ellátott _Start menü használata</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Megnyitás a Windows _billentyűvel</s:String>
+    <s:String x:Key="start_menu_all_programs">Minden program</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Dokumentumok</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Legutóbbi dokumentumok</s:String>
+    <s:String x:Key="start_menu_my_pictures">Képek</s:String>
+    <s:String x:Key="start_menu_my_music">Zene</s:String>
+    <s:String x:Key="start_menu_my_computer">Sajátgép</s:String>
+    <s:String x:Key="start_menu_control_panel">Vezérlőpult</s:String>
+    <s:String x:Key="start_menu_default_programs">Alapértelmezett programok</s:String>
+    <s:String x:Key="start_menu_printers">Nyomtatók és faxok</s:String>
+    <s:String x:Key="start_menu_help">Súgó és támogatás</s:String>
+    <s:String x:Key="start_menu_turn_off">Számítógép kikapcsolása</s:String>
+    <s:String x:Key="start_menu_programs">Programok</s:String>
+    <s:String x:Key="start_menu_settings">Beállítások</s:String>
+    <s:String x:Key="start_menu_search">Keresés</s:String>
+    <s:String x:Key="start_menu_run">Futtatás...</s:String>
+    <s:String x:Key="start_menu_log_off">Kijelentkezés</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Biztosan ki szeretne jelentkezni?</s:String>
+    <s:String x:Key="start_menu_shut_down">Leállítás...</s:String>
+    <s:String x:Key="start_menu_empty">(Üres)</s:String>
+    <s:String x:Key="start_menu_loading">Betöltés...</s:String>
+    <s:String x:Key="start_menu_open">_Megnyitás</s:String>
+    <s:String x:Key="start_menu_start_search">Keresés</s:String>
+    <s:String x:Key="start_menu_search_programs">Keresés programokban és fájlokban</s:String>
+    <s:String x:Key="start_menu_see_more_results">További találatok megjelenítése</s:String>
+    <s:String x:Key="start_menu_devices_printers">Eszközök és nyomtatók</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Leállítás</s:String>
+    <s:String x:Key="start_menu_see_all_results">További találatok megjelenítése</s:String>
+    <s:String x:Key="start_menu_back">Vissza</s:String>
+    <s:String x:Key="start_menu_recent_items">Legutóbbi elemek</s:String>
+    <s:String x:Key="start_menu_computer">Számítógép</s:String>
+    <s:String x:Key="start_menu_connect_to">Csatlakozás</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Alapértelmezett programok</s:String>
+    <s:String x:Key="start_menu_sleep">Alvó állapot</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernálás</s:String>
+    <s:String x:Key="start_menu_lock">Zárolás</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Felhasználóváltás</s:String>
+    <s:String x:Key="start_menu_vista_restart">Újraindítás</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Leállítás</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Leállítási lehetőségek</s:String>
+    <s:String x:Key="start_menu_show_recent">Le_gutóbbi programok megjelenítése</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Legutóbb hozzáadott programok megjelenítése</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_A Minden program megnyitása külön menüben</s:String>
+    <s:String x:Key="start_menu_organize_by">Rendezés</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mappák</s:String>
+    <s:String x:Key="start_menu_organize_name">Név</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Leggyakrabban használt</s:String>
+    <s:String x:Key="start_menu_organize_date">Dátum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Eltávolított programok visszahozása</s:String>
+    <s:String x:Key="start_menu_change_picture">Kép módosítása...</s:String>
+    <s:String x:Key="start_menu_reset_picture">A Windows-képem használata</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Képek</s:String>
+    <s:String x:Key="start_menu_picture_error">Ez a kép nem használható.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Legutóbb hozzáadott</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Leggyakrabban használt</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Kitűzve</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Ide kerülnek a csempék. Kattintson a jobb gombbal egy programra a listában, és tűzze ki a Start menüre.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nem található program</s:String>
+    <s:String x:Key="start_menu_ten_power">Főkapcsoló</s:String>
+    <s:String x:Key="start_menu_ten_account">Fiókbeállítások módosítása</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Kijelentkezés</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Leállítás</s:String>
+    <s:String x:Key="start_menu_ten_copying">Csempék másolása a Windows Start menüjéből...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Csempék másolása a Windows 10 Start menüjéből</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Ez lecseréli a jelenlegi csempéket. Folytatja?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Csempék másolása a Windows 10 Start menüjéből</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">A Windows nem adott másolható csempéket.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mappa</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Csoport elnevezése</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Levétel a Start menüről</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Átméretezés</s:String>
+    <s:String x:Key="start_menu_ten_small">_Kicsi</s:String>
+    <s:String x:Key="start_menu_ten_medium">K_özepes</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Széles</s:String>
+    <s:String x:Key="start_menu_ten_large">_Nagy</s:String>
+    <s:String x:Key="start_menu_account_settings">Felhasználói fiókok</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Futtatás rendszergazdaként</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Kompatibilitási hibák elhárítása</s:String>
+    <s:String x:Key="start_menu_run_as_user">Futtatás más felhasználóként</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Rögzítés a tálcán</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Rögzítés feloldása a tálcán</s:String>
+    <s:String x:Key="start_menu_copy_path">Másolás elérési útként</s:String>
+    <s:String x:Key="start_menu_previous_versions">Korábbi verziók visszaállítása</s:String>
+    <s:String x:Key="start_menu_send_to">Küldés</s:String>
+    <s:String x:Key="start_menu_copy">Másolás</s:String>
+    <s:String x:Key="start_menu_rename">Átnevezés</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">El_távolítás</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Eltávolítja a következő programot: {0}?</s:String>
+    <s:String x:Key="start_menu_delete">T_örlés</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Áthelyezi a Lomtárba a következő parancsikonját: {0}? Ez nem távolítja el a programot.</s:String>
+    <s:String x:Key="start_menu_properties">T_ulajdonságok</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Számítógép kikapcsolása</s:String>
+    <s:String x:Key="start_menu_log_off_title">Kijelentkezés</s:String>
+    <s:String x:Key="start_menu_stand_by">_Alvó állapot</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Leállítás</s:String>
+    <s:String x:Key="start_menu_restart">_Újraindítás</s:String>
+    <s:String x:Key="start_menu_switch_user">_Felhasználóváltás</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Kijelentkezés</s:String>
+    <s:String x:Key="start_menu_cancel">Mégse</s:String>
+    <s:String x:Key="start_menu_open_location">Fájl _helyének megnyitása</s:String>
+    <s:String x:Key="start_menu_pin">_Kitűzés a Start menüre</s:String>
+    <s:String x:Key="start_menu_unpin">Levétel a _Start menüről</s:String>
+    <s:String x:Key="start_menu_remove">Eltá_volítás a listáról</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ablakok</s:String>
+    <s:String x:Key="use_themed_volume">Témával ellátott hangerőablak használata</s:String>
+    <s:String x:Key="volume_title">Hangerő</s:String>
+    <s:String x:Key="volume_mute">_Némítás</s:String>
+    <s:String x:Key="show_window_borders">Téma alkalmazása minden ablak _címsorára</s:String>
+    <s:String x:Key="window_borders_note">A saját címsort rajzoló programok változatlanok maradnak.</s:String>
+    <s:String x:Key="firefox_theme_heading">Téma</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profil:</s:String>
+    <s:String x:Key="firefox_theme_option">_Téma a Firefoxhoz:</s:String>
+    <s:String x:Key="firefox_apply">_Alkalmazás</s:String>
+    <s:String x:Key="firefox_now_theme">Jelenleg használt: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Jelenleg használt: saját userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Jelenleg használt: nincs RetroBar-téma</s:String>
+    <s:String x:Key="firefox_no_profile">Nem található Firefox-profil. Indítsa el egyszer a Firefoxot, majd nyissa meg újra ezt a lapot.</s:String>
+    <s:String x:Key="firefox_backups_heading">Biztonsági mentések</s:String>
+    <s:String x:Key="firefox_open_folder">_Mappa megnyitása</s:String>
+    <s:String x:Key="firefox_restore">_Visszaállítás</s:String>
+    <s:String x:Key="firefox_backup_note">Minden módosítás előtt biztonsági mentés készül, visszaállításkor is.</s:String>
+    <s:String x:Key="firefox_replace_own">Ebben a profilban van egy userChrome.css, amely nem a RetroBarból származik. Biztonsági mentésbe kerül, és a téma lép a helyére. A többi fájl megmarad. Folytatja?</s:String>
+    <s:String x:Key="firefox_applied">{0}: kész.</s:String>
+    <s:String x:Key="firefox_restored">A biztonsági mentés visszaállítva.</s:String>
+    <s:String x:Key="firefox_restart">A Firefox meg van nyitva. A módosítás megtekintéséhez zárja be az összes ablakát, és indítsa el újra.</s:String>
+    <s:String x:Key="firefox_start">A módosítás megtekintéséhez indítsa el a Firefoxot.</s:String>
+    <s:String x:Key="firefox_restore_question">Visszaállítja ezt a biztonsági mentést? A Firefox jelenlegi témájának helyére kerül.</s:String>
+    <s:String x:Key="firefox_apply_failed">A témát nem sikerült alkalmazni. Ha a profil mappája meg van nyitva egy másik programban, zárja be azt, és próbálja újra.</s:String>
+    <s:String x:Key="firefox_restore_failed">A biztonsági mentést nem sikerült visszaállítani. Ha a profil mappája meg van nyitva egy másik programban, zárja be azt, és próbálja újra.</s:String>
+
 </ResourceDictionary>

@@ -170,4 +170,175 @@
     <s:String x:Key="input_switcher_item_format">{0} - {1}</s:String>
 
     <FontFamily x:Key="start_text_xp_font_family">MS UI Gothic</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">スタート メニュー</s:String>
+    <s:String x:Key="start_menu_picture_heading">画像</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">シャットダウンのダイアログを表示する(_D)</s:String>
+    <s:String x:Key="start_menu_layout_option">レイアウト(_L):</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>テーマに従う</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">背景をアニメーション表示する(_B)</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">サブメニュー(_U):</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>黒</s:String>
+        <s:String>シルバー</s:String>
+        <s:String>白</s:String>
+        <s:String>グレー</s:String>
+        <s:String>カーボン</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">テーマのロゴの文字の代わりにユーザー名を表示する(_N)</s:String>
+    <s:String x:Key="start_menu_theme_option">テーマ(_H)：</s:String>
+    <s:String x:Key="start_menu_theme_same">タスク バーと同じ</s:String>
+    <s:String x:Key="start_menu_pinned_limit">ピン留めするプログラムの最大数(_T):</s:String>
+    <s:String x:Key="start_menu_recent_limit">最近使ったプログラムの最大数(_W):</s:String>
+    <s:String x:Key="start_menu_recent_automatic">自動</s:String>
+    <s:String x:Key="start_menu_flyout_option">[すべてのプログラム] を別のメニューで開く (Vista, 7)(_A)</s:String>
+    <s:String x:Key="start_menu_organize_option">[すべてのプログラム] の並べ替え(_O):</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>フォルダー</s:String>
+        <s:String>名前</s:String>
+        <s:String>よく使うもの</s:String>
+        <s:String>日付</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">テーマに合わせたスタート メニューを使う(_M)</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Windows キーで開く(_K)</s:String>
+    <s:String x:Key="start_menu_all_programs">すべてのプログラム</s:String>
+    <s:String x:Key="start_menu_internet">インターネット</s:String>
+    <s:String x:Key="start_menu_email">電子メール</s:String>
+    <s:String x:Key="start_menu_my_documents">マイ ドキュメント</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">最近使ったドキュメント</s:String>
+    <s:String x:Key="start_menu_my_pictures">マイ ピクチャ</s:String>
+    <s:String x:Key="start_menu_my_music">マイ ミュージック</s:String>
+    <s:String x:Key="start_menu_my_computer">マイ コンピュータ</s:String>
+    <s:String x:Key="start_menu_control_panel">コントロール パネル</s:String>
+    <s:String x:Key="start_menu_default_programs">既定のプログラム</s:String>
+    <s:String x:Key="start_menu_printers">プリンタと FAX</s:String>
+    <s:String x:Key="start_menu_help">ヘルプとサポート</s:String>
+    <s:String x:Key="start_menu_turn_off">コンピュータの電源を切る</s:String>
+    <s:String x:Key="start_menu_programs">プログラム</s:String>
+    <s:String x:Key="start_menu_settings">設定</s:String>
+    <s:String x:Key="start_menu_search">検索</s:String>
+    <s:String x:Key="start_menu_run">ファイル名を指定して実行...</s:String>
+    <s:String x:Key="start_menu_log_off">ログオフ</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">ログオフしますか?</s:String>
+    <s:String x:Key="start_menu_shut_down">シャットダウン...</s:String>
+    <s:String x:Key="start_menu_empty">(なし)</s:String>
+    <s:String x:Key="start_menu_loading">読み込み中...</s:String>
+    <s:String x:Key="start_menu_open">開く(_O)</s:String>
+    <s:String x:Key="start_menu_start_search">検索</s:String>
+    <s:String x:Key="start_menu_search_programs">プログラムとファイルの検索</s:String>
+    <s:String x:Key="start_menu_see_more_results">検索結果の続きを表示</s:String>
+    <s:String x:Key="start_menu_devices_printers">デバイスとプリンター</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_see_all_results">検索結果の続きを表示</s:String>
+    <s:String x:Key="start_menu_back">戻る</s:String>
+    <s:String x:Key="start_menu_recent_items">最近使った項目</s:String>
+    <s:String x:Key="start_menu_computer">コンピューター</s:String>
+    <s:String x:Key="start_menu_connect_to">接続先</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">既定のプログラム</s:String>
+    <s:String x:Key="start_menu_sleep">スリープ</s:String>
+    <s:String x:Key="start_menu_hibernate">休止状態</s:String>
+    <s:String x:Key="start_menu_lock">ロック</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">ユーザーの切り替え</s:String>
+    <s:String x:Key="start_menu_vista_restart">再起動</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_shut_down_options">シャットダウン オプション</s:String>
+    <s:String x:Key="start_menu_show_recent">最近使ったプログラムを表示する(_P)</s:String>
+    <s:String x:Key="start_menu_show_recently_added">最近追加されたプログラムを表示する</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">[すべてのプログラム] を別のメニューで開く(_A)</s:String>
+    <s:String x:Key="start_menu_organize_by">並べ替え</s:String>
+    <s:String x:Key="start_menu_organize_folder">フォルダー</s:String>
+    <s:String x:Key="start_menu_organize_name">名前</s:String>
+    <s:String x:Key="start_menu_organize_most_used">よく使うもの</s:String>
+    <s:String x:Key="start_menu_organize_date">日付</s:String>
+    <s:String x:Key="start_menu_restore_removed">削除したプログラムを元に戻す(_B)</s:String>
+    <s:String x:Key="start_menu_change_picture">画像の変更...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Windows の画像を使う</s:String>
+    <s:String x:Key="start_menu_pictures_filter">画像</s:String>
+    <s:String x:Key="start_menu_picture_error">この画像は使用できませんでした。</s:String>
+    <s:String x:Key="start_menu_ten_start">スタート</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">最近追加されたもの</s:String>
+    <s:String x:Key="start_menu_ten_most_used">よく使うもの</s:String>
+    <s:String x:Key="start_menu_ten_pinned">ピン留め済み</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">タイルはここに表示されます。一覧のプログラムを右クリックして、スタート メニューにピン留めしてください。</s:String>
+    <s:String x:Key="start_menu_ten_no_results">プログラムが見つかりません</s:String>
+    <s:String x:Key="start_menu_ten_power">電源</s:String>
+    <s:String x:Key="start_menu_ten_account">アカウント設定の変更</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">ログオフ</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">シャットダウン</s:String>
+    <s:String x:Key="start_menu_ten_copying">Windows のスタート メニューからタイルをコピーしています...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 のスタート メニューからタイルをコピー(_C)</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">現在のタイルが置き換えられます。続行しますか?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 のスタート メニューからタイルをコピー</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">コピーできるタイルが Windows にありませんでした。</s:String>
+    <s:String x:Key="start_menu_ten_folder">フォルダー</s:String>
+    <s:String x:Key="start_menu_ten_name_group">グループに名前を付ける</s:String>
+    <s:String x:Key="start_menu_ten_unpin">スタート メニューからピン留めを外す(_U)</s:String>
+    <s:String x:Key="start_menu_ten_resize">サイズ変更(_Z)</s:String>
+    <s:String x:Key="start_menu_ten_small">小(_S)</s:String>
+    <s:String x:Key="start_menu_ten_medium">中(_M)</s:String>
+    <s:String x:Key="start_menu_ten_wide">横長(_W)</s:String>
+    <s:String x:Key="start_menu_ten_large">大(_L)</s:String>
+    <s:String x:Key="start_menu_account_settings">ユーザー アカウント</s:String>
+    <s:String x:Key="start_menu_run_as_admin">管理者として実行(_A)</s:String>
+    <s:String x:Key="start_menu_troubleshoot">互換性のトラブルシューティング</s:String>
+    <s:String x:Key="start_menu_run_as_user">別のユーザーとして実行</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">タスク バーにピン留めする</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">タスク バーからピン留めを外す</s:String>
+    <s:String x:Key="start_menu_copy_path">パスのコピー</s:String>
+    <s:String x:Key="start_menu_previous_versions">以前のバージョンの復元</s:String>
+    <s:String x:Key="start_menu_send_to">送る</s:String>
+    <s:String x:Key="start_menu_copy">コピー</s:String>
+    <s:String x:Key="start_menu_rename">名前の変更</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">アンインストール(_T)</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0} をアンインストールしますか?</s:String>
+    <s:String x:Key="start_menu_delete">削除(_D)</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} のショートカットをごみ箱に移動しますか? プログラムはアンインストールされません。</s:String>
+    <s:String x:Key="start_menu_properties">プロパティ(_R)</s:String>
+    <s:String x:Key="start_menu_turn_off_title">コンピュータの電源を切る</s:String>
+    <s:String x:Key="start_menu_log_off_title">ログオフ</s:String>
+    <s:String x:Key="start_menu_stand_by">スリープ(_S)</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">シャットダウン(_U)</s:String>
+    <s:String x:Key="start_menu_restart">再起動(_R)</s:String>
+    <s:String x:Key="start_menu_switch_user">ユーザーの切り替え(_S)</s:String>
+    <s:String x:Key="start_menu_log_off_choice">ログオフ(_L)</s:String>
+    <s:String x:Key="start_menu_cancel">キャンセル</s:String>
+    <s:String x:Key="start_menu_open_location">ファイルの場所を開く(_L)</s:String>
+    <s:String x:Key="start_menu_pin">スタート メニューにピン留めする(_P)</s:String>
+    <s:String x:Key="start_menu_unpin">スタート メニューからピン留めを外す(_P)</s:String>
+    <s:String x:Key="start_menu_remove">この一覧から削除(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">ウィンドウ</s:String>
+    <s:String x:Key="use_themed_volume">テーマに合わせた音量ウィンドウを使う</s:String>
+    <s:String x:Key="volume_title">音量</s:String>
+    <s:String x:Key="volume_mute">ミュート(_M)</s:String>
+    <s:String x:Key="show_window_borders">すべてのウィンドウのタイトル バーにテーマを適用する(_B)</s:String>
+    <s:String x:Key="window_borders_note">タイトル バーを独自に描画するプログラムは変わりません。</s:String>
+    <s:String x:Key="firefox_theme_heading">テーマ</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox のプロファイル(_P)：</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox のテーマ(_T)：</s:String>
+    <s:String x:Key="firefox_apply">適用(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">現在使用中：{0}</s:String>
+    <s:String x:Key="firefox_now_own">現在使用中：独自の userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">現在使用中：RetroBar のテーマなし</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox のプロファイルが見つかりませんでした。Firefox を一度起動してから、このタブをもう一度開いてください。</s:String>
+    <s:String x:Key="firefox_backups_heading">バックアップ</s:String>
+    <s:String x:Key="firefox_open_folder">フォルダーを開く(_F)</s:String>
+    <s:String x:Key="firefox_restore">復元(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">変更の前に毎回バックアップを作成します。復元するときも同じです。</s:String>
+    <s:String x:Key="firefox_replace_own">このプロファイルには RetroBar のものではない userChrome.css があります。バックアップしてからテーマに置き換えます。ほかのファイルはそのまま残ります。続けますか？</s:String>
+    <s:String x:Key="firefox_applied">{0} の準備ができました。</s:String>
+    <s:String x:Key="firefox_restored">バックアップを復元しました。</s:String>
+    <s:String x:Key="firefox_restart">Firefox が起動しています。変更を反映するには、すべてのウィンドウを閉じてからもう一度起動してください。</s:String>
+    <s:String x:Key="firefox_start">変更を確認するには Firefox を起動してください。</s:String>
+    <s:String x:Key="firefox_restore_question">このバックアップを復元しますか？現在の Firefox のテーマと置き換わります。</s:String>
+    <s:String x:Key="firefox_apply_failed">テーマを適用できませんでした。プロファイル フォルダーを別のプログラムで開いている場合は、閉じてからもう一度お試しください。</s:String>
+    <s:String x:Key="firefox_restore_failed">バックアップを復元できませんでした。プロファイル フォルダーを別のプログラムで開いている場合は、閉じてからもう一度お試しください。</s:String>
+
 </ResourceDictionary>

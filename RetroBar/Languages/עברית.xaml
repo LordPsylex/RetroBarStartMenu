@@ -63,4 +63,175 @@
 
     <FlowDirection x:Key="flow_direction">RightToLeft</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Tahoma</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">תפריט התחל</s:String>
+    <s:String x:Key="start_menu_picture_heading">תמונה</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">הצג את תיבת הדו-שיח לכיבוי</s:String>
+    <s:String x:Key="start_menu_layout_option">פריסה:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>נקבע על-ידי ערכת הנושא</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">הנפש את הרקע</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">תפריטי משנה:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>שחור</s:String>
+        <s:String>כסף</s:String>
+        <s:String>לבן</s:String>
+        <s:String>אפור</s:String>
+        <s:String>קרבון</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">הצג את שם המשתמש במקום הטקסט בסמל של ערכת הנושא</s:String>
+    <s:String x:Key="start_menu_theme_option">עיצוב:</s:String>
+    <s:String x:Key="start_menu_theme_same">זהה לשורת המשימות</s:String>
+    <s:String x:Key="start_menu_pinned_limit">מספר מרבי של תוכניות מוצמדות:</s:String>
+    <s:String x:Key="start_menu_recent_limit">מספר מרבי של תוכניות אחרונות:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">אוטומטי</s:String>
+    <s:String x:Key="start_menu_flyout_option">פתח את כל התוכניות בתפריט נפרד (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">ארגן את כל התוכניות לפי:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>תיקיות</s:String>
+        <s:String>שם</s:String>
+        <s:String>הנפוצות ביותר</s:String>
+        <s:String>תאריך</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">השתמש בתפריט התחל עם ערכת נושא</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">פתח אותו באמצעות מקש Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">כל התוכניות</s:String>
+    <s:String x:Key="start_menu_internet">אינטרנט</s:String>
+    <s:String x:Key="start_menu_email">דואר אלקטרוני</s:String>
+    <s:String x:Key="start_menu_my_documents">המסמכים שלי</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">המסמכים האחרונים שלי</s:String>
+    <s:String x:Key="start_menu_my_pictures">התמונות שלי</s:String>
+    <s:String x:Key="start_menu_my_music">המוסיקה שלי</s:String>
+    <s:String x:Key="start_menu_my_computer">המחשב שלי</s:String>
+    <s:String x:Key="start_menu_control_panel">לוח הבקרה</s:String>
+    <s:String x:Key="start_menu_default_programs">תוכניות ברירת מחדל</s:String>
+    <s:String x:Key="start_menu_printers">מדפסות ופקסים</s:String>
+    <s:String x:Key="start_menu_help">עזרה ותמיכה</s:String>
+    <s:String x:Key="start_menu_turn_off">כבה את המחשב</s:String>
+    <s:String x:Key="start_menu_programs">תוכניות</s:String>
+    <s:String x:Key="start_menu_settings">הגדרות</s:String>
+    <s:String x:Key="start_menu_search">חיפוש</s:String>
+    <s:String x:Key="start_menu_run">הפעלה...</s:String>
+    <s:String x:Key="start_menu_log_off">התנתק</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">האם אתה בטוח שברצונך להתנתק?</s:String>
+    <s:String x:Key="start_menu_shut_down">כיבוי...</s:String>
+    <s:String x:Key="start_menu_empty">(ריק)</s:String>
+    <s:String x:Key="start_menu_loading">טוען...</s:String>
+    <s:String x:Key="start_menu_open">פתח</s:String>
+    <s:String x:Key="start_menu_start_search">חיפוש</s:String>
+    <s:String x:Key="start_menu_search_programs">חפש תוכניות וקבצים</s:String>
+    <s:String x:Key="start_menu_see_more_results">הצג תוצאות נוספות</s:String>
+    <s:String x:Key="start_menu_devices_printers">התקנים ומדפסות</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">כיבוי</s:String>
+    <s:String x:Key="start_menu_see_all_results">הצג תוצאות נוספות</s:String>
+    <s:String x:Key="start_menu_back">הקודם</s:String>
+    <s:String x:Key="start_menu_recent_items">פריטים אחרונים</s:String>
+    <s:String x:Key="start_menu_computer">מחשב</s:String>
+    <s:String x:Key="start_menu_connect_to">התחבר אל</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">תוכניות ברירת מחדל</s:String>
+    <s:String x:Key="start_menu_sleep">שינה</s:String>
+    <s:String x:Key="start_menu_hibernate">מצב שינה עמוקה</s:String>
+    <s:String x:Key="start_menu_lock">נעל</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">החלף משתמש</s:String>
+    <s:String x:Key="start_menu_vista_restart">הפעל מחדש</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">כיבוי</s:String>
+    <s:String x:Key="start_menu_shut_down_options">אפשרויות כיבוי</s:String>
+    <s:String x:Key="start_menu_show_recent">הצג תוכניות אחרונות</s:String>
+    <s:String x:Key="start_menu_show_recently_added">הצג תוכניות שנוספו לאחרונה</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">פתח את כל התוכניות בתפריט נפרד</s:String>
+    <s:String x:Key="start_menu_organize_by">ארגן לפי</s:String>
+    <s:String x:Key="start_menu_organize_folder">תיקיות</s:String>
+    <s:String x:Key="start_menu_organize_name">שם</s:String>
+    <s:String x:Key="start_menu_organize_most_used">הנפוצות ביותר</s:String>
+    <s:String x:Key="start_menu_organize_date">תאריך</s:String>
+    <s:String x:Key="start_menu_restore_removed">החזר תוכניות שהוסרו</s:String>
+    <s:String x:Key="start_menu_change_picture">שנה תמונה...</s:String>
+    <s:String x:Key="start_menu_reset_picture">השתמש בתמונת Windows שלי</s:String>
+    <s:String x:Key="start_menu_pictures_filter">תמונות</s:String>
+    <s:String x:Key="start_menu_picture_error">לא ניתן היה להשתמש בתמונה זו.</s:String>
+    <s:String x:Key="start_menu_ten_start">התחל</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">נוספו לאחרונה</s:String>
+    <s:String x:Key="start_menu_ten_most_used">הנפוצות ביותר</s:String>
+    <s:String x:Key="start_menu_ten_pinned">מוצמדים</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">כאן יופיעו האריחים שלך. לחץ לחיצה ימנית על תוכנית ברשימה והצמד אותה לתפריט התחל.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">לא נמצאו תוכניות</s:String>
+    <s:String x:Key="start_menu_ten_power">צריכת חשמל</s:String>
+    <s:String x:Key="start_menu_ten_account">שנה הגדרות חשבון</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">התנתק</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">כיבוי</s:String>
+    <s:String x:Key="start_menu_ten_copying">מעתיק את האריחים מתפריט התחל של Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">העתק אריחים מתפריט התחל של Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">פעולה זו תחליף את האריחים הקיימים. להמשיך?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">העתק אריחים מתפריט התחל של Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows לא סיפק אריחים להעתקה.</s:String>
+    <s:String x:Key="start_menu_ten_folder">תיקיה</s:String>
+    <s:String x:Key="start_menu_ten_name_group">תן שם לקבוצה</s:String>
+    <s:String x:Key="start_menu_ten_unpin">בטל הצמדה לתפריט התחל</s:String>
+    <s:String x:Key="start_menu_ten_resize">שנה גודל</s:String>
+    <s:String x:Key="start_menu_ten_small">קטן</s:String>
+    <s:String x:Key="start_menu_ten_medium">בינוני</s:String>
+    <s:String x:Key="start_menu_ten_wide">רחב</s:String>
+    <s:String x:Key="start_menu_ten_large">גדול</s:String>
+    <s:String x:Key="start_menu_account_settings">חשבונות משתמשים</s:String>
+    <s:String x:Key="start_menu_run_as_admin">הפעל כמנהל</s:String>
+    <s:String x:Key="start_menu_troubleshoot">פתור בעיות תאימות</s:String>
+    <s:String x:Key="start_menu_run_as_user">הפעל כמשתמש אחר</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">הצמד לשורת המשימות</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">בטל הצמדה לשורת המשימות</s:String>
+    <s:String x:Key="start_menu_copy_path">העתק כנתיב</s:String>
+    <s:String x:Key="start_menu_previous_versions">שחזר גירסאות קודמות</s:String>
+    <s:String x:Key="start_menu_send_to">שלח אל</s:String>
+    <s:String x:Key="start_menu_copy">העתק</s:String>
+    <s:String x:Key="start_menu_rename">שנה שם</s:String>
+    <s:String x:Key="start_menu_ok">אישור</s:String>
+    <s:String x:Key="start_menu_uninstall">הסר התקנה</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">האם ברצונך להסיר את ההתקנה של {0}?</s:String>
+    <s:String x:Key="start_menu_delete">מחק</s:String>
+    <s:String x:Key="start_menu_delete_confirm">האם ברצונך להעביר את קיצור הדרך של {0} לסל המיחזור? פעולה זו אינה מסירה את התוכנית.</s:String>
+    <s:String x:Key="start_menu_properties">מאפיינים</s:String>
+    <s:String x:Key="start_menu_turn_off_title">כבה את המחשב</s:String>
+    <s:String x:Key="start_menu_log_off_title">התנתק</s:String>
+    <s:String x:Key="start_menu_stand_by">שינה</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">כיבוי</s:String>
+    <s:String x:Key="start_menu_restart">הפעל מחדש</s:String>
+    <s:String x:Key="start_menu_switch_user">החלף משתמש</s:String>
+    <s:String x:Key="start_menu_log_off_choice">התנתק</s:String>
+    <s:String x:Key="start_menu_cancel">ביטול</s:String>
+    <s:String x:Key="start_menu_open_location">פתח את מיקום הקובץ</s:String>
+    <s:String x:Key="start_menu_pin">הצמד לתפריט התחל</s:String>
+    <s:String x:Key="start_menu_unpin">בטל הצמדה לתפריט התחל</s:String>
+    <s:String x:Key="start_menu_remove">הסר מרשימה זו</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">חלונות</s:String>
+    <s:String x:Key="use_themed_volume">השתמש בחלון עוצמת קול עם ערכת נושא</s:String>
+    <s:String x:Key="volume_title">עוצמת קול</s:String>
+    <s:String x:Key="volume_mute">השתק</s:String>
+    <s:String x:Key="show_window_borders">החל את ערכת הנושא על שורות הכותרת של כל החלונות</s:String>
+    <s:String x:Key="window_borders_note">תוכניות שמציירות בעצמן את שורת הכותרת שלהן נשארות כפי שהן.</s:String>
+    <s:String x:Key="firefox_theme_heading">ערכת נושא</s:String>
+    <s:String x:Key="firefox_profile_option">פרופיל Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">ערכת נושא עבור Firefox:</s:String>
+    <s:String x:Key="firefox_apply">החל</s:String>
+    <s:String x:Key="firefox_now_theme">בשימוש כעת: {0}</s:String>
+    <s:String x:Key="firefox_now_own">בשימוש כעת: קובץ userChrome.css משלך</s:String>
+    <s:String x:Key="firefox_now_none">בשימוש כעת: ללא ערכת נושא של RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">לא נמצא פרופיל של Firefox. הפעל את Firefox פעם אחת, ולאחר מכן פתח שוב כרטיסייה זו.</s:String>
+    <s:String x:Key="firefox_backups_heading">גיבויים</s:String>
+    <s:String x:Key="firefox_open_folder">פתח תיקייה</s:String>
+    <s:String x:Key="firefox_restore">שחזר</s:String>
+    <s:String x:Key="firefox_backup_note">כל שינוי יוצר תחילה גיבוי, גם בעת שחזור.</s:String>
+    <s:String x:Key="firefox_replace_own">בפרופיל זה יש קובץ userChrome.css שלא הגיע מ-RetroBar. הוא יישמר בגיבוי וערכת הנושא תתפוס את מקומו. הקבצים האחרים שלך יישארו. האם להמשיך?</s:String>
+    <s:String x:Key="firefox_applied">{0} מוכן.</s:String>
+    <s:String x:Key="firefox_restored">הגיבוי שוחזר.</s:String>
+    <s:String x:Key="firefox_restart">Firefox פתוח. סגור את כל החלונות שלו והפעל אותו שוב כדי לראות את השינוי.</s:String>
+    <s:String x:Key="firefox_start">הפעל את Firefox כדי לראות את השינוי.</s:String>
+    <s:String x:Key="firefox_restore_question">האם לשחזר גיבוי זה? הוא יחליף את ערכת הנושא שנמצאת כעת ב-Firefox.</s:String>
+    <s:String x:Key="firefox_apply_failed">לא ניתן היה להחיל את ערכת הנושא. אם תיקיית הפרופיל פתוחה בתוכנית אחרת, סגור אותה ונסה שוב.</s:String>
+    <s:String x:Key="firefox_restore_failed">לא ניתן היה לשחזר את הגיבוי. אם תיקיית הפרופיל פתוחה בתוכנית אחרת, סגור אותה ונסה שוב.</s:String>
+
 </ResourceDictionary>

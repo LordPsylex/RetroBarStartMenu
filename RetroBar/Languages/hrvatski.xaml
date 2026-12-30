@@ -183,4 +183,174 @@
     <s:String x:Key="ime_conversion_general">_Generalno</s:String>
     <s:String x:Key="ime_conversion_none">_Bez pretvorbe</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Izbornik Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Slika</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Prikaži dijaloški okvir za isključivanje</s:String>
+    <s:String x:Key="start_menu_layout_option">_Raspored:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Prema temi</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animiraj pozadinu</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">P_odizbornici:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Crna</s:String>
+        <s:String>Srebrna</s:String>
+        <s:String>Bijela</s:String>
+        <s:String>Siva</s:String>
+        <s:String>Karbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Prikaži _korisničko ime umjesto teksta u logotipu teme</s:String>
+    <s:String x:Key="start_menu_theme_option">_Teme:</s:String>
+    <s:String x:Key="start_menu_theme_same">Isto kao programska traka</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Najviše prikvačenih programa:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Na_jviše nedavnih programa:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatski</s:String>
+    <s:String x:Key="start_menu_flyout_option">Otvori _Sve programe u zasebnom izborniku (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Or_ganiziraj Sve programe prema:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mape</s:String>
+        <s:String>Naziv</s:String>
+        <s:String>Najčešće korišteno</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Koristi _izbornik Start s temom</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Ot_vori ga tipkom Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Svi programi</s:String>
+    <s:String x:Key="start_menu_email">E-pošta</s:String>
+    <s:String x:Key="start_menu_my_documents">Moji dokumenti</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Moji nedavni dokumenti</s:String>
+    <s:String x:Key="start_menu_my_pictures">Moje slike</s:String>
+    <s:String x:Key="start_menu_my_music">Moja glazba</s:String>
+    <s:String x:Key="start_menu_my_computer">Moje računalo</s:String>
+    <s:String x:Key="start_menu_control_panel">Upravljačka ploča</s:String>
+    <s:String x:Key="start_menu_default_programs">Zadani programi</s:String>
+    <s:String x:Key="start_menu_printers">Pisači i faksovi</s:String>
+    <s:String x:Key="start_menu_help">Pomoć i podrška</s:String>
+    <s:String x:Key="start_menu_turn_off">Isključi računalo</s:String>
+    <s:String x:Key="start_menu_programs">Programi</s:String>
+    <s:String x:Key="start_menu_settings">Postavke</s:String>
+    <s:String x:Key="start_menu_search">Pretraži</s:String>
+    <s:String x:Key="start_menu_run">Pokreni...</s:String>
+    <s:String x:Key="start_menu_log_off">Odjava</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Jeste li sigurni da se želite odjaviti?</s:String>
+    <s:String x:Key="start_menu_shut_down">Isključi...</s:String>
+    <s:String x:Key="start_menu_empty">(Prazno)</s:String>
+    <s:String x:Key="start_menu_loading">Učitavanje...</s:String>
+    <s:String x:Key="start_menu_open">_Otvori</s:String>
+    <s:String x:Key="start_menu_start_search">Pretraži</s:String>
+    <s:String x:Key="start_menu_search_programs">Pretraži programe i datoteke</s:String>
+    <s:String x:Key="start_menu_see_more_results">Prikaži više rezultata</s:String>
+    <s:String x:Key="start_menu_devices_printers">Uređaji i pisači</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_see_all_results">Prikaži više rezultata</s:String>
+    <s:String x:Key="start_menu_back">Natrag</s:String>
+    <s:String x:Key="start_menu_recent_items">Nedavne stavke</s:String>
+    <s:String x:Key="start_menu_computer">Računalo</s:String>
+    <s:String x:Key="start_menu_connect_to">Poveži se s</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Zadani programi</s:String>
+    <s:String x:Key="start_menu_sleep">Stanje mirovanja</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernacija</s:String>
+    <s:String x:Key="start_menu_lock">Zaključaj</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Promijeni korisnika</s:String>
+    <s:String x:Key="start_menu_vista_restart">Ponovno pokreni</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Mogućnosti isključivanja</s:String>
+    <s:String x:Key="start_menu_show_recent">Prika_ži nedavne programe</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Prikaži nedavno dodane programe</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Otvori _Sve programe u zasebnom izborniku</s:String>
+    <s:String x:Key="start_menu_organize_by">Organiziraj prema</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mape</s:String>
+    <s:String x:Key="start_menu_organize_name">Naziv</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Najčešće korišteno</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Vrati uklonjene programe</s:String>
+    <s:String x:Key="start_menu_change_picture">Promijeni sliku...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Koristi moju sliku iz sustava Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Slike</s:String>
+    <s:String x:Key="start_menu_picture_error">Ovu sliku nije moguće koristiti.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nedavno dodano</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Najčešće korišteno</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Prikvačeno</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Ovdje dolaze vaše pločice. Desnom tipkom miša kliknite program na popisu i prikvačite ga na izbornik Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nema pronađenih programa</s:String>
+    <s:String x:Key="start_menu_ten_power">Napajanje</s:String>
+    <s:String x:Key="start_menu_ten_account">Promijeni postavke računa</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Odjava</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Isključi</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopiranje pločica iz izbornika Start sustava Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiraj pločice iz izbornika Start sustava Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Ovo zamjenjuje vaše trenutačne pločice. Nastaviti?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiraj pločice iz izbornika Start sustava Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows nije dao pločice za kopiranje.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mapa</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Imenuj grupu</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Otkvači s _izbornika Start</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Promijeni veličinu</s:String>
+    <s:String x:Key="start_menu_ten_small">_Malo</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Srednje</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Široko</s:String>
+    <s:String x:Key="start_menu_ten_large">_Veliko</s:String>
+    <s:String x:Key="start_menu_account_settings">Korisnički računi</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Pokreni kao _administrator</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Otkloni poteškoće s kompatibilnošću</s:String>
+    <s:String x:Key="start_menu_run_as_user">Pokreni kao drugi korisnik</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Prikvači na programsku traku</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Otkvači s programske trake</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiraj kao put</s:String>
+    <s:String x:Key="start_menu_previous_versions">Vrati prethodne verzije</s:String>
+    <s:String x:Key="start_menu_send_to">Pošalji u</s:String>
+    <s:String x:Key="start_menu_copy">Kopiraj</s:String>
+    <s:String x:Key="start_menu_rename">Preimenuj</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">_Deinstaliraj</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Želite li deinstalirati {0}?</s:String>
+    <s:String x:Key="start_menu_delete">I_zbriši</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Želite li premjestiti prečac za {0} u koš za smeće? Time se program ne deinstalira.</s:String>
+    <s:String x:Key="start_menu_properties">Svo_jstva</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Isključi računalo</s:String>
+    <s:String x:Key="start_menu_log_off_title">Odjava</s:String>
+    <s:String x:Key="start_menu_stand_by">_Stanje mirovanja</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Isključi</s:String>
+    <s:String x:Key="start_menu_restart">_Ponovno pokreni</s:String>
+    <s:String x:Key="start_menu_switch_user">Promijeni _korisnika</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Odjava</s:String>
+    <s:String x:Key="start_menu_cancel">Odustani</s:String>
+    <s:String x:Key="start_menu_open_location">Otvori _mjesto datoteke</s:String>
+    <s:String x:Key="start_menu_pin">Prikvači _na izbornik Start</s:String>
+    <s:String x:Key="start_menu_unpin">O_tkvači s izbornika Start</s:String>
+    <s:String x:Key="start_menu_remove">_Ukloni s ovog popisa</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Prozori</s:String>
+    <s:String x:Key="use_themed_volume">Koristi prozor glasnoće s temom</s:String>
+    <s:String x:Key="volume_title">Glasnoća</s:String>
+    <s:String x:Key="volume_mute">_Isključi zvuk</s:String>
+    <s:String x:Key="show_window_borders">Primijeni temu na _naslovne trake svih prozora</s:String>
+    <s:String x:Key="window_borders_note">Programi koji sami crtaju svoju naslovnu traku ostaju kakvi jesu.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefoxa:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema za Firefox:</s:String>
+    <s:String x:Key="firefox_apply">P_rimijeni</s:String>
+    <s:String x:Key="firefox_now_theme">Trenutno se koristi: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Trenutno se koristi: vaš vlastiti userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Trenutno se koristi: nema teme RetroBara</s:String>
+    <s:String x:Key="firefox_no_profile">Nije pronađen nijedan profil Firefoxa. Jednom pokrenite Firefox, a zatim ponovno otvorite ovu karticu.</s:String>
+    <s:String x:Key="firefox_backups_heading">Sigurnosne kopije</s:String>
+    <s:String x:Key="firefox_open_folder">Otvori _mapu</s:String>
+    <s:String x:Key="firefox_restore">_Vrati</s:String>
+    <s:String x:Key="firefox_backup_note">Svaka promjena najprije stvara sigurnosnu kopiju, i kod vraćanja.</s:String>
+    <s:String x:Key="firefox_replace_own">Ovaj profil ima userChrome.css koji nije iz RetroBara. Spremit će se u sigurnosnu kopiju, a tema će doći na njegovo mjesto. Vaše ostale datoteke ostaju. Želite li nastaviti?</s:String>
+    <s:String x:Key="firefox_applied">{0}: spremno.</s:String>
+    <s:String x:Key="firefox_restored">Sigurnosna kopija je vraćena.</s:String>
+    <s:String x:Key="firefox_restart">Firefox je otvoren. Zatvorite sve njegove prozore i ponovno ga pokrenite da biste vidjeli promjenu.</s:String>
+    <s:String x:Key="firefox_start">Pokrenite Firefox da biste vidjeli promjenu.</s:String>
+    <s:String x:Key="firefox_restore_question">Želite li vratiti ovu sigurnosnu kopiju? Zamjenjuje temu koju Firefox sada ima.</s:String>
+    <s:String x:Key="firefox_apply_failed">Temu nije moguće primijeniti. Ako je mapa profila otvorena u drugom programu, zatvorite ga i pokušajte ponovno.</s:String>
+    <s:String x:Key="firefox_restore_failed">Sigurnosnu kopiju nije moguće vratiti. Ako je mapa profila otvorena u drugom programu, zatvorite ga i pokušajte ponovno.</s:String>
+
 </ResourceDictionary>

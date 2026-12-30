@@ -103,4 +103,174 @@
     <s:String x:Key="hide">Skryť</s:String>
 
     <s:String x:Key="open_folder">&amp;Otvoriť priečinok</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Ponuka Štart</s:String>
+    <s:String x:Key="start_menu_picture_heading">Obrázok</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Zobraziť dialógové okno vypnutia</s:String>
+    <s:String x:Key="start_menu_layout_option">_Rozloženie:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Podľa motívu</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animovať pozadie</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Podponuky:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Čierna</s:String>
+        <s:String>Strieborná</s:String>
+        <s:String>Biela</s:String>
+        <s:String>Sivá</s:String>
+        <s:String>Karbónová</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Zobraziť _meno používateľa namiesto textu v logu motívu</s:String>
+    <s:String x:Key="start_menu_theme_option">_Téma:</s:String>
+    <s:String x:Key="start_menu_theme_same">Rovnaký ako panel úloh</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Najviac pripnutých programov:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Na_jviac naposledy použitých programov:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automaticky</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Otvárať Všetky programy v samostatnej ponuke (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Usporiadať Všetky programy podľa:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Priečinky</s:String>
+        <s:String>Názov</s:String>
+        <s:String>Najpoužívanejšie</s:String>
+        <s:String>Dátum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Použiť ponuku _Štart s motívom</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Otvárať ju _klávesom Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Všetky programy</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Moje dokumenty</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Posledné dokumenty</s:String>
+    <s:String x:Key="start_menu_my_pictures">Moje obrázky</s:String>
+    <s:String x:Key="start_menu_my_music">Moja hudba</s:String>
+    <s:String x:Key="start_menu_my_computer">Tento počítač</s:String>
+    <s:String x:Key="start_menu_control_panel">Ovládací panel</s:String>
+    <s:String x:Key="start_menu_default_programs">Predvolené programy</s:String>
+    <s:String x:Key="start_menu_printers">Tlačiarne a faxy</s:String>
+    <s:String x:Key="start_menu_help">Pomoc a technická podpora</s:String>
+    <s:String x:Key="start_menu_turn_off">Vypnúť počítač</s:String>
+    <s:String x:Key="start_menu_programs">Programy</s:String>
+    <s:String x:Key="start_menu_settings">Nastavenie</s:String>
+    <s:String x:Key="start_menu_search">Hľadať</s:String>
+    <s:String x:Key="start_menu_run">Spustiť...</s:String>
+    <s:String x:Key="start_menu_log_off">Odhlásiť</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Naozaj sa chcete odhlásiť?</s:String>
+    <s:String x:Key="start_menu_shut_down">Vypnúť...</s:String>
+    <s:String x:Key="start_menu_empty">(Prázdne)</s:String>
+    <s:String x:Key="start_menu_loading">Načítava sa...</s:String>
+    <s:String x:Key="start_menu_open">_Otvoriť</s:String>
+    <s:String x:Key="start_menu_start_search">Hľadať</s:String>
+    <s:String x:Key="start_menu_search_programs">Prehľadať programy a súbory</s:String>
+    <s:String x:Key="start_menu_see_more_results">Zobraziť ďalšie výsledky</s:String>
+    <s:String x:Key="start_menu_devices_printers">Zariadenia a tlačiarne</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Vypnúť</s:String>
+    <s:String x:Key="start_menu_see_all_results">Zobraziť ďalšie výsledky</s:String>
+    <s:String x:Key="start_menu_back">Späť</s:String>
+    <s:String x:Key="start_menu_recent_items">Posledné položky</s:String>
+    <s:String x:Key="start_menu_computer">Počítač</s:String>
+    <s:String x:Key="start_menu_connect_to">Pripojiť k</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Predvolené programy</s:String>
+    <s:String x:Key="start_menu_sleep">Režim spánku</s:String>
+    <s:String x:Key="start_menu_hibernate">Režim dlhodobého spánku</s:String>
+    <s:String x:Key="start_menu_lock">Zamknúť</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Prepnúť používateľa</s:String>
+    <s:String x:Key="start_menu_vista_restart">Reštartovať</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Vypnúť</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Možnosti vypnutia</s:String>
+    <s:String x:Key="start_menu_show_recent">Zo_braziť naposledy použité programy</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Zobraziť nedávno pridané programy</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Otvárať _Všetky programy v samostatnej ponuke</s:String>
+    <s:String x:Key="start_menu_organize_by">Usporiadať podľa</s:String>
+    <s:String x:Key="start_menu_organize_folder">Priečinky</s:String>
+    <s:String x:Key="start_menu_organize_name">Názov</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Najpoužívanejšie</s:String>
+    <s:String x:Key="start_menu_organize_date">Dátum</s:String>
+    <s:String x:Key="start_menu_restore_removed">Vrátiť odstránené _programy</s:String>
+    <s:String x:Key="start_menu_change_picture">Zmeniť obrázok...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Použiť môj obrázok zo systému Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Obrázky</s:String>
+    <s:String x:Key="start_menu_picture_error">Tento obrázok sa nedá použiť.</s:String>
+    <s:String x:Key="start_menu_ten_start">Štart</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nedávno pridané</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Najpoužívanejšie</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Pripnuté</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Sem prídu vaše dlaždice. Kliknite pravým tlačidlom myši na program v zozname a pripnite ho na ponuku Štart.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Nenašli sa žiadne programy</s:String>
+    <s:String x:Key="start_menu_ten_power">Napájanie</s:String>
+    <s:String x:Key="start_menu_ten_account">Zmeniť nastavenie konta</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Odhlásiť</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Vypnúť</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopírujú sa dlaždice z ponuky Štart systému Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopírovať dlaždice z ponuky Štart systému Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Týmto sa nahradia vaše súčasné dlaždice. Pokračovať?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopírovať dlaždice z ponuky Štart systému Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Systém Windows neposkytol žiadne dlaždice na kopírovanie.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Priečinok</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Pomenovať skupinu</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Odopnúť _z ponuky Štart</s:String>
+    <s:String x:Key="start_menu_ten_resize">Z_meniť veľkosť</s:String>
+    <s:String x:Key="start_menu_ten_small">_Malá</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Stredná</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Široká</s:String>
+    <s:String x:Key="start_menu_ten_large">_Veľká</s:String>
+    <s:String x:Key="start_menu_account_settings">Používateľské kontá</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Spustiť ako správca</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Riešiť problémy s kompatibilitou</s:String>
+    <s:String x:Key="start_menu_run_as_user">Spustiť ako iný používateľ</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Pripnúť na panel úloh</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Odopnúť z panela úloh</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopírovať ako cestu</s:String>
+    <s:String x:Key="start_menu_previous_versions">Obnoviť predchádzajúce verzie</s:String>
+    <s:String x:Key="start_menu_send_to">Odoslať kam</s:String>
+    <s:String x:Key="start_menu_copy">Kopírovať</s:String>
+    <s:String x:Key="start_menu_rename">Premenovať</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">O_dinštalovať</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Chcete odinštalovať program {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Ods_trániť</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Chcete presunúť odkaz na program {0} do Koša? Program sa tým neodinštaluje.</s:String>
+    <s:String x:Key="start_menu_properties">V_lastnosti</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Vypnúť počítač</s:String>
+    <s:String x:Key="start_menu_log_off_title">Odhlásiť</s:String>
+    <s:String x:Key="start_menu_stand_by">_Režim spánku</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Vypnúť</s:String>
+    <s:String x:Key="start_menu_restart">R_eštartovať</s:String>
+    <s:String x:Key="start_menu_switch_user">_Prepnúť používateľa</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Odhlásiť</s:String>
+    <s:String x:Key="start_menu_cancel">Zrušiť</s:String>
+    <s:String x:Key="start_menu_open_location">Otvoriť _umiestnenie súboru</s:String>
+    <s:String x:Key="start_menu_pin">Pripnúť _na ponuku Štart</s:String>
+    <s:String x:Key="start_menu_unpin">Odopnúť z ponuky _Štart</s:String>
+    <s:String x:Key="start_menu_remove">Odst_rániť z tohto zoznamu</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Okná</s:String>
+    <s:String x:Key="use_themed_volume">Použiť okno hlasitosti s motívom</s:String>
+    <s:String x:Key="volume_title">Hlasitosť</s:String>
+    <s:String x:Key="volume_mute">_Stlmiť</s:String>
+    <s:String x:Key="show_window_borders">Použiť motív na _záhlavia všetkých okien</s:String>
+    <s:String x:Key="window_borders_note">Programy, ktoré si záhlavie kreslia samy, zostanú bez zmeny.</s:String>
+    <s:String x:Key="firefox_theme_heading">Motív</s:String>
+    <s:String x:Key="firefox_profile_option">_Profil Firefoxu:</s:String>
+    <s:String x:Key="firefox_theme_option">_Motív pre Firefox:</s:String>
+    <s:String x:Key="firefox_apply">Po_užiť</s:String>
+    <s:String x:Key="firefox_now_theme">Teraz sa používa: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Teraz sa používa: vlastný súbor userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Teraz sa používa: žiadny motív RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Nenašiel sa žiadny profil Firefoxu. Spustite raz Firefox a potom túto kartu otvorte znova.</s:String>
+    <s:String x:Key="firefox_backups_heading">Zálohy</s:String>
+    <s:String x:Key="firefox_open_folder">Otvoriť prie_činok</s:String>
+    <s:String x:Key="firefox_restore">_Obnoviť</s:String>
+    <s:String x:Key="firefox_backup_note">Pred každou zmenou sa vytvorí záloha, aj pri obnovení.</s:String>
+    <s:String x:Key="firefox_replace_own">Tento profil obsahuje súbor userChrome.css, ktorý nepochádza z RetroBaru. Uloží sa do zálohy a nahradí ho motív. Ostatné súbory zostanú. Chcete pokračovať?</s:String>
+    <s:String x:Key="firefox_applied">{0}: hotovo.</s:String>
+    <s:String x:Key="firefox_restored">Záloha bola obnovená.</s:String>
+    <s:String x:Key="firefox_restart">Firefox je spustený. Zmenu uvidíte, keď zatvoríte všetky jeho okná a znova ho spustíte.</s:String>
+    <s:String x:Key="firefox_start">Zmenu uvidíte po spustení Firefoxu.</s:String>
+    <s:String x:Key="firefox_restore_question">Chcete obnoviť túto zálohu? Nahradí motív, ktorý má Firefox teraz.</s:String>
+    <s:String x:Key="firefox_apply_failed">Motív sa nepodarilo použiť. Ak je priečinok profilu otvorený v inom programe, zatvorte ho a skúste to znova.</s:String>
+    <s:String x:Key="firefox_restore_failed">Zálohu sa nepodarilo obnoviť. Ak je priečinok profilu otvorený v inom programe, zatvorte ho a skúste to znova.</s:String>
+
 </ResourceDictionary>

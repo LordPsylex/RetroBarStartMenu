@@ -109,4 +109,175 @@
     <s:String x:Key="open_folder">&amp;เปิดโฟลเดอร์</s:String>
 
     <FontFamily x:Key="start_text_xp_font_family">Tahoma</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">เมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_picture_heading">รูปภาพ</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">แสดงกล่องโต้ตอบการปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_layout_option">เค้าโครง:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>กำหนดโดยธีม</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">ทำให้พื้นหลังเคลื่อนไหว</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">เมนูย่อย:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>ดำ</s:String>
+        <s:String>เงิน</s:String>
+        <s:String>ขาว</s:String>
+        <s:String>เทา</s:String>
+        <s:String>คาร์บอน</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">แสดงชื่อผู้ใช้แทนข้อความในโลโก้ของธีม</s:String>
+    <s:String x:Key="start_menu_theme_option">ชุดรูปแบบ:</s:String>
+    <s:String x:Key="start_menu_theme_same">เหมือนกับแถบงาน</s:String>
+    <s:String x:Key="start_menu_pinned_limit">จำนวนโปรแกรมที่ปักหมุดสูงสุด:</s:String>
+    <s:String x:Key="start_menu_recent_limit">จำนวนโปรแกรมล่าสุดสูงสุด:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">อัตโนมัติ</s:String>
+    <s:String x:Key="start_menu_flyout_option">เปิดโปรแกรมทั้งหมดในเมนูแยก (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">จัดระเบียบโปรแกรมทั้งหมดตาม:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>โฟลเดอร์</s:String>
+        <s:String>ชื่อ</s:String>
+        <s:String>ใช้มากที่สุด</s:String>
+        <s:String>วันที่</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">ใช้เมนูเริ่มตามธีม</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">เปิดด้วยปุ่ม Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">โปรแกรมทั้งหมด</s:String>
+    <s:String x:Key="start_menu_internet">อินเทอร์เน็ต</s:String>
+    <s:String x:Key="start_menu_email">อีเมล</s:String>
+    <s:String x:Key="start_menu_my_documents">เอกสารของฉัน</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">เอกสารล่าสุดของฉัน</s:String>
+    <s:String x:Key="start_menu_my_pictures">รูปภาพของฉัน</s:String>
+    <s:String x:Key="start_menu_my_music">เพลงของฉัน</s:String>
+    <s:String x:Key="start_menu_my_computer">คอมพิวเตอร์ของฉัน</s:String>
+    <s:String x:Key="start_menu_control_panel">แผงควบคุม</s:String>
+    <s:String x:Key="start_menu_default_programs">โปรแกรมเริ่มต้น</s:String>
+    <s:String x:Key="start_menu_printers">เครื่องพิมพ์และโทรสาร</s:String>
+    <s:String x:Key="start_menu_help">วิธีใช้และการสนับสนุน</s:String>
+    <s:String x:Key="start_menu_turn_off">ปิดคอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_programs">โปรแกรม</s:String>
+    <s:String x:Key="start_menu_settings">การตั้งค่า</s:String>
+    <s:String x:Key="start_menu_search">ค้นหา</s:String>
+    <s:String x:Key="start_menu_run">เรียกใช้...</s:String>
+    <s:String x:Key="start_menu_log_off">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_shut_down">ปิดเครื่อง...</s:String>
+    <s:String x:Key="start_menu_empty">(ว่าง)</s:String>
+    <s:String x:Key="start_menu_loading">กำลังโหลด...</s:String>
+    <s:String x:Key="start_menu_open">เปิด</s:String>
+    <s:String x:Key="start_menu_start_search">ค้นหา</s:String>
+    <s:String x:Key="start_menu_search_programs">ค้นหาโปรแกรมและแฟ้ม</s:String>
+    <s:String x:Key="start_menu_see_more_results">ดูผลลัพธ์เพิ่มเติม</s:String>
+    <s:String x:Key="start_menu_devices_printers">อุปกรณ์และเครื่องพิมพ์</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_see_all_results">ดูผลลัพธ์เพิ่มเติม</s:String>
+    <s:String x:Key="start_menu_back">ย้อนกลับ</s:String>
+    <s:String x:Key="start_menu_recent_items">รายการล่าสุด</s:String>
+    <s:String x:Key="start_menu_computer">คอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_connect_to">เชื่อมต่อกับ</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">โปรแกรมเริ่มต้น</s:String>
+    <s:String x:Key="start_menu_sleep">สลีป</s:String>
+    <s:String x:Key="start_menu_hibernate">ไฮเบอร์เนต</s:String>
+    <s:String x:Key="start_menu_lock">ล็อก</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">สลับผู้ใช้</s:String>
+    <s:String x:Key="start_menu_vista_restart">เริ่มระบบใหม่</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_shut_down_options">ตัวเลือกการปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_show_recent">แสดงโปรแกรมล่าสุด</s:String>
+    <s:String x:Key="start_menu_show_recently_added">แสดงโปรแกรมที่เพิ่มล่าสุด</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">เปิดโปรแกรมทั้งหมดในเมนูแยก</s:String>
+    <s:String x:Key="start_menu_organize_by">จัดระเบียบตาม</s:String>
+    <s:String x:Key="start_menu_organize_folder">โฟลเดอร์</s:String>
+    <s:String x:Key="start_menu_organize_name">ชื่อ</s:String>
+    <s:String x:Key="start_menu_organize_most_used">ใช้มากที่สุด</s:String>
+    <s:String x:Key="start_menu_organize_date">วันที่</s:String>
+    <s:String x:Key="start_menu_restore_removed">นำโปรแกรมที่เอาออกกลับมา</s:String>
+    <s:String x:Key="start_menu_change_picture">เปลี่ยนรูปภาพ...</s:String>
+    <s:String x:Key="start_menu_reset_picture">ใช้รูปภาพ Windows ของฉัน</s:String>
+    <s:String x:Key="start_menu_pictures_filter">รูปภาพ</s:String>
+    <s:String x:Key="start_menu_picture_error">ไม่สามารถใช้รูปภาพนี้ได้</s:String>
+    <s:String x:Key="start_menu_ten_start">เริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">เพิ่มล่าสุด</s:String>
+    <s:String x:Key="start_menu_ten_most_used">ใช้มากที่สุด</s:String>
+    <s:String x:Key="start_menu_ten_pinned">ปักหมุดแล้ว</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">ไทล์ของคุณจะอยู่ที่นี่ คลิกขวาที่โปรแกรมในรายการแล้วปักหมุดไปยังเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_no_results">ไม่พบโปรแกรม</s:String>
+    <s:String x:Key="start_menu_ten_power">พลังงาน</s:String>
+    <s:String x:Key="start_menu_ten_account">เปลี่ยนการตั้งค่าบัญชี</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_ten_copying">กำลังคัดลอกไทล์จากเมนูเริ่มของ Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">คัดลอกไทล์จากเมนูเริ่มของ Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">การดำเนินการนี้จะแทนที่ไทล์ปัจจุบันของคุณ ดำเนินการต่อหรือไม่</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">คัดลอกไทล์จากเมนูเริ่มของ Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows ไม่ได้ให้ไทล์สำหรับคัดลอก</s:String>
+    <s:String x:Key="start_menu_ten_folder">โฟลเดอร์</s:String>
+    <s:String x:Key="start_menu_ten_name_group">ตั้งชื่อกลุ่ม</s:String>
+    <s:String x:Key="start_menu_ten_unpin">ถอนหมุดจากเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_ten_resize">ปรับขนาด</s:String>
+    <s:String x:Key="start_menu_ten_small">เล็ก</s:String>
+    <s:String x:Key="start_menu_ten_medium">กลาง</s:String>
+    <s:String x:Key="start_menu_ten_wide">กว้าง</s:String>
+    <s:String x:Key="start_menu_ten_large">ใหญ่</s:String>
+    <s:String x:Key="start_menu_account_settings">บัญชีผู้ใช้</s:String>
+    <s:String x:Key="start_menu_run_as_admin">เรียกใช้ในฐานะผู้ดูแล</s:String>
+    <s:String x:Key="start_menu_troubleshoot">แก้ไขปัญหาความเข้ากันได้</s:String>
+    <s:String x:Key="start_menu_run_as_user">เรียกใช้เป็นผู้ใช้อื่น</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">ปักหมุดไปยังแถบงาน</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">ถอนหมุดจากแถบงาน</s:String>
+    <s:String x:Key="start_menu_copy_path">คัดลอกเป็นเส้นทาง</s:String>
+    <s:String x:Key="start_menu_previous_versions">คืนค่าเวอร์ชันก่อนหน้า</s:String>
+    <s:String x:Key="start_menu_send_to">ส่งไปยัง</s:String>
+    <s:String x:Key="start_menu_copy">คัดลอก</s:String>
+    <s:String x:Key="start_menu_rename">เปลี่ยนชื่อ</s:String>
+    <s:String x:Key="start_menu_ok">ตกลง</s:String>
+    <s:String x:Key="start_menu_uninstall">ถอนการติดตั้ง</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">คุณต้องการถอนการติดตั้ง {0} หรือไม่</s:String>
+    <s:String x:Key="start_menu_delete">ลบ</s:String>
+    <s:String x:Key="start_menu_delete_confirm">คุณต้องการย้ายทางลัดของ {0} ไปยังถังรีไซเคิลหรือไม่ การดำเนินการนี้ไม่ได้ถอนการติดตั้งโปรแกรม</s:String>
+    <s:String x:Key="start_menu_properties">คุณสมบัติ</s:String>
+    <s:String x:Key="start_menu_turn_off_title">ปิดคอมพิวเตอร์</s:String>
+    <s:String x:Key="start_menu_log_off_title">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_stand_by">สลีป</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">ปิดเครื่อง</s:String>
+    <s:String x:Key="start_menu_restart">เริ่มระบบใหม่</s:String>
+    <s:String x:Key="start_menu_switch_user">สลับผู้ใช้</s:String>
+    <s:String x:Key="start_menu_log_off_choice">ออกจากระบบ</s:String>
+    <s:String x:Key="start_menu_cancel">ยกเลิก</s:String>
+    <s:String x:Key="start_menu_open_location">เปิดตำแหน่งแฟ้ม</s:String>
+    <s:String x:Key="start_menu_pin">ปักหมุดไปยังเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_unpin">ถอนหมุดจากเมนูเริ่ม</s:String>
+    <s:String x:Key="start_menu_remove">เอาออกจากรายการนี้</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">หน้าต่าง</s:String>
+    <s:String x:Key="use_themed_volume">ใช้หน้าต่างระดับเสียงตามธีม</s:String>
+    <s:String x:Key="volume_title">ระดับเสียง</s:String>
+    <s:String x:Key="volume_mute">ปิดเสียง</s:String>
+    <s:String x:Key="show_window_borders">ใช้ธีมกับแถบชื่อเรื่องของทุกหน้าต่าง</s:String>
+    <s:String x:Key="window_borders_note">โปรแกรมที่วาดแถบชื่อเรื่องเองจะยังคงเหมือนเดิม</s:String>
+    <s:String x:Key="firefox_theme_heading">ธีม</s:String>
+    <s:String x:Key="firefox_profile_option">โปรไฟล์ Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">ธีมสำหรับ Firefox:</s:String>
+    <s:String x:Key="firefox_apply">นำไปใช้</s:String>
+    <s:String x:Key="firefox_now_theme">ใช้อยู่ขณะนี้: {0}</s:String>
+    <s:String x:Key="firefox_now_own">ใช้อยู่ขณะนี้: userChrome.css ของคุณเอง</s:String>
+    <s:String x:Key="firefox_now_none">ใช้อยู่ขณะนี้: ไม่มีธีมของ RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">ไม่พบโปรไฟล์ Firefox เปิด Firefox หนึ่งครั้ง แล้วเปิดแท็บนี้อีกครั้ง</s:String>
+    <s:String x:Key="firefox_backups_heading">ข้อมูลสำรอง</s:String>
+    <s:String x:Key="firefox_open_folder">เปิดโฟลเดอร์</s:String>
+    <s:String x:Key="firefox_restore">คืนค่า</s:String>
+    <s:String x:Key="firefox_backup_note">ทุกการเปลี่ยนแปลงจะสำรองข้อมูลก่อน รวมถึงเมื่อคืนค่าด้วย</s:String>
+    <s:String x:Key="firefox_replace_own">โปรไฟล์นี้มี userChrome.css ที่ไม่ได้มาจาก RetroBar ไฟล์นั้นจะถูกสำรองไว้และธีมจะเข้ามาแทนที่ ไฟล์อื่นของคุณจะยังคงอยู่ คุณต้องการดำเนินการต่อหรือไม่</s:String>
+    <s:String x:Key="firefox_applied">{0} พร้อมแล้ว</s:String>
+    <s:String x:Key="firefox_restored">คืนค่าข้อมูลสำรองแล้ว</s:String>
+    <s:String x:Key="firefox_restart">Firefox เปิดอยู่ ปิดหน้าต่างทั้งหมดแล้วเปิดใหม่เพื่อดูการเปลี่ยนแปลง</s:String>
+    <s:String x:Key="firefox_start">เปิด Firefox เพื่อดูการเปลี่ยนแปลง</s:String>
+    <s:String x:Key="firefox_restore_question">คุณต้องการคืนค่าข้อมูลสำรองนี้หรือไม่ ข้อมูลนี้จะแทนที่ธีมที่อยู่ใน Firefox ขณะนี้</s:String>
+    <s:String x:Key="firefox_apply_failed">ไม่สามารถใช้ธีมได้ หากโฟลเดอร์โปรไฟล์เปิดอยู่ในโปรแกรมอื่น ให้ปิดโปรแกรมนั้นแล้วลองอีกครั้ง</s:String>
+    <s:String x:Key="firefox_restore_failed">ไม่สามารถคืนค่าข้อมูลสำรองได้ หากโฟลเดอร์โปรไฟล์เปิดอยู่ในโปรแกรมอื่น ให้ปิดโปรแกรมนั้นแล้วลองอีกครั้ง</s:String>
+
 </ResourceDictionary>

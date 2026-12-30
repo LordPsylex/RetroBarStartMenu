@@ -169,4 +169,173 @@
     <!-- Items below are settings, and should always be in English -->
     <FlowDirection x:Key="flow_direction">LeftToRight</FlowDirection>
     <FontFamily x:Key="start_text_xp_font_family">Franklin Gothic</FontFamily>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Vensters</s:String>
+    <s:String x:Key="use_themed_volume">Een volumevenster met thema gebruiken</s:String>
+    <s:String x:Key="volume_title">Volume</s:String>
+    <s:String x:Key="volume_mute">_Dempen</s:String>
+    <s:String x:Key="show_window_borders">Titel_balken van alle vensters in het thema weergeven</s:String>
+    <s:String x:Key="window_borders_note">Programma's die hun titelbalk zelf tekenen, blijven zoals ze zijn.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profiel:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema voor Firefox:</s:String>
+    <s:String x:Key="firefox_apply">T_oepassen</s:String>
+    <s:String x:Key="firefox_now_theme">Nu in gebruik: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Nu in gebruik: uw eigen userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Nu in gebruik: geen RetroBar-thema</s:String>
+    <s:String x:Key="firefox_no_profile">Er is geen Firefox-profiel gevonden. Start Firefox één keer en open daarna dit tabblad opnieuw.</s:String>
+    <s:String x:Key="firefox_backups_heading">Back-ups</s:String>
+    <s:String x:Key="firefox_open_folder">_Map openen</s:String>
+    <s:String x:Key="firefox_restore">Te_rugzetten</s:String>
+    <s:String x:Key="firefox_backup_note">Bij elke wijziging wordt eerst een back-up gemaakt, ook bij het terugzetten.</s:String>
+    <s:String x:Key="firefox_replace_own">Dit profiel heeft een userChrome.css die niet van RetroBar komt. Er wordt een back-up van gemaakt en het thema komt ervoor in de plaats. Uw andere bestanden blijven staan. Wilt u doorgaan?</s:String>
+    <s:String x:Key="firefox_applied">{0} is klaar.</s:String>
+    <s:String x:Key="firefox_restored">De back-up is teruggezet.</s:String>
+    <s:String x:Key="firefox_restart">Firefox is geopend. Sluit alle vensters van Firefox en start het opnieuw om de wijziging te zien.</s:String>
+    <s:String x:Key="firefox_start">Start Firefox om de wijziging te zien.</s:String>
+    <s:String x:Key="firefox_restore_question">Wilt u deze back-up terugzetten? Deze vervangt het thema dat Firefox nu gebruikt.</s:String>
+    <s:String x:Key="firefox_apply_failed">Het thema kan niet worden toegepast. Als de profielmap in een ander programma is geopend, sluit dat dan en probeer het opnieuw.</s:String>
+    <s:String x:Key="firefox_restore_failed">De back-up kan niet worden teruggezet. Als de profielmap in een ander programma is geopend, sluit dat dan en probeer het opnieuw.</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Menu Start</s:String>
+    <s:String x:Key="start_menu_picture_heading">Afbeelding</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Dialoogvenster voor afsluiten weergeven</s:String>
+    <s:String x:Key="start_menu_layout_option">_Indeling:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Bepaald door het thema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Achtergrond animeren</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Submenu's:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Zwart</s:String>
+        <s:String>Zilver</s:String>
+        <s:String>Wit</s:String>
+        <s:String>Grijs</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Gebruikersnaam weergeven in plaats van de tekst in het logo van het thema</s:String>
+    <s:String x:Key="start_menu_theme_option">_Thema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Zelfde als de taakbalk</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Maximum aantal vastgemaakte programma's:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Maximum aantal _recente programma's:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatisch</s:String>
+    <s:String x:Key="start_menu_flyout_option">Alle _programma's in een apart menu openen (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Alle programma's _ordenen op:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mappen</s:String>
+        <s:String>Naam</s:String>
+        <s:String>Meest gebruikt</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">_Een menu Start met thema gebruiken</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Ope_nen met de Windows-toets</s:String>
+    <s:String x:Key="start_menu_all_programs">Alle programma's</s:String>
+    <s:String x:Key="start_menu_email">E-mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Mijn documenten</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Onlangs geopend</s:String>
+    <s:String x:Key="start_menu_my_pictures">Mijn afbeeldingen</s:String>
+    <s:String x:Key="start_menu_my_music">Mijn muziek</s:String>
+    <s:String x:Key="start_menu_my_computer">Deze computer</s:String>
+    <s:String x:Key="start_menu_control_panel">Configuratiescherm</s:String>
+    <s:String x:Key="start_menu_default_programs">Standaardprogramma's</s:String>
+    <s:String x:Key="start_menu_printers">Printers en faxapparaten</s:String>
+    <s:String x:Key="start_menu_help">Help en ondersteuning</s:String>
+    <s:String x:Key="start_menu_turn_off">Computer uitschakelen</s:String>
+    <s:String x:Key="start_menu_programs">Programma's</s:String>
+    <s:String x:Key="start_menu_settings">Instellingen</s:String>
+    <s:String x:Key="start_menu_search">Zoeken</s:String>
+    <s:String x:Key="start_menu_run">Uitvoeren...</s:String>
+    <s:String x:Key="start_menu_log_off">Afmelden</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Weet u zeker dat u zich wilt afmelden?</s:String>
+    <s:String x:Key="start_menu_shut_down">Afsluiten...</s:String>
+    <s:String x:Key="start_menu_empty">(Leeg)</s:String>
+    <s:String x:Key="start_menu_loading">Laden...</s:String>
+    <s:String x:Key="start_menu_open">_Openen</s:String>
+    <s:String x:Key="start_menu_start_search">Zoeken</s:String>
+    <s:String x:Key="start_menu_search_programs">Programma's en bestanden zoeken</s:String>
+    <s:String x:Key="start_menu_see_more_results">Meer resultaten weergeven</s:String>
+    <s:String x:Key="start_menu_devices_printers">Apparaten en printers</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Afsluiten</s:String>
+    <s:String x:Key="start_menu_see_all_results">Meer resultaten weergeven</s:String>
+    <s:String x:Key="start_menu_back">Terug</s:String>
+    <s:String x:Key="start_menu_recent_items">Recente items</s:String>
+    <s:String x:Key="start_menu_computer">Computer</s:String>
+    <s:String x:Key="start_menu_connect_to">Verbinding maken</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Standaardprogramma's</s:String>
+    <s:String x:Key="start_menu_sleep">Slaapstand</s:String>
+    <s:String x:Key="start_menu_hibernate">Sluimerstand</s:String>
+    <s:String x:Key="start_menu_lock">Vergrendelen</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Andere gebruiker</s:String>
+    <s:String x:Key="start_menu_vista_restart">Opnieuw opstarten</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Afsluiten</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Opties voor afsluiten</s:String>
+    <s:String x:Key="start_menu_show_recent">Recente programma's _weergeven</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Onlangs toegevoegde programma's weergeven</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_Alle programma's in een apart menu openen</s:String>
+    <s:String x:Key="start_menu_organize_by">Ordenen op</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mappen</s:String>
+    <s:String x:Key="start_menu_organize_name">Naam</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Meest gebruikt</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Verwijderde programma's terughalen</s:String>
+    <s:String x:Key="start_menu_change_picture">Afbeelding wijzigen...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Mijn Windows-afbeelding gebruiken</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Afbeeldingen</s:String>
+    <s:String x:Key="start_menu_picture_error">Deze afbeelding kan niet worden gebruikt.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Onlangs toegevoegd</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Meest gebruikt</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Vastgemaakt</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hier komen uw tegels. Klik met de rechtermuisknop op een programma in de lijst en maak het vast aan het menu Start.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Geen programma's gevonden</s:String>
+    <s:String x:Key="start_menu_ten_power">Aan/uit</s:String>
+    <s:String x:Key="start_menu_ten_account">Accountinstellingen wijzigen</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Afmelden</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Afsluiten</s:String>
+    <s:String x:Key="start_menu_ten_copying">Tegels kopiëren uit het menu Start van Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Tegels kopiëren uit het menu Start van Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Hiermee worden uw huidige tegels vervangen. Doorgaan?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Tegels kopiëren uit het menu Start van Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows heeft geen tegels gegeven om te kopiëren.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Map</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Groep een naam geven</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Van _menu Start losmaken</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Formaat wijzigen</s:String>
+    <s:String x:Key="start_menu_ten_small">_Klein</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Normaal</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Breed</s:String>
+    <s:String x:Key="start_menu_ten_large">_Groot</s:String>
+    <s:String x:Key="start_menu_account_settings">Gebruikersaccounts</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Als administrator _uitvoeren</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Compatibiliteitsproblemen oplossen</s:String>
+    <s:String x:Key="start_menu_run_as_user">Als andere gebruiker uitvoeren</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Aan de taakbalk vastmaken</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Van de taakbalk losmaken</s:String>
+    <s:String x:Key="start_menu_copy_path">Als pad kopiëren</s:String>
+    <s:String x:Key="start_menu_previous_versions">Vorige versies terugzetten</s:String>
+    <s:String x:Key="start_menu_send_to">Kopiëren naar</s:String>
+    <s:String x:Key="start_menu_copy">Kopiëren</s:String>
+    <s:String x:Key="start_menu_rename">Naam wijzigen</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">Verwijderen van _de computer</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Wilt u {0} van de computer verwijderen?</s:String>
+    <s:String x:Key="start_menu_delete">V_erwijderen</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Wilt u de snelkoppeling voor {0} naar de Prullenbak verplaatsen? Het programma blijft geïnstalleerd.</s:String>
+    <s:String x:Key="start_menu_properties">E_igenschappen</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Computer uitschakelen</s:String>
+    <s:String x:Key="start_menu_log_off_title">Afmelden</s:String>
+    <s:String x:Key="start_menu_stand_by">_Slaapstand</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Afsluiten</s:String>
+    <s:String x:Key="start_menu_restart">_Opnieuw opstarten</s:String>
+    <s:String x:Key="start_menu_switch_user">Andere _gebruiker</s:String>
+    <s:String x:Key="start_menu_log_off_choice">A_fmelden</s:String>
+    <s:String x:Key="start_menu_cancel">Annuleren</s:String>
+    <s:String x:Key="start_menu_open_location">_Bestandslocatie openen</s:String>
+    <s:String x:Key="start_menu_pin">Aan menu _Start vastmaken</s:String>
+    <s:String x:Key="start_menu_unpin">Van menu Start _losmaken</s:String>
+    <s:String x:Key="start_menu_remove">Uit de_ze lijst verwijderen</s:String>
 </ResourceDictionary>

@@ -182,4 +182,174 @@
     <s:String x:Key="ime_conversion">Konvertierungsmodus</s:String>
     <s:String x:Key="ime_conversion_general">Allgemein</s:String>
     <s:String x:Key="ime_conversion_none">Kein Konvertierung</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Startmenü</s:String>
+    <s:String x:Key="start_menu_picture_heading">Bild</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Dialogfeld zum Herunterfahren anzeigen</s:String>
+    <s:String x:Key="start_menu_layout_option">_Layout:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Vom Design vorgegeben</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Hintergrund animieren</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Untermenüs:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Schwarz</s:String>
+        <s:String>Silber</s:String>
+        <s:String>Weiß</s:String>
+        <s:String>Grau</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">_Benutzernamen statt des Textes im Logo des Designs anzeigen</s:String>
+    <s:String x:Key="start_menu_theme_option">_Thema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Wie die Taskleiste</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Höchstzahl _angehefteter Programme:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Höchstzahl _zuletzt verwendeter Programme:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatisch</s:String>
+    <s:String x:Key="start_menu_flyout_option">Alle _Programme in einem eigenen Menü öffnen (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Alle Programme _sortieren nach:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Ordner</s:String>
+        <s:String>Name</s:String>
+        <s:String>Meistverwendet</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Startmenü _im Design von RetroBar verwenden</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">_Mit der Windows-Taste öffnen</s:String>
+    <s:String x:Key="start_menu_all_programs">Alle Programme</s:String>
+    <s:String x:Key="start_menu_email">E-Mail</s:String>
+    <s:String x:Key="start_menu_my_documents">Eigene Dateien</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Zuletzt verwendete Dokumente</s:String>
+    <s:String x:Key="start_menu_my_pictures">Eigene Bilder</s:String>
+    <s:String x:Key="start_menu_my_music">Eigene Musik</s:String>
+    <s:String x:Key="start_menu_my_computer">Arbeitsplatz</s:String>
+    <s:String x:Key="start_menu_control_panel">Systemsteuerung</s:String>
+    <s:String x:Key="start_menu_default_programs">Standardprogramme</s:String>
+    <s:String x:Key="start_menu_printers">Drucker und Faxgeräte</s:String>
+    <s:String x:Key="start_menu_help">Hilfe und Support</s:String>
+    <s:String x:Key="start_menu_turn_off">Computer ausschalten</s:String>
+    <s:String x:Key="start_menu_programs">Programme</s:String>
+    <s:String x:Key="start_menu_settings">Einstellungen</s:String>
+    <s:String x:Key="start_menu_search">Suchen</s:String>
+    <s:String x:Key="start_menu_run">Ausführen...</s:String>
+    <s:String x:Key="start_menu_log_off">Abmelden</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Möchten Sie sich wirklich abmelden?</s:String>
+    <s:String x:Key="start_menu_shut_down">Herunterfahren...</s:String>
+    <s:String x:Key="start_menu_empty">(Leer)</s:String>
+    <s:String x:Key="start_menu_loading">Wird geladen...</s:String>
+    <s:String x:Key="start_menu_open">_Öffnen</s:String>
+    <s:String x:Key="start_menu_start_search">Suchen</s:String>
+    <s:String x:Key="start_menu_search_programs">Programme/Dateien durchsuchen</s:String>
+    <s:String x:Key="start_menu_see_more_results">Weitere Ergebnisse anzeigen</s:String>
+    <s:String x:Key="start_menu_devices_printers">Geräte und Drucker</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Herunterfahren</s:String>
+    <s:String x:Key="start_menu_see_all_results">Weitere Ergebnisse anzeigen</s:String>
+    <s:String x:Key="start_menu_back">Zurück</s:String>
+    <s:String x:Key="start_menu_recent_items">Zuletzt verwendet</s:String>
+    <s:String x:Key="start_menu_computer">Computer</s:String>
+    <s:String x:Key="start_menu_connect_to">Verbindung herstellen</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Standardprogramme</s:String>
+    <s:String x:Key="start_menu_sleep">Energie sparen</s:String>
+    <s:String x:Key="start_menu_hibernate">Ruhezustand</s:String>
+    <s:String x:Key="start_menu_lock">Sperren</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Benutzer wechseln</s:String>
+    <s:String x:Key="start_menu_vista_restart">Neu starten</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Herunterfahren</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Optionen zum Herunterfahren</s:String>
+    <s:String x:Key="start_menu_show_recent">Zuletzt _verwendete Programme anzeigen</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Zuletzt hinzugefügte Programme anzeigen</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">_Alle Programme in einem eigenen Menü öffnen</s:String>
+    <s:String x:Key="start_menu_organize_by">Sortieren nach</s:String>
+    <s:String x:Key="start_menu_organize_folder">Ordner</s:String>
+    <s:String x:Key="start_menu_organize_name">Name</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Meistverwendet</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Entfernte Programme wiederherstellen</s:String>
+    <s:String x:Key="start_menu_change_picture">Bild ändern...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Mein Windows-Bild verwenden</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Bilder</s:String>
+    <s:String x:Key="start_menu_picture_error">Dieses Bild konnte nicht verwendet werden.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Zuletzt hinzugefügt</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Meistverwendet</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Angeheftet</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hier erscheinen Ihre Kacheln. Klicken Sie mit der rechten Maustaste auf ein Programm in der Liste und heften Sie es an das Startmenü an.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Keine Programme gefunden</s:String>
+    <s:String x:Key="start_menu_ten_power">Ein/Aus</s:String>
+    <s:String x:Key="start_menu_ten_account">Kontoeinstellungen ändern</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Abmelden</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Herunterfahren</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kacheln werden aus dem Windows-Startmenü kopiert...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kacheln aus dem Windows 10-Startmenü kopieren</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Dadurch werden Ihre jetzigen Kacheln ersetzt. Fortfahren?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kacheln aus dem Windows 10-Startmenü kopieren</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows hat keine Kacheln zum Kopieren geliefert.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Ordner</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Gruppe benennen</s:String>
+    <s:String x:Key="start_menu_ten_unpin">_Vom Startmenü lösen</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Größe ändern</s:String>
+    <s:String x:Key="start_menu_ten_small">_Klein</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Mittel</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Breit</s:String>
+    <s:String x:Key="start_menu_ten_large">_Groß</s:String>
+    <s:String x:Key="start_menu_account_settings">Benutzerkonten</s:String>
+    <s:String x:Key="start_menu_run_as_admin">A_ls Administrator ausführen</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Behandeln von Kompatibilitätsproblemen</s:String>
+    <s:String x:Key="start_menu_run_as_user">Als anderer Benutzer ausführen</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">An Taskleiste anheften</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Von Taskleiste lösen</s:String>
+    <s:String x:Key="start_menu_copy_path">Als Pfad kopieren</s:String>
+    <s:String x:Key="start_menu_previous_versions">Vorgängerversionen wiederherstellen</s:String>
+    <s:String x:Key="start_menu_send_to">Senden an</s:String>
+    <s:String x:Key="start_menu_copy">Kopieren</s:String>
+    <s:String x:Key="start_menu_rename">Umbenennen</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">_Deinstallieren</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Möchten Sie {0} deinstallieren?</s:String>
+    <s:String x:Key="start_menu_delete">Lö_schen</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Möchten Sie die Verknüpfung für {0} in den Papierkorb verschieben? Das Programm wird dadurch nicht deinstalliert.</s:String>
+    <s:String x:Key="start_menu_properties">E_igenschaften</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Computer ausschalten</s:String>
+    <s:String x:Key="start_menu_log_off_title">Abmelden</s:String>
+    <s:String x:Key="start_menu_stand_by">_Energie sparen</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Herunterfahren</s:String>
+    <s:String x:Key="start_menu_restart">_Neu starten</s:String>
+    <s:String x:Key="start_menu_switch_user">_Benutzer wechseln</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Abmelden</s:String>
+    <s:String x:Key="start_menu_cancel">Abbrechen</s:String>
+    <s:String x:Key="start_menu_open_location">Da_teipfad öffnen</s:String>
+    <s:String x:Key="start_menu_pin">A_n Startmenü anheften</s:String>
+    <s:String x:Key="start_menu_unpin">V_om Startmenü lösen</s:String>
+    <s:String x:Key="start_menu_remove">A_us Liste entfernen</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Fenster</s:String>
+    <s:String x:Key="use_themed_volume">Lautstärkefenster im Design von RetroBar verwenden</s:String>
+    <s:String x:Key="volume_title">Lautstärke</s:String>
+    <s:String x:Key="volume_mute">_Ton aus</s:String>
+    <s:String x:Key="show_window_borders">Titel_leisten aller Fenster im Design von RetroBar anzeigen</s:String>
+    <s:String x:Key="window_borders_note">Programme, die ihre Titelleiste selbst zeichnen, bleiben unverändert.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_Profil:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema für Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Anwenden</s:String>
+    <s:String x:Key="firefox_now_theme">Derzeit verwendet: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Derzeit verwendet: Ihre eigene userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Derzeit verwendet: kein RetroBar-Thema</s:String>
+    <s:String x:Key="firefox_no_profile">Es wurde kein Firefox-Profil gefunden. Starten Sie Firefox einmal und öffnen Sie dann diese Registerkarte erneut.</s:String>
+    <s:String x:Key="firefox_backups_heading">Sicherungen</s:String>
+    <s:String x:Key="firefox_open_folder">_Ordner öffnen</s:String>
+    <s:String x:Key="firefox_restore">_Wiederherstellen</s:String>
+    <s:String x:Key="firefox_backup_note">Vor jeder Änderung wird eine Sicherung erstellt, auch vor dem Wiederherstellen.</s:String>
+    <s:String x:Key="firefox_replace_own">Dieses Profil hat eine userChrome.css, die nicht von RetroBar stammt. Sie wird gesichert und durch das Thema ersetzt. Ihre anderen Dateien bleiben erhalten. Möchten Sie fortfahren?</s:String>
+    <s:String x:Key="firefox_applied">{0} ist bereit.</s:String>
+    <s:String x:Key="firefox_restored">Die Sicherung wurde wiederhergestellt.</s:String>
+    <s:String x:Key="firefox_restart">Firefox ist geöffnet. Schließen Sie alle Firefox-Fenster und starten Sie Firefox neu, um die Änderung zu sehen.</s:String>
+    <s:String x:Key="firefox_start">Starten Sie Firefox, um die Änderung zu sehen.</s:String>
+    <s:String x:Key="firefox_restore_question">Möchten Sie diese Sicherung wiederherstellen? Sie ersetzt das Thema, das Firefox jetzt verwendet.</s:String>
+    <s:String x:Key="firefox_apply_failed">Das Thema konnte nicht angewendet werden. Wenn der Profilordner in einem anderen Programm geöffnet ist, schließen Sie es und versuchen Sie es erneut.</s:String>
+    <s:String x:Key="firefox_restore_failed">Die Sicherung konnte nicht wiederhergestellt werden. Wenn der Profilordner in einem anderen Programm geöffnet ist, schließen Sie es und versuchen Sie es erneut.</s:String>
+
 </ResourceDictionary>

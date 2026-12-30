@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">Cyffredinol</s:String>
     <s:String x:Key="ime_conversion_none">Dim Trosi</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Dewislen Cychwyn</s:String>
+    <s:String x:Key="start_menu_picture_heading">Llun</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Dangos y blwch deialog diffodd</s:String>
+    <s:String x:Key="start_menu_layout_option">_Cynllun:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Wedi'i osod gan y thema</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animeiddio'r cefndir</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Isddewislenni:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Du</s:String>
+        <s:String>Arian</s:String>
+        <s:String>Gwyn</s:String>
+        <s:String>Llwyd</s:String>
+        <s:String>Carbon</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Dangos _enw'r defnyddiwr yn lle'r testun yn logo'r thema</s:String>
+    <s:String x:Key="start_menu_theme_option">_Thema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Yr un fath â'r bar tasgau</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Uchafswm y rhaglenni wedi'u pinio:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Uchafswm _y rhaglenni diweddar:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Awtomatig</s:String>
+    <s:String x:Key="start_menu_flyout_option">Agor _Pob Rhaglen mewn dewislen ar wahân (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Trefnu Pob _Rhaglen yn ôl:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Ffolderi</s:String>
+        <s:String>Enw</s:String>
+        <s:String>Mwyaf defnyddiedig</s:String>
+        <s:String>Dyddiad</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Defnyddio dewislen Cychwyn _â thema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Ei _hagor gyda'r fysell Windows</s:String>
+    <s:String x:Key="start_menu_all_programs">Pob Rhaglen</s:String>
+    <s:String x:Key="start_menu_email">E-bost</s:String>
+    <s:String x:Key="start_menu_my_documents">Fy Nogfennau</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Fy Nogfennau Diweddar</s:String>
+    <s:String x:Key="start_menu_my_pictures">Fy Lluniau</s:String>
+    <s:String x:Key="start_menu_my_music">Fy Ngherddoriaeth</s:String>
+    <s:String x:Key="start_menu_my_computer">Fy Nghyfrifiadur</s:String>
+    <s:String x:Key="start_menu_control_panel">Panel Rheoli</s:String>
+    <s:String x:Key="start_menu_default_programs">Rhaglenni Diofyn</s:String>
+    <s:String x:Key="start_menu_printers">Argraffyddion a Ffacsys</s:String>
+    <s:String x:Key="start_menu_help">Cymorth a Chefnogaeth</s:String>
+    <s:String x:Key="start_menu_turn_off">Diffodd y Cyfrifiadur</s:String>
+    <s:String x:Key="start_menu_programs">Rhaglenni</s:String>
+    <s:String x:Key="start_menu_settings">Gosodiadau</s:String>
+    <s:String x:Key="start_menu_search">Chwilio</s:String>
+    <s:String x:Key="start_menu_run">Rhedeg...</s:String>
+    <s:String x:Key="start_menu_log_off">Allgofnodi</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Ydych chi'n siŵr eich bod am allgofnodi?</s:String>
+    <s:String x:Key="start_menu_shut_down">Cau i Lawr...</s:String>
+    <s:String x:Key="start_menu_empty">(Gwag)</s:String>
+    <s:String x:Key="start_menu_loading">Yn llwytho...</s:String>
+    <s:String x:Key="start_menu_open">_Agor</s:String>
+    <s:String x:Key="start_menu_start_search">Chwilio</s:String>
+    <s:String x:Key="start_menu_search_programs">Chwilio rhaglenni a ffeiliau</s:String>
+    <s:String x:Key="start_menu_see_more_results">Gweld rhagor o ganlyniadau</s:String>
+    <s:String x:Key="start_menu_devices_printers">Dyfeisiau ac Argraffyddion</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Cau i Lawr</s:String>
+    <s:String x:Key="start_menu_see_all_results">Gweld rhagor o ganlyniadau</s:String>
+    <s:String x:Key="start_menu_back">Yn ôl</s:String>
+    <s:String x:Key="start_menu_recent_items">Eitemau Diweddar</s:String>
+    <s:String x:Key="start_menu_computer">Cyfrifiadur</s:String>
+    <s:String x:Key="start_menu_connect_to">Cysylltu â</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Rhaglenni Diofyn</s:String>
+    <s:String x:Key="start_menu_sleep">Cysgu</s:String>
+    <s:String x:Key="start_menu_hibernate">Gaeafgysgu</s:String>
+    <s:String x:Key="start_menu_lock">Cloi</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Newid Defnyddiwr</s:String>
+    <s:String x:Key="start_menu_vista_restart">Ailgychwyn</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Cau i Lawr</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Dewisiadau cau i lawr</s:String>
+    <s:String x:Key="start_menu_show_recent">Da_ngos rhaglenni diweddar</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Dangos rhaglenni a ychwanegwyd yn ddiweddar</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Agor _Pob Rhaglen mewn dewislen ar wahân</s:String>
+    <s:String x:Key="start_menu_organize_by">Trefnu yn ôl</s:String>
+    <s:String x:Key="start_menu_organize_folder">Ffolderi</s:String>
+    <s:String x:Key="start_menu_organize_name">Enw</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Mwyaf defnyddiedig</s:String>
+    <s:String x:Key="start_menu_organize_date">Dyddiad</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Dod â rhaglenni a dynnwyd yn ôl</s:String>
+    <s:String x:Key="start_menu_change_picture">Newid y llun...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Defnyddio fy llun Windows</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Lluniau</s:String>
+    <s:String x:Key="start_menu_picture_error">Doedd dim modd defnyddio'r llun hwn.</s:String>
+    <s:String x:Key="start_menu_ten_start">Cychwyn</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Ychwanegwyd yn ddiweddar</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Mwyaf defnyddiedig</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Wedi'u pinio</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Bydd eich teils yn ymddangos yma. De-gliciwch raglen yn y rhestr a'i phinio i'r ddewislen Cychwyn.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Heb ganfod rhaglenni</s:String>
+    <s:String x:Key="start_menu_ten_power">Pŵer</s:String>
+    <s:String x:Key="start_menu_ten_account">Newid gosodiadau'r cyfrif</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Allgofnodi</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Cau i Lawr</s:String>
+    <s:String x:Key="start_menu_ten_copying">Yn copïo'ch teils o ddewislen Cychwyn Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Copïo teils o ddewislen Cychwyn Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Bydd hyn yn disodli eich teils presennol. Parhau?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Copïo teils o ddewislen Cychwyn Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Ni roddodd Windows unrhyw deils i'w copïo.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Ffolder</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Enwi'r grŵp</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Dadbinio _o'r ddewislen Cychwyn</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Newid maint</s:String>
+    <s:String x:Key="start_menu_ten_small">_Bach</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Canolig</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Llydan</s:String>
+    <s:String x:Key="start_menu_ten_large">_Mawr</s:String>
+    <s:String x:Key="start_menu_account_settings">Cyfrifon Defnyddwyr</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Rhedeg fel gweinyddwr</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Datrys problemau cydnawsedd</s:String>
+    <s:String x:Key="start_menu_run_as_user">Rhedeg fel defnyddiwr gwahanol</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Pinio i'r bar tasgau</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Dadbinio o'r bar tasgau</s:String>
+    <s:String x:Key="start_menu_copy_path">Copïo fel llwybr</s:String>
+    <s:String x:Key="start_menu_previous_versions">Adfer fersiynau blaenorol</s:String>
+    <s:String x:Key="start_menu_send_to">Anfon i</s:String>
+    <s:String x:Key="start_menu_copy">Copïo</s:String>
+    <s:String x:Key="start_menu_rename">Ailenwi</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">Dado_sod</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Ydych chi am ddadosod {0}?</s:String>
+    <s:String x:Key="start_menu_delete">D_ileu</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Ydych chi am symud y llwybr byr ar gyfer {0} i'r Bin Ailgylchu? Nid yw hyn yn dadosod y rhaglen.</s:String>
+    <s:String x:Key="start_menu_properties">Priod_weddau</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Diffodd y Cyfrifiadur</s:String>
+    <s:String x:Key="start_menu_log_off_title">Allgofnodi</s:String>
+    <s:String x:Key="start_menu_stand_by">_Cysgu</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">Cau _i Lawr</s:String>
+    <s:String x:Key="start_menu_restart">_Ailgychwyn</s:String>
+    <s:String x:Key="start_menu_switch_user">_Newid Defnyddiwr</s:String>
+    <s:String x:Key="start_menu_log_off_choice">A_llgofnodi</s:String>
+    <s:String x:Key="start_menu_cancel">Canslo</s:String>
+    <s:String x:Key="start_menu_open_location">Agor _lleoliad y ffeil</s:String>
+    <s:String x:Key="start_menu_pin">Pinio i'r dd_ewislen Cychwyn</s:String>
+    <s:String x:Key="start_menu_unpin">Dad_binio o'r ddewislen Cychwyn</s:String>
+    <s:String x:Key="start_menu_remove">_Tynnu o'r rhestr hon</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Ffenestri</s:String>
+    <s:String x:Key="use_themed_volume">Defnyddio ffenestr sain â thema</s:String>
+    <s:String x:Key="volume_title">Sain</s:String>
+    <s:String x:Key="volume_mute">_Tewi</s:String>
+    <s:String x:Key="show_window_borders">Rhoi'r thema ar _fariau teitl pob ffenestr</s:String>
+    <s:String x:Key="window_borders_note">Mae rhaglenni sy'n lluniadu eu bar teitl eu hunain yn aros fel y maen nhw.</s:String>
+    <s:String x:Key="firefox_theme_heading">Thema</s:String>
+    <s:String x:Key="firefox_profile_option">_Proffil Firefox:</s:String>
+    <s:String x:Key="firefox_theme_option">_Thema ar gyfer Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Gosod</s:String>
+    <s:String x:Key="firefox_now_theme">Yn cael ei defnyddio nawr: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Yn cael ei defnyddio nawr: eich userChrome.css eich hun</s:String>
+    <s:String x:Key="firefox_now_none">Yn cael ei defnyddio nawr: dim thema RetroBar</s:String>
+    <s:String x:Key="firefox_no_profile">Ni chafwyd hyd i broffil Firefox. Dechreuwch Firefox unwaith, yna agorwch y tab hwn eto.</s:String>
+    <s:String x:Key="firefox_backups_heading">Copïau wrth gefn</s:String>
+    <s:String x:Key="firefox_open_folder">Agor y _ffolder</s:String>
+    <s:String x:Key="firefox_restore">_Adfer</s:String>
+    <s:String x:Key="firefox_backup_note">Mae pob newid yn gwneud copi wrth gefn yn gyntaf, hefyd wrth adfer un.</s:String>
+    <s:String x:Key="firefox_replace_own">Mae gan y proffil hwn userChrome.css na ddaeth o RetroBar. Bydd yn mynd i gopi wrth gefn, a bydd y thema'n cymryd ei le. Mae eich ffeiliau eraill yn aros. Ydych chi am barhau?</s:String>
+    <s:String x:Key="firefox_applied">Mae {0} yn barod.</s:String>
+    <s:String x:Key="firefox_restored">Mae'r copi wrth gefn wedi'i adfer.</s:String>
+    <s:String x:Key="firefox_restart">Mae Firefox ar agor. Caewch ei holl ffenestri a'i ddechrau eto i weld y newid.</s:String>
+    <s:String x:Key="firefox_start">Dechreuwch Firefox i weld y newid.</s:String>
+    <s:String x:Key="firefox_restore_question">Ydych chi am adfer y copi wrth gefn hwn? Mae'n cymryd lle'r thema sydd yn Firefox nawr.</s:String>
+    <s:String x:Key="firefox_apply_failed">Doedd dim modd gosod y thema. Os yw ffolder y proffil ar agor mewn rhaglen arall, caewch honno a cheisiwch eto.</s:String>
+    <s:String x:Key="firefox_restore_failed">Doedd dim modd adfer y copi wrth gefn. Os yw ffolder y proffil ar agor mewn rhaglen arall, caewch honno a cheisiwch eto.</s:String>
+
 </ResourceDictionary>

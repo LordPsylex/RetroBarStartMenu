@@ -170,4 +170,175 @@
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
 
     <FontFamily x:Key="start_text_xp_font_family">굴림 Bold</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">시작 메뉴</s:String>
+    <s:String x:Key="start_menu_picture_heading">사진</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">시스템 종료 대화 상자 표시(_D)</s:String>
+    <s:String x:Key="start_menu_layout_option">레이아웃(_L):</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>테마에 따름</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">배경 애니메이션 사용(_B)</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">하위 메뉴(_U):</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>검정</s:String>
+        <s:String>은색</s:String>
+        <s:String>흰색</s:String>
+        <s:String>회색</s:String>
+        <s:String>카본</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">테마 로고의 텍스트 대신 사용자 이름 표시(_N)</s:String>
+    <s:String x:Key="start_menu_theme_option">테마(_H):</s:String>
+    <s:String x:Key="start_menu_theme_same">작업 표시줄과 동일</s:String>
+    <s:String x:Key="start_menu_pinned_limit">고정된 프로그램 최대 개수(_T):</s:String>
+    <s:String x:Key="start_menu_recent_limit">최근 프로그램 최대 개수(_W):</s:String>
+    <s:String x:Key="start_menu_recent_automatic">자동</s:String>
+    <s:String x:Key="start_menu_flyout_option">모든 프로그램을 별도의 메뉴에서 열기 (Vista, 7)(_A)</s:String>
+    <s:String x:Key="start_menu_organize_option">모든 프로그램 정렬 기준(_O):</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>폴더</s:String>
+        <s:String>이름</s:String>
+        <s:String>자주 사용됨</s:String>
+        <s:String>날짜</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">테마가 적용된 시작 메뉴 사용(_M)</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Windows 키로 열기(_K)</s:String>
+    <s:String x:Key="start_menu_all_programs">모든 프로그램</s:String>
+    <s:String x:Key="start_menu_internet">인터넷</s:String>
+    <s:String x:Key="start_menu_email">전자 메일</s:String>
+    <s:String x:Key="start_menu_my_documents">내 문서</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">내 최근 문서</s:String>
+    <s:String x:Key="start_menu_my_pictures">내 그림</s:String>
+    <s:String x:Key="start_menu_my_music">내 음악</s:String>
+    <s:String x:Key="start_menu_my_computer">내 컴퓨터</s:String>
+    <s:String x:Key="start_menu_control_panel">제어판</s:String>
+    <s:String x:Key="start_menu_default_programs">기본 프로그램</s:String>
+    <s:String x:Key="start_menu_printers">프린터 및 팩스</s:String>
+    <s:String x:Key="start_menu_help">도움말 및 지원</s:String>
+    <s:String x:Key="start_menu_turn_off">컴퓨터 끄기</s:String>
+    <s:String x:Key="start_menu_programs">프로그램</s:String>
+    <s:String x:Key="start_menu_settings">설정</s:String>
+    <s:String x:Key="start_menu_search">검색</s:String>
+    <s:String x:Key="start_menu_run">실행...</s:String>
+    <s:String x:Key="start_menu_log_off">로그오프</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">로그오프하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_shut_down">시스템 종료...</s:String>
+    <s:String x:Key="start_menu_empty">(비어 있음)</s:String>
+    <s:String x:Key="start_menu_loading">로드 중...</s:String>
+    <s:String x:Key="start_menu_open">열기(_O)</s:String>
+    <s:String x:Key="start_menu_start_search">검색</s:String>
+    <s:String x:Key="start_menu_search_programs">프로그램 및 파일 검색</s:String>
+    <s:String x:Key="start_menu_see_more_results">자세한 결과 보기</s:String>
+    <s:String x:Key="start_menu_devices_printers">장치 및 프린터</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_see_all_results">자세한 결과 보기</s:String>
+    <s:String x:Key="start_menu_back">뒤로</s:String>
+    <s:String x:Key="start_menu_recent_items">최근 항목</s:String>
+    <s:String x:Key="start_menu_computer">컴퓨터</s:String>
+    <s:String x:Key="start_menu_connect_to">연결 대상</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">기본 프로그램</s:String>
+    <s:String x:Key="start_menu_sleep">절전</s:String>
+    <s:String x:Key="start_menu_hibernate">최대 절전 모드</s:String>
+    <s:String x:Key="start_menu_lock">잠금</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">사용자 전환</s:String>
+    <s:String x:Key="start_menu_vista_restart">다시 시작</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_shut_down_options">종료 옵션</s:String>
+    <s:String x:Key="start_menu_show_recent">최근 프로그램 표시(_P)</s:String>
+    <s:String x:Key="start_menu_show_recently_added">최근에 추가한 프로그램 표시</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">모든 프로그램을 별도의 메뉴에서 열기(_A)</s:String>
+    <s:String x:Key="start_menu_organize_by">정렬 기준</s:String>
+    <s:String x:Key="start_menu_organize_folder">폴더</s:String>
+    <s:String x:Key="start_menu_organize_name">이름</s:String>
+    <s:String x:Key="start_menu_organize_most_used">자주 사용됨</s:String>
+    <s:String x:Key="start_menu_organize_date">날짜</s:String>
+    <s:String x:Key="start_menu_restore_removed">제거한 프로그램 되돌리기(_B)</s:String>
+    <s:String x:Key="start_menu_change_picture">사진 변경...</s:String>
+    <s:String x:Key="start_menu_reset_picture">내 Windows 사진 사용</s:String>
+    <s:String x:Key="start_menu_pictures_filter">사진</s:String>
+    <s:String x:Key="start_menu_picture_error">이 사진을 사용할 수 없습니다.</s:String>
+    <s:String x:Key="start_menu_ten_start">시작</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">최근에 추가한 앱</s:String>
+    <s:String x:Key="start_menu_ten_most_used">자주 사용됨</s:String>
+    <s:String x:Key="start_menu_ten_pinned">고정됨</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">타일이 여기에 표시됩니다. 목록에서 프로그램을 마우스 오른쪽 단추로 클릭하여 시작 메뉴에 고정하세요.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">프로그램을 찾을 수 없음</s:String>
+    <s:String x:Key="start_menu_ten_power">전원</s:String>
+    <s:String x:Key="start_menu_ten_account">계정 설정 변경</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">로그오프</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">시스템 종료</s:String>
+    <s:String x:Key="start_menu_ten_copying">Windows 시작 메뉴에서 타일을 복사하는 중...</s:String>
+    <s:String x:Key="start_menu_ten_copy">Windows 10 시작 메뉴에서 타일 복사(_C)</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">현재 타일이 바뀝니다. 계속하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Windows 10 시작 메뉴에서 타일 복사</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows에서 복사할 타일을 제공하지 않았습니다.</s:String>
+    <s:String x:Key="start_menu_ten_folder">폴더</s:String>
+    <s:String x:Key="start_menu_ten_name_group">그룹 이름 지정</s:String>
+    <s:String x:Key="start_menu_ten_unpin">시작 메뉴에서 제거(_U)</s:String>
+    <s:String x:Key="start_menu_ten_resize">크기 조정(_Z)</s:String>
+    <s:String x:Key="start_menu_ten_small">작게(_S)</s:String>
+    <s:String x:Key="start_menu_ten_medium">보통(_M)</s:String>
+    <s:String x:Key="start_menu_ten_wide">넓게(_W)</s:String>
+    <s:String x:Key="start_menu_ten_large">크게(_L)</s:String>
+    <s:String x:Key="start_menu_account_settings">사용자 계정</s:String>
+    <s:String x:Key="start_menu_run_as_admin">관리자 권한으로 실행(_A)</s:String>
+    <s:String x:Key="start_menu_troubleshoot">호환성 문제 해결</s:String>
+    <s:String x:Key="start_menu_run_as_user">다른 사용자로 실행</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">작업 표시줄에 고정</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">작업 표시줄에서 제거</s:String>
+    <s:String x:Key="start_menu_copy_path">경로로 복사</s:String>
+    <s:String x:Key="start_menu_previous_versions">이전 버전 복원</s:String>
+    <s:String x:Key="start_menu_send_to">보내기</s:String>
+    <s:String x:Key="start_menu_copy">복사</s:String>
+    <s:String x:Key="start_menu_rename">이름 바꾸기</s:String>
+    <s:String x:Key="start_menu_ok">확인</s:String>
+    <s:String x:Key="start_menu_uninstall">제거(_T)</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0}을(를) 제거하시겠습니까?</s:String>
+    <s:String x:Key="start_menu_delete">삭제(_D)</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} 바로 가기를 휴지통으로 이동하시겠습니까? 프로그램은 제거되지 않습니다.</s:String>
+    <s:String x:Key="start_menu_properties">속성(_R)</s:String>
+    <s:String x:Key="start_menu_turn_off_title">컴퓨터 끄기</s:String>
+    <s:String x:Key="start_menu_log_off_title">로그오프</s:String>
+    <s:String x:Key="start_menu_stand_by">절전(_S)</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">시스템 종료(_U)</s:String>
+    <s:String x:Key="start_menu_restart">다시 시작(_R)</s:String>
+    <s:String x:Key="start_menu_switch_user">사용자 전환(_S)</s:String>
+    <s:String x:Key="start_menu_log_off_choice">로그오프(_L)</s:String>
+    <s:String x:Key="start_menu_cancel">취소</s:String>
+    <s:String x:Key="start_menu_open_location">파일 위치 열기(_L)</s:String>
+    <s:String x:Key="start_menu_pin">시작 메뉴에 고정(_P)</s:String>
+    <s:String x:Key="start_menu_unpin">시작 메뉴에서 제거(_P)</s:String>
+    <s:String x:Key="start_menu_remove">이 목록에서 제거(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">창</s:String>
+    <s:String x:Key="use_themed_volume">테마가 적용된 볼륨 창 사용</s:String>
+    <s:String x:Key="volume_title">볼륨</s:String>
+    <s:String x:Key="volume_mute">음소거(_M)</s:String>
+    <s:String x:Key="show_window_borders">모든 창의 제목 표시줄에 테마 적용(_B)</s:String>
+    <s:String x:Key="window_borders_note">제목 표시줄을 직접 그리는 프로그램은 그대로 유지됩니다.</s:String>
+    <s:String x:Key="firefox_theme_heading">테마</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox 프로필(_P):</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox 테마(_T):</s:String>
+    <s:String x:Key="firefox_apply">적용(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">현재 사용 중: {0}</s:String>
+    <s:String x:Key="firefox_now_own">현재 사용 중: 직접 만든 userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">현재 사용 중: RetroBar 테마 없음</s:String>
+    <s:String x:Key="firefox_no_profile">Firefox 프로필을 찾을 수 없습니다. Firefox를 한 번 시작한 다음 이 탭을 다시 여세요.</s:String>
+    <s:String x:Key="firefox_backups_heading">백업</s:String>
+    <s:String x:Key="firefox_open_folder">폴더 열기(_F)</s:String>
+    <s:String x:Key="firefox_restore">복원(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">변경할 때마다 먼저 백업을 만듭니다. 복원할 때도 마찬가지입니다.</s:String>
+    <s:String x:Key="firefox_replace_own">이 프로필에는 RetroBar에서 만들지 않은 userChrome.css가 있습니다. 이 파일은 백업되고 테마로 바뀝니다. 다른 파일은 그대로 유지됩니다. 계속하시겠습니까?</s:String>
+    <s:String x:Key="firefox_applied">{0} 준비가 끝났습니다.</s:String>
+    <s:String x:Key="firefox_restored">백업을 복원했습니다.</s:String>
+    <s:String x:Key="firefox_restart">Firefox가 열려 있습니다. 변경 내용을 보려면 모든 창을 닫고 다시 시작하세요.</s:String>
+    <s:String x:Key="firefox_start">변경 내용을 보려면 Firefox를 시작하세요.</s:String>
+    <s:String x:Key="firefox_restore_question">이 백업을 복원하시겠습니까? 현재 Firefox의 테마를 대체합니다.</s:String>
+    <s:String x:Key="firefox_apply_failed">테마를 적용할 수 없습니다. 프로필 폴더가 다른 프로그램에서 열려 있으면 닫고 다시 시도하세요.</s:String>
+    <s:String x:Key="firefox_restore_failed">백업을 복원할 수 없습니다. 프로필 폴더가 다른 프로그램에서 열려 있으면 닫고 다시 시도하세요.</s:String>
+
 </ResourceDictionary>

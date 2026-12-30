@@ -107,4 +107,174 @@
     <s:String x:Key="hide">Ezkutatu</s:String>
 
     <s:String x:Key="open_folder">&amp;Ireki karpeta</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Hasiera menua</s:String>
+    <s:String x:Key="start_menu_picture_heading">Irudia</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Erakutsi itzaltzeko elkarrizketa-koadroa</s:String>
+    <s:String x:Key="start_menu_layout_option">_Diseinua:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Gaiak zehaztua</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animatu atzeko planoa</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">A_zpimenuak:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Beltza</s:String>
+        <s:String>Zilarra</s:String>
+        <s:String>Zuria</s:String>
+        <s:String>Grisa</s:String>
+        <s:String>Karbonoa</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Erakutsi erabiltzaile-_izena gaiaren logotipoko testuaren ordez</s:String>
+    <s:String x:Key="start_menu_theme_option">_Gaia:</s:String>
+    <s:String x:Key="start_menu_theme_same">Ataza-barraren berdina</s:String>
+    <s:String x:Key="start_menu_pinned_limit">Ainguratutako _programen gehienezko kopurua:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Azken programen gehienezko _kopurua:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatikoa</s:String>
+    <s:String x:Key="start_menu_flyout_option">Ireki Programa guztiak aparteko _menu batean (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">Antolatu Programa guztiak _honen arabera:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Karpetak</s:String>
+        <s:String>Izena</s:String>
+        <s:String>Erabilienak</s:String>
+        <s:String>Data</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">E_rabili gaidun Hasiera menua</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Ireki Windows _teklarekin</s:String>
+    <s:String x:Key="start_menu_all_programs">Programa guztiak</s:String>
+    <s:String x:Key="start_menu_email">Posta elektronikoa</s:String>
+    <s:String x:Key="start_menu_my_documents">Nire dokumentuak</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Nire azken dokumentuak</s:String>
+    <s:String x:Key="start_menu_my_pictures">Nire irudiak</s:String>
+    <s:String x:Key="start_menu_my_music">Nire musika</s:String>
+    <s:String x:Key="start_menu_my_computer">Nire ordenagailua</s:String>
+    <s:String x:Key="start_menu_control_panel">Kontrol-panela</s:String>
+    <s:String x:Key="start_menu_default_programs">Programa lehenetsiak</s:String>
+    <s:String x:Key="start_menu_printers">Inprimagailuak eta faxak</s:String>
+    <s:String x:Key="start_menu_help">Laguntza eta euskarria</s:String>
+    <s:String x:Key="start_menu_turn_off">Itzali ordenagailua</s:String>
+    <s:String x:Key="start_menu_programs">Programak</s:String>
+    <s:String x:Key="start_menu_settings">Ezarpenak</s:String>
+    <s:String x:Key="start_menu_search">Bilatu</s:String>
+    <s:String x:Key="start_menu_run">Exekutatu...</s:String>
+    <s:String x:Key="start_menu_log_off">Amaitu saioa</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Ziur zaude saioa amaitu nahi duzula?</s:String>
+    <s:String x:Key="start_menu_shut_down">Itzali...</s:String>
+    <s:String x:Key="start_menu_empty">(Hutsik)</s:String>
+    <s:String x:Key="start_menu_loading">Kargatzen...</s:String>
+    <s:String x:Key="start_menu_open">_Ireki</s:String>
+    <s:String x:Key="start_menu_start_search">Bilatu</s:String>
+    <s:String x:Key="start_menu_search_programs">Bilatu programak eta fitxategiak</s:String>
+    <s:String x:Key="start_menu_see_more_results">Ikusi emaitza gehiago</s:String>
+    <s:String x:Key="start_menu_devices_printers">Gailuak eta inprimagailuak</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Itzali</s:String>
+    <s:String x:Key="start_menu_see_all_results">Ikusi emaitza gehiago</s:String>
+    <s:String x:Key="start_menu_back">Atzera</s:String>
+    <s:String x:Key="start_menu_recent_items">Azken elementuak</s:String>
+    <s:String x:Key="start_menu_computer">Ordenagailua</s:String>
+    <s:String x:Key="start_menu_connect_to">Konektatu</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Programa lehenetsiak</s:String>
+    <s:String x:Key="start_menu_sleep">Lo egin</s:String>
+    <s:String x:Key="start_menu_hibernate">Hibernatu</s:String>
+    <s:String x:Key="start_menu_lock">Blokeatu</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Aldatu erabiltzailea</s:String>
+    <s:String x:Key="start_menu_vista_restart">Berrabiarazi</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Itzali</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Itzaltzeko aukerak</s:String>
+    <s:String x:Key="start_menu_show_recent">Erak_utsi azken programak</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Erakutsi gehitu berri diren programak</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Ireki _Programa guztiak aparteko menu batean</s:String>
+    <s:String x:Key="start_menu_organize_by">Antolatu honen arabera</s:String>
+    <s:String x:Key="start_menu_organize_folder">Karpetak</s:String>
+    <s:String x:Key="start_menu_organize_name">Izena</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Erabilienak</s:String>
+    <s:String x:Key="start_menu_organize_date">Data</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Berreskuratu kendutako programak</s:String>
+    <s:String x:Key="start_menu_change_picture">Aldatu irudia...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Erabili nire Windows-eko irudia</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Irudiak</s:String>
+    <s:String x:Key="start_menu_picture_error">Ezin izan da irudi hau erabili.</s:String>
+    <s:String x:Key="start_menu_ten_start">Hasi</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Gehitu berriak</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Erabilienak</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Ainguratuta</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Hemen agertuko dira zure lauzak. Egin klik eskuineko botoiarekin zerrendako programa batean eta ainguratu Hasiera menuan.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Ez da programarik aurkitu</s:String>
+    <s:String x:Key="start_menu_ten_power">Energia</s:String>
+    <s:String x:Key="start_menu_ten_account">Aldatu kontuaren ezarpenak</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Amaitu saioa</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Itzali</s:String>
+    <s:String x:Key="start_menu_ten_copying">Lauzak Windows-eko Hasiera menutik kopiatzen...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiatu lauzak Windows 10-eko Hasiera menutik</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Honek uneko lauzak ordeztuko ditu. Jarraitu?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiatu lauzak Windows 10-eko Hasiera menutik</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows-ek ez du kopiatzeko lauzarik eman.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Karpeta</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Eman izena taldeari</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Kendu _Hasiera menutik</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Aldatu tamaina</s:String>
+    <s:String x:Key="start_menu_ten_small">_Txikia</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Ertaina</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Zabala</s:String>
+    <s:String x:Key="start_menu_ten_large">_Handia</s:String>
+    <s:String x:Key="start_menu_account_settings">Erabiltzaile-kontuak</s:String>
+    <s:String x:Key="start_menu_run_as_admin">_Exekutatu administratzaile gisa</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Konpondu bateragarritasun-arazoak</s:String>
+    <s:String x:Key="start_menu_run_as_user">Exekutatu beste erabiltzaile gisa</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Ainguratu ataza-barran</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Kendu ataza-barratik</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiatu bide-izen gisa</s:String>
+    <s:String x:Key="start_menu_previous_versions">Leheneratu aurreko bertsioak</s:String>
+    <s:String x:Key="start_menu_send_to">Bidali hona</s:String>
+    <s:String x:Key="start_menu_copy">Kopiatu</s:String>
+    <s:String x:Key="start_menu_rename">Aldatu izena</s:String>
+    <s:String x:Key="start_menu_ok">Onartu</s:String>
+    <s:String x:Key="start_menu_uninstall">_Desinstalatu</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">{0} desinstalatu nahi duzu?</s:String>
+    <s:String x:Key="start_menu_delete">E_zabatu</s:String>
+    <s:String x:Key="start_menu_delete_confirm">{0} programaren lasterbidea zakarrontzira eraman nahi duzu? Honek ez du programa desinstalatzen.</s:String>
+    <s:String x:Key="start_menu_properties">P_ropietateak</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Itzali ordenagailua</s:String>
+    <s:String x:Key="start_menu_log_off_title">Amaitu saioa</s:String>
+    <s:String x:Key="start_menu_stand_by">_Lo egin</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">_Itzali</s:String>
+    <s:String x:Key="start_menu_restart">_Berrabiarazi</s:String>
+    <s:String x:Key="start_menu_switch_user">_Aldatu erabiltzailea</s:String>
+    <s:String x:Key="start_menu_log_off_choice">Amaitu _saioa</s:String>
+    <s:String x:Key="start_menu_cancel">Utzi</s:String>
+    <s:String x:Key="start_menu_open_location">Ireki _fitxategiaren kokalekua</s:String>
+    <s:String x:Key="start_menu_pin">Ainguratu Hasiera _menuan</s:String>
+    <s:String x:Key="start_menu_unpin">Ke_ndu Hasiera menutik</s:String>
+    <s:String x:Key="start_menu_remove">Kend_u zerrenda honetatik</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Leihoak</s:String>
+    <s:String x:Key="use_themed_volume">Erabili gaidun bolumen-leihoa</s:String>
+    <s:String x:Key="volume_title">Bolumena</s:String>
+    <s:String x:Key="volume_mute">_Mututu</s:String>
+    <s:String x:Key="show_window_borders">Erabili gaia leiho guztien titulu-_barretan</s:String>
+    <s:String x:Key="window_borders_note">Beren titulu-barra marrazten duten programak dauden bezala geratzen dira.</s:String>
+    <s:String x:Key="firefox_theme_heading">Gaia</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profila:</s:String>
+    <s:String x:Key="firefox_theme_option">Firefoxerako _gaia:</s:String>
+    <s:String x:Key="firefox_apply">_Aplikatu</s:String>
+    <s:String x:Key="firefox_now_theme">Orain erabiltzen: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Orain erabiltzen: zure userChrome.css propioa</s:String>
+    <s:String x:Key="firefox_now_none">Orain erabiltzen: RetroBar gairik ez</s:String>
+    <s:String x:Key="firefox_no_profile">Ez da Firefox profilik aurkitu. Abiarazi Firefox behin, eta ireki berriro fitxa hau.</s:String>
+    <s:String x:Key="firefox_backups_heading">Babeskopiak</s:String>
+    <s:String x:Key="firefox_open_folder">Ireki _karpeta</s:String>
+    <s:String x:Key="firefox_restore">_Leheneratu</s:String>
+    <s:String x:Key="firefox_backup_note">Aldaketa bakoitzak babeskopia bat egiten du lehenik, baita bat leheneratzean ere.</s:String>
+    <s:String x:Key="firefox_replace_own">Profil honek RetroBar-etik ez datorren userChrome.css bat du. Babeskopia batean gordeko da, eta gaiak hartuko du haren lekua. Zure beste fitxategiak bere horretan geratzen dira. Jarraitu nahi duzu?</s:String>
+    <s:String x:Key="firefox_applied">{0} prest dago.</s:String>
+    <s:String x:Key="firefox_restored">Babeskopia leheneratu da.</s:String>
+    <s:String x:Key="firefox_restart">Firefox irekita dago. Itxi haren leiho guztiak eta abiarazi berriro aldaketa ikusteko.</s:String>
+    <s:String x:Key="firefox_start">Abiarazi Firefox aldaketa ikusteko.</s:String>
+    <s:String x:Key="firefox_restore_question">Babeskopia hau leheneratu nahi duzu? Firefoxek orain duen gaia ordezkatzen du.</s:String>
+    <s:String x:Key="firefox_apply_failed">Ezin izan da gaia aplikatu. Profilaren karpeta beste programa batean irekita badago, itxi hura eta saiatu berriro.</s:String>
+    <s:String x:Key="firefox_restore_failed">Ezin izan da babeskopia leheneratu. Profilaren karpeta beste programa batean irekita badago, itxi hura eta saiatu berriro.</s:String>
+
 </ResourceDictionary>

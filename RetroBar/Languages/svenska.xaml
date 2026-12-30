@@ -168,4 +168,174 @@
     <s:String x:Key="ime_conversion_general">Allmänt</s:String>
     <s:String x:Key="ime_conversion_none">Ingen konvertering</s:String>
     <s:String x:Key="input_switcher_item_format">{0} — {1}</s:String>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">Start-menyn</s:String>
+    <s:String x:Key="start_menu_picture_heading">Bild</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">_Visa dialogrutan för avstängning</s:String>
+    <s:String x:Key="start_menu_layout_option">_Layout:</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>Bestäms av temat</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">_Animera bakgrunden</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">_Undermenyer:</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>Svart</s:String>
+        <s:String>Silver</s:String>
+        <s:String>Vit</s:String>
+        <s:String>Grå</s:String>
+        <s:String>Kolfiber</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">Visa användarnamn _i stället för texten i temats logotyp</s:String>
+    <s:String x:Key="start_menu_theme_option">_Tema:</s:String>
+    <s:String x:Key="start_menu_theme_same">Samma som aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_pinned_limit">_Högsta antal fästa program:</s:String>
+    <s:String x:Key="start_menu_recent_limit">Högsta antal _senaste program:</s:String>
+    <s:String x:Key="start_menu_recent_automatic">Automatiskt</s:String>
+    <s:String x:Key="start_menu_flyout_option">_Öppna Alla program i en separat meny (Vista, 7)</s:String>
+    <s:String x:Key="start_menu_organize_option">_Ordna Alla program efter:</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>Mappar</s:String>
+        <s:String>Namn</s:String>
+        <s:String>Mest använda</s:String>
+        <s:String>Datum</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">Använd _en Start-meny med tema</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">Öppna _den med Windows-tangenten</s:String>
+    <s:String x:Key="start_menu_all_programs">Alla program</s:String>
+    <s:String x:Key="start_menu_email">E-post</s:String>
+    <s:String x:Key="start_menu_my_documents">Mina dokument</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">Senaste dokument</s:String>
+    <s:String x:Key="start_menu_my_pictures">Mina bilder</s:String>
+    <s:String x:Key="start_menu_my_music">Min musik</s:String>
+    <s:String x:Key="start_menu_my_computer">Den här datorn</s:String>
+    <s:String x:Key="start_menu_control_panel">Kontrollpanelen</s:String>
+    <s:String x:Key="start_menu_default_programs">Standardprogram</s:String>
+    <s:String x:Key="start_menu_printers">Skrivare och fax</s:String>
+    <s:String x:Key="start_menu_help">Hjälp och support</s:String>
+    <s:String x:Key="start_menu_turn_off">Stäng av datorn</s:String>
+    <s:String x:Key="start_menu_programs">Program</s:String>
+    <s:String x:Key="start_menu_settings">Inställningar</s:String>
+    <s:String x:Key="start_menu_search">Sök</s:String>
+    <s:String x:Key="start_menu_run">Kör...</s:String>
+    <s:String x:Key="start_menu_log_off">Logga ut</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">Vill du logga ut?</s:String>
+    <s:String x:Key="start_menu_shut_down">Stäng av...</s:String>
+    <s:String x:Key="start_menu_empty">(Tom)</s:String>
+    <s:String x:Key="start_menu_loading">Läser in...</s:String>
+    <s:String x:Key="start_menu_open">_Öppna</s:String>
+    <s:String x:Key="start_menu_start_search">Sök</s:String>
+    <s:String x:Key="start_menu_search_programs">Sök bland program och filer</s:String>
+    <s:String x:Key="start_menu_see_more_results">Visa fler resultat</s:String>
+    <s:String x:Key="start_menu_devices_printers">Enheter och skrivare</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_see_all_results">Visa fler resultat</s:String>
+    <s:String x:Key="start_menu_back">Bakåt</s:String>
+    <s:String x:Key="start_menu_recent_items">Senaste objekt</s:String>
+    <s:String x:Key="start_menu_computer">Dator</s:String>
+    <s:String x:Key="start_menu_connect_to">Anslut till</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">Standardprogram</s:String>
+    <s:String x:Key="start_menu_sleep">Strömsparläge</s:String>
+    <s:String x:Key="start_menu_hibernate">Viloläge</s:String>
+    <s:String x:Key="start_menu_lock">Lås</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">Växla användare</s:String>
+    <s:String x:Key="start_menu_vista_restart">Starta om</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_shut_down_options">Avstängningsalternativ</s:String>
+    <s:String x:Key="start_menu_show_recent">Visa senaste _program</s:String>
+    <s:String x:Key="start_menu_show_recently_added">Visa nyligen tillagda program</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">Öppna _Alla program i en separat meny</s:String>
+    <s:String x:Key="start_menu_organize_by">Ordna efter</s:String>
+    <s:String x:Key="start_menu_organize_folder">Mappar</s:String>
+    <s:String x:Key="start_menu_organize_name">Namn</s:String>
+    <s:String x:Key="start_menu_organize_most_used">Mest använda</s:String>
+    <s:String x:Key="start_menu_organize_date">Datum</s:String>
+    <s:String x:Key="start_menu_restore_removed">_Ta tillbaka borttagna program</s:String>
+    <s:String x:Key="start_menu_change_picture">Ändra bild...</s:String>
+    <s:String x:Key="start_menu_reset_picture">Använd min Windows-bild</s:String>
+    <s:String x:Key="start_menu_pictures_filter">Bilder</s:String>
+    <s:String x:Key="start_menu_picture_error">Det gick inte att använda bilden.</s:String>
+    <s:String x:Key="start_menu_ten_start">Start</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">Nyligen tillagda</s:String>
+    <s:String x:Key="start_menu_ten_most_used">Mest använda</s:String>
+    <s:String x:Key="start_menu_ten_pinned">Fästa</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">Här visas dina paneler. Högerklicka på ett program i listan och fäst det på Start-menyn.</s:String>
+    <s:String x:Key="start_menu_ten_no_results">Inga program hittades</s:String>
+    <s:String x:Key="start_menu_ten_power">Av/på</s:String>
+    <s:String x:Key="start_menu_ten_account">Ändra kontoinställningar</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">Logga ut</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">Stäng av</s:String>
+    <s:String x:Key="start_menu_ten_copying">Kopierar paneler från Start-menyn i Windows...</s:String>
+    <s:String x:Key="start_menu_ten_copy">_Kopiera paneler från Start-menyn i Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">Detta ersätter de paneler du har nu. Vill du fortsätta?</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">Kopiera paneler från Start-menyn i Windows 10</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows lämnade inga paneler att kopiera.</s:String>
+    <s:String x:Key="start_menu_ten_folder">Mapp</s:String>
+    <s:String x:Key="start_menu_ten_name_group">Namnge grupp</s:String>
+    <s:String x:Key="start_menu_ten_unpin">Ta _bort från Start-menyn</s:String>
+    <s:String x:Key="start_menu_ten_resize">_Ändra storlek</s:String>
+    <s:String x:Key="start_menu_ten_small">_Liten</s:String>
+    <s:String x:Key="start_menu_ten_medium">_Medel</s:String>
+    <s:String x:Key="start_menu_ten_wide">_Bred</s:String>
+    <s:String x:Key="start_menu_ten_large">_Stor</s:String>
+    <s:String x:Key="start_menu_account_settings">Användarkonton</s:String>
+    <s:String x:Key="start_menu_run_as_admin">Kör _som administratör</s:String>
+    <s:String x:Key="start_menu_troubleshoot">Felsök kompatibilitet</s:String>
+    <s:String x:Key="start_menu_run_as_user">Kör som annan användare</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">Fäst i Aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">Ta bort från Aktivitetsfältet</s:String>
+    <s:String x:Key="start_menu_copy_path">Kopiera som sökväg</s:String>
+    <s:String x:Key="start_menu_previous_versions">Återställ tidigare versioner</s:String>
+    <s:String x:Key="start_menu_send_to">Skicka till</s:String>
+    <s:String x:Key="start_menu_copy">Kopiera</s:String>
+    <s:String x:Key="start_menu_rename">Byt namn</s:String>
+    <s:String x:Key="start_menu_ok">OK</s:String>
+    <s:String x:Key="start_menu_uninstall">A_vinstallera</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">Vill du avinstallera {0}?</s:String>
+    <s:String x:Key="start_menu_delete">Ta b_ort</s:String>
+    <s:String x:Key="start_menu_delete_confirm">Vill du flytta genvägen till {0} till Papperskorgen? Programmet avinstalleras inte.</s:String>
+    <s:String x:Key="start_menu_properties">_Egenskaper</s:String>
+    <s:String x:Key="start_menu_turn_off_title">Stäng av datorn</s:String>
+    <s:String x:Key="start_menu_log_off_title">Logga ut</s:String>
+    <s:String x:Key="start_menu_stand_by">_Strömsparläge</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">Stäng _av</s:String>
+    <s:String x:Key="start_menu_restart">Starta _om</s:String>
+    <s:String x:Key="start_menu_switch_user">_Växla användare</s:String>
+    <s:String x:Key="start_menu_log_off_choice">_Logga ut</s:String>
+    <s:String x:Key="start_menu_cancel">Avbryt</s:String>
+    <s:String x:Key="start_menu_open_location">Öppna _filplats</s:String>
+    <s:String x:Key="start_menu_pin">Fäst _på Start-menyn</s:String>
+    <s:String x:Key="start_menu_unpin">Ta bort från Start-_menyn</s:String>
+    <s:String x:Key="start_menu_remove">Ta bort från _den här listan</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">Fönster</s:String>
+    <s:String x:Key="use_themed_volume">Använd ett volymfönster med tema</s:String>
+    <s:String x:Key="volume_title">Volym</s:String>
+    <s:String x:Key="volume_mute">_Ljud av</s:String>
+    <s:String x:Key="show_window_borders">Visa namn_lister på alla fönster i temat</s:String>
+    <s:String x:Key="window_borders_note">Program som ritar sin egen namnlist förblir som de är.</s:String>
+    <s:String x:Key="firefox_theme_heading">Tema</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox-_profil:</s:String>
+    <s:String x:Key="firefox_theme_option">_Tema för Firefox:</s:String>
+    <s:String x:Key="firefox_apply">_Använd</s:String>
+    <s:String x:Key="firefox_now_theme">Används nu: {0}</s:String>
+    <s:String x:Key="firefox_now_own">Används nu: din egen userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">Används nu: inget RetroBar-tema</s:String>
+    <s:String x:Key="firefox_no_profile">Ingen Firefox-profil hittades. Starta Firefox en gång och öppna sedan den här fliken igen.</s:String>
+    <s:String x:Key="firefox_backups_heading">Säkerhetskopior</s:String>
+    <s:String x:Key="firefox_open_folder">Öppna _mapp</s:String>
+    <s:String x:Key="firefox_restore">Åte_rställ</s:String>
+    <s:String x:Key="firefox_backup_note">Varje ändring gör först en säkerhetskopia, även när du återställer en.</s:String>
+    <s:String x:Key="firefox_replace_own">Den här profilen har en userChrome.css som inte kommer från RetroBar. Den säkerhetskopieras och temat tar dess plats. Dina andra filer ligger kvar. Vill du fortsätta?</s:String>
+    <s:String x:Key="firefox_applied">{0} är klart.</s:String>
+    <s:String x:Key="firefox_restored">Säkerhetskopian har återställts.</s:String>
+    <s:String x:Key="firefox_restart">Firefox är öppet. Stäng alla dess fönster och starta det igen för att se ändringen.</s:String>
+    <s:String x:Key="firefox_start">Starta Firefox för att se ändringen.</s:String>
+    <s:String x:Key="firefox_restore_question">Vill du återställa den här säkerhetskopian? Den ersätter temat som Firefox har nu.</s:String>
+    <s:String x:Key="firefox_apply_failed">Det gick inte att använda temat. Om profilmappen är öppen i ett annat program stänger du det och försöker igen.</s:String>
+    <s:String x:Key="firefox_restore_failed">Det gick inte att återställa säkerhetskopian. Om profilmappen är öppen i ett annat program stänger du det och försöker igen.</s:String>
+
 </ResourceDictionary>

@@ -95,4 +95,175 @@
     <s:String x:Key="open_folder">&amp;開啟資料夾</s:String>
 
     <FontFamily x:Key="start_text_xp_font_family">PMingLiU</FontFamily>
+
+    <!-- Start menu -->
+    <s:String x:Key="start_menu_tab">[開始] 功能表</s:String>
+    <s:String x:Key="start_menu_picture_heading">圖片</s:String>
+    <s:String x:Key="start_menu_shut_down_dialog_option">顯示關機對話方塊(_D)</s:String>
+    <s:String x:Key="start_menu_layout_option">版面配置(_L)：</s:String>
+    <x:Array x:Key="start_menu_layout_values" Type="s:String">
+        <s:String>由佈景主題決定</s:String>
+        <s:String>Windows XP</s:String>
+        <s:String>Windows 10</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_animate_option">背景動畫(_B)</s:String>
+    <s:String x:Key="start_menu_submenu_style_option">子功能表(_U)：</s:String>
+    <x:Array x:Key="start_menu_submenu_style_values" Type="s:String">
+        <s:String>黑色</s:String>
+        <s:String>銀色</s:String>
+        <s:String>白色</s:String>
+        <s:String>灰色</s:String>
+        <s:String>碳纖維</s:String>
+    </x:Array>
+    <s:String x:Key="start_menu_user_name_option">顯示使用者名稱，取代佈景主題標誌中的文字(_N)</s:String>
+    <s:String x:Key="start_menu_theme_option">主題(_H)：</s:String>
+    <s:String x:Key="start_menu_theme_same">與工作列相同</s:String>
+    <s:String x:Key="start_menu_pinned_limit">最多釘選的程式數(_T)：</s:String>
+    <s:String x:Key="start_menu_recent_limit">最多顯示的最近程式數(_W)：</s:String>
+    <s:String x:Key="start_menu_recent_automatic">自動</s:String>
+    <s:String x:Key="start_menu_flyout_option">在獨立的功能表中開啟 [所有程式] (Vista, 7)(_A)</s:String>
+    <s:String x:Key="start_menu_organize_option">[所有程式] 排列方式(_O)：</s:String>
+    <x:Array x:Key="start_menu_organize_values" Type="s:String">
+        <s:String>資料夾</s:String>
+        <s:String>名稱</s:String>
+        <s:String>最常使用</s:String>
+        <s:String>日期</s:String>
+    </x:Array>
+    <s:String x:Key="use_themed_start_menu">使用佈景主題化的 [開始] 功能表(_M)</s:String>
+    <s:String x:Key="themed_start_menu_windows_key">用 Windows 鍵開啟(_K)</s:String>
+    <s:String x:Key="start_menu_all_programs">所有程式</s:String>
+    <s:String x:Key="start_menu_internet">網際網路</s:String>
+    <s:String x:Key="start_menu_email">電子郵件</s:String>
+    <s:String x:Key="start_menu_my_documents">我的文件</s:String>
+    <s:String x:Key="start_menu_my_recent_documents">我最近的文件</s:String>
+    <s:String x:Key="start_menu_my_pictures">我的圖片</s:String>
+    <s:String x:Key="start_menu_my_music">我的音樂</s:String>
+    <s:String x:Key="start_menu_my_computer">我的電腦</s:String>
+    <s:String x:Key="start_menu_control_panel">控制台</s:String>
+    <s:String x:Key="start_menu_default_programs">預設程式</s:String>
+    <s:String x:Key="start_menu_printers">印表機和傳真</s:String>
+    <s:String x:Key="start_menu_help">說明及支援</s:String>
+    <s:String x:Key="start_menu_turn_off">關閉電腦</s:String>
+    <s:String x:Key="start_menu_programs">程式集</s:String>
+    <s:String x:Key="start_menu_settings">設定</s:String>
+    <s:String x:Key="start_menu_search">搜尋</s:String>
+    <s:String x:Key="start_menu_run">執行...</s:String>
+    <s:String x:Key="start_menu_log_off">登出</s:String>
+    <s:String x:Key="start_menu_log_off_confirm">確定要登出嗎？</s:String>
+    <s:String x:Key="start_menu_shut_down">關機...</s:String>
+    <s:String x:Key="start_menu_empty">(空的)</s:String>
+    <s:String x:Key="start_menu_loading">載入中...</s:String>
+    <s:String x:Key="start_menu_open">開啟(_O)</s:String>
+    <s:String x:Key="start_menu_start_search">搜尋</s:String>
+    <s:String x:Key="start_menu_search_programs">搜尋程式及檔案</s:String>
+    <s:String x:Key="start_menu_see_more_results">查看更多結果</s:String>
+    <s:String x:Key="start_menu_devices_printers">裝置和印表機</s:String>
+    <s:String x:Key="start_menu_seven_shut_down">關機</s:String>
+    <s:String x:Key="start_menu_see_all_results">查看更多結果</s:String>
+    <s:String x:Key="start_menu_back">返回</s:String>
+    <s:String x:Key="start_menu_recent_items">最近使用的項目</s:String>
+    <s:String x:Key="start_menu_computer">電腦</s:String>
+    <s:String x:Key="start_menu_connect_to">連線到</s:String>
+    <s:String x:Key="start_menu_vista_default_programs">預設程式</s:String>
+    <s:String x:Key="start_menu_sleep">睡眠</s:String>
+    <s:String x:Key="start_menu_hibernate">休眠</s:String>
+    <s:String x:Key="start_menu_lock">鎖定</s:String>
+    <s:String x:Key="start_menu_vista_switch_user">切換使用者</s:String>
+    <s:String x:Key="start_menu_vista_restart">重新啟動</s:String>
+    <s:String x:Key="start_menu_vista_shut_down">關機</s:String>
+    <s:String x:Key="start_menu_shut_down_options">關機選項</s:String>
+    <s:String x:Key="start_menu_show_recent">顯示最近的程式(_P)</s:String>
+    <s:String x:Key="start_menu_show_recently_added">顯示最近新增的程式</s:String>
+    <s:String x:Key="start_menu_all_programs_flyout">在獨立的功能表中開啟 [所有程式](_A)</s:String>
+    <s:String x:Key="start_menu_organize_by">排列方式</s:String>
+    <s:String x:Key="start_menu_organize_folder">資料夾</s:String>
+    <s:String x:Key="start_menu_organize_name">名稱</s:String>
+    <s:String x:Key="start_menu_organize_most_used">最常使用</s:String>
+    <s:String x:Key="start_menu_organize_date">日期</s:String>
+    <s:String x:Key="start_menu_restore_removed">還原已移除的程式(_B)</s:String>
+    <s:String x:Key="start_menu_change_picture">變更圖片...</s:String>
+    <s:String x:Key="start_menu_reset_picture">使用我的 Windows 圖片</s:String>
+    <s:String x:Key="start_menu_pictures_filter">圖片</s:String>
+    <s:String x:Key="start_menu_picture_error">無法使用此圖片。</s:String>
+    <s:String x:Key="start_menu_ten_start">開始</s:String>
+    <s:String x:Key="start_menu_ten_recently_added">最近新增</s:String>
+    <s:String x:Key="start_menu_ten_most_used">最常使用</s:String>
+    <s:String x:Key="start_menu_ten_pinned">已釘選</s:String>
+    <s:String x:Key="start_menu_ten_tiles_hint">您的動態磚會顯示在這裡。以滑鼠右鍵按一下清單中的程式，將它釘選到 [開始] 功能表。</s:String>
+    <s:String x:Key="start_menu_ten_no_results">找不到程式</s:String>
+    <s:String x:Key="start_menu_ten_power">電源</s:String>
+    <s:String x:Key="start_menu_ten_account">變更帳戶設定</s:String>
+    <s:String x:Key="start_menu_ten_sign_out">登出</s:String>
+    <s:String x:Key="start_menu_ten_shut_down">關機</s:String>
+    <s:String x:Key="start_menu_ten_copying">正在從 Windows [開始] 功能表複製動態磚...</s:String>
+    <s:String x:Key="start_menu_ten_copy">從 Windows 10 [開始] 功能表複製動態磚(_C)</s:String>
+    <s:String x:Key="start_menu_ten_copy_confirm">這會取代您目前的動態磚。要繼續嗎？</s:String>
+    <s:String x:Key="start_menu_ten_copy_title">從 Windows 10 [開始] 功能表複製動態磚</s:String>
+    <s:String x:Key="start_menu_ten_copy_failed">Windows 未提供可複製的動態磚。</s:String>
+    <s:String x:Key="start_menu_ten_folder">資料夾</s:String>
+    <s:String x:Key="start_menu_ten_name_group">為群組命名</s:String>
+    <s:String x:Key="start_menu_ten_unpin">從 [開始] 功能表取消釘選(_U)</s:String>
+    <s:String x:Key="start_menu_ten_resize">調整大小(_Z)</s:String>
+    <s:String x:Key="start_menu_ten_small">小(_S)</s:String>
+    <s:String x:Key="start_menu_ten_medium">中(_M)</s:String>
+    <s:String x:Key="start_menu_ten_wide">寬(_W)</s:String>
+    <s:String x:Key="start_menu_ten_large">大(_L)</s:String>
+    <s:String x:Key="start_menu_account_settings">使用者帳戶</s:String>
+    <s:String x:Key="start_menu_run_as_admin">以系統管理員身分執行(_A)</s:String>
+    <s:String x:Key="start_menu_troubleshoot">相容性疑難排解</s:String>
+    <s:String x:Key="start_menu_run_as_user">以不同的使用者身分執行</s:String>
+    <s:String x:Key="start_menu_pin_taskbar">釘選到工作列</s:String>
+    <s:String x:Key="start_menu_unpin_taskbar">從工作列取消釘選</s:String>
+    <s:String x:Key="start_menu_copy_path">複製路徑</s:String>
+    <s:String x:Key="start_menu_previous_versions">還原舊版</s:String>
+    <s:String x:Key="start_menu_send_to">傳送到</s:String>
+    <s:String x:Key="start_menu_copy">複製</s:String>
+    <s:String x:Key="start_menu_rename">重新命名</s:String>
+    <s:String x:Key="start_menu_ok">確定</s:String>
+    <s:String x:Key="start_menu_uninstall">解除安裝(_T)</s:String>
+    <s:String x:Key="start_menu_uninstall_confirm">要解除安裝 {0} 嗎？</s:String>
+    <s:String x:Key="start_menu_delete">刪除(_D)</s:String>
+    <s:String x:Key="start_menu_delete_confirm">要將 {0} 的捷徑移至資源回收筒嗎？這不會解除安裝程式。</s:String>
+    <s:String x:Key="start_menu_properties">內容(_R)</s:String>
+    <s:String x:Key="start_menu_turn_off_title">關閉電腦</s:String>
+    <s:String x:Key="start_menu_log_off_title">登出</s:String>
+    <s:String x:Key="start_menu_stand_by">睡眠(_S)</s:String>
+    <s:String x:Key="start_menu_turn_off_choice">關機(_U)</s:String>
+    <s:String x:Key="start_menu_restart">重新啟動(_R)</s:String>
+    <s:String x:Key="start_menu_switch_user">切換使用者(_S)</s:String>
+    <s:String x:Key="start_menu_log_off_choice">登出(_L)</s:String>
+    <s:String x:Key="start_menu_cancel">取消</s:String>
+    <s:String x:Key="start_menu_open_location">開啟檔案位置(_L)</s:String>
+    <s:String x:Key="start_menu_pin">釘選到 [開始] 功能表(_P)</s:String>
+    <s:String x:Key="start_menu_unpin">從 [開始] 功能表取消釘選(_P)</s:String>
+    <s:String x:Key="start_menu_remove">從此清單移除(_R)</s:String>
+
+    <!-- Windows and Firefox tabs -->
+    <s:String x:Key="windows_tab">視窗</s:String>
+    <s:String x:Key="use_themed_volume">使用佈景主題化的音量視窗</s:String>
+    <s:String x:Key="volume_title">音量</s:String>
+    <s:String x:Key="volume_mute">靜音(_M)</s:String>
+    <s:String x:Key="show_window_borders">為所有視窗的標題列套用佈景主題(_B)</s:String>
+    <s:String x:Key="window_borders_note">自行繪製標題列的程式會維持原樣。</s:String>
+    <s:String x:Key="firefox_theme_heading">佈景主題</s:String>
+    <s:String x:Key="firefox_profile_option">Firefox 設定檔(_P)：</s:String>
+    <s:String x:Key="firefox_theme_option">Firefox 佈景主題(_T)：</s:String>
+    <s:String x:Key="firefox_apply">套用(_A)</s:String>
+    <s:String x:Key="firefox_now_theme">目前使用：{0}</s:String>
+    <s:String x:Key="firefox_now_own">目前使用：您自己的 userChrome.css</s:String>
+    <s:String x:Key="firefox_now_none">目前使用：沒有 RetroBar 佈景主題</s:String>
+    <s:String x:Key="firefox_no_profile">找不到 Firefox 設定檔。請啟動一次 Firefox，然後重新開啟此索引標籤。</s:String>
+    <s:String x:Key="firefox_backups_heading">備份</s:String>
+    <s:String x:Key="firefox_open_folder">開啟資料夾(_F)</s:String>
+    <s:String x:Key="firefox_restore">還原(_R)</s:String>
+    <s:String x:Key="firefox_backup_note">每次變更都會先建立備份，還原時也一樣。</s:String>
+    <s:String x:Key="firefox_replace_own">此設定檔中有一個並非來自 RetroBar 的 userChrome.css。它會被備份，並由佈景主題取代。您的其他檔案會保留。要繼續嗎？</s:String>
+    <s:String x:Key="firefox_applied">{0} 已就緒。</s:String>
+    <s:String x:Key="firefox_restored">已還原備份。</s:String>
+    <s:String x:Key="firefox_restart">Firefox 正在執行。請關閉其所有視窗並重新啟動，以查看變更。</s:String>
+    <s:String x:Key="firefox_start">啟動 Firefox 以查看變更。</s:String>
+    <s:String x:Key="firefox_restore_question">要還原此備份嗎？它會取代 Firefox 目前的佈景主題。</s:String>
+    <s:String x:Key="firefox_apply_failed">無法套用佈景主題。如果設定檔資料夾已在其他程式中開啟，請關閉該程式後再試一次。</s:String>
+    <s:String x:Key="firefox_restore_failed">無法還原備份。如果設定檔資料夾已在其他程式中開啟，請關閉該程式後再試一次。</s:String>
+
 </ResourceDictionary>

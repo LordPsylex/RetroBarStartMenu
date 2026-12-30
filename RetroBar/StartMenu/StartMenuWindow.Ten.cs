@@ -409,7 +409,10 @@ namespace RetroBar.StartMenu
                 return;
             }
 
-            AddTenSection("start_menu_ten_recently_added", StartMenuPrograms.GetRecentlyAdded(TenRecentlyAddedCount));
+            if (Settings.Instance.ShowStartMenuRecentlyAdded)
+            {
+                AddTenSection("start_menu_ten_recently_added", StartMenuPrograms.GetRecentlyAdded(TenRecentlyAddedCount));
+            }
 
             if (Settings.Instance.ShowStartMenuRecentPrograms)
             {
